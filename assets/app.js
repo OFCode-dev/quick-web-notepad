@@ -827,7 +827,6 @@ function applyLang(code) {
   fileExt.setAttribute('aria-label', T.fileExt);
   editor.setAttribute('aria-label', T.editor);
   $('toolbar').setAttribute('aria-label', T.toolbar);
-  $('adStrip').setAttribute('aria-label', T.ad);
   $('stLock').textContent = T.locked;
   $('aboutLink').textContent = T.about;
   $('aboutLink').href = T.aboutUrl; // Portuguese and Spanish have their own About page
@@ -1095,19 +1094,5 @@ if ('launchQueue' in window) {
     try { await loadFile(await files[0].getFile(), files[0]); } catch { toast(T.openFailed); }
   });
 }
-
-/* The ad code is about eight times the size of the app, so it is fetched only after the page has
-   loaded and the browser is idle. Offline or blocked, the strip simply stays collapsed. */
-function loadAd() {
-  if (!navigator.onLine) return;
-  const ins = document.querySelector('#adStrip ins'), script = document.createElement('script');
-  script.async = true;
-  script.crossOrigin = 'anonymous';
-  script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ins.dataset.adClient}`;
-  script.onload = () => { try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch { /* ad code unavailable */ } };
-  document.head.append(script);
-}
-const whenIdle = window.requestIdleCallback ? (fn) => requestIdleCallback(fn, { timeout: 4000 }) : (fn) => setTimeout(fn, 1500);
-if (document.readyState === 'complete') whenIdle(loadAd); else addEventListener('load', () => whenIdle(loadAd), { once: true });
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {});

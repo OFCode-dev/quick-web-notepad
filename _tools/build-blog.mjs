@@ -118,7 +118,6 @@ ${extra}  <meta property="og:site_name" content="Quick Web Notepad">
   <link rel="stylesheet" href="/assets/page.css">
   <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="${SITE}${L[lang].base}feed.xml">
   <meta name="google-adsense-account" content="ca-pub-6268520629380408">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
   <script type="application/ld+json">
 ${JSON.stringify(ld)}
   </script>
@@ -152,6 +151,13 @@ function renderPost(p) {
   ] };
   const meta = `${t.published} <time datetime="${p.date}">${fmtDate(p.date, p.lang)}</time>${p.updated !== p.date ? ` · ${t.updated} <time datetime="${p.updated}">${fmtDate(p.updated, p.lang)}</time>` : ''} · ${t.minRead(mins)}`;
   const extra = `  <meta property="article:published_time" content="${p.date}">\n  <meta property="article:modified_time" content="${p.updated}">\n`;
+  const ad = p.showAd === true ? `    <aside class="guide-ad" aria-label="${p.lang === 'pt' ? 'Publicidade' : 'Advertisement'}">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6268520629380408"
+           data-ad-slot="8142883660" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+      <script>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </aside>
+` : '';
   return head({ lang: p.lang, title: `${p.title} | Quick Web Notepad`, desc: p.description, url, image: og, type: 'article', extra, ld }) + `  <main>
     <a class="back" href="${t.base}">${t.back}</a>
     <article>
@@ -166,7 +172,7 @@ ${render(p.body).trim()}
       <h2 id="faq">${t.faq}</h2>
 ${p.faq.map((f) => `      <h3>${esc(f.q)}</h3>\n      <p>${esc(f.a)}</p>`).join('\n')}
 ${(p.sources || []).length ? `      <h2 id="sources">${t.sources}</h2>\n      <ul class="sources">\n${p.sources.map((s) => `        <li><a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a></li>`).join('\n')}\n      </ul>\n` : ''}    </article>
-` + nav(p.lang);
+` + ad + nav(p.lang);
 }
 
 function renderIndex(lang, posts) {
