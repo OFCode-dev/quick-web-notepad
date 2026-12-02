@@ -61,3 +61,6 @@ ol { margin: 0 0 16px; padding-inline-start: 1.4em; }
   section, article { padding: 20px; }
   .cards a { grid-template-columns: minmax(0, 1fr); }
 }
+
+.guide-ad { margin-block: 2rem; }
+.guide-ad:has(ins[data-ad-status="unfilled"]) { display: none; }

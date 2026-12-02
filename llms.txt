@@ -9,7 +9,7 @@
 - Each tab's text survives a reload; a new tab starts empty; notes from closed tabs stay in the browser (localStorage, up to 30) and can be reopened or deleted from the Recent menu; nothing syncs between devices
 - Interface in 15 languages: English, Spanish, Chinese, Hindi, Arabic, French, Portuguese, Indonesian, Vietnamese, Turkish, Thai, German, Japanese, Korean, Russian
 - Plain HTML, CSS and JavaScript; no build step
-- The site shows Google AdSense ads, including one thin strip under the editor; it runs no separate analytics tool
+- Selected guides may show one Google AdSense ad after the article. The editor is ad-free. The site runs no separate analytics tool.
 
 ## For AI agents and browser automation
 - Hand a result to the user: open `https://quickwebnotepad.com/#text=<encodeURIComponent(text)>&name=report.md&view=markdown`. Optional: `view=markdown|syntax|edit`, `lock=1`. The text is after the `#`, so it is not sent to any server; at most 500,000 characters. The user reads the report formatted; every code block has a Copy button, so put anything the user must copy (commands, links, values) in fenced code blocks.
