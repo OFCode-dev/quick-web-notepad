@@ -1,0 +1,72 @@
+{
+  "slug": "markdown-cheat-sheet",
+  "lang": "en",
+  "title": "Markdown Cheat Sheet: Syntax, GFM Tables and Code Blocks",
+  "description": "The Markdown syntax you use every day, plus GitHub Flavored Markdown tables, task lists and fenced code, the mistakes that break them, and how to preview.",
+  "date": "2026-12-07",
+  "updated": "2026-12-07",
+  "keywords": [
+    "markdown cheat sheet",
+    "markdown syntax",
+    "markdown preview",
+    "github flavored markdown table",
+    "markdown task list",
+    "markdown code block"
+  ],
+  "image": {
+    "file": "markdown-cheat-sheet.jpg",
+    "alt": "Flat illustration of a notebook, a grid card, checkboxes and a pencil on a desk.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Most Markdown comes down to about a dozen marks: `#` for headings, `**` for bold, `-` for lists, `[text](https://example.com)` for links and three backticks for code. GitHub Flavored Markdown (GFM) adds tables, task lists, strikethrough and automatic links. Leave a blank line between blocks, and preview the result before you publish.\n\n## Basic Markdown syntax\n\n| What you want | Type this | Note |\n| :--- | :--- | :--- |\n| Heading | `# Title` up to `###### Title` | Put a space after the `#` marks |\n| Bold | `**bold**` or `__bold__` | |\n| Italic | `*italic*` or `_italic_` | |\n| Bold and italic | `***both***` | |\n| Strikethrough | `~~deleted~~` | GFM only |\n| Inline code | `` `code` `` | Single backticks |\n| Link | `[link text](https://example.com)` | |\n| Image | `![alt text](https://example.com/image.png)` | Alt text goes in the brackets |\n| Bulleted list | `- item` | `*` and `+` also work |\n| Numbered list | `1. item` | |\n| Blockquote | `> quoted text` | |\n| Horizontal rule | `---` on its own line | Leave a blank line above it |\n| Line break | End the line with `\\` or two spaces | |\n| Literal character | `\\*` | A backslash escapes the mark |\n| Hidden comment | `<!-- note -->` | Not shown when rendered |\n\nA blank line starts a new paragraph. To link to a heading on the same page, use `[text](#heading-name)`. On GitHub the anchor is the heading in lowercase, with spaces turned into hyphens and punctuation removed.\n\n## GitHub Flavored Markdown tables\n\nA GFM table has a header row, a delimiter row of hyphens, and any number of body rows. Pipes separate the cells.\n\n```markdown\n| Item     | Qty | Price  |\n| :------- | :-: | -----: |\n| Notebook |  2  |  $4.50 |\n| Pen      | 10  |  $0.80 |\n```\n\nColons in the delimiter row set the alignment:\n\n| Delimiter | Alignment |\n| :--- | :--- |\n| `:---` | Left |\n| `:---:` | Center |\n| `---:` | Right |\n| `---` | Default (usually left) |\n\nThese rules decide whether a table renders:\n\n- The header row and the delimiter row must have the same number of cells. If they don't, you get plain text instead of a table.\n- GitHub asks for at least three hyphens in each delimiter cell.\n- Body rows can have fewer cells than the header, and the missing cells come out empty. Extra cells are dropped.\n- The pipes at the start and end of each row are optional. They make the source easier to read, so keep them.\n- Columns don't need to line up in the source.\n- On GitHub, put a blank line before the table, or it won't render.\n- The table ends at the first blank line.\n- To show a literal pipe in a cell, write `\\|`. This also applies inside inline code in a cell.\n- Cells can hold links, inline code, bold and italic.\n\n## Task lists, strikethrough and autolinks\n\nA task list is a normal list item that starts with a checkbox marker:\n\n```markdown\n- [x] Write the README\n- [ ] Add screenshots\n- [ ] Publish the release\n```\n\nA space between the brackets gives an empty box, and an `x` gives a checked one. GitHub notes that a task item starting with a parenthesis needs a backslash before the parenthesis.\n\nStrikethrough wraps text in one or two tildes: `~~old price~~`. Three or more tildes don't strike anything through.\n\nGFM also turns bare web addresses into links. Text that starts with `www.`, `http://` or `https://` followed by a valid domain becomes clickable, and trailing punctuation such as a period or comma stays outside the link.\n\nSome syntax is a GitHub extension outside the GFM spec, and support varies between renderers. Examples are footnotes (`text[^1]` with `[^1]: the note` further down), alerts (a blockquote whose first line is `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]` or `> [!CAUTION]`) and `@username` mentions. Check these where your text will be published.\n\n## Fenced code blocks\n\nPut a line of three backticks before and after the code, and add the language name after the opening fence to turn on highlighting:\n\n````markdown\n```python\ndef greet(name):\n    return f\"Hello, {name}\"\n```\n````\n\n- A fence is three or more backticks or three or more tildes (`~~~`). You can't mix the two in one fence.\n- The closing fence must use the same character and be at least as long as the opening fence.\n- To show a block that contains triple backticks, wrap it in four backticks, as in the example above.\n- GitHub picks the highlighting from the language name (for example `python`, `javascript`, `json` or `bash`). It uses its Linguist library to match the name to a language.\n- Leave a blank line before and after the block. It makes the source easier to read and avoids surprises.\n- Lines indented by four spaces also make a code block, but they need a blank line before them. Fences are easier to spot and support highlighting.\n\n## Common Markdown mistakes\n\n- No space after `#`: `#Title` stays plain text. Write `# Title`.\n- Expecting Enter to break a line: in `.md` files, a single line break joins the two lines into one paragraph. Use a blank line for a new paragraph. For a line break inside a paragraph, end the line with `\\` or two spaces. The backslash is safer, because trailing spaces are invisible and easy to delete by accident. (GitHub issues, pull requests and discussions are an exception: there, a single line break shows as a break.)\n- `---` right under a line of text: that turns the line above into a heading. Leave a blank line above `---` if you want a horizontal rule.\n- A table with no blank line before it, or with mismatched cell counts: both leave the table as raw pipes.\n- An unescaped pipe inside a cell: it splits the cell in two. Write `\\|`.\n- An unclosed code fence: if the closing fence is missing, everything after the opening fence becomes code, all the way to the end of the document.\n- Underscores and asterisks inside words: `snake_case_name` stays as it is, because `_` doesn't create emphasis inside a word. `*` does, so `file*name*` comes out with \"name\" in italics. Escape it as `\\*` if you want the asterisk.\n- Numbering by hand: only the first number of an ordered list counts. `1.`, `1.`, `1.` renders as 1, 2, 3. A list that starts with any number other than 1 can't interrupt a paragraph, so put a blank line before it.\n- Nested lists that don't nest: indent the child item so its marker sits under the first letter of the parent item's text, two spaces under `- ` and three under `1. `.\n\n## How to preview Markdown as you write\n\nA preview catches most of these mistakes before anyone else sees them. In Quick Web Notepad you write the plain text and switch to a formatted view with one shortcut:\n\n1. Open the [Markdown viewer page](/markdown-viewer/). Paste text into an empty note, press Ctrl+O (⌘O on a Mac) to open a `.md` file, or drop one onto the page. It appears formatted right away.\n2. Press Alt+M (⌥M on a Mac) to switch back to the text and edit it.\n3. Press Alt+M (⌥M on a Mac) again to check the result. Repeat as often as you need.\n4. Save with Ctrl+S (⌘S on a Mac). In Chrome, Edge and other Chromium desktop browsers, Save writes back to the file you opened, after the browser asks for permission. In Firefox and Safari, it downloads a copy.\n\nThe Markdown view renders GitHub Flavored Markdown, including tables, task lists and fenced code blocks with highlighting. It runs on your device: the text is not uploaded, and the HTML is sanitized before it is displayed. Images embedded from other sites are still loaded by your browser from those sites.\n\nThe formatted view is read only, so you edit in the text view. There is no export to PDF or Word, and nothing syncs between devices. For GitHub extensions such as alerts or footnotes, check the final result on GitHub itself. The [About page](/about.html) lists the other shortcuts, such as Ctrl+F (⌘F on a Mac) to find and replace, which helps when you need to fix the same mistake in many places.",
+  "faq": [
+    {
+      "q": "How do I make a table in Markdown?",
+      "a": "Write a header row with cells separated by pipes, then a row of hyphens with the same number of cells, then your data rows. Add colons to the hyphen row to align columns left, center or right."
+    },
+    {
+      "q": "What is the difference between Markdown and GitHub Flavored Markdown?",
+      "a": "GitHub Flavored Markdown builds on CommonMark and adds tables, task lists, strikethrough, autolinks and a filter for some raw HTML tags, so the same text can render differently in each. GitHub also supports extras on its site, such as footnotes and alerts, that are not part of the GFM spec."
+    },
+    {
+      "q": "How do I add a line break in Markdown without starting a new paragraph?",
+      "a": "End the line with a backslash or with two spaces. A blank line between lines starts a new paragraph instead."
+    },
+    {
+      "q": "Why is my Markdown table not rendering?",
+      "a": "Usually the header row and the hyphen row have different numbers of cells, or there is no blank line before the table. An unescaped pipe inside a cell can also split the columns."
+    },
+    {
+      "q": "How can I preview a Markdown file without installing anything?",
+      "a": "Open a browser-based Markdown viewer, paste the text or drop the .md file, and read the formatted result. In Quick Web Notepad, Alt+M (⌥M on a Mac) switches between the text and the preview."
+    }
+  ],
+  "cta": {
+    "lead": "Paste your draft or drop a .md file to check your tables, task lists and code blocks before you publish.",
+    "text": "Preview your Markdown",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "GitHub Docs: Basic writing and formatting syntax",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+    },
+    {
+      "title": "GitHub Docs: Organizing information with tables",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables"
+    },
+    {
+      "title": "GitHub Docs: Creating and highlighting code blocks",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks"
+    },
+    {
+      "title": "GitHub Flavored Markdown Spec",
+      "url": "https://github.github.com/gfm/"
+    },
+    {
+      "title": "CommonMark Spec 0.31.2",
+      "url": "https://spec.commonmark.org/0.31.2/"
+    }
+  ]
+}

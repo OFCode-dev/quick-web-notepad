@@ -7,6 +7,13 @@
   <language>en-US</language>
   <atom:link href="https://quickwebnotepad.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Markdown Cheat Sheet: Syntax, GFM Tables and Code Blocks</title>
+    <link>https://quickwebnotepad.com/blog/markdown-cheat-sheet/</link>
+    <guid>https://quickwebnotepad.com/blog/markdown-cheat-sheet/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
+    <description>The Markdown syntax you use every day, plus GitHub Flavored Markdown tables, task lists and fenced code, the mistakes that break them, and how to preview.</description>
+  </item>
+  <item>
     <title>How to Open an MD File and Read It Formatted</title>
     <link>https://quickwebnotepad.com/blog/open-md-file/</link>
     <guid>https://quickwebnotepad.com/blog/open-md-file/</guid>

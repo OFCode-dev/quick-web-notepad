@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Markdown Cheat Sheet: Syntax, GFM Tables and Code Blocks | Quick Web Notepad</title>
+  <meta name="description" content="The Markdown syntax you use every day, plus GitHub Flavored Markdown tables, task lists and fenced code, the mistakes that break them, and how to preview.">
+  <link rel="canonical" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <meta property="article:published_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <meta property="og:title" content="Markdown Cheat Sheet: Syntax, GFM Tables and Code Blocks | Quick Web Notepad">
+  <meta property="og:description" content="The Markdown syntax you use every day, plus GitHub Flavored Markdown tables, task lists and fenced code, the mistakes that break them, and how to preview.">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/#post","headline":"Markdown Cheat Sheet: Syntax, GFM Tables and Code Blocks","description":"The Markdown syntax you use every day, plus GitHub Flavored Markdown tables, task lists and fenced code, the mistakes that break them, and how to preview.","image":["https://quickwebnotepad.com/blog/img/markdown-cheat-sheet.jpg","https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg"],"datePublished":"2026-12-07","dateModified":"2026-12-07","inLanguage":"en-US","url":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/","mainEntityOfPage":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/","keywords":"markdown cheat sheet, markdown syntax, markdown preview, github flavored markdown table, markdown task list, markdown code block","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/blog/#blog","url":"https://quickwebnotepad.com/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://quickwebnotepad.com/blog/"},{"@type":"ListItem","position":3,"name":"Markdown Cheat Sheet: Syntax, GFM Tables and Code Blocks","item":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/#faq","mainEntity":[{"@type":"Question","name":"How do I make a table in Markdown?","acceptedAnswer":{"@type":"Answer","text":"Write a header row with cells separated by pipes, then a row of hyphens with the same number of cells, then your data rows. Add colons to the hyphen row to align columns left, center or right."}},{"@type":"Question","name":"What is the difference between Markdown and GitHub Flavored Markdown?","acceptedAnswer":{"@type":"Answer","text":"GitHub Flavored Markdown builds on CommonMark and adds tables, task lists, strikethrough, autolinks and a filter for some raw HTML tags, so the same text can render differently in each. GitHub also supports extras on its site, such as footnotes and alerts, that are not part of the GFM spec."}},{"@type":"Question","name":"How do I add a line break in Markdown without starting a new paragraph?","acceptedAnswer":{"@type":"Answer","text":"End the line with a backslash or with two spaces. A blank line between lines starts a new paragraph instead."}},{"@type":"Question","name":"Why is my Markdown table not rendering?","acceptedAnswer":{"@type":"Answer","text":"Usually the header row and the hyphen row have different numbers of cells, or there is no blank line before the table. An unescaped pipe inside a cell can also split the columns."}},{"@type":"Question","name":"How can I preview a Markdown file without installing anything?","acceptedAnswer":{"@type":"Answer","text":"Open a browser-based Markdown viewer, paste the text or drop the .md file, and read the formatted result. In Quick Web Notepad, Alt+M (⌥M on a Mac) switches between the text and the preview."}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/blog/">← Blog</a>
+    <article>
+      <h1>Markdown Cheat Sheet: Syntax, GFM Tables and Code Blocks</h1>
+      <p class="meta">Published <time datetime="2026-12-07">December 7, 2026</time> · 8 min read<br>By the Quick Web Notepad team</p>
+      <img class="cover" src="/blog/img/markdown-cheat-sheet.jpg" width="1376" height="768" alt="Flat illustration of a notebook, a grid card, checkboxes and a pencil on a desk." decoding="async" fetchpriority="high">
+<p>Most Markdown comes down to about a dozen marks: <code>#</code> for headings, <code>**</code> for bold, <code>-</code> for lists, <code>[text](https://example.com)</code> for links and three backticks for code. GitHub Flavored Markdown (GFM) adds tables, task lists, strikethrough and automatic links. Leave a blank line between blocks, and preview the result before you publish.</p>
+<h2 id="basic-markdown-syntax">Basic Markdown syntax</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">What you want</th>
+<th align="left">Type this</th>
+<th align="left">Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Heading</td>
+<td align="left"><code># Title</code> up to <code>###### Title</code></td>
+<td align="left">Put a space after the <code>#</code> marks</td>
+</tr>
+<tr>
+<td align="left">Bold</td>
+<td align="left"><code>**bold**</code> or <code>__bold__</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Italic</td>
+<td align="left"><code>*italic*</code> or <code>_italic_</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Bold and italic</td>
+<td align="left"><code>***both***</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Strikethrough</td>
+<td align="left"><code>~~deleted~~</code></td>
+<td align="left">GFM only</td>
+</tr>
+<tr>
+<td align="left">Inline code</td>
+<td align="left"><code>`code`</code></td>
+<td align="left">Single backticks</td>
+</tr>
+<tr>
+<td align="left">Link</td>
+<td align="left"><code>[link text](https://example.com)</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Image</td>
+<td align="left"><code>![alt text](https://example.com/image.png)</code></td>
+<td align="left">Alt text goes in the brackets</td>
+</tr>
+<tr>
+<td align="left">Bulleted list</td>
+<td align="left"><code>- item</code></td>
+<td align="left"><code>*</code> and <code>+</code> also work</td>
+</tr>
+<tr>
+<td align="left">Numbered list</td>
+<td align="left"><code>1. item</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Blockquote</td>
+<td align="left"><code>&gt; quoted text</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Horizontal rule</td>
+<td align="left"><code>---</code> on its own line</td>
+<td align="left">Leave a blank line above it</td>
+</tr>
+<tr>
+<td align="left">Line break</td>
+<td align="left">End the line with <code>\</code> or two spaces</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Literal character</td>
+<td align="left"><code>\*</code></td>
+<td align="left">A backslash escapes the mark</td>
+</tr>
+<tr>
+<td align="left">Hidden comment</td>
+<td align="left"><code>&lt;!-- note --&gt;</code></td>
+<td align="left">Not shown when rendered</td>
+</tr>
+</tbody></table>
+</div><p>A blank line starts a new paragraph. To link to a heading on the same page, use <code>[text](#heading-name)</code>. On GitHub the anchor is the heading in lowercase, with spaces turned into hyphens and punctuation removed.</p>
+<h2 id="github-flavored-markdown-tables">GitHub Flavored Markdown tables</h2>
+<p>A GFM table has a header row, a delimiter row of hyphens, and any number of body rows. Pipes separate the cells.</p>
+<pre><code class="language-markdown">| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+</code></pre>
+<p>Colons in the delimiter row set the alignment:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">Delimiter</th>
+<th align="left">Alignment</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>:---</code></td>
+<td align="left">Left</td>
+</tr>
+<tr>
+<td align="left"><code>:---:</code></td>
+<td align="left">Center</td>
+</tr>
+<tr>
+<td align="left"><code>---:</code></td>
+<td align="left">Right</td>
+</tr>
+<tr>
+<td align="left"><code>---</code></td>
+<td align="left">Default (usually left)</td>
+</tr>
+</tbody></table>
+</div><p>These rules decide whether a table renders:</p>
+<ul>
+<li>The header row and the delimiter row must have the same number of cells. If they don&#39;t, you get plain text instead of a table.</li>
+<li>GitHub asks for at least three hyphens in each delimiter cell.</li>
+<li>Body rows can have fewer cells than the header, and the missing cells come out empty. Extra cells are dropped.</li>
+<li>The pipes at the start and end of each row are optional. They make the source easier to read, so keep them.</li>
+<li>Columns don&#39;t need to line up in the source.</li>
+<li>On GitHub, put a blank line before the table, or it won&#39;t render.</li>
+<li>The table ends at the first blank line.</li>
+<li>To show a literal pipe in a cell, write <code>\|</code>. This also applies inside inline code in a cell.</li>
+<li>Cells can hold links, inline code, bold and italic.</li>
+</ul>
+<h2 id="task-lists-strikethrough-and-autolinks">Task lists, strikethrough and autolinks</h2>
+<p>A task list is a normal list item that starts with a checkbox marker:</p>
+<pre><code class="language-markdown">- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+</code></pre>
+<p>A space between the brackets gives an empty box, and an <code>x</code> gives a checked one. GitHub notes that a task item starting with a parenthesis needs a backslash before the parenthesis.</p>
+<p>Strikethrough wraps text in one or two tildes: <code>~~old price~~</code>. Three or more tildes don&#39;t strike anything through.</p>
+<p>GFM also turns bare web addresses into links. Text that starts with <code>www.</code>, <code>http://</code> or <code>https://</code> followed by a valid domain becomes clickable, and trailing punctuation such as a period or comma stays outside the link.</p>
+<p>Some syntax is a GitHub extension outside the GFM spec, and support varies between renderers. Examples are footnotes (<code>text[^1]</code> with <code>[^1]: the note</code> further down), alerts (a blockquote whose first line is <code>&gt; [!NOTE]</code>, <code>&gt; [!TIP]</code>, <code>&gt; [!IMPORTANT]</code>, <code>&gt; [!WARNING]</code> or <code>&gt; [!CAUTION]</code>) and <code>@username</code> mentions. Check these where your text will be published.</p>
+<h2 id="fenced-code-blocks">Fenced code blocks</h2>
+<p>Put a line of three backticks before and after the code, and add the language name after the opening fence to turn on highlighting:</p>
+<pre><code class="language-markdown">```python
+def greet(name):
+    return f&quot;Hello, {name}&quot;
+```
+</code></pre>
+<ul>
+<li>A fence is three or more backticks or three or more tildes (<code>~~~</code>). You can&#39;t mix the two in one fence.</li>
+<li>The closing fence must use the same character and be at least as long as the opening fence.</li>
+<li>To show a block that contains triple backticks, wrap it in four backticks, as in the example above.</li>
+<li>GitHub picks the highlighting from the language name (for example <code>python</code>, <code>javascript</code>, <code>json</code> or <code>bash</code>). It uses its Linguist library to match the name to a language.</li>
+<li>Leave a blank line before and after the block. It makes the source easier to read and avoids surprises.</li>
+<li>Lines indented by four spaces also make a code block, but they need a blank line before them. Fences are easier to spot and support highlighting.</li>
+</ul>
+<h2 id="common-markdown-mistakes">Common Markdown mistakes</h2>
+<ul>
+<li>No space after <code>#</code>: <code>#Title</code> stays plain text. Write <code># Title</code>.</li>
+<li>Expecting Enter to break a line: in <code>.md</code> files, a single line break joins the two lines into one paragraph. Use a blank line for a new paragraph. For a line break inside a paragraph, end the line with <code>\</code> or two spaces. The backslash is safer, because trailing spaces are invisible and easy to delete by accident. (GitHub issues, pull requests and discussions are an exception: there, a single line break shows as a break.)</li>
+<li><code>---</code> right under a line of text: that turns the line above into a heading. Leave a blank line above <code>---</code> if you want a horizontal rule.</li>
+<li>A table with no blank line before it, or with mismatched cell counts: both leave the table as raw pipes.</li>
+<li>An unescaped pipe inside a cell: it splits the cell in two. Write <code>\|</code>.</li>
+<li>An unclosed code fence: if the closing fence is missing, everything after the opening fence becomes code, all the way to the end of the document.</li>
+<li>Underscores and asterisks inside words: <code>snake_case_name</code> stays as it is, because <code>_</code> doesn&#39;t create emphasis inside a word. <code>*</code> does, so <code>file*name*</code> comes out with &quot;name&quot; in italics. Escape it as <code>\*</code> if you want the asterisk.</li>
+<li>Numbering by hand: only the first number of an ordered list counts. <code>1.</code>, <code>1.</code>, <code>1.</code> renders as 1, 2, 3. A list that starts with any number other than 1 can&#39;t interrupt a paragraph, so put a blank line before it.</li>
+<li>Nested lists that don&#39;t nest: indent the child item so its marker sits under the first letter of the parent item&#39;s text, two spaces under <code>- </code> and three under <code>1. </code>.</li>
+</ul>
+<h2 id="how-to-preview-markdown-as-you-write">How to preview Markdown as you write</h2>
+<p>A preview catches most of these mistakes before anyone else sees them. In Quick Web Notepad you write the plain text and switch to a formatted view with one shortcut:</p>
+<ol>
+<li>Open the <a href="/markdown-viewer/">Markdown viewer page</a>. Paste text into an empty note, press Ctrl+O (⌘O on a Mac) to open a <code>.md</code> file, or drop one onto the page. It appears formatted right away.</li>
+<li>Press Alt+M (⌥M on a Mac) to switch back to the text and edit it.</li>
+<li>Press Alt+M (⌥M on a Mac) again to check the result. Repeat as often as you need.</li>
+<li>Save with Ctrl+S (⌘S on a Mac). In Chrome, Edge and other Chromium desktop browsers, Save writes back to the file you opened, after the browser asks for permission. In Firefox and Safari, it downloads a copy.</li>
+</ol>
+<p>The Markdown view renders GitHub Flavored Markdown, including tables, task lists and fenced code blocks with highlighting. It runs on your device: the text is not uploaded, and the HTML is sanitized before it is displayed. Images embedded from other sites are still loaded by your browser from those sites.</p>
+<p>The formatted view is read only, so you edit in the text view. There is no export to PDF or Word, and nothing syncs between devices. For GitHub extensions such as alerts or footnotes, check the final result on GitHub itself. The <a href="/about.html">About page</a> lists the other shortcuts, such as Ctrl+F (⌘F on a Mac) to find and replace, which helps when you need to fix the same mistake in many places.</p>
+      <aside class="try">
+        <p>Paste your draft or drop a .md file to check your tables, task lists and code blocks before you publish.</p>
+        <p><a class="cta" href="/markdown-viewer/">Preview your Markdown</a></p>
+      </aside>
+      <h2 id="faq">Frequently asked questions</h2>
+      <h3>How do I make a table in Markdown?</h3>
+      <p>Write a header row with cells separated by pipes, then a row of hyphens with the same number of cells, then your data rows. Add colons to the hyphen row to align columns left, center or right.</p>
+      <h3>What is the difference between Markdown and GitHub Flavored Markdown?</h3>
+      <p>GitHub Flavored Markdown builds on CommonMark and adds tables, task lists, strikethrough, autolinks and a filter for some raw HTML tags, so the same text can render differently in each. GitHub also supports extras on its site, such as footnotes and alerts, that are not part of the GFM spec.</p>
+      <h3>How do I add a line break in Markdown without starting a new paragraph?</h3>
+      <p>End the line with a backslash or with two spaces. A blank line between lines starts a new paragraph instead.</p>
+      <h3>Why is my Markdown table not rendering?</h3>
+      <p>Usually the header row and the hyphen row have different numbers of cells, or there is no blank line before the table. An unescaped pipe inside a cell can also split the columns.</p>
+      <h3>How can I preview a Markdown file without installing anything?</h3>
+      <p>Open a browser-based Markdown viewer, paste the text or drop the .md file, and read the formatted result. In Quick Web Notepad, Alt+M (⌥M on a Mac) switches between the text and the preview.</p>
+      <h2 id="sources">Sources</h2>
+      <ul class="sources">
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax" rel="noopener">GitHub Docs: Basic writing and formatting syntax</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables" rel="noopener">GitHub Docs: Organizing information with tables</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks" rel="noopener">GitHub Docs: Creating and highlighting code blocks</a></li>
+        <li><a href="https://github.github.com/gfm/" rel="noopener">GitHub Flavored Markdown Spec</a></li>
+        <li><a href="https://spec.commonmark.org/0.31.2/" rel="noopener">CommonMark Spec 0.31.2</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/">Notepad</a>
+      <a href="/markdown-viewer/">Markdown viewer</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+  </main>
+</body>
+</html>
