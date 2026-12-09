@@ -25,6 +25,7 @@ Quick Web Notepad is a free, open-source notepad that runs entirely in your brow
 - The text of a tab survives a reload (sessionStorage). Notes from closed tabs are kept in this browser's localStorage and listed under Recent, up to 30; they can be deleted there, and keeping can be turned off. A new tab always starts empty.
 - There is no sync, cloud backup or sharing by link.
 - The site shows Google AdSense ads, including one thin strip under the editor.
+- Visits are counted with Google Analytics 4 under Google consent mode v2 (`assets/consent.js`). In the EEA, the UK and Switzerland nothing is stored until the visitor answers Google's consent message. The text you write is never sent.
 
 ## Shortcuts
 
