@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pl" dir="ltr" data-page-lang="pl" data-view="edit" data-locked="false">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Darmowy notatnik online, prywatny i offline | Quick Web Notepad</title>
+<meta name="description" content="Darmowy notatnik online w przeglądarce: otwieraj i zapisuj pliki tekstowe, wyszukuj i zamieniaj z użyciem wyrażeń regularnych, podglądaj Markdown. Bez rejestracji, notatki nie są wysyłane, działa offline.">
+<meta name="application-name" content="Quick Web Notepad">
+<meta name="google-adsense-account" content="ca-pub-6268520629380408">
+<meta name="theme-color" content="#14151b">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://quickwebnotepad.com/pl/">
+<link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/">
+<link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/">
+<link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/">
+<link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/">
+<link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/">
+<link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/">
+<link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/">
+<link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/">
+<link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/">
+<link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/">
+<link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/">
+<link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/">
+<link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/">
+<link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/">
+<link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/">
+<link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/">
+<link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/">
+<meta property="og:site_name" content="Quick Web Notepad">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://quickwebnotepad.com/pl/">
+<meta property="og:title" content="Darmowy notatnik online, prywatny i offline | Quick Web Notepad">
+<meta property="og:description" content="Darmowy notatnik online w przeglądarce: otwieraj i zapisuj pliki tekstowe, wyszukuj i zamieniaj z użyciem wyrażeń regularnych, podglądaj Markdown. Bez rejestracji, notatki nie są wysyłane, działa offline.">
+<meta property="og:image" content="https://quickwebnotepad.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quick Web Notepad in the dark theme, showing a Markdown note">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="modulepreload" href="/assets/app.js">
+<link rel="modulepreload" href="/assets/i18n.js">
+<script>
+/* Set the theme before first paint to avoid a flash. */
+(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+document.documentElement.dataset.theme=t})();
+</script>
+<script src="/assets/consent.js"></script>
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+  <symbol id="i-open" viewBox="0 0 16 16"><path d="M1.5 4.5v8a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1H8L6.5 3.5h-4a1 1 0 0 0-1 1z"/></symbol>
+  <symbol id="i-recent" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.2l2 1.3"/></symbol>
+  <symbol id="i-newtab" viewBox="0 0 16 16"><rect x="2.5" y="2.5" width="11" height="11" rx="1.5"/><path d="M8 5.5v5M5.5 8h5"/></symbol>
+  <symbol id="i-save" viewBox="0 0 16 16"><path d="M2.5 2.5H11l2.5 2.5v8.5h-11zM5 2.5V6h5V2.5M5 13.5v-4h6v4"/></symbol>
+  <symbol id="i-paste" viewBox="0 0 16 16"><path d="M5.5 3h-2v10.5h9V3h-2"/><rect x="5.5" y="1.8" width="5" height="2.6" rx=".6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 16 16"><rect x="5.5" y="5.5" width="8" height="8" rx="1"/><path d="M10.5 5.5v-2a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2"/></symbol>
+  <symbol id="i-clear" viewBox="0 0 16 16"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.7 9h6.6l.7-9M6.7 7v4M9.3 7v4"/></symbol>
+  <symbol id="i-wrap" viewBox="0 0 16 16"><path d="M2 4h12M2 8h9.5a2 2 0 0 1 0 4H8M9.5 10.5 8 12l1.5 1.5M2 12h3"/></symbol>
+  <symbol id="i-find" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></symbol>
+  <symbol id="i-syntax" viewBox="0 0 16 16"><path d="M5.5 4 2 8l3.5 4M10.5 4 14 8l-3.5 4"/></symbol>
+  <symbol id="i-markdown" viewBox="0 0 16 16"><rect x="1.5" y="3.5" width="13" height="9" rx="1.5"/><path d="M4 10V6l2 2.2L8 6v4M11 6v4M9.6 8.6 11 10l1.4-1.4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 16 16"><rect x="3.5" y="7.5" width="9" height="6" rx="1"/><path d="M5.5 7.5v-2a2.5 2.5 0 0 1 5 0v2"/></symbol>
+  <symbol id="i-unlock" viewBox="0 0 16 16"><rect x="3.5" y="7.5" width="9" height="6" rx="1"/><path d="M5.5 7.5v-2a2.5 2.5 0 0 1 4.8-1"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 16 16"><circle cx="8" cy="8" r="3"/><path d="M8 1.5V3M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 16 16"><path d="M13.5 9.5a6 6 0 0 1-7-7 6 6 0 1 0 7 7z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 16 16"><path d="M8 13V3M4 7l4-4 4 4"/></symbol>
+  <symbol id="i-down" viewBox="0 0 16 16"><path d="M8 3v10M4 9l4 4 4-4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 16 16"><path d="M4.5 6.5 8 10l3.5-3.5"/></symbol>
+</svg>
+
+<header id="titlebar">
+  <img src="/icon.svg" width="22" height="22" alt="">
+  <h1 class="brand"><b>Quick</b> Web Notepad</h1>
+  <span id="fileBox">
+    <input id="fileName" type="text" value="Untitled" spellcheck="false" autocomplete="off" aria-label="Nazwa pliku" data-ka="fileName">
+    <span class="dot" aria-hidden="true">.</span>
+    <input id="fileExt" type="text" placeholder="txt" list="extList" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Rozszerzenie pliku" data-ka="fileExt">
+    <datalist id="extList"><option value="txt"><option value="md"><option value="html"><option value="css"><option value="js"><option value="json"><option value="py"><option value="sql"><option value="sh"><option value="c"><option value="csv"><option value="log"><option value="xml"><option value="yaml"></datalist>
+  </span>
+  <select id="langSelect" aria-label="Język" data-ka="language" translate="no">
+    <option value="en" lang="en">English</option>
+    <option value="es" lang="es">Español</option>
+    <option value="zh" lang="zh-Hans">中文</option>
+    <option value="hi" lang="hi">हिन्दी</option>
+    <option value="ar" lang="ar">العربية</option>
+    <option value="fr" lang="fr">Français</option>
+    <option value="pt" lang="pt">Português</option>
+    <option value="id" lang="id">Bahasa Indonesia</option>
+    <option value="vi" lang="vi">Tiếng Việt</option>
+    <option value="tr" lang="tr">Türkçe</option>
+    <option value="th" lang="th">ภาษาไทย</option>
+    <option value="de" lang="de">Deutsch</option>
+    <option value="ja" lang="ja">日本語</option>
+    <option value="ko" lang="ko">한국어</option>
+    <option value="ru" lang="ru">Русский</option>
+    <option value="it" lang="it">Italiano</option>
+    <option value="pl" selected lang="pl">Polski</option>
+  </select>
+  <button id="langBtn" type="button" popovertarget="langMenu" aria-haspopup="menu" translate="no" hidden><img id="langFlag" class="flag" src="/assets/flags/pl.svg" width="20" height="15" alt=""><span id="langName" lang="pl">Polski</span><svg class="ic chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
+</header>
+
+<div id="toolbar" role="toolbar" aria-label="Pasek narzędzi" data-ka="toolbar">
+  <button id="bOpen"><svg class="ic" aria-hidden="true"><use href="#i-open"/></svg><span class="lbl" data-k="file">Otwórz</span></button>
+  <button id="bNewTab"><svg class="ic" aria-hidden="true"><use href="#i-newtab"/></svg><span class="lbl" data-k="newTab">Nowa karta</span></button>
+  <button id="bRecent" popovertarget="recentMenu"><svg class="ic" aria-hidden="true"><use href="#i-recent"/></svg><span class="lbl" data-k="recent">Ostatnie</span></button>
+  <button id="bSave"><svg class="ic" aria-hidden="true"><use href="#i-save"/></svg><span class="lbl" data-k="save">Zapisz</span></button>
+  <span class="sep"></span>
+  <button id="bPaste"><svg class="ic" aria-hidden="true"><use href="#i-paste"/></svg><span class="lbl" data-k="paste">Wklej</span></button>
+  <button id="bCopy"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg><span class="lbl" data-k="copy">Kopiuj</span></button>
+  <button id="bClear"><svg class="ic" aria-hidden="true"><use href="#i-clear"/></svg><span class="lbl" data-k="clear">Wyczyść</span></button>
+  <span class="sep"></span>
+  <button id="bWrap" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-wrap"/></svg><span class="lbl" data-k="wrap">Zawijanie</span></button>
+  <button id="bFind" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-find"/></svg><span class="lbl" data-k="find">Znajdź</span></button>
+  <span class="sep"></span>
+  <button id="bSyntax" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-syntax"/></svg><span class="lbl" data-k="syntax">Składnia</span></button>
+  <button id="bMarkdown" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-markdown"/></svg><span class="lbl" data-k="markdown">Markdown</span></button>
+  <button id="bLock" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-unlock"/></svg><span class="lbl" data-k="lock">Zablokuj</span></button>
+  <span class="sep"></span>
+  <button id="bZoomOut" class="txt" aria-label="Pomniejsz" data-ka="zoomOut">A−</button>
+  <button id="bZoomReset" class="txt" aria-label="Resetuj powiększenie" data-ka="zoomReset">100%</button>
+  <button id="bZoomIn" class="txt" aria-label="Powiększ" data-ka="zoomIn">A+</button>
+  <span class="sep"></span>
+  <button id="bTheme"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="lbl" data-k="light">Jasny</span></button>
+</div>
+
+<!-- Notes from closed tabs, kept on this device. -->
+<div id="langMenu" popover role="menu" translate="no"></div>
+<div id="recentMenu" popover role="dialog" aria-labelledby="recentTitle">
+  <div class="rm-head"><strong id="recentTitle" data-k="recent">Ostatnie</strong></div>
+  <ul id="recentList"></ul>
+  <p id="recentEmpty" data-k="recentEmpty">Tutaj pojawiają się notatki z zamkniętych kart.</p>
+  <div id="rmConfirm" role="alertdialog" aria-labelledby="rmConfirmText" hidden>
+    <p id="rmConfirmText" data-k="confirmDeleteAll">Usunąć wszystkie zachowane notatki z tego urządzenia? Tej operacji nie można cofnąć.</p>
+    <div><button id="bConfirmNo" class="txt" data-k="cancel">Anuluj</button><button id="bConfirmYes" class="txt danger" data-k="deleteAll">Usuń wszystkie</button></div>
+  </div>
+  <div class="rm-foot">
+    <label><input type="checkbox" id="chkKeep" checked> <span data-k="keepNotes">Zachowuj zamknięte notatki na tym urządzeniu</span></label>
+    <button id="bDeleteAll" class="txt" data-k="deleteAll">Usuń wszystkie</button>
+  </div>
+</div>
+
+<div id="findBar" hidden>
+  <input id="findInput" type="text" spellcheck="false" autocomplete="off" aria-label="Znajdź" data-ka="find">
+  <button id="bFindPrev" class="icon-only" aria-label="Poprzedni" data-ka="prev"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></button>
+  <button id="bFindNext" class="icon-only" aria-label="Następny" data-ka="next"><svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></button>
+  <span id="findCount" role="status"></span>
+  <input id="replaceInput" type="text" spellcheck="false" autocomplete="off" aria-label="Zamień" data-ka="replace">
+  <button id="bReplace" class="txt" data-k="replace">Zamień</button>
+  <button id="bReplaceAll" class="txt" data-k="all">Wszystkie</button>
+  <label><input type="checkbox" id="chkCase"> <span id="lblCase" data-k="caseS">Uwzględniaj wielkość liter</span></label>
+  <label><input type="checkbox" id="chkRegex"> <span id="lblRegex" data-k="regex">Regex</span></label>
+  <button id="bFindClose" class="icon-only" aria-label="Zamknij" data-ka="close"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+</div>
+
+<main id="workspace">
+  <noscript><p id="noscript"><span data-ns>Quick Web Notepad wymaga JavaScriptu. To darmowy notatnik działający w całości w przeglądarce: otwieraj i zapisuj pliki tekstowe, wyszukuj i zamieniaj oraz podglądaj Markdown, bez konta i bez wysyłania czegokolwiek.</span> <a href="/about.html" data-k="about">O aplikacji</a></p></noscript>
+  <textarea id="editor" aria-label="Edytor" data-ka="editor" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+  <pre id="highlight" tabindex="0" hidden></pre>
+  <article id="preview" class="md" tabindex="0" hidden></article>
+</main>
+
+<footer id="statusbar">
+  <div class="group">
+    <span id="stPos">Wrs 1/1 · Kol 1</span>
+    <span id="stWords">0 słów</span>
+    <span id="stChars">0 znaków</span>
+    <span id="stZoom">100%</span>
+    <span id="stSel" hidden></span>
+  </div>
+  <div class="group">
+    <button id="bUndo" class="txt" hidden data-k="undo">Cofnij</button>
+    <span id="stLock" hidden></span>
+    <span id="stMode"></span>
+    <a id="aboutLink" href="/about.html" data-k="about">O aplikacji</a>
+    <span id="stVersion">v3.2</span>
+  </div>
+</footer>
+
+<!-- One thin ad strip under the status bar. It takes no space until an ad has loaded. -->
+<aside id="adStrip" aria-label="Reklama" data-ka="ad">
+  <ins class="adsbygoogle" data-ad-client="ca-pub-6268520629380408" data-ad-slot="8142883660"></ins>
+</aside>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<!-- The last message stays here for assistive tools and browser agents that look after the toast has gone. -->
+<p id="lastStatus" class="sr-only"></p>
+<input type="file" id="fileInput" hidden aria-label="Otwórz" data-ka="file">
+
+<script type="module" src="/assets/app.js"></script>
+</body>
+</html>

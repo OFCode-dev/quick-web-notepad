@@ -77,6 +77,26 @@ a.brand:hover { color: var(--text); }
   color: var(--text); font: inherit; padding: 4px 6px; cursor: pointer;
 }
 #langSelect option { background: var(--surface); color: var(--text); }
+#langBtn {
+  margin-inline-start: auto; gap: 7px; padding: 4px 8px;
+  flex-shrink: 1; min-width: 0; max-width: 46vw; border-color: var(--border);
+}
+#langName { overflow: hidden; text-overflow: ellipsis; }
+.flag {
+  flex-shrink: 0; width: 20px; height: 15px; border-radius: 2px; object-fit: cover;
+  box-shadow: 0 0 0 1px var(--border); /* keeps white flag edges visible */
+}
+#langBtn .chev { width: 14px; height: 14px; color: var(--muted); }
+#langMenu {
+  inset: auto; margin: 0; min-width: 200px; width: max-content; max-width: calc(100vw - 16px);
+  padding: 6px; overflow: auto; overscroll-behavior: contain; color: var(--text);
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, .35);
+}
+#langMenu button {
+  display: flex; width: 100%; gap: 10px; min-height: 38px; padding: 6px 10px; text-align: start;
+}
+#langMenu button[aria-checked="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
 
 /* ── Toolbar ── */
 #toolbar {
@@ -261,6 +281,10 @@ body:has(#adStrip ins[data-ad-status="filled"]) #toast { bottom: 140px; }
   .brand { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* still announced to screen readers */
   a.brand { display: none; } /* a link must not be focusable while invisible */
   #stZoom, #stVersion { display: none; }
+  #langMenu button { min-height: 44px; } /* finger-sized rows */
+}
+@media (max-width: 360px) {
+  #langName { display: none; } /* the flag alone in the title bar; the menu still names every language */
 }
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: .01s !important; animation-iteration-count: 1 !important; transition: none !important; }

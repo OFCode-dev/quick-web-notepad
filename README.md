@@ -15,7 +15,7 @@ Quick Web Notepad is a free, open-source notepad that runs entirely in your brow
 - Markdown view: read-only rendered preview (GFM tables, task lists, highlighted code blocks)
 - Lock mode to protect the text from accidental edits
 - Light and dark themes, zoom, word wrap
-- 15 interface languages, detected from the browser
+- 17 interface languages, detected from the browser
 - Installable and usable offline (PWA)
 - The text of each tab survives a reload; a new tab always starts empty; notes from closed tabs can be reopened from Recent
 
@@ -53,6 +53,7 @@ assets/app.js           app logic (ES module)
 assets/i18n.js          interface strings
 assets/page.css         styles for the static pages
 assets/vendor/          marked and DOMPurify, pinned and served locally
+assets/flags/           language-menu flags (flag-icons, MIT; see assets/flags/LICENSE)
 sw.js                   service worker (offline support)
 manifest.webmanifest    PWA manifest
 about.html              product page: features, storage, shortcuts, comparison, FAQ

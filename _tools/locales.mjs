@@ -74,5 +74,15 @@ export const LOCALES = {
     "description": "Бесплатный онлайн-блокнот в браузере: открывайте и сохраняйте текстовые файлы, ищите и заменяйте с regex, просматривайте Markdown. Без регистрации, заметки никуда не загружаются, работает офлайн.",
     "noscript": "Для Quick Web Notepad нужен JavaScript. Это бесплатный блокнот, который работает полностью в браузере: открывайте и сохраняйте текстовые файлы, ищите и заменяйте, просматривайте Markdown — без аккаунта и без загрузки данных на сервер.",
     "ogLocale": "ru_RU"
+  },
+  "it": {
+    "description": "Blocco note online gratuito nel tuo browser: apri e salva file di testo, trova e sostituisci con le regex, visualizza l'anteprima del Markdown. Senza registrazione, le note non vengono caricate e funziona offline.",
+    "noscript": "Quick Web Notepad richiede JavaScript. È un blocco note gratuito che funziona interamente nel tuo browser: apri e salva file di testo, trova e sostituisci e visualizza l'anteprima del Markdown, senza account e senza caricare nulla.",
+    "ogLocale": "it_IT"
+  },
+  "pl": {
+    "description": "Darmowy notatnik online w przeglądarce: otwieraj i zapisuj pliki tekstowe, wyszukuj i zamieniaj z użyciem wyrażeń regularnych, podglądaj Markdown. Bez rejestracji, notatki nie są wysyłane, działa offline.",
+    "noscript": "Quick Web Notepad wymaga JavaScriptu. To darmowy notatnik działający w całości w przeglądarce: otwieraj i zapisuj pliki tekstowe, wyszukuj i zamieniaj oraz podglądaj Markdown, bez konta i bez wysyłania czegokolwiek.",
+    "ogLocale": "pl_PL"
   }
 };
