@@ -1,9 +1,9 @@
 /* Offline support. Network first, so an online visitor always gets the current version. */
-const CACHE = 'qwn-v18';
+const CACHE = 'qwn-v19';
 const FILES = ['./', 'index.html', 'about.html', 'privacy.html', 'contact.html', 'icon.svg', 'icon-192.png', 'icon-512.png',
   'manifest.webmanifest', 'assets/app.css', 'assets/page.css', 'assets/app.js', 'assets/i18n.js', 'assets/consent.js',
   'assets/vendor/marked.esm.js', 'assets/vendor/purify.es.js',
-  ...['en', 'es', 'zh', 'hi', 'ar', 'fr', 'pt', 'id', 'vi', 'tr', 'th', 'de', 'ja', 'ko', 'ru', 'it', 'pl'].map((c) => `assets/flags/${c}.svg`)];
+  ...['en', 'id', 'de', 'es', 'fr', 'it', 'pl', 'pt', 'vi', 'tr', 'ru', 'ar', 'hi', 'th', 'zh', 'ja', 'ko'].map((c) => `assets/flags/${c}.svg`)];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
