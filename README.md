@@ -52,6 +52,7 @@ assets/app.js           app logic (ES module)
 assets/i18n.js          interface strings
 assets/page.css         styles for the static pages
 assets/vendor/          marked and DOMPurify, pinned and served locally
+assets/flags/           language-menu flags (flag-icons, MIT; see assets/flags/LICENSE)
 sw.js                   service worker (offline support)
 manifest.webmanifest    PWA manifest
 about.html              product page: features, storage, shortcuts, comparison, FAQ

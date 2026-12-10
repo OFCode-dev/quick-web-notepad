@@ -36,6 +36,9 @@ function build(code) {
   html = swap(html, /<!-- jsonld:start -->[\s\S]*?<!-- jsonld:end -->\n/, '', 'JSON-LD block'); // the entity is described once, on the root page
   html = swap(html, /(<span data-ns>)[^<]*/, `$1${esc(L.noscript)}`, 'noscript text');
   html = swap(html, new RegExp(`<option value="${code}"`), `<option value="${code}" selected`, 'language option');
+  const optLang = source.match(new RegExp(`<option value="${code}" lang="([^"]+)"`))[1];
+  html = swap(html, /(<img id="langFlag" class="flag" src="\/assets\/flags\/)en(\.svg")/, `$1${code}$2`, 'language flag');
+  html = swap(html, /<span id="langName" lang="en">English</, `<span id="langName" lang="${optLang}">${esc(T.name)}<`, 'language name');
   html = html.replace(/href="\/about\.html"(?= data-k="about")/g, `href="${T.aboutUrl}"`); // status bar and noscript links
   html = swap(html, /(<span id="stPos">)[^<]*/, `$1${esc(T.ln)} 1/1 · ${esc(T.col)} 1`, 'status position');
   html = swap(html, /(<span id="stWords">)[^<]*/, `$10 ${esc(T.words)}`, 'status words');

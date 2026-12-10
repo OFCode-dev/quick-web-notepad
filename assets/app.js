@@ -109,6 +109,54 @@ const recentMenu = $('recentMenu');
 const canPopover = 'popover' in HTMLElement.prototype; // Chrome 114, Firefox 125, Safari 17 and later
 const recentOpen = () => canPopover && recentMenu.matches(':popover-open');
 if (!canPopover) { $('bRecent').hidden = true; recentMenu.hidden = true; }
+
+/* Language menu: the button shows the current language's flag and name, the menu lists every language
+   with its flag. It is built from the <select>, which stays in use where popovers are missing.
+   translate="no" on both keeps browser page translation from renaming the languages. */
+const langSelect = $('langSelect'), langBtn = $('langBtn'), langMenu = $('langMenu');
+const langOpen = () => canPopover && langMenu.matches(':popover-open');
+function flagImg(code) {
+  const img = document.createElement('img');
+  img.className = 'flag'; img.src = `/assets/flags/${code}.svg`; img.width = 20; img.height = 15; img.alt = '';
+  return img;
+}
+if (canPopover) {
+  for (const o of langSelect.options) {
+    const b = document.createElement('button'), name = document.createElement('span');
+    b.type = 'button'; b.setAttribute('role', 'menuitemradio'); b.dataset.lang = o.value;
+    name.lang = o.lang; name.textContent = o.textContent;
+    const img = flagImg(o.value); img.loading = 'lazy';
+    b.append(img, name);
+    langMenu.append(b);
+  }
+  langSelect.hidden = true; langBtn.hidden = false;
+} else { langMenu.hidden = true; }
+langMenu.addEventListener('beforetoggle', (e) => {
+  if (e.newState === 'open') langMenu.style.visibility = 'hidden'; // measured once open, then placed under the button
+});
+langMenu.addEventListener('toggle', (e) => {
+  if (e.newState !== 'open') return;
+  const r = langBtn.getBoundingClientRect(), w = langMenu.offsetWidth, top = r.bottom + 4;
+  langMenu.style.top = `${top}px`;
+  langMenu.style.maxHeight = `${Math.max(160, innerHeight - top - 8)}px`;
+  langMenu.style.left = `${Math.max(8, Math.min(T.rtl ? r.left : r.right - w, innerWidth - w - 8))}px`;
+  langMenu.style.visibility = '';
+  langMenu.querySelector('[aria-checked="true"]')?.focus();
+});
+langMenu.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-lang]');
+  if (!b) return;
+  langMenu.hidePopover();
+  chooseLang(b.dataset.lang);
+  langBtn.focus();
+});
+langMenu.addEventListener('keydown', (e) => { // up, down, Home and End move between the languages
+  const items = [...langMenu.querySelectorAll('[data-lang]')], i = items.indexOf(document.activeElement);
+  const to = { ArrowDown: i + 1, ArrowUp: i - 1, Home: 0, End: items.length - 1 }[e.key];
+  if (to === undefined) return;
+  e.preventDefault();
+  items[(to + items.length) % items.length].focus();
+});
 const relTime = (t) => {
   const s = (t - Date.now()) / 1000, rtf = new Intl.RelativeTimeFormat(state.lang, { numeric: 'auto' });
   for (const [unit, size] of [['day', 86400], ['hour', 3600], ['minute', 60]]) if (Math.abs(s) >= size) return rtf.format(Math.round(s / size), unit);
@@ -804,7 +852,14 @@ function applyLang(code) {
   setTitle();
   root.lang = state.lang;
   root.dir = T.rtl ? 'rtl' : 'ltr';
-  $('langSelect').value = state.lang;
+  langSelect.value = state.lang;
+  const opt = langSelect.selectedOptions[0];
+  $('langFlag').src = `/assets/flags/${state.lang}.svg`;
+  $('langName').textContent = opt.textContent;
+  $('langName').lang = opt.lang;
+  langBtn.title = T.language;
+  langBtn.setAttribute('aria-label', `${T.language}: ${opt.textContent}`);
+  for (const b of langMenu.querySelectorAll('[data-lang]')) b.setAttribute('aria-checked', b.dataset.lang === state.lang);
   for (const [id, key] of Object.entries(LABELS)) label(id, key);
   setTheme(state.theme);
   $('recentTitle').textContent = T.recent;
@@ -822,7 +877,8 @@ function applyLang(code) {
   findInput.setAttribute('aria-label', T.find);
   replaceInput.placeholder = T.replace + '…';
   replaceInput.setAttribute('aria-label', T.replace);
-  $('langSelect').setAttribute('aria-label', T.language);
+  langSelect.setAttribute('aria-label', T.language);
+  langMenu.setAttribute('aria-label', T.language);
   fileName.setAttribute('aria-label', T.fileName);
   fileExt.setAttribute('aria-label', T.fileExt);
   editor.setAttribute('aria-label', T.editor);
@@ -874,13 +930,15 @@ $('bZoomOut').onclick = () => setZoom(state.zoom - 10);
 $('bZoomReset').onclick = () => setZoom(100);
 $('bZoomIn').onclick = () => setZoom(state.zoom + 10);
 $('bTheme').onclick = () => { prefs.theme = state.theme === 'dark' ? 'light' : 'dark'; setTheme(prefs.theme); savePrefs(); };
-$('langSelect').onchange = (e) => {
-  prefs.lang = e.target.value;
+langSelect.onchange = (e) => chooseLang(e.target.value);
+function chooseLang(code) {
+  if (langOpen()) langMenu.hidePopover();
+  prefs.lang = code;
   applyLang(prefs.lang);
   savePrefs();
   // Keep the address on the matching localized page without reloading, so the text and open file survive.
   if (/^\/(?:[a-z]{2}\/)?$/.test(location.pathname)) history.replaceState(null, '', prefs.lang === 'en' ? '/' : `/${prefs.lang}/`);
-};
+}
 
 $('bFindClose').onclick = closeFind;
 $('bFindPrev').onclick = () => goMatch(-1);
@@ -964,7 +1022,7 @@ editor.addEventListener('keydown', (e) => {
 });
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && recentOpen()) return; // Esc closes the menu, it does not clear
+  if (e.key === 'Escape' && (recentOpen() || langOpen())) return; // Esc closes the menu, it does not clear
   if (e.key === 'Escape') { e.preventDefault(); onEscape(); return; }
   if (e.altKey && !e.ctrlKey && !e.metaKey) {
     if (e.code === 'KeyZ') { e.preventDefault(); setWrap(!state.wrap); }
