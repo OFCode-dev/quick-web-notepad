@@ -831,6 +831,10 @@ function applyLang(code) {
   $('stLock').textContent = T.locked;
   $('aboutLink').textContent = T.about;
   $('aboutLink').href = T.aboutUrl; // Portuguese and Spanish have their own About page
+  $('blogLink').textContent = T.blog;
+  $('blogLink').href = T.blogUrl; // Portuguese has its own blog
+  $('privacyLink').textContent = T.privacy;
+  $('contactLink').textContent = T.contact;
   for (const el of document.querySelectorAll('#intro [data-k]')) el.textContent = T[el.dataset.k];
   hint = '';
   updateDirection();

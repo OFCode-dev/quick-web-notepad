@@ -37,6 +37,7 @@ function build(code) {
   html = swap(html, /(<span data-ns>)[^<]*/, `$1${esc(L.noscript)}`, 'noscript text');
   html = swap(html, new RegExp(`<option value="${code}"`), `<option value="${code}" selected`, 'language option');
   html = html.replace(/href="\/about\.html"(?= data-k="about")/g, `href="${T.aboutUrl}"`); // status bar and noscript links
+  html = html.replace(/href="\/blog\/"(?= data-k="blog")/g, `href="${T.blogUrl}"`); // Portuguese has its own blog
   html = swap(html, /(<span id="stPos">)[^<]*/, `$1${esc(T.ln)} 1/1 · ${esc(T.col)} 1`, 'status position');
   html = swap(html, /(<span id="stWords">)[^<]*/, `$10 ${esc(T.words)}`, 'status words');
   html = swap(html, /(<span id="stChars">)[^<]*/, `$10 ${esc(T.chars)}`, 'status chars');
