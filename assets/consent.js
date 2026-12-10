@@ -4,7 +4,7 @@
    Elsewhere counting starts right away. Loaded in <head>, before any other Google tag.
    GA_ID is the site's GA4 measurement ID ("G-" and ten characters). While it is empty, Analytics is not loaded. */
 (function () {
-  var GA_ID = '';
+  var GA_ID = 'G-8F9F0L67HN';
   var PUB_ID = 'pub-6268520629380408'; // the AdSense publisher ID in ads.txt
   var CONSENT_REGIONS = ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV',
     'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'];
