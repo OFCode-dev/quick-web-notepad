@@ -1,0 +1,71 @@
+{
+  "slug": "offline-notepad",
+  "lang": "en",
+  "title": "Offline Notepad: How to Write Notes Without Internet",
+  "description": "Use an offline notepad in your browser: load it once, install it if you like, and learn which notes survive a reload, a closed tab, or cleared data.",
+  "date": "2026-12-14",
+  "updated": "2026-12-14",
+  "keywords": [
+    "offline notepad",
+    "notepad that works offline",
+    "write notes without internet",
+    "pwa notepad",
+    "browser notepad offline"
+  ],
+  "image": {
+    "file": "offline-notepad.jpg",
+    "alt": "Notepad and pencil on an airplane tray table next to a window with clouds and an unplugged network cable",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "A browser notepad can work with no internet connection if it stores its own files on your device the first time you open it. Load the page once while you are online, and after that the same address opens on a plane, in a tunnel, or during an outage. Your notes are less secure than that: text kept by the browser can be deleted along with other site data, so save anything important as a file.\n\n## Set up an offline notepad in two minutes\n\nDo this while you still have a connection. These steps use [Quick Web Notepad](/), which is free, needs no account, and works offline after the first visit.\n\n1. Open the notepad in a normal browser window, not a private one.\n2. Let the page finish loading.\n3. Turn on airplane mode, or disconnect from Wi-Fi and unplug any network cable.\n4. Open the same address in a new tab. The notepad should load as usual.\n5. Type a line and select **Save** (or press Ctrl+S, ⌘S on a Mac) to check that you can save a file.\n6. Reconnect.\n\nRepeat the setup in every browser and on every device you plan to use. A visit in Chrome on your laptop does nothing for Safari on your phone.\n\n## Why a web page can open without internet\n\nThe notepad opens offline because of a service worker, a script that the browser keeps for a site and runs between the page and the network. MDN describes it as [working like a proxy server](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers): it can answer a request with a file from its own cache.\n\nOn your first visit, the service worker stores the files the notepad needs, such as the page, styles, and scripts. When you open the address later with no connection, the browser uses those stored files.\n\nIn practice:\n\n- The first visit must be online, because nothing is stored until you have loaded the site once.\n- Each site has to support it. An ordinary web page shows a connection error when you open it offline.\n- The stored copy can be removed. If you clear the site's data, you need one more online visit.\n\nAn offline notepad also has to do its work on your device. Quick Web Notepad has no backend, so typing, find and replace, and the Markdown view all run in the browser. The exception is a Markdown note that embeds images from other websites, because the browser has to request them from those sites.\n\n## Install the notepad as an app\n\nInstalling is optional. It gives the notepad its own icon, so you can open it without typing an address. A web app of this type is often called a PWA, short for progressive web app.\n\n**Chrome on a computer**\n\n1. Open the notepad.\n2. Select **More** (the three dots) at the top right.\n3. Select **Cast, save, and share**, then **Install page as app**. Some sites also show an **Install** icon in the address bar.\n4. Follow the on-screen instructions.\n\n**Chrome on Android**\n\n1. Open the notepad and tap **More** next to the address bar.\n2. Tap **Install and create shortcut**, then **Install**.\n3. Follow the on-screen instructions.\n\nGoogle keeps both sets of steps on its page about [using web apps in Chrome](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop).\n\n**Edge on a computer**\n\n1. Open the notepad and select **Settings and more** (the three dots).\n2. Select **More tools**, then **Apps**.\n3. Select **Install this site as an app**.\n\n**Safari on iPhone**\n\n1. Open the notepad in Safari.\n2. Tap the **Page Menu** button, then **Share**. If your tabs layout is set to Bottom or Top, tap the **Share** button directly.\n3. Tap **Add to Home Screen**.\n4. Turn on **Open as Web App**, then tap **Add**.\n\nApple's iPhone guide covers the same steps under [turning a website into an app](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios).\n\nOn an iPhone, open the new icon once while you are still online. A Home Screen web app keeps its website data separate from Safari, so do not expect notes you typed in Safari to appear in it.\n\n## What is saved and what is not\n\n\"Works offline\" only means that the notepad opens without a connection. Whether a note is still there later depends on where its text is stored. In Quick Web Notepad, text can be in three places:\n\n- The open tab. The current text survives a reload. A new tab starts empty.\n- The **Recent** menu. Notes from closed tabs are kept in this browser, up to 30 of them. Notes over one million characters are not kept, and you can turn this feature off.\n- A file on your device. You create it when you select **Save** (or press Ctrl+S, ⌘S on a Mac).\n\n| What happens | Text kept by the browser | Saved file |\n| --- | --- | --- |\n| The connection drops | Stays | Stays |\n| You reload the tab | Stays | Stays |\n| You close the tab | Moves to Recent, unless you turned that off | Stays |\n| You clear cookies and site data | Deleted | Stays |\n| You close a private window | Usually deleted | Stays |\n| You switch to another device | Not there | Available once you copy it over |\n\nThere is no sync and no cloud backup. Going back online does not send your notes anywhere, so a note written on your laptop will not show up on your phone.\n\n## When a browser deletes offline notes\n\nFour situations can remove both the notes and the stored copy of the notepad.\n\nThe first is clearing site data. In Chrome, the **Cookies and other site data** option in **Delete browsing data** includes the storage that web apps use. Leave that box unchecked if you want to keep your notes.\n\nThe second is using a private window. Data stored in Incognito or InPrivate mode is usually deleted when the session ends.\n\nThe third is a device that runs low on space. By default, browser storage is \"best effort.\" Under storage pressure, the browser can remove data from the sites you used least recently, and it then deletes everything that site stored. MDN explains the rules in its guide to [storage quotas and eviction](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria).\n\nThe fourth is not using the site in Safari for a while. With cross-site tracking prevention on, Safari deletes script-created data after seven days of browser use in which you did not interact with the site. That covers local storage and the service worker's cache. Home Screen web apps are exempt, according to WebKit's [tracking prevention policy](https://webkit.org/tracking-prevention/). If you take notes offline on an iPhone, that is a good reason to add the icon.\n\nOn Windows, Mac, or Linux, uninstalling the app in Chrome keeps its data unless you also select **Also delete data from Chrome**.\n\n## Keep your notes safe while offline\n\nWrite in the browser, but keep anything that matters in a file.\n\n1. Select **Save** (or press Ctrl+S, ⌘S on a Mac) as soon as a note matters. Saving does not need a connection.\n2. Know how your browser saves. In Chrome, Edge, and other Chromium desktop browsers, Save writes back to the file you opened, after the browser asks for permission. In Firefox and Safari, each save downloads a copy, so check your downloads for the latest one. For Safari on an iPhone, look in the **Downloads** folder in the Files app.\n3. Use clear file names. A name such as `2026-12-14-site-visit.txt` sorts by date and is easy to find later.\n4. Do not rely on Recent as a backup. It helps when you close a tab by mistake, but it lives in the same browser storage that can be cleared.\n5. Make a second copy. When you are back online, put the file in your usual backup or send it to another device.\n6. Before you travel, open the notepad in airplane mode the day before, while you still have time to fix a problem.\n\nTo continue a saved note, select **Open** (or press Ctrl+O, ⌘O on a Mac) and choose the file. On a computer, you can also drop the file on the page. Both work offline.\n\n## When a different tool is a better fit\n\nA browser notepad suits quick plain text: meeting notes, drafts, lists, code snippets, and text you need to clean up. It is the wrong tool if you need the same note on several devices, shared editing, or formatted documents exported to PDF or Word. Quick Web Notepad does none of those.\n\nFor notes that must sync, choose an app with an account and check that the notes you need are available offline before you leave.",
+  "faq": [
+    {
+      "q": "Is there a notepad that works offline in the browser?",
+      "a": "Yes. Quick Web Notepad opens without a connection once you have visited it online in that browser. It is free and needs no account."
+    },
+    {
+      "q": "Do I have to install a web app to use it offline?",
+      "a": "No. The offline copy is stored when you visit the site, so a normal tab works too. Installing adds an icon, and on an iPhone it also exempts the app from Safari's seven-day data cleanup."
+    },
+    {
+      "q": "Will my offline notes sync when I reconnect?",
+      "a": "Not in Quick Web Notepad. Notes stay in the browser where you wrote them, so save a file and copy it to your other devices yourself."
+    },
+    {
+      "q": "Can I write notes offline in Incognito mode?",
+      "a": "You can, but it is a poor choice for notes you want to keep. Stored data is usually deleted when the private session ends, so save the text as a file before you close the window."
+    },
+    {
+      "q": "Why does my offline notepad show a connection error?",
+      "a": "The browser has no stored copy of the site. This can happen if you never opened it online in that browser, or if its site data was cleared. Reconnect, load the page once, and try again."
+    }
+  ],
+  "cta": {
+    "lead": "Open the notepad once while you are online, and it will be ready the next time you have no connection.",
+    "text": "Open the notepad",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "Using Service Workers (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers"
+    },
+    {
+      "title": "Storage quotas and eviction criteria (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "Use web apps (Google Chrome Help)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "title": "Turn a website into an app in Safari on iPhone (Apple Support)",
+      "url": "https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios"
+    },
+    {
+      "title": "Tracking Prevention in WebKit (WebKit)",
+      "url": "https://webkit.org/tracking-prevention/"
+    }
+  ]
+}
