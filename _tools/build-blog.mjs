@@ -30,7 +30,7 @@ const L = Object.fromEntries(Object.keys(LANGS).map((code) => {
 export const BLOG_LANGS = Object.keys(L);
 
 /* Markdown → HTML. Raw HTML in a post is shown as text, headings get ids for links. */
-const slugId = (t) => t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu, '-').replace(/^-|-$/g, '');
+const slugId = (t) => t.toLowerCase().normalize('NFKD').replace(/([a-z])[\u0300-\u036f]+/g, '$1').normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu, '-').replace(/^-|-$/g, '');
 marked.use({
   gfm: true,
   renderer: {

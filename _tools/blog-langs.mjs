@@ -83,7 +83,7 @@ export const BLOG_TEXT = {
     empty: 'İlk yazılar yolda.', backHome: 'Quick Web Notepad’i aç',
   },
   ru: {
-    locale: 'ru', notepad: 'Блокнот', viewer: 'Просмотр Markdown', about: 'О программе', privacy: 'Конфиденциальность',
+    locale: 'ru', notepad: 'Блокнот', viewer: 'Просмотр Markdown', about: 'О программе', privacy: 'Конфиденциальность', blog: 'Блог',
     published: 'Опубликовано', updated: 'обновлено', minRead: (n) => `${n} мин чтения`, original: 'Оригинал', others: 'Другие языки',
     faq: 'Частые вопросы', sources: 'Источники', by: 'Команда Quick Web Notepad',
     indexTitle: 'Блог: простой текст, Markdown и личные заметки | Quick Web Notepad',
