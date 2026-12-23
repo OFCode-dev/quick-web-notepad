@@ -1,0 +1,127 @@
+# How to Write an AGENTS.md File That Agents Follow
+
+> What to put in an AGENTS.md file and what to leave out, with a short example, what the studies found, and what to do when a coding agent ignores it.
+
+By the Quick Web Notepad team · 2026-12-24 · https://quickwebnotepad.com/blog/agents-md/
+
+An AGENTS.md file works when it is short, written by a person, and limited to what the agent can't work out from the code: the exact commands to run, the conventions that differ from the usual ones, and the files it must not touch. Agents treat the file as guidance, so a rule that must never be broken belongs in a linter, a hook or CI.
+
+## What AGENTS.md is and which tools read it
+
+AGENTS.md is a plain Markdown file in the root of a repository that tells coding agents how to work there. [The official site](https://agents.md/) calls it a README for agents. It has no required fields, so any headings will do. The site lists more than 20 tools that support it, including Codex, Cursor, Gemini CLI, Zed and GitHub Copilot's coding agent, and says that over 60,000 open-source projects use it.
+
+Two rules decide what the agent sees:
+
+- **The nearest file wins.** In a monorepo, each package can have its own AGENTS.md. The one closest to the edited file takes precedence.
+- **Your message wins over the file.** What you type in the chat overrides it.
+
+Claude Code reads AGENTS.md on its own from version 2.1.277, but by default only when there is no `CLAUDE.md` or `CLAUDE.local.md` in the working directory or above it. If you keep a `CLAUDE.md`, put the line `@AGENTS.md` in it to import the file. [Its documentation](https://code.claude.com/docs/en/memory) lists the exceptions.
+
+## Does an AGENTS.md file help?
+
+It helps a little when a person writes it, and it can hurt when a model writes it. Researchers at ETH Zurich tested coding agents on 138 tasks from 12 repositories whose developers had written such files. [Their study](https://arxiv.org/abs/2602.11988) reports:
+
+| Who wrote the file | Tasks solved | Cost of a run |
+|---|---|---|
+| A language model | About 2% lower | 23% higher |
+| The project's developers | About 4% higher | Up to 19% higher |
+
+Overviews of the repository did not help. The authors advise leaving model-written files out for now and describing "only minimal requirements" in the ones people write.
+
+A smaller test points the same way. [A developer ran Copilot CLI five times](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t) with and without a 12-line AGENTS.md. On a vague task, the median run was 27% faster and used 24% fewer credits. On a clearer task that touched two files, the gain was 9 to 10%. That is one repository, so treat it as a hint.
+
+## What to put in and what to leave out
+
+Test every line with one question: would the agent get this wrong without it? If the answer is no, delete the line.
+
+| Put in | Leave out |
+|---|---|
+| Exact commands with their flags | The folder tree, which the agent can list |
+| Tools that differ from the default, such as `pnpm` in place of `npm` | The language and framework, which the package file shows |
+| Conventions that no tool checks | Style rules that a formatter fixes |
+| Files that must not be edited by hand | Advice such as "write clean code" |
+| How to tell that the work is done | Passwords, keys and internal addresses |
+
+Write each rule so that someone could check it. "Run `npm test` before committing" can be checked. "Test your changes" can't.
+
+## A short AGENTS.md example
+
+This one is for an invented web shop. Copy the shape, not the rules.
+
+```markdown
+# AGENTS.md
+
+## Commands
+- Install: `pnpm install` (never `npm install`)
+- Test one file: `pnpm vitest run path/to/file.test.ts`
+- Before you finish: `pnpm lint --fix && pnpm typecheck`
+
+## Conventions
+- Prices are integers in cents. Never use floats for money.
+- Every date is stored in UTC and formatted in `src/lib/date.ts`.
+- New API routes copy the error handling in `src/api/orders.ts`.
+
+## Do not touch
+- `src/generated/` is written by `pnpm codegen`.
+- Files in `migrations/` that are already merged. Add a new one.
+
+## Ask first
+- Adding a dependency
+- Changing the database schema
+```
+
+It has no introduction, no project history and no folder tree. Each line prevents a mistake that the code alone would not reveal.
+
+## How to write yours
+
+1. Start with an empty file. If a command such as `/init` drafted one for you, delete everything the agent could have found by itself.
+2. Give the agent a small, real task and write down what it gets wrong.
+3. Add one line per mistake: a command, a rule or a path.
+4. Open a new session and repeat the task, because agents load the file when a session starts.
+5. Remove lines that no longer change anything, and review the file in pull requests like code.
+
+## What to do when the agent ignores the file
+
+First check that it was loaded. In Claude Code, run `/memory` and look for the path. In Codex, OpenAI's guide suggests asking it to summarize its current instructions. [Codex stops adding files](https://learn.chatgpt.com/docs/agent-configuration/agents-md) once they reach 32 KiB together, unless you raise that limit.
+
+Then look at the length, but don't expect too much from cutting. Anthropic recommends fewer than 200 lines per file. Yet [a study of 1,650 Claude Code sessions](https://arxiv.org/abs/2605.10039) found no detectable difference in rule-following between files of 25 and 500 lines. What did change was time: the more code the agent wrote in one session, the less often it kept to the rule. For a long job, start a fresh session for each part.
+
+If one rule keeps breaking, move it out of the file. In [a Cursor forum thread](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964), a user cut a file of about 1,000 lines to about 99 and still saw rules broken. Another user's answer was to make them lint rules and have the agent run the linter after every task. A failed check is harder to miss than a sentence.
+
+## Check how the file reads
+
+You and the agent see the same file differently: the agent gets the raw text, and your teammates usually see it formatted. Look at both before you commit. Drop AGENTS.md onto the [Markdown viewer](https://quickwebnotepad.com/markdown-viewer/) and press **Alt+M** (**⌥M** on a Mac) to switch between the two. A code block that was never closed or a list that fell apart shows up at once. The file is not uploaded.
+
+If the formatting looks wrong, the [Markdown cheat sheet](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) covers the usual mistakes. Teammates who don't use a code editor can follow the guide to [opening an MD file](https://quickwebnotepad.com/blog/open-md-file/).
+
+## Frequently asked questions
+
+### What is an AGENTS.md file?
+
+It is a plain Markdown file in the root of a repository that gives coding agents instructions: which commands to run, which conventions to follow and what not to touch. It has no required fields.
+
+### What is the difference between AGENTS.md and CLAUDE.md?
+
+AGENTS.md is an open format that many tools read. CLAUDE.md is the file made for Claude Code. From version 2.1.277, Claude Code also reads AGENTS.md when the project has no CLAUDE.md, and a CLAUDE.md can import it with the line @AGENTS.md.
+
+### How long should an AGENTS.md file be?
+
+As short as it can be while still preventing real mistakes. Anthropic recommends fewer than 200 lines for a CLAUDE.md file, and Codex reads at most 32 KiB of instruction files together by default. A dozen lines can be enough for a small project.
+
+### Should I let AI generate my AGENTS.md?
+
+Use a generated file only as a draft. In the ETH Zurich study, files written by a model slightly lowered the share of solved tasks and raised the cost. Delete what the agent can find in the code and keep what it got wrong without help.
+
+### How do I open an AGENTS.md file?
+
+It is plain text, so any text editor opens it. To read it formatted, open it in a Markdown viewer or in the preview of your code editor.
+
+## Sources
+
+- [AGENTS.md, the official site](https://agents.md/)
+- [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv)](https://arxiv.org/abs/2602.11988)
+- [Instruction Adherence in Coding Agent Configuration Files (arXiv)](https://arxiv.org/abs/2605.10039)
+- [Measuring AGENTS.md: what five runs show that one doesn't (Agentic AI Foundation)](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t)
+- [How Claude remembers your project (Claude Code documentation)](https://code.claude.com/docs/en/memory)
+- [Custom instructions with AGENTS.md (Codex documentation)](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- [AGENTS.md doesn't seem to work reliably, if at all (Cursor forum)](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964)

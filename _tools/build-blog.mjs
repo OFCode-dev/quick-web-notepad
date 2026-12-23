@@ -68,8 +68,9 @@ export function validatePost(p, { root = ROOT } = {}) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date) || !/^\d{4}-\d{2}-\d{2}$/.test(p.updated) || p.updated < p.date) bad.push('dates must be YYYY-MM-DD, and updated cannot be before date');
   const n = words(p.body, p.lang), [nMin, nMax] = isTranslation(p) ? [400, 3200] : [600, 2400]; // a translation can be shorter or longer
   if (n < nMin || n > nMax) bad.push(`body has ${n} words (${nMin} to ${nMax})`);
-  if (/^#\s/m.test(p.body)) bad.push('body must not contain a level-1 heading; the title is the heading');
-  if (/^#{2,3}\s+(faq|frequently asked|perguntas frequentes)/im.test(p.body)) bad.push('the FAQ belongs in the faq field, not in the body');
+  const prose = p.body.replace(/^```[\s\S]*?^```/gm, ''); // a Markdown example may hold any heading
+  if (/^#\s/m.test(prose)) bad.push('body must not contain a level-1 heading; the title is the heading');
+  if (/^#{2,3}\s+(faq|frequently asked|perguntas frequentes)/im.test(prose)) bad.push('the FAQ belongs in the faq field, not in the body');
   if (!Array.isArray(p.faq) || p.faq.length < 2 || p.faq.length > 6 || p.faq.some((f) => !f.q || !f.a)) bad.push('faq needs 2 to 6 items with q and a');
   if (!p.image.file || !p.image.alt) bad.push('image needs file and alt');
   else for (const f of [`blog/img/${p.image.file}`, `blog/img/og/${p.image.file}`]) if (!existsSync(root + f)) bad.push(`missing ${f}`);
@@ -107,6 +108,13 @@ export function loadPosts({ root = ROOT } = {}) {
 const versions = (p, posts) => BLOG_LANGS.map((l) => posts.find((q) => q.lang === l && (q.group || q.slug) === (p.group || p.slug))).filter(Boolean);
 const hreflang = (entries) => (entries.length < 2 ? '' : [...entries, ['x-default', (entries.find(([l]) => l === 'en') || entries[0])[1]]]
   .map(([l, url]) => `  <link rel="alternate" hreflang="${l}" href="${SITE}${url}">\n`).join(''));
+/* A translation keeps the original's internal links; here they go to the reader's language where that page exists. */
+function localLinks(p, posts) {
+  if (!isTranslation(p)) return p.body;
+  const map = new Map([['/', L[p.lang].home], ['/about.html', L[p.lang].nav[3][0]], ['/pt/', L[p.lang].home], ['/pt/sobre.html', L[p.lang].nav[3][0]]]);
+  for (const q of posts) { const own = versions(q, posts).find((v) => v.lang === p.lang); if (own) map.set(postPath(q), postPath(own)); }
+  return p.body.replace(/\]\((\/[^)\s#]*)/g, (all, href) => `](${map.get(href) || href}`);
+}
 /* Links to the same page in the other languages, folded so that they do not push the text down. */
 const languageLinks = (lang, entries) => (entries.length < 2 ? '' : `      <details class="versions">
         <summary>${esc(L[lang].others)}</summary>
@@ -182,7 +190,7 @@ function renderPost(p, posts) {
       <h1>${esc(p.title)}</h1>
       <p class="meta">${meta}<br>${credit}</p>
 ${languageLinks(p.lang, all.map((q) => [q.lang, postPath(q)]))}      <img class="cover" src="${img}" width="${p.image.width || 1376}" height="${p.image.height || 768}" alt="${esc(p.image.alt)}" decoding="async" fetchpriority="high">
-${render(p.body).trim()}
+${render(localLinks(p, posts)).trim()}
       <aside class="try">
         <p>${esc(p.cta.lead)}</p>
         <p><a class="cta" href="${esc(p.cta.href)}">${esc(p.cta.text)}</a></p>
@@ -235,7 +243,7 @@ ${mine.map((p) => `  <item>
 }
 
 /* The post as Markdown, for AI agents and anyone who wants the plain text. A .txt file, because GitHub Pages turns .md into HTML. */
-function renderText(p) {
+function renderText(p, posts) {
   const t = L[p.lang], abs = (s) => s.replace(/\]\(\//g, `](${SITE}/`);
   return `# ${p.title}
 
@@ -243,7 +251,7 @@ function renderText(p) {
 
 ${t.by} · ${p.updated} · ${SITE}${postPath(p)}
 
-${abs(p.body).trim()}
+${abs(localLinks(p, posts)).trim()}
 
 ## ${t.faq}
 
@@ -269,7 +277,7 @@ ${list.map((p) => `- [${p.title}](${SITE}${postPath(p)}post.txt): ${p.descriptio
 /* Every generated file: [path relative to the site root, content]. */
 export function blogFiles(posts = loadPosts(), root = ROOT) {
   const out = [];
-  for (const p of posts) out.push([postPath(p).slice(1) + 'index.html', renderPost(p, posts)], [postPath(p).slice(1) + 'post.txt', renderText(p)]);
+  for (const p of posts) out.push([postPath(p).slice(1) + 'index.html', renderPost(p, posts)], [postPath(p).slice(1) + 'post.txt', renderText(p, posts)]);
   for (const lang of BLOG_LANGS) {
     if (lang !== 'en' && !posts.some((p) => p.lang === lang)) continue;
     out.push([L[lang].base.slice(1) + 'index.html', renderIndex(lang, posts)]);
