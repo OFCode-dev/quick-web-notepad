@@ -28,5 +28,14 @@
 - [Blog: guides to plain text, Markdown and private notes](https://quickwebnotepad.com/blog/)
 - [Privacy policy](https://quickwebnotepad.com/privacy.html)
 
+## Blog posts as plain Markdown
+Each post has a Markdown copy at `post.txt` in its folder.
+- [Editor de texto online: o que comparar antes de escolher](https://quickwebnotepad.com/pt/blog/editor-de-texto-online/post.txt): Compare editores de texto online para texto simples, Markdown e código: conta, privacidade, uso offline e como abrir e salvar arquivos.
+- [Offline Notepad: How to Write Notes Without Internet](https://quickwebnotepad.com/blog/offline-notepad/post.txt): Use an offline notepad in your browser: load it once, install it if you like, and learn which notes survive a reload, a closed tab, or cleared data.
+- [Markdown Cheat Sheet: Syntax, GFM Tables and Code Blocks](https://quickwebnotepad.com/blog/markdown-cheat-sheet/post.txt): The Markdown syntax you use every day, plus GitHub Flavored Markdown tables, task lists and fenced code, the mistakes that break them, and how to preview.
+- [Bloco de notas online: como usar sem cadastro e offline](https://quickwebnotepad.com/pt/blog/bloco-de-notas-online/post.txt): Como usar um bloco de notas online grátis e sem cadastro: onde o texto fica salvo, como abrir e salvar arquivos .txt, uso offline e no celular.
+- [How to Open an MD File and Read It Formatted](https://quickwebnotepad.com/blog/open-md-file/post.txt): How to open a .md file on Windows, Mac, Linux, your phone or in a browser, switch between plain text and formatted view, and why Notepad shows # and *.
+- The blog in other languages: [Português](https://quickwebnotepad.com/pt/blog/)
+
 ## Source
 - [GitHub repository (MIT)](https://github.com/OFCode-dev/quick-web-notepad)
