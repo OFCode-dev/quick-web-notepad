@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quick Web Notepad blog</title>
+  <link>https://quickwebnotepad.com/fr/blog/</link>
+  <description>Des guides sur le texte brut, le Markdown et les notes privées dans le navigateur, par les créateurs de Quick Web Notepad.</description>
+  <language>fr</language>
+  <atom:link href="https://quickwebnotepad.com/fr/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Comment écrire un fichier AGENTS.md que les agents suivent</title>
+    <link>https://quickwebnotepad.com/fr/blog/comment-ecrire-un-fichier-agents-md/</link>
+    <guid>https://quickwebnotepad.com/fr/blog/comment-ecrire-un-fichier-agents-md/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Que mettre dans un fichier AGENTS.md et que laisser de côté, avec un exemple court, les résultats des études et la marche à suivre si un agent l'ignore.</description>
+  </item>
+</channel>
+</rss>

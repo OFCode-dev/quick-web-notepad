@@ -1,0 +1,127 @@
+# Cách viết tệp AGENTS.md để coding agent làm theo
+
+> Cách viết tệp AGENTS.md: nên ghi gì và bỏ gì, ví dụ ngắn, kết quả các nghiên cứu, và cách xử lý khi coding agent không làm theo tệp.
+
+Đội ngũ Quick Web Notepad · 2026-12-24 · https://quickwebnotepad.com/vi/blog/cach-viet-agents-md/
+
+Tệp AGENTS.md phát huy tác dụng khi nó ngắn, do người viết và chỉ gồm những điều coding agent (tác tử lập trình) không thể tự suy ra từ mã: các lệnh chính xác cần chạy, những quy ước khác với thông lệ và các tệp không được đụng vào. Agent chỉ coi tệp này là hướng dẫn, vì vậy quy tắc nào tuyệt đối không được vi phạm thì nên đặt trong linter (công cụ kiểm tra mã), hook hoặc CI.
+
+## AGENTS.md là gì và công cụ nào đọc tệp này
+
+AGENTS.md là một tệp Markdown thuần nằm ở thư mục gốc của repository (kho lưu trữ), cho coding agent biết cách làm việc trong đó. [Trang chính thức](https://agents.md/) gọi nó là README dành cho agent. Tệp không có trường bắt buộc nào, nên bạn đặt tiêu đề thế nào cũng được. Trang này liệt kê hơn 20 công cụ hỗ trợ, trong đó có Codex, Cursor, Gemini CLI, Zed và coding agent của GitHub Copilot, đồng thời cho biết hơn 60.000 dự án mã nguồn mở đang dùng tệp này.
+
+Có hai quy tắc quyết định agent nhìn thấy gì:
+
+- **Tệp gần nhất được ưu tiên.** Trong monorepo, mỗi package có thể có AGENTS.md riêng. Tệp nằm gần tệp đang được sửa nhất sẽ được ưu tiên.
+- **Tin nhắn của bạn được ưu tiên hơn tệp.** Những gì bạn gõ trong khung chat sẽ ghi đè nội dung tệp.
+
+Từ phiên bản 2.1.277, Claude Code tự đọc AGENTS.md, nhưng theo mặc định chỉ khi trong thư mục làm việc và các thư mục cấp trên không có `CLAUDE.md` hay `CLAUDE.local.md`. Nếu bạn vẫn giữ `CLAUDE.md`, hãy thêm dòng `@AGENTS.md` vào đó để nhúng tệp này. [Tài liệu của Claude Code](https://code.claude.com/docs/en/memory) liệt kê các trường hợp ngoại lệ.
+
+## Tệp AGENTS.md có thực sự giúp ích không?
+
+Nó giúp được một chút khi do người viết, và có thể gây hại khi do mô hình viết, dù cả hai tác động đều không có ý nghĩa thống kê. Các nhà nghiên cứu tại ETH Zurich đã thử nghiệm coding agent trên 138 tác vụ lấy từ 12 repository mà lập trình viên của các dự án đó đã viết sẵn loại tệp này. [Nghiên cứu của họ](https://arxiv.org/abs/2602.11988) cho biết:
+
+| Ai viết tệp | Tỷ lệ tác vụ giải được | Chi phí mỗi lần chạy |
+|---|---|---|
+| Mô hình ngôn ngữ | Thấp hơn khoảng 2% | Cao hơn 23% |
+| Lập trình viên của dự án | Cao hơn khoảng 2% | Cao hơn tới 19% |
+
+Phần giới thiệu tổng quan về repository không giúp ích gì. Nhóm tác giả khuyên tạm thời đừng dùng tệp do mô hình viết, còn với tệp do người viết thì chỉ nên ghi những gì README chưa nói đến, chẳng hạn các quy ước khác thường.
+
+Một thử nghiệm nhỏ hơn cũng cho kết quả cùng hướng. [Một lập trình viên đã chạy Copilot CLI năm lần](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t) khi có và khi không có tệp AGENTS.md dài 12 dòng. Với một tác vụ mô tả mơ hồ, lần chạy trung vị nhanh hơn 27% và tốn ít hơn 24% credit. Với một tác vụ rõ ràng hơn, phải sửa hai tệp, mức cải thiện là 9 đến 10%. Đây mới chỉ là một repository, nên hãy xem đó là một dấu hiệu tham khảo.
+
+## Nên ghi gì và bỏ gì trong AGENTS.md
+
+Hãy thử từng dòng bằng một câu hỏi: nếu không có dòng này, agent có làm sai không? Nếu câu trả lời là không, hãy xóa dòng đó.
+
+| Nên ghi | Nên bỏ |
+|---|---|
+| Lệnh chính xác kèm các cờ (flag) | Cây thư mục, vì agent tự liệt kê được |
+| Công cụ khác với mặc định, chẳng hạn `pnpm` thay cho `npm` | Ngôn ngữ và framework, vì tệp package đã thể hiện |
+| Quy ước mà không công cụ nào kiểm tra | Quy tắc về phong cách mã mà formatter tự sửa được |
+| Các tệp không được sửa bằng tay | Lời khuyên kiểu "hãy viết mã sạch" |
+| Cách nhận biết công việc đã hoàn thành | Mật khẩu, khóa và địa chỉ nội bộ |
+
+Viết mỗi quy tắc sao cho có thể kiểm chứng được. "Chạy `npm test` trước khi commit" thì kiểm chứng được. "Hãy kiểm thử các thay đổi của bạn" thì không.
+
+## Ví dụ ngắn về tệp AGENTS.md
+
+Ví dụ này dành cho một cửa hàng trực tuyến hư cấu. Hãy học theo cấu trúc, đừng chép nguyên các quy tắc.
+
+```markdown
+# AGENTS.md
+
+## Commands
+- Install: `pnpm install` (never `npm install`)
+- Test one file: `pnpm vitest run path/to/file.test.ts`
+- Before you finish: `pnpm lint --fix && pnpm typecheck`
+
+## Conventions
+- Prices are integers in cents. Never use floats for money.
+- Every date is stored in UTC and formatted in `src/lib/date.ts`.
+- New API routes copy the error handling in `src/api/orders.ts`.
+
+## Do not touch
+- `src/generated/` is written by `pnpm codegen`.
+- Files in `migrations/` that are already merged. Add a new one.
+
+## Ask first
+- Adding a dependency
+- Changing the database schema
+```
+
+Tệp này không có lời mở đầu, không có lịch sử dự án và không có cây thư mục. Mỗi dòng đều ngăn một lỗi mà nếu chỉ đọc mã thì không thể nhận ra.
+
+## Cách viết tệp AGENTS.md của riêng bạn
+
+1. Hãy bắt đầu với một tệp trống. Nếu một lệnh như `/init` đã soạn sẵn bản nháp cho bạn, hãy xóa mọi thứ mà agent có thể tự tìm ra.
+2. Giao cho agent một tác vụ nhỏ, thực tế và ghi lại những chỗ nó làm sai.
+3. Thêm một dòng cho mỗi lỗi: một lệnh, một quy tắc hoặc một đường dẫn.
+4. Mở một phiên mới và làm lại tác vụ đó, vì agent nạp tệp khi phiên bắt đầu.
+5. Xóa những dòng không còn tạo ra khác biệt, và rà soát tệp trong pull request như rà soát mã nguồn.
+
+## Làm gì khi agent phớt lờ tệp AGENTS.md
+
+Trước tiên, hãy kiểm tra xem tệp đã được nạp chưa. Trong Claude Code, chạy `/memory` và tìm đường dẫn của tệp. Với Codex, hướng dẫn của OpenAI gợi ý bạn yêu cầu nó tóm tắt các chỉ dẫn hiện tại. [Codex ngừng nạp thêm tệp](https://learn.chatgpt.com/docs/agent-configuration/agents-md) khi tổng dung lượng các tệp đạt 32 KiB, trừ khi bạn nâng giới hạn này.
+
+Sau đó hãy xem độ dài, nhưng đừng kỳ vọng quá nhiều vào việc cắt bớt. Anthropic khuyến nghị mỗi tệp dưới 200 dòng. Tuy vậy, [một nghiên cứu trên 1.650 phiên Claude Code](https://arxiv.org/abs/2605.10039) không phát hiện khác biệt nào về mức độ tuân thủ quy tắc giữa tệp 25 dòng và tệp 500 dòng. Yếu tố thực sự tạo ra thay đổi là thời gian: agent càng viết nhiều mã trong một phiên thì càng ít khi giữ đúng quy tắc. Với công việc dài, hãy mở một phiên mới cho từng phần.
+
+Nếu một quy tắc cứ bị vi phạm mãi, hãy chuyển nó ra khỏi tệp. Trong [một chủ đề trên diễn đàn Cursor](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964), một người dùng đã cắt tệp khoảng 1.000 dòng xuống còn khoảng 99 dòng mà vẫn thấy quy tắc bị vi phạm. Một người dùng khác đề xuất biến các quy tắc đó thành quy tắc lint và cho agent chạy linter sau mỗi tác vụ. Một bước kiểm tra báo lỗi thì khó bị bỏ qua hơn một câu văn.
+
+## Kiểm tra xem tệp hiển thị ra sao
+
+Bạn và agent nhìn cùng một tệp theo hai cách khác nhau: agent nhận văn bản thô, còn đồng đội của bạn thường thấy bản đã định dạng. Hãy xem cả hai trước khi commit. Thả tệp AGENTS.md vào [trình xem Markdown](https://quickwebnotepad.com/markdown-viewer/) rồi nhấn **Alt+M** (**⌥M** trên máy Mac) để chuyển qua lại giữa hai chế độ. Khối mã chưa được đóng hay danh sách bị vỡ sẽ lộ ra ngay. Tệp không bị tải lên.
+
+Nếu phần định dạng trông không đúng, [bảng tra cứu nhanh Markdown](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) có nêu các lỗi thường gặp. Đồng đội không dùng trình soạn thảo mã có thể làm theo hướng dẫn [mở tệp MD](https://quickwebnotepad.com/blog/open-md-file/).
+
+## Câu hỏi thường gặp
+
+### Tệp AGENTS.md là gì?
+
+Đó là một tệp Markdown thuần ở thư mục gốc của repository, đưa ra chỉ dẫn cho coding agent: cần chạy lệnh nào, theo quy ước nào và không được đụng vào đâu. Tệp không có trường bắt buộc nào.
+
+### AGENTS.md khác CLAUDE.md ở điểm nào?
+
+AGENTS.md là định dạng mở mà nhiều công cụ đọc được. CLAUDE.md là tệp dành riêng cho Claude Code. Từ phiên bản 2.1.277, Claude Code cũng đọc AGENTS.md khi dự án không có CLAUDE.md, và CLAUDE.md có thể nhúng tệp này bằng dòng @AGENTS.md.
+
+### Tệp AGENTS.md nên dài bao nhiêu?
+
+Càng ngắn càng tốt, miễn là vẫn ngăn được những lỗi thực tế. Anthropic khuyến nghị tệp CLAUDE.md dưới 200 dòng, còn Codex theo mặc định đọc tổng cộng tối đa 32 KiB tệp chỉ dẫn. Với dự án nhỏ, khoảng một chục dòng có thể là đủ.
+
+### Có nên để AI tạo tệp AGENTS.md không?
+
+Chỉ nên dùng tệp do AI tạo làm bản nháp. Trong nghiên cứu của ETH Zurich, tệp do mô hình viết làm giảm nhẹ tỷ lệ tác vụ giải được và làm tăng chi phí. Hãy xóa những gì agent tự tìm được trong mã và giữ lại những điều nó làm sai khi không được trợ giúp.
+
+### Mở tệp AGENTS.md bằng cách nào?
+
+Đây là văn bản thuần túy nên trình soạn thảo văn bản nào cũng mở được. Muốn đọc bản đã định dạng, hãy mở tệp bằng trình xem Markdown hoặc chế độ xem trước của trình soạn thảo mã.
+
+## Nguồn
+
+- [AGENTS.md, trang chính thức](https://agents.md/)
+- [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv)](https://arxiv.org/abs/2602.11988)
+- [Instruction Adherence in Coding Agent Configuration Files (arXiv)](https://arxiv.org/abs/2605.10039)
+- [Measuring AGENTS.md: what five runs show that one doesn't (Agentic AI Foundation)](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t)
+- [How Claude remembers your project (tài liệu Claude Code)](https://code.claude.com/docs/en/memory)
+- [Custom instructions with AGENTS.md (tài liệu Codex)](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- [AGENTS.md doesn't seem to work reliably, if at all (diễn đàn Cursor)](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964)

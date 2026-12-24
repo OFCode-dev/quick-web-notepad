@@ -1,0 +1,154 @@
+# Como abrir arquivo MD no PC, Mac, celular e navegador
+
+> Saiba o que é um arquivo .md e como abri-lo no Windows, Mac, Linux, Android, iPhone e no navegador, como texto puro ou formatado.
+
+Pela equipe do Quick Web Notepad · 2026-12-10 · https://quickwebnotepad.com/pt/blog/como-abrir-arquivo-md/
+
+Um arquivo .md é texto simples escrito em Markdown. Qualquer editor de texto abre esse arquivo, e o Bloco de Notas do Windows 11 também mostra uma formatação leve. Para ver o arquivo todo formatado, com tabelas e listas, use o VS Code ou um visualizador de Markdown no navegador, que funciona também no Android e no iPhone.
+
+## O que é um arquivo .md
+
+Markdown é uma sintaxe de formatação para texto simples, criada por John Gruber. A extensão mais comum é `.md`, mas você também encontra `.markdown`.
+
+O arquivo é só texto com algumas marcações:
+
+- `# Título` vira um título grande;
+- `**negrito**` vira **negrito**;
+- `- item` vira um item de lista;
+- `[texto](https://exemplo.com)` vira um link.
+
+Você encontra arquivos .md nos arquivos README de projetos de software, em documentação, em anotações exportadas de aplicativos e em textos gerados por ferramentas de IA. Por ser texto puro, o arquivo é leve e abre em qualquer sistema, mesmo sem um programa específico.
+
+## Texto puro ou formatado: escolha o que você precisa
+
+Antes de escolher o programa, decida o que você quer fazer com o arquivo.
+
+| Objetivo | O que usar | O que você vê |
+|---|---|---|
+| Ler rapidamente, sem instalar nada | Visualizador de Markdown no navegador | Texto formatado |
+| Editar o conteúdo | Editor de texto (Bloco de Notas, TextEdit, editor do Linux) | Texto puro com os símbolos (ou formatação leve no Bloco de Notas atual) |
+| Editar e ver o resultado ao lado | VS Code ou outro editor com pré-visualização | Os dois, lado a lado |
+| Ler no celular | Visualizador de Markdown no navegador do celular | Texto formatado |
+
+Se o arquivo abrir com símbolos como `##` e `*`, você está vendo o código Markdown sem a formatação. O arquivo não tem defeito.
+
+## Como abrir arquivo .md no Windows
+
+O jeito mais simples é usar o Bloco de Notas, que abre o arquivo, permite editar e salva.
+
+O Bloco de Notas do Windows 11 tem uma formatação leve compatível com Markdown. Segundo o [anúncio da formatação de texto no Bloco de Notas](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/), ela cobre títulos, negrito, itálico, listas e links. Você alterna entre a visão formatada e a sintaxe Markdown pelo menu **Exibir** ou pelo botão na barra de status, no rodapé da janela. Para desligar o recurso, abra as **Configurações** do Bloco de Notas (ícone de engrenagem) e desative a opção **Formatação**.
+
+A Microsoft ampliou esse suporte depois:
+
+- a [atualização do Bloco de Notas de novembro de 2025](https://blogs.windows.com/windows-insider/2025/11/21/notepad-update-begins-rolling-out-to-windows-insiders/) trouxe tabelas, que você insere pela opção **Tabela** da barra de formatação ou digitando a sintaxe Markdown;
+- a [atualização do Bloco de Notas de janeiro de 2026](https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/) trouxe tachado e listas aninhadas.
+
+Se o seu Bloco de Notas mostra só o texto puro, ele é de uma versão sem esse recurso ou está com a formatação desligada. Para ler e editar, o texto puro basta.
+
+Para que todo arquivo .md abra sempre no mesmo programa:
+
+1. Abra **Configurações**.
+2. Vá em **Aplicativos** > **Aplicativos padrão**.
+3. Em **Definir um padrão para um tipo de arquivo ou tipo de link**, digite `.md` na pesquisa.
+4. Selecione o resultado e escolha o aplicativo que deve abrir esse tipo de arquivo.
+
+## Como abrir arquivo .md no Mac e no Linux
+
+No Mac, o TextEdit abre o arquivo como texto. Para abrir só uma vez num aplicativo específico, use um dos caminhos do [Manual do Usuário do Mac](https://support.apple.com/pt-br/guide/mac-help/mh35597/mac):
+
+- selecione o arquivo no Finder e escolha **Arquivo** > **Abrir Com**, depois o app;
+- ou Controle + clique no arquivo, escolha **Abrir Com** e o app;
+- ou arraste o arquivo até o ícone do app no Finder ou no Dock.
+
+Para abrir todos os arquivos .md sempre no mesmo app:
+
+1. No Finder, selecione um arquivo .md.
+2. Escolha **Arquivo** > **Obter Informações**.
+3. Clique na seta ao lado de **Abrir com**.
+4. Escolha o app no menu pop-up e clique em **Alterar Tudo**.
+
+No Linux, o arquivo .md abre em qualquer editor de texto da sua distribuição, porque é texto puro. Para ver o texto formatado, use um visualizador no navegador ou um editor com pré-visualização.
+
+### Pré-visualização no VS Code
+
+O Visual Studio Code, disponível para Windows, Mac e Linux, já vem com pré-visualização de Markdown. De acordo com a [documentação do VS Code sobre Markdown](https://code.visualstudio.com/docs/languages/markdown):
+
+- Ctrl+Shift+V, ou ⇧⌘V no Mac, alterna entre o editor e a pré-visualização;
+- Ctrl+K V, ou ⌘K V no Mac, abre a pré-visualização ao lado do texto.
+
+Ele é a melhor opção para quem escreve Markdown com frequência e quer ver o resultado enquanto digita.
+
+## Como abrir arquivo .md no navegador, no Android e no iPhone
+
+Para só ler o arquivo formatado, basta o navegador, sem instalar programa.
+
+O [visualizador de Markdown do Quick Web Notepad](https://quickwebnotepad.com/markdown-viewer/) mostra o texto formatado assim que você abre ou arrasta um arquivo, ou cola o texto numa nota vazia:
+
+1. Abra o visualizador de Markdown no navegador.
+2. Abra o arquivo .md com Ctrl+O (⌘O no Mac) ou arraste o arquivo para qualquer parte da página. Se você tem só o texto, cole numa nota vazia.
+3. Leia o resultado formatado. Para ver o texto puro, pressione Alt+M (⌥M no Mac).
+
+O visualizador segue o GitHub Flavored Markdown, então tabelas, listas de tarefas e blocos de código com destaque de sintaxe aparecem formatados. O texto é processado no seu aparelho e não é enviado a nenhum servidor, e o HTML gerado passa por uma limpeza (DOMPurify) antes de aparecer. A exceção são imagens incluídas de outros sites: o navegador pede essas imagens diretamente aos sites de origem.
+
+No Android e no iPhone, o caminho mais direto é colar. Copie o texto Markdown, por exemplo uma resposta de um chat de IA ou o corpo de um e-mail, e cole numa nota vazia do visualizador. Ele aparece formatado na hora.
+
+No iPhone e no iPad, você pode instalar o site como app: toque em **Compartilhar** e depois em **Adicionar à Tela de Início**. Depois da primeira visita, a página funciona offline.
+
+No computador, com Chrome ou Edge, você pode instalar o Quick Web Notepad como aplicativo pela opção de instalação na barra de endereço ou no menu. Depois de instalado, ele aparece no menu **Abrir com** do sistema para arquivos .md, .markdown, .txt, .csv, .json e .log.
+
+O visualizador tem alguns limites:
+
+- A visão formatada é só para leitura. Para editar, volte ao texto com Alt+M (⌥M no Mac), faça as mudanças e salve com Ctrl+S (⌘S no Mac).
+- No Chrome, no Edge e em outros navegadores Chromium para computador, salvar grava no próprio arquivo aberto, depois que o navegador pede permissão. No Firefox e no Safari, salvar baixa uma cópia.
+- Não há exportação para PDF ou Word, nem sincronização entre aparelhos.
+
+A lista completa de atalhos e a explicação de como as notas ficam guardadas no navegador estão na [página Sobre o Quick Web Notepad](https://quickwebnotepad.com/pt/sobre.html).
+
+## Quando o arquivo .md não abre direito
+
+Problemas comuns e o que fazer:
+
+- **O texto aparece cheio de `#` e `*`.** O programa está mostrando o código. Use um visualizador de Markdown ou a pré-visualização do seu editor.
+- **O sistema pergunta qual programa usar.** Escolha qualquer editor de texto. Para não ver a pergunta de novo, defina o aplicativo padrão como mostrado acima.
+- **Uma tabela aparece como linhas com `|`.** O programa não entende tabelas no estilo do GitHub Flavored Markdown. Use um que entenda, como o VS Code ou o [visualizador de Markdown no navegador](https://quickwebnotepad.com/markdown-viewer/).
+- **Imagens não aparecem.** Imagens com caminho relativo apontam para arquivos que ficam na pasta do projeto. Baixe a pasta inteira, e não só o .md, e abra essa pasta no VS Code para que a pré-visualização encontre as imagens.
+- **Acentos aparecem trocados.** O arquivo provavelmente foi salvo numa codificação diferente de UTF-8. Para corrigir no Bloco de Notas, siga os passos abaixo.
+
+Para salvar o arquivo em UTF-8 no Bloco de Notas:
+
+1. Abra o arquivo no Bloco de Notas.
+2. Escolha **Arquivo** > **Salvar como**.
+3. Na parte de baixo da janela, em **Codificação**, escolha **UTF-8**.
+4. Clique em **Salvar** e confirme a substituição do arquivo.
+
+Se os acentos já estiverem trocados no texto aberto, corrija as palavras antes de salvar. A conversão só evita que o problema se repita nos próximos programas.
+
+## Perguntas frequentes
+
+### O que é um arquivo .md?
+
+É um arquivo de texto escrito em Markdown, uma sintaxe que usa símbolos como # e ** para marcar títulos, negrito e listas. Ele aparece com frequência em arquivos README de projetos de software e em textos copiados de chats de IA.
+
+### Qual programa abre arquivo .md no Windows?
+
+O Bloco de Notas. Na versão atual do Windows 11 ele mostra uma formatação leve, e versões antigas mostram o texto puro. Para uma pré-visualização completa, use o VS Code ou um visualizador de Markdown no navegador.
+
+### Como abrir arquivo .md no celular?
+
+Abra um visualizador de Markdown no navegador do Android ou do iPhone, copie o texto Markdown e cole numa nota vazia. O conteúdo aparece formatado sem instalar aplicativo.
+
+### Qual a diferença entre arquivo .md e .txt?
+
+Os dois guardam texto puro. A extensão .md indica que o texto usa marcações Markdown, então programas com suporte a Markdown sabem que podem mostrar títulos, listas e links formatados.
+
+### Por que meu arquivo .md aparece cheio de símbolos?
+
+O programa abriu o arquivo como texto puro. No Bloco de Notas do Windows 11, troque para a visão formatada pelo menu Exibir; em outros programas, use a pré-visualização do editor ou um visualizador de Markdown.
+
+## Fontes
+
+- [Text formatting in Notepad begin rolling out to Windows Insiders – Windows Insider Blog](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/)
+- [Notepad update begins rolling out to Windows Insiders (tabelas) – Windows Insider Blog](https://blogs.windows.com/windows-insider/2025/11/21/notepad-update-begins-rolling-out-to-windows-insiders/)
+- [Notepad and Paint updates begin rolling out to Windows Insiders (tachado e listas aninhadas) – Windows Insider Blog](https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/)
+- [Escolher um app para abrir um arquivo no Mac – Suporte da Apple](https://support.apple.com/pt-br/guide/mac-help/mh35597/mac)
+- [Markdown and Visual Studio Code – documentação do VS Code](https://code.visualstudio.com/docs/languages/markdown)

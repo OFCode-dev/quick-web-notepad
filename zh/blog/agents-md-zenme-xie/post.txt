@@ -1,0 +1,127 @@
+# AGENTS.md 怎么写：让编程智能体照着做
+
+> AGENTS.md 怎么写：该写什么、不该写什么，附简短示例和相关研究结论，以及编程智能体不照做时的处理办法。
+
+Quick Web Notepad 团队 · 2026-12-24 · https://quickwebnotepad.com/zh/blog/agents-md-zenme-xie/
+
+想让 AGENTS.md 起作用，就要写得短、由人来写，并且只写智能体从代码里推断不出来的内容：要运行的确切命令、与常规做法不同的约定，以及不许它改动的文件。智能体只把这个文件当作指导意见，所以绝对不能违反的规则，应该交给 Linter（代码检查工具）、钩子（hook）或 CI 来把关。
+
+## AGENTS.md 是什么，哪些工具会读取它
+
+AGENTS.md 是放在代码仓库根目录的一个普通 Markdown 文件，用来告诉编程智能体（coding agent）在这个仓库里该怎么干活。[官方网站](https://agents.md/)称它是写给智能体看的 README。它没有任何必填字段，标题怎么起都行。网站列出了 20 多种支持它的工具，包括 Codex、Cursor、Gemini CLI、Zed 和 GitHub Copilot 的编程智能体，并称有超过 6 万个开源项目在使用它。
+
+智能体看到什么，取决于两条规则：
+
+- **就近的文件优先。** 在 monorepo（单体仓库）中，每个包都可以有自己的 AGENTS.md，离被编辑文件最近的那个优先。
+- **你的消息优先于文件。** 你在对话中输入的内容会覆盖文件里的规定。
+
+从 2.1.277 版本起，Claude Code 可以自行读取 AGENTS.md，但默认只在工作目录及其上级目录中都没有 `CLAUDE.md` 或 `CLAUDE.local.md` 时才读取。如果你保留着 `CLAUDE.md`，就在里面加一行 `@AGENTS.md` 来导入它。例外情况见[官方文档](https://code.claude.com/docs/en/memory)。
+
+## AGENTS.md 文件到底有没有用？
+
+人写的文件能帮上一点忙，模型写的则可能帮倒忙，不过这两种影响在统计上都不显著。苏黎世联邦理工学院（ETH Zurich）的研究者用 138 个任务测试了编程智能体，这些任务来自 12 个仓库，仓库的开发者都写过这类文件。[他们的研究](https://arxiv.org/abs/2602.11988)结果如下：
+
+| 文件由谁编写 | 解决的任务 | 单次运行成本 |
+|---|---|---|
+| 语言模型 | 约少 2% | 高 23% |
+| 项目开发者 | 约多 2% | 最多高 19% |
+
+仓库概览没有带来帮助。作者建议，模型生成的文件暂时不要用；人写的文件里，则只写 README 中还没有的内容，例如不常见的约定。
+
+一项规模更小的测试也指向同样的结论。[一位开发者在有无一份 12 行 AGENTS.md 的两种情况下，让 Copilot CLI 各运行了五次](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t)。在一个描述模糊的任务上，按中位数计，有该文件时快了 27%，消耗的额度少了 24%。换成一个更明确、涉及两个文件的任务，提升幅度是 9% 到 10%。这只是一个仓库的数据，当作参考线索即可。
+
+## 该写什么，不该写什么
+
+每一行都用一个问题来检验：没有它，智能体会不会做错？如果不会，就删掉这一行。
+
+| 写进去 | 不要写 |
+|---|---|
+| 带完整参数的确切命令 | 目录树，智能体自己能列出来 |
+| 与默认选择不同的工具，例如用 `pnpm` 代替 `npm` | 语言和框架，包配置文件里已经写明 |
+| 没有任何工具会检查的约定 | 格式化工具能自动修正的风格规则 |
+| 不得手动编辑的文件 | “写整洁的代码”之类的建议 |
+| 怎样判断工作已经完成 | 密码、密钥和内部地址 |
+
+每条规则都要写得能够核查。“提交前运行 `npm test`”可以核查，“测试你的改动”就没法核查。
+
+## 一个简短的 AGENTS.md 示例
+
+下面这个示例针对一个虚构的网店。要借鉴的是结构，而不是照搬里面的规则。
+
+```markdown
+# AGENTS.md
+
+## Commands
+- Install: `pnpm install` (never `npm install`)
+- Test one file: `pnpm vitest run path/to/file.test.ts`
+- Before you finish: `pnpm lint --fix && pnpm typecheck`
+
+## Conventions
+- Prices are integers in cents. Never use floats for money.
+- Every date is stored in UTC and formatted in `src/lib/date.ts`.
+- New API routes copy the error handling in `src/api/orders.ts`.
+
+## Do not touch
+- `src/generated/` is written by `pnpm codegen`.
+- Files in `migrations/` that are already merged. Add a new one.
+
+## Ask first
+- Adding a dependency
+- Changing the database schema
+```
+
+里面没有引言，没有项目历史，也没有目录树。每一行都在防止一个单看代码发现不了的错误。
+
+## 你的 AGENTS.md 该怎么写
+
+1. 从空文件开始。如果已经用 `/init` 之类的命令生成了草稿，就把智能体自己能查到的内容全部删掉。
+2. 交给智能体一个小而真实的任务，记下它做错的地方。
+3. 每个错误补一行：一条命令、一条规则或一个路径。
+4. 开一个新会话，重做这个任务，因为智能体是在会话开始时加载该文件的。
+5. 删掉已经不起任何作用的行，并像审查代码一样在拉取请求（pull request）中审查这个文件。
+
+## 智能体无视文件时怎么办
+
+先确认文件有没有被加载。在 Claude Code 中运行 `/memory`，查看里面有没有它的路径。在 Codex 中，OpenAI 的指南建议让它总结一下当前收到的指令。指令文件累计达到 32 KiB 后，[Codex 就不再继续添加文件](https://learn.chatgpt.com/docs/agent-configuration/agents-md)，除非你调高这个上限。
+
+接着看篇幅，但别对删减抱太大期望。Anthropic 建议每个文件少于 200 行。然而，[一项针对 1,650 个 Claude Code 会话的研究](https://arxiv.org/abs/2605.10039)发现，25 行和 500 行的文件在规则遵守情况上没有可检测到的差异。真正产生影响的因素是时间：智能体在同一个会话里写的代码越多，遵守规则的频率就越低。遇到耗时长的工作，每个部分都开一个新会话。
+
+如果某条规则一再被违反，就把它从文件里移出去。在 [Cursor 论坛的一个帖子](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964)里，有用户把一个约 1,000 行的文件删减到约 99 行，规则仍然被违反。另一位用户给出的办法是：把这些规则改成 Linter 规则，并让智能体在每个任务完成后运行 Linter。比起文件里的一句话，一次失败的检查更难被忽略。
+
+## 检查文件的呈现效果
+
+同一个文件，你和智能体看到的样子并不一样：智能体拿到的是原始文本，而你的队友通常看到的是排版后的效果。提交之前两种都看一看。把 AGENTS.md 拖到 [Markdown 查看器](https://quickwebnotepad.com/markdown-viewer/)上，按 **Alt+M**（Mac 上为 **⌥M**）即可在两者之间切换。没有闭合的代码块或散了架的列表，一眼就能看出来。文件不会被上传。
+
+如果格式看起来不对，[Markdown 速查表](https://quickwebnotepad.com/blog/markdown-cheat-sheet/)讲解了常见错误。不用代码编辑器的队友，可以参考[打开 MD 文件](https://quickwebnotepad.com/blog/open-md-file/)的指南。
+
+## 常见问题
+
+### AGENTS.md 文件是什么？
+
+它是放在代码仓库根目录的一个普通 Markdown 文件，用来给编程智能体下达指令：运行哪些命令、遵循哪些约定、哪些东西不能动。它没有任何必填字段。
+
+### AGENTS.md 和 CLAUDE.md 有什么区别？
+
+AGENTS.md 是一种开放格式，很多工具都会读取。CLAUDE.md 是专为 Claude Code 准备的文件。从 2.1.277 版本起，当项目中没有 CLAUDE.md 时，Claude Code 也会读取 AGENTS.md；CLAUDE.md 还可以用 @AGENTS.md 这一行导入它。
+
+### AGENTS.md 应该写多长？
+
+只要还能防止实际错误，就越短越好。Anthropic 建议 CLAUDE.md 文件少于 200 行，而 Codex 默认最多读取合计 32 KiB 的指令文件。对小项目来说，十来行可能就够了。
+
+### 可以让 AI 生成 AGENTS.md 吗？
+
+生成的文件只能当草稿用。在苏黎世联邦理工学院（ETH Zurich）的研究中，模型编写的文件让任务解决率略有下降，成本则上升了。删掉智能体能从代码里查到的内容，保留那些没有提示它就会做错的部分。
+
+### 怎样打开 AGENTS.md 文件？
+
+它是纯文本，任何文本编辑器都能打开。要看排版后的效果，可以在 Markdown 查看器中打开，或者使用代码编辑器的预览功能。
+
+## 参考来源
+
+- [AGENTS.md 官方网站](https://agents.md/)
+- [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?（arXiv）](https://arxiv.org/abs/2602.11988)
+- [Instruction Adherence in Coding Agent Configuration Files（arXiv）](https://arxiv.org/abs/2605.10039)
+- [Measuring AGENTS.md: what five runs show that one doesn't（Agentic AI Foundation）](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t)
+- [How Claude remembers your project（Claude Code 文档）](https://code.claude.com/docs/en/memory)
+- [Custom instructions with AGENTS.md（Codex 文档）](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- [AGENTS.md doesn't seem to work reliably, if at all（Cursor 论坛）](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964)

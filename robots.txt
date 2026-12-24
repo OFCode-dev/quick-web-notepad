@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
 
+# post.txt is a plain-text copy of a blog post for people and AI agents; search engines index the page itself.
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+Disallow: /*/post.txt
+
 Sitemap: https://quickwebnotepad.com/sitemap.xml

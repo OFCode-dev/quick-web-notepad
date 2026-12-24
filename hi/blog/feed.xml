@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quick Web Notepad blog</title>
+  <link>https://quickwebnotepad.com/hi/blog/</link>
+  <description>ब्राउज़र में सादा टेक्स्ट, Markdown और निजी नोट्स पर गाइड, Quick Web Notepad बनाने वालों की ओर से।</description>
+  <language>hi</language>
+  <atom:link href="https://quickwebnotepad.com/hi/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AGENTS.md फ़ाइल कैसे लिखें कि एजेंट उसे मानें</title>
+    <link>https://quickwebnotepad.com/hi/blog/agents-md-file-kaise-likhe/</link>
+    <guid>https://quickwebnotepad.com/hi/blog/agents-md-file-kaise-likhe/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>AGENTS.md फ़ाइल में क्या लिखें और क्या छोड़ें: छोटा उदाहरण, रिसर्च के नतीजे, और कोडिंग एजेंट फ़ाइल को अनदेखा करे तो क्या करें।</description>
+  </item>
+</channel>
+</rss>
