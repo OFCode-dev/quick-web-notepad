@@ -1,0 +1,72 @@
+{
+  "slug": "cevrimdisi-not-defteri",
+  "lang": "tr",
+  "group": "offline-notepad",
+  "title": "Çevrimdışı Not Defteri: İnternetsiz Not Nasıl Alınır?",
+  "description": "Çevrimdışı not defterini tarayıcıda kullanın: bir kez açın, isterseniz yükleyin; yenileme, sekme kapatma ve veri silmede hangi notların kaldığını öğrenin.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "çevrimdışı not defteri",
+    "internetsiz çalışan not defteri",
+    "internetsiz not alma",
+    "pwa not defteri",
+    "tarayıcıda çevrimdışı not defteri"
+  ],
+  "image": {
+    "file": "offline-notepad.jpg",
+    "alt": "Bulutların göründüğü bir pencerenin yanında, uçaktaki koltuk masasında duran not defteri ve kalem ile takılı olmayan bir ağ kablosu",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Tarayıcıda çalışan bir not defteri, onu ilk açtığınızda kendi dosyalarını cihazınıza kaydederse internet bağlantısı olmadan da çalışabilir. Sayfayı çevrimiçiyken bir kez yükleyin; sonrasında aynı adres uçakta, tünelde veya bir kesinti sırasında da açılır. Notlarınız ise bu kadar güvende değildir: tarayıcının sakladığı metin diğer site verileriyle birlikte silinebilir, bu yüzden önemli olan her şeyi dosya olarak kaydedin.\n\n## İki dakikada çevrimdışı not defteri hazırlayın\n\nBunu bağlantınız varken yapın. Aşağıdaki adımlarda, ücretsiz olan, hesap gerektirmeyen ve ilk ziyaretten sonra çevrimdışı çalışan [Quick Web Notepad](/) kullanılıyor.\n\n1. Not defterini gizli pencerede değil, normal bir tarayıcı penceresinde açın.\n2. Sayfanın yüklenmesinin bitmesini bekleyin.\n3. Uçak modunu açın veya Wi-Fi bağlantısını kesip varsa ağ kablosunu çıkarın.\n4. Aynı adresi yeni bir sekmede açın. Not defteri her zamanki gibi yüklenmelidir.\n5. Bir satır yazın ve dosya kaydedebildiğinizi kontrol etmek için **Kaydet**'i seçin (veya Ctrl+S, Mac'te ⌘S tuşlarına basın).\n6. Yeniden bağlanın.\n\nBu hazırlığı, kullanmayı düşündüğünüz her tarayıcıda ve her cihazda tekrarlayın. Dizüstü bilgisayarınızdaki Chrome'da yaptığınız ziyaretin, telefonunuzdaki Safari'ye hiçbir faydası olmaz.\n\n## Bir web sayfası internetsiz nasıl açılabilir?\n\nNot defterinin çevrimdışı açılmasını bir service worker (hizmet çalışanı) sağlar. Bu, tarayıcının bir site için sakladığı ve sayfa ile ağ arasında çalıştırdığı bir betiktir. MDN onun [bir proxy (vekil) sunucu gibi çalıştığını](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers) belirtir: bir isteği kendi önbelleğindeki bir dosyayla yanıtlayabilir.\n\nİlk ziyaretinizde service worker; sayfa, stiller ve betikler gibi not defterinin ihtiyaç duyduğu dosyaları saklar. Adresi daha sonra bağlantı olmadan açtığınızda tarayıcı bu saklanan dosyaları kullanır.\n\nUygulamada bunun anlamı şudur:\n\n- İlk ziyaret çevrimiçi yapılmalıdır, çünkü siteyi bir kez yüklemeden hiçbir şey saklanmaz.\n- Her sitenin bunu ayrıca desteklemesi gerekir. Sıradan bir web sayfasını çevrimdışı açtığınızda bağlantı hatası görürsünüz.\n- Saklanan kopya silinebilir. Sitenin verilerini temizlerseniz bir kez daha çevrimiçi ziyaret etmeniz gerekir.\n\nÇevrimdışı bir not defterinin, işini de cihazınızda yapması gerekir. Quick Web Notepad'in sunucu tarafı (backend) yoktur; yazma, bul ve değiştir ile Markdown görünümü tamamen tarayıcıda çalışır. Bunun istisnası, başka web sitelerindeki görselleri gömülü olarak içeren bir Markdown notudur, çünkü tarayıcının bu görselleri o sitelerden istemesi gerekir.\n\n## Not defterini uygulama olarak yükleyin\n\nYüklemek isteğe bağlıdır. Yüklediğinizde not defterinin kendi simgesi olur ve onu adres yazmadan açabilirsiniz. Bu tür web uygulamalarına genellikle PWA (progressive web app, aşamalı web uygulaması) denir.\n\n**Bilgisayarda Chrome**\n\n1. Not defterini açın.\n2. Sağ üstteki **Diğer** düğmesini (üç nokta) seçin.\n3. **Yayınla, kaydet ve paylaş**'ı, ardından **Sayfayı uygulama olarak yükle...** öğesini seçin. Bazı sitelerde adres çubuğunda bir **Yükle** simgesi de görünür.\n4. Ekrandaki talimatları uygulayın.\n\n**Android'de Chrome**\n\n1. Not defterini açın ve adres çubuğunun yanındaki **Diğer** düğmesine dokunun.\n2. **Yükle ve kısayol oluştur**'a, ardından **Yükle**'ye dokunun.\n3. Ekrandaki talimatları uygulayın.\n\nGoogle her iki adım listesine de [Chrome'da web uygulamalarını kullanma](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop) sayfasında yer verir.\n\n**Bilgisayarda Edge**\n\n1. Not defterini açın ve **Ayarlar ve daha fazlası** düğmesini (üç nokta) seçin.\n2. **Diğer araçlar**'ı, ardından **Apps** öğesini seçin.\n3. **Bu siteyi uygulama olarak yükleyin** öğesini seçin.\n\n**iPhone'da Safari**\n\n1. Not defterini Safari'de açın.\n2. **Sayfa Menüsü** düğmesine, ardından **Paylaş**'a dokunun. Sekme yerleşiminiz Alt veya Üst olarak ayarlıysa doğrudan **Paylaş** düğmesine dokunun.\n3. **Ana Ekrana Ekle**'ye dokunun.\n4. **Web Uygulaması Olarak Aç**'ı etkinleştirin, ardından **Ekle**'ye dokunun.\n\nApple'ın iPhone kılavuzu aynı adımları [bir web sitesini uygulamaya dönüştürme](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios) başlığı altında anlatır.\n\niPhone'da yeni simgeyi henüz çevrimiçiyken bir kez açın. Ana Ekran'daki web uygulaması, site verilerini Safari'den ayrı tutar; bu yüzden Safari'de yazdığınız notların orada görünmesini beklemeyin.\n\n## Neler saklanır, neler saklanmaz?\n\n“Çevrimdışı çalışır” ifadesi yalnızca not defterinin bağlantı olmadan açıldığı anlamına gelir. Bir notun sonradan yerinde durup durmayacağı, metninin nerede saklandığına bağlıdır. Quick Web Notepad'de metin üç yerde bulunabilir:\n\n- Açık sekme. Mevcut metin, sayfa yeniden yüklendiğinde korunur. Yeni sekme boş açılır.\n- **Son notlar** menüsü. Kapatılan sekmelerdeki notlar bu tarayıcıda saklanır; en fazla 30 not tutulur. Bir milyon karakteri aşan notlar saklanmaz. Bu özelliği kapatabilirsiniz.\n- Cihazınızdaki bir dosya. Bu dosyayı **Kaydet**'i seçtiğinizde (veya Ctrl+S, Mac'te ⌘S tuşlarına bastığınızda) oluşturursunuz.\n\n| Ne olursa | Tarayıcının sakladığı metin | Kaydedilen dosya |\n| --- | --- | --- |\n| Bağlantı kesilirse | Kalır | Kalır |\n| Sekmeyi yeniden yüklerseniz | Kalır | Kalır |\n| Sekmeyi kapatırsanız | Son notlar menüsüne aktarılır (bu özellik devre dışı değilse) | Kalır |\n| Çerezleri ve site verilerini temizlerseniz | Silinir | Kalır |\n| Gizli pencereyi kapatırsanız | Genellikle silinir | Kalır |\n| Başka bir cihaza geçerseniz | Orada bulunmaz | Kopyaladığınızda kullanılabilir |\n\nEşitleme ve bulut yedeklemesi yoktur. Yeniden çevrimiçi olmak notlarınızı hiçbir yere göndermez; dizüstü bilgisayarınızda yazdığınız not telefonunuzda görünmez.\n\n## Tarayıcı çevrimdışı notları ne zaman siler?\n\nDört durumda hem notlar hem de not defterinin saklanan kopyası silinebilir.\n\nBirincisi, site verilerini temizlemektir. Chrome'da **Tarama verilerini sil** altındaki **Çerezler ve diğer site verileri** seçeneği, web uygulamalarının kullandığı depolama alanını da kapsar. Notlarınızı korumak istiyorsanız bu kutuyu işaretlemeyin.\n\nİkincisi, gizli pencere kullanmaktır. Gizli modda veya InPrivate modunda saklanan veriler genellikle oturum sona erdiğinde silinir.\n\nÜçüncüsü, cihazda yer azalmasıdır. Tarayıcı depolaması varsayılan olarak “best effort” (elden geldiğince) türündedir. Depolama alanı daraldığında tarayıcı, en uzun süredir kullanmadığınız sitelerin verilerini kaldırabilir ve bu durumda ilgili sitenin sakladığı her şeyi siler. MDN bu kuralları [depolama kotaları ve veri tahliyesi](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) kılavuzunda açıklar.\n\nDördüncüsü, siteyi Safari'de bir süre kullanmamaktır. Siteler arası izlemeyi önleme açıkken Safari, tarayıcıyı kullandığınız yedi gün boyunca siteyle etkileşime girmediyseniz betiklerle oluşturulan verileri siler. Yerel depolama ve service worker önbelleği de buna dahildir. WebKit'in [izleme önleme politikasına](https://webkit.org/tracking-prevention/) göre Ana Ekran'daki web uygulamaları bu kuralın dışındadır. iPhone'da çevrimdışı not alıyorsanız bu, simgeyi eklemek için iyi bir nedendir.\n\nWindows, Mac veya Linux'ta uygulamayı Chrome'dan kaldırdığınızda, **Chrome'daki verileri de sil** seçeneğini de işaretlemediğiniz sürece uygulamanın verileri korunur.\n\n## Çevrimdışıyken notlarınızı güvende tutun\n\nTarayıcıda yazın, ancak önemli olan her şeyi bir dosyada saklayın.\n\n1. Bir not önem kazanır kazanmaz **Kaydet**'i seçin (veya Ctrl+S, Mac'te ⌘S tuşlarına basın). Kaydetmek için bağlantı gerekmez.\n2. Tarayıcınızın nasıl kaydettiğini bilin. Chrome, Edge ve diğer Chromium tabanlı masaüstü tarayıcılarda Kaydet, tarayıcı izin istedikten sonra açtığınız dosyanın üzerine yazar. Firefox ve Safari'de her kaydetme işlemi bir kopya indirir; bu yüzden en güncel kopya için indirilenlere bakın. iPhone'da Safari kullanıyorsanız Dosyalar uygulamasındaki **İndirilenler** klasörüne bakın.\n3. Anlaşılır dosya adları kullanın. `2026-12-14-site-visit.txt` gibi bir ad tarihe göre sıralanır ve sonradan kolayca bulunur.\n4. Son notlar menüsünü yedek olarak görmeyin. Bir sekmeyi yanlışlıkla kapattığınızda işe yarar, ancak o da temizlenebilen aynı tarayıcı depolama alanında saklanır.\n5. İkinci bir kopya oluşturun. Yeniden çevrimiçi olduğunuzda dosyayı her zamanki yedeğinize ekleyin veya başka bir cihaza gönderin.\n6. Yolculuğa çıkacaksanız bir gün önceden, olası bir sorunu çözmeye hâlâ vaktiniz varken not defterini uçak modunda açın.\n\nKaydedilmiş bir nota devam etmek için **Aç**'ı seçin (veya Ctrl+O, Mac'te ⌘O tuşlarına basın) ve dosyayı seçin. Bilgisayarda dosyayı sayfanın üzerine sürükleyip bırakabilirsiniz de. İki yöntem de çevrimdışı çalışır.\n\n## Başka bir araç ne zaman daha uygundur?\n\nTarayıcıdaki bir not defteri, hızlı düz metin işleri için uygundur: toplantı notları, taslaklar, listeler, kod parçaları ve temizlemeniz gereken metinler. Aynı nota birkaç cihazdan erişmeniz, ortak düzenleme yapmanız veya biçimlendirilmiş belgeleri PDF ya da Word olarak dışa aktarmanız gerekiyorsa yanlış araçtır. Quick Web Notepad bunların hiçbirini yapmaz.\n\nEşitlenmesi gereken notlar için hesapla çalışan bir uygulama seçin ve yola çıkmadan önce ihtiyacınız olan notlara çevrimdışı erişilebildiğinden emin olun.",
+  "faq": [
+    {
+      "q": "Tarayıcıda çevrimdışı çalışan bir not defteri var mı?",
+      "a": "Evet. Quick Web Notepad'i bir tarayıcıda çevrimiçiyken bir kez ziyaret ettikten sonra o tarayıcıda bağlantı olmadan da açabilirsiniz. Ücretsizdir ve hesap gerektirmez."
+    },
+    {
+      "q": "Çevrimdışı kullanmak için web uygulamasını yüklemem gerekir mi?",
+      "a": "Hayır. Çevrimdışı kopya siteyi ziyaret ettiğinizde saklanır, bu yüzden normal bir sekme de yeterlidir. Yüklemek bir simge ekler; iPhone'da ise uygulamayı Safari'nin yedi günlük veri temizliğinden de muaf tutar."
+    },
+    {
+      "q": "Yeniden bağlandığımda çevrimdışı notlarım eşitlenir mi?",
+      "a": "Quick Web Notepad'de eşitlenmez. Notlar, onları yazdığınız tarayıcıda kalır; bu yüzden bir dosya kaydedip diğer cihazlarınıza kendiniz kopyalayın."
+    },
+    {
+      "q": "Gizli modda çevrimdışı not yazabilir miyim?",
+      "a": "Yazabilirsiniz, ancak saklamak istediğiniz notlar için kötü bir tercihtir. Saklanan veriler genellikle gizli oturum sona erdiğinde silinir; bu yüzden pencereyi kapatmadan önce metni dosya olarak kaydedin."
+    },
+    {
+      "q": "Çevrimdışı not defterim neden bağlantı hatası veriyor?",
+      "a": "Tarayıcıda sitenin saklanan bir kopyası yoktur. Siteyi o tarayıcıda çevrimiçiyken hiç açmadıysanız veya site verileri temizlendiyse bu durum oluşabilir. Yeniden bağlanın, sayfayı bir kez yükleyin ve tekrar deneyin."
+    }
+  ],
+  "cta": {
+    "lead": "İnternete bağlıyken not defterini bir kez açın; bir dahaki sefere bağlantınız olmadığında kullanıma hazır olsun.",
+    "text": "Not defterini açın",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "Service Worker Kullanımı (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers"
+    },
+    {
+      "title": "Depolama kotaları ve veri tahliyesi ölçütleri (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "Web uygulamalarını kullanma (Google Chrome Yardım)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "title": "iPhone'daki Safari'de bir web sitesini uygulamaya dönüştürme (Apple Destek)",
+      "url": "https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios"
+    },
+    {
+      "title": "WebKit'te İzleme Önleme (WebKit)",
+      "url": "https://webkit.org/tracking-prevention/"
+    }
+  ]
+}

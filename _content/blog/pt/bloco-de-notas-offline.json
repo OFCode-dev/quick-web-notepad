@@ -1,0 +1,72 @@
+{
+  "slug": "bloco-de-notas-offline",
+  "lang": "pt",
+  "group": "offline-notepad",
+  "title": "Bloco de notas offline: como anotar sem internet",
+  "description": "Use um bloco de notas offline no navegador: carregue uma vez, instale se quiser e saiba quais notas continuam lá após recarregar, fechar a aba ou limpar dados.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "bloco de notas offline",
+    "bloco de notas sem internet",
+    "anotar sem internet",
+    "bloco de notas PWA",
+    "bloco de notas no navegador offline"
+  ],
+  "image": {
+    "file": "offline-notepad.jpg",
+    "alt": "Bloco de papel e lápis sobre a mesinha de um avião, ao lado de uma janela com nuvens e de um cabo de rede desconectado",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Um bloco de notas no navegador pode funcionar sem internet se armazenar os próprios arquivos no seu dispositivo na primeira vez que for aberto. Carregue a página uma vez enquanto estiver online e, depois disso, o mesmo endereço abre no avião, num túnel ou durante uma queda de conexão. Suas notas não têm a mesma segurança: o texto mantido pelo navegador pode ser apagado junto com outros dados do site, então salve como arquivo tudo o que for importante.\n\n## Como preparar um bloco de notas offline em dois minutos\n\nFaça isso enquanto ainda tiver conexão. Estes passos usam o [Quick Web Notepad](/), que é gratuito, não exige conta e funciona offline depois da primeira visita.\n\n1. Abra o bloco de notas em uma janela normal do navegador, não em uma janela privada.\n2. Espere a página terminar de carregar.\n3. Ative o modo avião ou desconecte o Wi-Fi e retire qualquer cabo de rede.\n4. Abra o mesmo endereço em uma nova aba. O bloco de notas deve carregar normalmente.\n5. Digite uma linha e selecione **Salvar** (ou pressione Ctrl+S, ⌘S no Mac) para conferir se consegue salvar um arquivo.\n6. Reconecte-se.\n\nRepita a preparação em cada navegador e em cada dispositivo que pretende usar. Uma visita pelo Chrome no notebook não adianta nada para o Safari do celular.\n\n## Por que uma página da Web abre sem internet\n\nO bloco de notas abre offline por causa de um service worker, um script que o navegador mantém para um site e executa entre a página e a rede. Segundo a MDN, ele [funciona como um servidor proxy](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers): pode responder a uma solicitação com um arquivo do próprio cache.\n\nNa primeira visita, o service worker armazena os arquivos de que o bloco de notas precisa, como a página, os estilos e os scripts. Quando você abre o endereço mais tarde, sem conexão, o navegador usa esses arquivos armazenados.\n\nNa prática:\n\n- A primeira visita precisa ser online, porque nada fica armazenado antes de o site ser carregado uma vez.\n- Cada site precisa oferecer suporte a isso. Uma página comum da Web mostra um erro de conexão quando você tenta abri-la offline.\n- A cópia armazenada pode ser removida. Se você limpar os dados do site, vai precisar de mais uma visita online.\n\nUm bloco de notas offline também precisa fazer o trabalho no seu próprio dispositivo. O Quick Web Notepad não tem back-end, então a digitação, o recurso de localizar e substituir e a visualização Markdown rodam no navegador. A exceção é uma nota em Markdown que incorpora imagens de outros sites, porque o navegador precisa solicitá-las a esses sites.\n\n## Como instalar o bloco de notas como app\n\nA instalação é opcional. Ela dá ao bloco de notas um ícone próprio, para você abri-lo sem digitar o endereço. Um app da Web desse tipo costuma ser chamado de PWA, sigla em inglês de progressive web app (app da Web progressivo).\n\n**Chrome no computador**\n\n1. Abra o bloco de notas.\n2. Selecione **Mais** (os três pontos) no canto superior direito.\n3. Selecione **Transmitir, salvar e compartilhar** e depois **Instalar esta página como um app**. Alguns sites também mostram um ícone **Instalar** na barra de endereço.\n4. Siga as instruções na tela.\n\n**Chrome no Android**\n\n1. Abra o bloco de notas e toque em **Mais**, ao lado da barra de endereço.\n2. Toque em **Instalar e criar atalho** e depois em **Instalar**.\n3. Siga as instruções na tela.\n\nO Google reúne os dois conjuntos de passos na página sobre [como usar apps da Web no Chrome](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop).\n\n**Edge no computador**\n\n1. Abra o bloco de notas e selecione **Configurações e muito mais** (os três pontos).\n2. Selecione **Mais ferramentas** e depois **Aplicativos**.\n3. Selecione **Instale este site como um aplicativo**.\n\n**Safari no iPhone**\n\n1. Abra o bloco de notas no Safari.\n2. Toque no botão **Menu da Página** e depois em **Compartilhar**. Se o layout de abas estiver definido como Inferior ou Superior, toque diretamente no botão **Compartilhar**.\n3. Toque em **Adicionar à Tela de Início**.\n4. Ative **Abrir como App da Web** e toque em **Adicionar**.\n\nO guia do iPhone da Apple traz os mesmos passos em [como transformar um site em um app](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios).\n\nNo iPhone, abra o novo ícone uma vez enquanto ainda estiver online. Um app da Web na Tela de Início mantém os próprios dados de site separados dos dados do Safari, então não espere que as notas digitadas no Safari apareçam nele.\n\n## O que fica salvo e o que não fica\n\n“Funciona offline” quer dizer apenas que o bloco de notas abre sem conexão. O que determina se uma nota ainda vai estar lá mais tarde é o lugar onde o texto está armazenado. No Quick Web Notepad, o texto pode estar em três lugares:\n\n- Na aba aberta. O texto atual continua lá depois que a página é recarregada. Uma nova aba começa vazia.\n- No menu **Recentes**. As notas de abas fechadas são mantidas neste navegador, até o limite de 30. Notas com mais de um milhão de caracteres não são mantidas, e você pode desativar esse recurso.\n- Em um arquivo no seu dispositivo. Você o cria quando seleciona **Salvar** (ou pressiona Ctrl+S, ⌘S no Mac).\n\n| O que acontece | Texto mantido pelo navegador | Arquivo salvo |\n| --- | --- | --- |\n| A conexão cai | Continua | Continua |\n| Você recarrega a aba | Continua | Continua |\n| Você fecha a aba | Vai para Recentes, a menos que você tenha desativado isso | Continua |\n| Você limpa cookies e dados do site | Apagado | Continua |\n| Você fecha uma janela privada | Geralmente apagado | Continua |\n| Você muda para outro dispositivo | Não está lá | Disponível depois que você o copiar |\n\nNão há sincronização nem backup na nuvem. Voltar a ficar online não envia suas notas para lugar nenhum, então uma nota escrita no notebook não vai aparecer no celular.\n\n## Quando o navegador apaga notas offline\n\nQuatro situações podem remover tanto as notas quanto a cópia armazenada do bloco de notas.\n\nA primeira é limpar os dados do site. No Chrome, a opção **Cookies e outros dados do site**, em **Excluir dados de navegação**, inclui o armazenamento usado pelos apps da Web. Deixe essa caixa desmarcada se quiser manter suas notas.\n\nA segunda é usar uma janela privada. Os dados armazenados no modo de navegação anônima ou InPrivate geralmente são apagados quando a sessão termina.\n\nA terceira é um dispositivo com pouco espaço. Por padrão, o armazenamento do navegador funciona no modo “best effort” (melhor esforço). Quando o espaço aperta, o navegador pode remover dados dos sites que você não usa há mais tempo e, nesse caso, apaga tudo o que o site armazenou. A MDN explica as regras no guia sobre [cotas de armazenamento e remoção de dados](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria).\n\nA quarta é passar um tempo sem usar o site no Safari. Com a prevenção de rastreamento entre sites ativada, o Safari apaga os dados criados por scripts depois de sete dias de uso do navegador sem que você interaja com o site. Isso inclui o armazenamento local e o cache do service worker. Os apps da Web na Tela de Início são uma exceção, segundo a [política de prevenção de rastreamento](https://webkit.org/tracking-prevention/) do WebKit. Se você faz anotações offline no iPhone, esse é um bom motivo para adicionar o ícone.\n\nNo Windows, no Mac ou no Linux, desinstalar o app no Chrome mantém os dados dele, a menos que você também selecione **Também excluir dados do Chrome**.\n\n## Como proteger suas notas enquanto estiver offline\n\nEscreva no navegador, mas mantenha em um arquivo tudo o que for importante.\n\n1. Selecione **Salvar** (ou pressione Ctrl+S, ⌘S no Mac) assim que uma nota se tornar importante. Para salvar, não é preciso ter conexão.\n2. Saiba como o seu navegador salva. No Chrome, no Edge e em outros navegadores para computador baseados no Chromium, o comando Salvar grava as alterações no próprio arquivo que você abriu, depois que o navegador pede permissão. No Firefox e no Safari, cada salvamento baixa uma cópia, então procure a mais recente nos seus downloads. No Safari do iPhone, procure na pasta **Downloads** do app Arquivos.\n3. Use nomes de arquivo claros. Um nome como `2026-12-14-site-visit.txt` permite ordenar por data e é fácil de encontrar depois.\n4. Não conte com o menu Recentes como backup. Ele ajuda quando você fecha uma aba sem querer, mas fica no mesmo armazenamento do navegador que pode ser apagado.\n5. Faça uma segunda cópia. Quando estiver online novamente, coloque o arquivo no seu backup habitual ou envie-o para outro dispositivo.\n6. Antes de viajar, abra o bloco de notas no modo avião na véspera, enquanto ainda há tempo de resolver um problema.\n\nPara continuar uma nota salva, selecione **Abrir** (ou pressione Ctrl+O, ⌘O no Mac) e escolha o arquivo. No computador, você também pode arrastar o arquivo e soltá-lo na página. As duas opções funcionam offline.\n\n## Quando outra ferramenta é a melhor escolha\n\nUm bloco de notas no navegador é ideal para textos simples e rápidos: notas de reunião, rascunhos, listas, trechos de código e textos que você precisa limpar. Ele é a ferramenta errada se você precisa da mesma nota em vários dispositivos, de edição compartilhada ou de documentos formatados e exportados para PDF ou Word. O Quick Web Notepad não faz nada disso.\n\nPara notas que precisam ser sincronizadas, escolha um app com conta e, antes de sair, confira se as notas de que você precisa estão disponíveis offline.",
+  "faq": [
+    {
+      "q": "Existe um bloco de notas que funciona offline no navegador?",
+      "a": "Sim. O Quick Web Notepad abre sem conexão depois que você o visitou online naquele navegador. Ele é gratuito e não exige conta."
+    },
+    {
+      "q": "Preciso instalar um app da Web para usá-lo offline?",
+      "a": "Não. A cópia offline é armazenada quando você visita o site, então uma aba normal também funciona. A instalação acrescenta um ícone e, no iPhone, também livra o app da limpeza de dados que o Safari faz após sete dias."
+    },
+    {
+      "q": "Minhas notas offline serão sincronizadas quando eu me reconectar?",
+      "a": "No Quick Web Notepad, não. As notas ficam no navegador em que você as escreveu, então salve um arquivo e copie-o você mesmo para os seus outros dispositivos."
+    },
+    {
+      "q": "Posso fazer anotações offline no modo anônimo?",
+      "a": "Pode, mas é uma péssima escolha para notas que você quer manter. Os dados armazenados geralmente são apagados quando a sessão privada termina, então salve o texto como arquivo antes de fechar a janela."
+    },
+    {
+      "q": "Por que meu bloco de notas offline mostra um erro de conexão?",
+      "a": "O navegador não tem uma cópia armazenada do site. Isso pode acontecer se você nunca o abriu online nesse navegador ou se os dados do site foram apagados. Reconecte-se, carregue a página uma vez e tente de novo."
+    }
+  ],
+  "cta": {
+    "lead": "Abra o bloco de notas uma vez enquanto estiver online, e ele estará pronto na próxima vez que você ficar sem conexão.",
+    "text": "Abra o bloco de notas",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "Como usar service workers (MDN Web Docs, em inglês)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers"
+    },
+    {
+      "title": "Cotas de armazenamento e critérios de remoção de dados (MDN Web Docs, em inglês)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "Use apps da Web (Ajuda do Google Chrome, em inglês)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "title": "Transforme um site em um app no Safari do iPhone (Suporte da Apple, em inglês)",
+      "url": "https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios"
+    },
+    {
+      "title": "Prevenção de rastreamento no WebKit (WebKit, em inglês)",
+      "url": "https://webkit.org/tracking-prevention/"
+    }
+  ]
+}

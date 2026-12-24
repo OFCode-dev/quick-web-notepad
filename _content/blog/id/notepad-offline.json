@@ -1,0 +1,72 @@
+{
+  "slug": "notepad-offline",
+  "lang": "id",
+  "group": "offline-notepad",
+  "title": "Notepad Offline: Cara Menulis Catatan Tanpa Internet",
+  "description": "Gunakan notepad offline di browser: muat sekali, instal bila mau, dan pahami catatan mana yang bertahan setelah muat ulang, tab ditutup, atau data dihapus.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "notepad offline",
+    "notepad yang bisa digunakan offline",
+    "menulis catatan tanpa internet",
+    "notepad pwa",
+    "notepad browser offline"
+  ],
+  "image": {
+    "file": "offline-notepad.jpg",
+    "alt": "Notepad dan pensil di meja lipat pesawat, di samping jendela berawan dan kabel jaringan yang tercabut",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Notepad di browser bisa bekerja tanpa koneksi internet jika file miliknya disimpan di perangkat Anda saat pertama kali dibuka. Muat halamannya sekali selagi online, dan setelah itu alamat yang sama bisa dibuka di pesawat, di terowongan, atau saat jaringan sedang gangguan. Catatan Anda tidak seaman itu: teks yang disimpan browser bisa terhapus bersama data situs lainnya, jadi simpan apa pun yang penting sebagai file.\n\n## Siapkan notepad offline dalam dua menit\n\nLakukan ini selagi Anda masih punya koneksi. Langkah-langkah berikut memakai [Quick Web Notepad](/), yang gratis, tidak memerlukan akun, dan bisa dipakai offline setelah kunjungan pertama.\n\n1. Buka notepad di jendela browser biasa, bukan jendela pribadi.\n2. Tunggu sampai halaman selesai dimuat.\n3. Aktifkan mode pesawat, atau putuskan Wi-Fi dan cabut semua kabel jaringan.\n4. Buka alamat yang sama di tab baru. Notepad akan dimuat seperti biasa.\n5. Ketik satu baris, lalu pilih **Simpan** (atau tekan Ctrl+S, ⌘S di Mac) untuk memastikan Anda bisa menyimpan file.\n6. Sambungkan kembali.\n\nUlangi penyiapan ini di setiap browser dan setiap perangkat yang akan Anda pakai. Kunjungan lewat Chrome di laptop tidak berpengaruh apa pun pada Safari di ponsel Anda.\n\n## Mengapa halaman web bisa terbuka tanpa internet\n\nNotepad bisa terbuka secara offline berkat service worker, yaitu skrip yang disimpan browser untuk sebuah situs dan berjalan di antara halaman dan jaringan. MDN menjelaskan bahwa service worker [bekerja seperti server proxy](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers): skrip ini dapat menjawab permintaan dengan file dari cache-nya sendiri.\n\nPada kunjungan pertama, service worker menyimpan file yang dibutuhkan notepad, seperti halaman, stylesheet, dan skrip. Saat Anda membuka alamat itu lagi tanpa koneksi, browser memakai file yang sudah tersimpan tersebut.\n\nDalam praktiknya:\n\n- Kunjungan pertama harus online, karena belum ada yang tersimpan sebelum Anda memuat situsnya sekali.\n- Setiap situs harus mendukung fitur ini. Halaman web biasa menampilkan kesalahan koneksi jika dibuka secara offline.\n- Salinan yang tersimpan bisa terhapus. Jika Anda menghapus data situs, Anda perlu berkunjung sekali lagi secara online.\n\nNotepad offline juga harus memproses semuanya di perangkat Anda. Quick Web Notepad tidak memiliki backend, sehingga pengetikan, cari dan ganti, serta tampilan Markdown semuanya berjalan di browser. Pengecualiannya adalah catatan Markdown yang menyematkan gambar dari situs web lain, karena browser harus memintanya dari situs tersebut.\n\n## Instal notepad sebagai aplikasi\n\nLangkah ini opsional. Setelah diinstal, notepad memiliki ikon sendiri sehingga bisa dibuka tanpa mengetik alamat. Aplikasi web jenis ini sering disebut PWA, singkatan dari progressive web app.\n\n**Chrome di komputer**\n\n1. Buka notepad.\n2. Pilih **Lainnya** (tiga titik) di kanan atas.\n3. Pilih **Transmisikan, simpan, dan bagikan**, lalu pilih **Instal halaman sebagai aplikasi...** pada submenu. Beberapa situs juga menampilkan ikon **Instal** di kolom alamat.\n4. Ikuti petunjuk di layar.\n\n**Chrome di Android**\n\n1. Buka notepad, lalu ketuk **Lainnya** di samping kolom alamat.\n2. Ketuk **Instal dan buat pintasan**, lalu **Instal**.\n3. Ikuti petunjuk di layar.\n\nGoogle memuat kedua rangkaian langkah tersebut di halamannya tentang [cara menggunakan aplikasi web di Chrome](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop).\n\n**Edge di komputer**\n\n1. Buka notepad, lalu pilih **Pengaturan dan lainnya** (tiga titik).\n2. Pilih **Alat lainnya**, lalu **Apps**.\n3. Pilih **Instal situs ini sebagai aplikasi**.\n\n**Safari di iPhone**\n\n1. Buka notepad di Safari.\n2. Ketuk tombol **Menu Halaman**, lalu **Bagikan**. Jika tata letak tab Anda diatur ke Bawah atau Atas, langsung ketuk tombol **Bagikan**.\n3. Ketuk **Tambah ke Layar Utama**.\n4. Aktifkan **Buka sebagai App Web**, lalu ketuk **Tambah**.\n\nPanduan iPhone dari Apple memuat langkah yang sama di bagian tentang [mengubah situs web menjadi app](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios).\n\nDi iPhone, buka ikon baru tersebut sekali selagi Anda masih online. Aplikasi web di Layar Utama menyimpan data situsnya terpisah dari Safari, jadi jangan berharap catatan yang Anda ketik di Safari muncul di sana.\n\n## Apa yang tersimpan dan apa yang tidak\n\n\"Bisa dipakai offline\" hanya berarti notepad dapat dibuka tanpa koneksi. Apakah sebuah catatan masih ada nantinya bergantung pada tempat teksnya disimpan. Di Quick Web Notepad, teks bisa berada di tiga tempat:\n\n- Tab yang terbuka. Teks yang sedang Anda tulis tetap ada setelah tab dimuat ulang. Tab baru selalu kosong.\n- Menu **Terbaru**. Catatan dari tab yang ditutup disimpan di browser ini, maksimal 30 catatan. Catatan yang lebih dari satu juta karakter tidak disimpan, dan Anda bisa menonaktifkan fitur ini.\n- File di perangkat Anda. File ini dibuat saat Anda memilih **Simpan** (atau menekan Ctrl+S, ⌘S di Mac).\n\n| Yang terjadi | Teks yang disimpan browser | File yang disimpan |\n| --- | --- | --- |\n| Koneksi terputus | Tetap ada | Tetap ada |\n| Anda memuat ulang tab | Tetap ada | Tetap ada |\n| Anda menutup tab | Pindah ke Terbaru, kecuali Anda menonaktifkannya | Tetap ada |\n| Anda menghapus cookie dan data situs | Terhapus | Tetap ada |\n| Anda menutup jendela pribadi | Biasanya terhapus | Tetap ada |\n| Anda beralih ke perangkat lain | Tidak ada di sana | Tersedia setelah Anda menyalinnya |\n\nTidak ada sinkronisasi dan tidak ada pencadangan cloud. Saat Anda kembali online, catatan Anda tidak dikirim ke mana pun, jadi catatan yang ditulis di laptop tidak akan muncul di ponsel.\n\n## Kapan browser menghapus catatan offline\n\nAda empat situasi yang bisa menghapus catatan sekaligus salinan notepad yang tersimpan.\n\nPertama, penghapusan data situs. Di Chrome, opsi **Cookie dan data situs lainnya** di **Hapus data penjelajahan** mencakup penyimpanan yang dipakai aplikasi web. Biarkan kotak tersebut tidak dicentang jika Anda ingin mempertahankan catatan.\n\nKedua, penggunaan jendela pribadi. Data yang disimpan dalam mode Samaran atau InPrivate biasanya terhapus saat sesi berakhir.\n\nKetiga, ruang penyimpanan perangkat yang menipis. Secara default, penyimpanan browser bersifat \"best effort\" (diupayakan, tetapi tidak dijamin). Saat ruang penyimpanan hampir penuh, browser dapat menghapus data dari situs yang paling lama tidak Anda gunakan, dan yang dihapus adalah semua data yang disimpan situs tersebut. MDN menjelaskan aturannya dalam panduan tentang [kuota penyimpanan dan penghapusan data otomatis](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria).\n\nKeempat, tidak menggunakan situs di Safari selama beberapa waktu. Jika pencegahan pelacakan lintas situs aktif, Safari menghapus data buatan skrip setelah tujuh hari pemakaian browser tanpa ada interaksi Anda dengan situs tersebut. Ini mencakup local storage dan cache service worker. Aplikasi web di Layar Utama dikecualikan, menurut [kebijakan pencegahan pelacakan](https://webkit.org/tracking-prevention/) WebKit. Jika Anda membuat catatan secara offline di iPhone, ini alasan yang kuat untuk menambahkan ikonnya.\n\nDi Windows, Mac, atau Linux, meng-uninstal aplikasi di Chrome tidak menghapus datanya, kecuali Anda juga memilih **Hapus juga data dari Chrome**.\n\n## Jaga catatan tetap aman saat offline\n\nSilakan menulis di browser, tetapi simpan semua yang penting dalam file.\n\n1. Pilih **Simpan** (atau tekan Ctrl+S, ⌘S di Mac) begitu sebuah catatan menjadi penting. Menyimpan tidak memerlukan koneksi.\n2. Pahami cara browser Anda menyimpan. Di Chrome, Edge, dan browser desktop berbasis Chromium lainnya, perintah Simpan menulis kembali ke file yang Anda buka, setelah browser meminta izin. Di Firefox dan Safari, setiap kali menyimpan, sebuah salinan diunduh, jadi periksa unduhan Anda untuk menemukan versi terbaru. Untuk Safari di iPhone, lihat folder **Unduhan** di app File.\n3. Gunakan nama file yang jelas. Nama seperti `2026-12-14-site-visit.txt` terurut berdasarkan tanggal dan mudah ditemukan di kemudian hari.\n4. Jangan mengandalkan menu Terbaru sebagai cadangan. Menu ini membantu saat Anda tidak sengaja menutup tab, tetapi datanya berada di penyimpanan browser yang sama, yang bisa dihapus.\n5. Buat salinan kedua. Saat sudah online lagi, masukkan file tersebut ke cadangan yang biasa Anda pakai atau kirim ke perangkat lain.\n6. Sebelum bepergian, buka notepad dalam mode pesawat sehari sebelumnya, selagi Anda masih punya waktu untuk mengatasi masalah.\n\nUntuk melanjutkan catatan yang sudah disimpan, pilih **Buka** (atau tekan Ctrl+O, ⌘O di Mac), lalu pilih file-nya. Di komputer, Anda juga bisa menyeret dan melepas file ke halaman. Kedua cara ini berfungsi secara offline.\n\n## Kapan alat lain lebih cocok\n\nNotepad di browser cocok untuk menulis teks biasa dengan cepat: catatan rapat, draf, daftar, potongan kode, dan teks yang perlu dirapikan. Alat ini bukan pilihan yang tepat jika Anda memerlukan catatan yang sama di beberapa perangkat, penyuntingan bersama, atau dokumen berformat yang diekspor ke PDF atau Word. Quick Web Notepad tidak menyediakan satu pun dari itu.\n\nUntuk catatan yang harus disinkronkan, pilih aplikasi yang menggunakan akun, dan sebelum berangkat, pastikan catatan yang Anda perlukan tersedia secara offline.",
+  "faq": [
+    {
+      "q": "Apakah ada notepad yang bisa dipakai offline di browser?",
+      "a": "Ya. Quick Web Notepad bisa dibuka tanpa koneksi setelah Anda mengunjunginya secara online di browser tersebut. Gratis dan tidak memerlukan akun."
+    },
+    {
+      "q": "Apakah saya harus menginstal aplikasi web agar bisa memakainya secara offline?",
+      "a": "Tidak. Salinan offline disimpan saat Anda mengunjungi situs, jadi tab biasa pun bisa. Menginstalnya akan menambahkan ikon, dan di iPhone juga membuat aplikasi tersebut dikecualikan dari pembersihan data tujuh hari oleh Safari."
+    },
+    {
+      "q": "Apakah catatan offline saya akan disinkronkan saat tersambung kembali?",
+      "a": "Tidak di Quick Web Notepad. Catatan tetap berada di browser tempat Anda menulisnya, jadi simpan sebagai file, lalu salin sendiri ke perangkat Anda yang lain."
+    },
+    {
+      "q": "Bisakah saya menulis catatan offline dalam mode Samaran?",
+      "a": "Bisa, tetapi itu pilihan yang buruk untuk catatan yang ingin Anda simpan. Data yang tersimpan biasanya terhapus saat sesi pribadi berakhir, jadi simpan teksnya sebagai file sebelum menutup jendela."
+    },
+    {
+      "q": "Mengapa notepad offline saya menampilkan kesalahan koneksi?",
+      "a": "Browser tidak memiliki salinan situs yang tersimpan. Hal ini bisa terjadi jika Anda belum pernah membukanya secara online di browser tersebut, atau jika data situsnya sudah dihapus. Sambungkan kembali, muat halaman sekali, lalu coba lagi."
+    }
+  ],
+  "cta": {
+    "lead": "Buka notepad sekali selagi online, dan notepad akan siap digunakan lain kali saat Anda tidak punya koneksi.",
+    "text": "Buka notepad",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "Menggunakan Service Worker (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers"
+    },
+    {
+      "title": "Kuota penyimpanan dan kriteria penghapusan data otomatis (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "Menggunakan aplikasi web (Bantuan Google Chrome)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "title": "Mengubah situs web menjadi app di Safari pada iPhone (Dukungan Apple)",
+      "url": "https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios"
+    },
+    {
+      "title": "Pencegahan Pelacakan di WebKit (WebKit)",
+      "url": "https://webkit.org/tracking-prevention/"
+    }
+  ]
+}

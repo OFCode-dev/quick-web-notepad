@@ -1,0 +1,72 @@
+{
+  "slug": "offline-notizblock",
+  "lang": "de",
+  "group": "offline-notepad",
+  "title": "Offline-Notizblock: Notizen ohne Internet schreiben",
+  "description": "Offline-Notizblock im Browser: einmal laden, auf Wunsch installieren und erfahren, welche Notizen Neuladen, Tab-Schließen und Datenlöschen überstehen.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "offline notizblock",
+    "notizblock ohne internet",
+    "notizen ohne internet schreiben",
+    "pwa notizblock",
+    "browser notizblock offline"
+  ],
+  "image": {
+    "file": "offline-notepad.jpg",
+    "alt": "Notizblock und Bleistift auf einem Klapptisch im Flugzeug neben einem Fenster mit Wolken und einem ausgesteckten Netzwerkkabel",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Ein Notizblock im Browser kann ohne Internetverbindung funktionieren, wenn er beim ersten Öffnen seine eigenen Dateien auf Ihrem Gerät speichert. Laden Sie die Seite einmal, während Sie online sind. Danach öffnet sich dieselbe Adresse auch im Flugzeug, im Tunnel oder bei einem Netzausfall. Ihre Notizen sind allerdings weniger sicher: Text, den der Browser aufbewahrt, kann zusammen mit anderen Websitedaten gelöscht werden. Speichern Sie deshalb alles Wichtige als Datei.\n\n## Offline-Notizblock in zwei Minuten einrichten\n\nErledigen Sie das, solange Sie noch eine Verbindung haben. Diese Anleitung nutzt [Quick Web Notepad](/), das kostenlos ist, kein Konto braucht und nach dem ersten Besuch offline funktioniert.\n\n1. Öffnen Sie den Notizblock in einem normalen Browserfenster, nicht in einem privaten.\n2. Warten Sie, bis die Seite fertig geladen ist.\n3. Schalten Sie den Flugmodus ein oder trennen Sie die WLAN-Verbindung und ziehen Sie gegebenenfalls das Netzwerkkabel ab.\n4. Öffnen Sie dieselbe Adresse in einem neuen Tab. Der Notizblock sollte wie gewohnt laden.\n5. Tippen Sie eine Zeile ein und wählen Sie **Speichern** (oder drücken Sie Strg+S, auf dem Mac ⌘S), um zu prüfen, ob Sie eine Datei speichern können.\n6. Stellen Sie die Verbindung wieder her.\n\nWiederholen Sie die Einrichtung in jedem Browser und auf jedem Gerät, das Sie nutzen möchten. Ein Besuch in Chrome auf dem Laptop bringt Safari auf dem Smartphone nichts.\n\n## Warum sich eine Webseite ohne Internet öffnen lässt\n\nDass sich der Notizblock offline öffnet, liegt an einem Service Worker. Das ist ein Skript, das der Browser für eine Website bereithält und das zwischen Seite und Netzwerk läuft. Laut MDN [arbeitet der Service Worker wie ein Proxyserver](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers): Er kann eine Anfrage mit einer Datei aus seinem eigenen Cache beantworten.\n\nBei Ihrem ersten Besuch speichert der Service Worker die Dateien, die der Notizblock braucht, etwa die Seite, die Stylesheets und die Skripte. Wenn Sie die Adresse später ohne Verbindung öffnen, verwendet der Browser diese gespeicherten Dateien.\n\nIn der Praxis heißt das:\n\n- Der erste Besuch muss online stattfinden, denn gespeichert wird erst, wenn Sie die Website einmal geladen haben.\n- Jede Website muss das selbst unterstützen. Eine gewöhnliche Webseite zeigt einen Verbindungsfehler, wenn Sie sie offline öffnen.\n- Die gespeicherte Kopie kann entfernt werden. Wenn Sie die Daten der Website löschen, ist erneut ein Besuch mit Internetverbindung nötig.\n\nEin Offline-Notizblock muss außerdem seine Arbeit auf Ihrem Gerät erledigen. Quick Web Notepad hat kein Backend, also laufen Tippen, Suchen und Ersetzen sowie die Markdown-Ansicht vollständig im Browser. Die Ausnahme ist eine Markdown-Notiz, die Bilder von anderen Websites einbettet, denn diese muss der Browser bei den jeweiligen Websites anfordern.\n\n## Den Notizblock als App installieren\n\nDie Installation ist optional. Der Notizblock bekommt dadurch ein eigenes Symbol, sodass Sie ihn öffnen können, ohne eine Adresse einzutippen. Eine solche Web-App wird oft PWA genannt, kurz für Progressive Web App.\n\n**Chrome am Computer**\n\n1. Öffnen Sie den Notizblock.\n2. Klicken Sie oben rechts auf **Mehr** (die drei Punkte).\n3. Wählen Sie **Streamen, speichern und teilen** und dann **Seite als App installieren…**. Manche Websites zeigen auch in der Adressleiste ein Symbol zum **Installieren**.\n4. Folgen Sie der Anleitung auf dem Bildschirm.\n\n**Chrome unter Android**\n\n1. Öffnen Sie den Notizblock und tippen Sie neben der Adressleiste auf **Mehr**.\n2. Tippen Sie auf **Installieren und Verknüpfung erstellen** und dann auf **Installieren**.\n3. Folgen Sie der Anleitung auf dem Bildschirm.\n\nGoogle beschreibt beide Abläufe auf seiner englischsprachigen Hilfeseite zur [Nutzung von Web-Apps in Chrome](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop).\n\n**Edge am Computer**\n\n1. Öffnen Sie den Notizblock und klicken Sie auf **Einstellungen und mehr** (die drei Punkte).\n2. Wählen Sie **Weitere Tools** und dann **Apps**.\n3. Wählen Sie **Installieren Sie diese Website als App**.\n\n**Safari auf dem iPhone**\n\n1. Öffnen Sie den Notizblock in Safari.\n2. Tippen Sie auf die Taste **Seitenmenü** und dann auf **Teilen**. Wenn Ihr Tab-Layout auf „Unten“ oder „Oben“ eingestellt ist, tippen Sie direkt auf die Taste **Teilen**.\n3. Tippen Sie auf **Zum Home-Bildschirm**.\n4. Aktivieren Sie **Als Web-App öffnen** und tippen Sie dann auf **Hinzufügen**.\n\nApples iPhone-Handbuch beschreibt dieselben Schritte in der englischsprachigen Anleitung, wie Sie [eine Website in eine App verwandeln](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios).\n\nÖffnen Sie die App auf dem iPhone einmal über das neue Symbol, solange Sie noch online sind. Eine Web-App auf dem Home-Bildschirm hält ihre Websitedaten getrennt von Safari. Erwarten Sie also nicht, dass Notizen, die Sie in Safari getippt haben, darin auftauchen.\n\n## Was gespeichert wird und was nicht\n\n„Funktioniert offline“ bedeutet nur, dass sich der Notizblock ohne Verbindung öffnen lässt. Ob eine Notiz später noch da ist, hängt davon ab, wo ihr Text gespeichert ist. In Quick Web Notepad kann Text an drei Stellen liegen:\n\n- Im geöffneten Tab. Der aktuelle Text übersteht ein Neuladen. Ein neuer Tab ist zunächst leer.\n- Im Menü **Zuletzt**. Notizen aus geschlossenen Tabs werden in diesem Browser aufbewahrt, bis zu 30 Stück. Notizen mit mehr als einer Million Zeichen werden nicht aufbewahrt, und Sie können diese Funktion abschalten.\n- In einer Datei auf Ihrem Gerät. Sie entsteht, wenn Sie **Speichern** wählen (oder Strg+S drücken, auf dem Mac ⌘S).\n\n| Was passiert | Vom Browser aufbewahrter Text | Gespeicherte Datei |\n| --- | --- | --- |\n| Die Verbindung bricht ab | Bleibt erhalten | Bleibt erhalten |\n| Sie laden den Tab neu | Bleibt erhalten | Bleibt erhalten |\n| Sie schließen den Tab | Wandert nach „Zuletzt“, sofern Sie das nicht abgeschaltet haben | Bleibt erhalten |\n| Sie löschen Cookies und Websitedaten | Wird gelöscht | Bleibt erhalten |\n| Sie schließen ein privates Fenster | Wird meist gelöscht | Bleibt erhalten |\n| Sie wechseln auf ein anderes Gerät | Nicht vorhanden | Verfügbar, sobald Sie sie hinüberkopiert haben |\n\nEs gibt keine Synchronisierung und kein Cloud-Backup. Wenn Sie wieder online gehen, werden Ihre Notizen nirgendwohin gesendet. Eine auf dem Laptop geschriebene Notiz erscheint also nicht auf Ihrem Smartphone.\n\n## Wann ein Browser Offline-Notizen löscht\n\nIn vier Situationen können sowohl die Notizen als auch die gespeicherte Kopie des Notizblocks gelöscht werden.\n\nDie erste ist das Löschen von Websitedaten. In Chrome umfasst die Option **Cookies und andere Websitedaten** unter **Browserdaten löschen** auch den Speicher, den Web-Apps verwenden. Lassen Sie dieses Kästchen deaktiviert, wenn Sie Ihre Notizen behalten möchten.\n\nDie zweite ist ein privates Fenster. Daten, die im Inkognitomodus oder im InPrivate-Modus gespeichert werden, werden in der Regel gelöscht, sobald die Sitzung endet.\n\nDie dritte ist ein Gerät, auf dem der Speicherplatz knapp wird. Standardmäßig arbeitet der Browserspeicher nach dem Prinzip „best effort“, also ohne Garantie. Bei Speichermangel kann der Browser Daten der Websites entfernen, die Sie am längsten nicht genutzt haben, und löscht dann alles, was die betreffende Website gespeichert hat. MDN erklärt die Regeln im Leitfaden zu [Speicherkontingenten und Datenbereinigung](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria).\n\nDie vierte ist, dass Sie die Website in Safari eine Weile nicht nutzen. Ist der Schutz vor Cross-Site-Tracking aktiviert, löscht Safari per Skript angelegte Daten nach sieben Tagen Browsernutzung, in denen Sie nicht mit der Website interagiert haben. Das betrifft den Local Storage und den Cache des Service Workers. Web-Apps auf dem Home-Bildschirm sind laut der [Richtlinie zur Tracking-Verhinderung](https://webkit.org/tracking-prevention/) von WebKit davon ausgenommen. Wenn Sie auf dem iPhone offline Notizen machen, ist das ein guter Grund, das Symbol hinzuzufügen.\n\nUnter Windows, macOS oder Linux bleiben beim Deinstallieren der App in Chrome ihre Daten erhalten, sofern Sie nicht zusätzlich **Auch Daten aus Chrome löschen** auswählen.\n\n## Notizen offline sicher aufbewahren\n\nSchreiben Sie im Browser, aber bewahren Sie alles Wichtige in einer Datei auf.\n\n1. Wählen Sie **Speichern** (oder drücken Sie Strg+S, auf dem Mac ⌘S), sobald eine Notiz wichtig ist. Zum Speichern brauchen Sie keine Verbindung.\n2. Machen Sie sich damit vertraut, wie Ihr Browser speichert. In Chrome, Edge und anderen Chromium-Browsern am Desktop schreibt „Speichern“ in die geöffnete Datei zurück, nachdem der Browser Sie um Erlaubnis gefragt hat. In Firefox und Safari lädt jedes Speichern eine Kopie herunter, suchen Sie die neueste also in Ihren Downloads. Bei Safari auf dem iPhone schauen Sie in der App „Dateien“ in den Ordner **Downloads**.\n3. Verwenden Sie eindeutige Dateinamen. Ein Name wie `2026-12-14-site-visit.txt` lässt sich nach Datum sortieren und ist später leicht zu finden.\n4. Verlassen Sie sich nicht auf „Zuletzt“ als Backup. Das Menü hilft, wenn Sie einen Tab versehentlich schließen, liegt aber im selben Browserspeicher, der gelöscht werden kann.\n5. Legen Sie eine zweite Kopie an. Sobald Sie wieder online sind, nehmen Sie die Datei in Ihr gewohntes Backup auf oder senden Sie sie an ein anderes Gerät.\n6. Öffnen Sie den Notizblock vor einer Reise schon am Vortag im Flugmodus, solange noch Zeit ist, ein Problem zu beheben.\n\nUm mit einer gespeicherten Notiz weiterzuarbeiten, wählen Sie **Öffnen** (oder drücken Sie Strg+O, auf dem Mac ⌘O) und suchen die Datei aus. Am Computer können Sie die Datei auch auf die Seite ziehen. Beides funktioniert offline.\n\n## Wann ein anderes Werkzeug besser passt\n\nEin Notizblock im Browser eignet sich, wenn es schnell gehen soll und reiner Text genügt: Besprechungsnotizen, Entwürfe, Listen, Codeschnipsel und Text, den Sie bereinigen müssen. Er ist das falsche Werkzeug, wenn Sie dieselbe Notiz auf mehreren Geräten brauchen, gemeinsam mit anderen daran arbeiten oder formatierte Dokumente als PDF oder Word-Dokument exportieren möchten. Nichts davon kann Quick Web Notepad.\n\nFür Notizen, die synchronisiert werden müssen, wählen Sie eine App mit Benutzerkonto und prüfen Sie vor der Abreise, ob die benötigten Notizen offline verfügbar sind.",
+  "faq": [
+    {
+      "q": "Gibt es einen Notizblock, der offline im Browser funktioniert?",
+      "a": "Ja. Quick Web Notepad öffnet sich ohne Verbindung, sobald Sie es in diesem Browser einmal online besucht haben. Es ist kostenlos und braucht kein Konto."
+    },
+    {
+      "q": "Muss ich eine Web-App installieren, um sie offline zu nutzen?",
+      "a": "Nein. Die Offline-Kopie wird beim Besuch der Website gespeichert, ein normaler Tab funktioniert also auch. Durch die Installation erhalten Sie ein Symbol, und auf dem iPhone ist die App damit außerdem von der Datenlöschung ausgenommen, die Safari nach sieben Tagen vornimmt."
+    },
+    {
+      "q": "Werden meine Offline-Notizen synchronisiert, wenn ich wieder verbunden bin?",
+      "a": "Nicht in Quick Web Notepad. Die Notizen bleiben in dem Browser, in dem Sie sie geschrieben haben. Speichern Sie also eine Datei und kopieren Sie sie selbst auf Ihre anderen Geräte."
+    },
+    {
+      "q": "Kann ich im Inkognitomodus offline Notizen schreiben?",
+      "a": "Ja, aber für Notizen, die Sie behalten möchten, ist das eine schlechte Wahl. Gespeicherte Daten werden meist gelöscht, sobald die private Sitzung endet. Speichern Sie den Text deshalb als Datei, bevor Sie das Fenster schließen."
+    },
+    {
+      "q": "Warum zeigt mein Offline-Notizblock einen Verbindungsfehler?",
+      "a": "Der Browser hat keine gespeicherte Kopie der Website. Das kann passieren, wenn Sie die Seite in diesem Browser nie online geöffnet haben oder wenn ihre Websitedaten gelöscht wurden. Stellen Sie die Verbindung wieder her, laden Sie die Seite einmal und versuchen Sie es erneut."
+    }
+  ],
+  "cta": {
+    "lead": "Öffnen Sie den Notizblock einmal, solange Sie online sind. Dann steht er bereit, wenn Sie das nächste Mal keine Verbindung haben.",
+    "text": "Notizblock öffnen",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "Service Worker verwenden (MDN Web Docs, englisch)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers"
+    },
+    {
+      "title": "Speicherkontingente und Kriterien zur Datenbereinigung (MDN Web Docs, englisch)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "Web-Apps verwenden (Google Chrome-Hilfe, englisch)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "title": "Website in Safari auf dem iPhone in eine App verwandeln (Apple Support, englisch)",
+      "url": "https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios"
+    },
+    {
+      "title": "Tracking-Verhinderung in WebKit (WebKit, englisch)",
+      "url": "https://webkit.org/tracking-prevention/"
+    }
+  ]
+}

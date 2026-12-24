@@ -1,0 +1,72 @@
+{
+  "slug": "bloc-notes-hors-ligne-sans-internet",
+  "lang": "fr",
+  "group": "offline-notepad",
+  "title": "Bloc-notes hors ligne : écrire des notes sans Internet",
+  "description": "Bloc-notes hors ligne dans le navigateur : chargez-le une fois, installez-le si vous voulez. Voyez ce qui reste après rechargement, onglet fermé ou données effacées.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "bloc-notes hors ligne",
+    "bloc-notes qui fonctionne hors ligne",
+    "écrire des notes sans internet",
+    "bloc-notes pwa",
+    "bloc-notes navigateur hors ligne"
+  ],
+  "image": {
+    "file": "offline-notepad.jpg",
+    "alt": "Bloc-notes et crayon sur la tablette d’un siège d’avion, à côté d’un hublot donnant sur les nuages et d’un câble réseau débranché",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Un bloc-notes dans le navigateur peut fonctionner sans connexion Internet s’il stocke ses propres fichiers sur votre appareil à la première ouverture. Chargez la page une fois pendant que vous êtes en ligne : ensuite, la même adresse s’ouvre dans un avion, dans un tunnel ou pendant une panne. Vos notes, elles, sont moins à l’abri : le texte conservé par le navigateur peut être supprimé avec les autres données de site. Enregistrez donc dans un fichier tout ce qui est important.\n\n## Préparer un bloc-notes hors ligne en deux minutes\n\nFaites-le tant que vous avez encore une connexion. Ces étapes utilisent [Quick Web Notepad](/), un bloc-notes gratuit, sans compte, qui fonctionne hors ligne après la première visite.\n\n1. Ouvrez le bloc-notes dans une fenêtre de navigateur normale, et non privée.\n2. Attendez la fin du chargement de la page.\n3. Activez le mode Avion, ou déconnectez-vous du Wi-Fi et débranchez tout câble réseau.\n4. Ouvrez la même adresse dans un nouvel onglet. Le bloc-notes doit se charger comme d’habitude.\n5. Tapez une ligne et sélectionnez **Enregistrer** (ou appuyez sur Ctrl+S, ⌘S sur Mac) pour vérifier que vous pouvez enregistrer un fichier.\n6. Reconnectez-vous.\n\nRecommencez cette préparation dans chaque navigateur et sur chaque appareil que vous comptez utiliser. Une visite dans Chrome sur votre ordinateur portable ne change rien pour Safari sur votre téléphone.\n\n## Pourquoi une page web peut s’ouvrir sans Internet\n\nLe bloc-notes s’ouvre hors ligne grâce à un service worker, un script que le navigateur conserve pour un site et exécute entre la page et le réseau. MDN explique qu’il [fonctionne comme un serveur proxy](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers) : il peut répondre à une requête avec un fichier tiré de son propre cache.\n\nLors de votre première visite, le service worker stocke les fichiers dont le bloc-notes a besoin, comme la page, les styles et les scripts. Quand vous ouvrez l’adresse plus tard sans connexion, le navigateur utilise ces fichiers stockés.\n\nEn pratique :\n\n- La première visite doit se faire en ligne, car rien n’est stocké tant que vous n’avez pas chargé le site une fois.\n- Chaque site doit prendre en charge ce mécanisme. Une page web ordinaire affiche une erreur de connexion quand vous l’ouvrez hors ligne.\n- La copie stockée peut être supprimée. Si vous effacez les données du site, une nouvelle visite en ligne est nécessaire.\n\nUn bloc-notes hors ligne doit aussi effectuer son travail sur votre appareil. Quick Web Notepad n’a pas de backend : la saisie, la fonction « rechercher et remplacer » et la vue Markdown s’exécutent dans le navigateur. Seule exception : une note Markdown qui intègre des images provenant d’autres sites web, car le navigateur doit les demander à ces sites.\n\n## Installer le bloc-notes comme application\n\nL’installation est facultative. Elle donne au bloc-notes sa propre icône, ce qui permet de l’ouvrir sans saisir d’adresse. Une application web de ce type est souvent appelée PWA, pour « progressive web app » (application web progressive).\n\n**Chrome sur ordinateur**\n\n1. Ouvrez le bloc-notes.\n2. En haut à droite, cliquez sur **Plus** (les trois points).\n3. Cliquez sur **Caster, enregistrer et partager** > **Installer la page en tant qu'appli**. Certains sites affichent aussi une icône **Installer** dans la barre d’adresse.\n4. Suivez les instructions à l’écran.\n\n**Chrome sur Android**\n\n1. Ouvrez le bloc-notes et appuyez sur **Plus** à côté de la barre d’adresse.\n2. Appuyez sur **Installer et créer un raccourci**, puis sur **Installer**.\n3. Suivez les instructions à l’écran.\n\nGoogle détaille ces deux procédures sur sa page consacrée à [l’utilisation des applications web dans Chrome](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop).\n\n**Edge sur ordinateur**\n\n1. Ouvrez le bloc-notes et cliquez sur **Paramètres et plus encore** (les trois points).\n2. Cliquez sur **Autres outils** > **Apps**.\n3. Cliquez sur **Installez ce site en tant qu’application**.\n\n**Safari sur iPhone**\n\n1. Ouvrez le bloc-notes dans Safari.\n2. Touchez le bouton **Menu de la page**, puis **Partager**. Si la disposition de vos onglets est réglée sur **En bas** ou **En haut**, touchez directement le bouton **Partager**.\n3. Touchez **Sur l’écran d’accueil**.\n4. Activez **Ouvrir comme app web**, puis touchez **Ajouter**.\n\nLe guide de l’iPhone d’Apple décrit les mêmes étapes à la rubrique [transformer un site web en app](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios).\n\nSur un iPhone, ouvrez la nouvelle icône une fois pendant que vous êtes encore en ligne. Une app web de l’écran d’accueil conserve ses données de site web séparément de Safari : ne vous attendez donc pas à y retrouver les notes saisies dans Safari.\n\n## Ce qui est conservé et ce qui ne l’est pas\n\n« Fonctionne hors ligne » signifie seulement que le bloc-notes s’ouvre sans connexion. Qu’une note soit encore là plus tard dépend de l’endroit où son texte est stocké. Dans Quick Web Notepad, le texte peut se trouver à trois endroits :\n\n- L’onglet ouvert. Le texte en cours survit à un rechargement. Un nouvel onglet est vide au départ.\n- Le menu **Récents**. Les notes des onglets fermés sont conservées dans ce navigateur, dans la limite de 30. Les notes de plus d’un million de caractères ne sont pas conservées, et vous pouvez désactiver cette fonction.\n- Un fichier sur votre appareil. Vous le créez quand vous sélectionnez **Enregistrer** (ou appuyez sur Ctrl+S, ⌘S sur Mac).\n\n| Situation | Texte conservé par le navigateur | Fichier enregistré |\n| --- | --- | --- |\n| La connexion est coupée | Conservé | Conservé |\n| Vous rechargez l’onglet | Conservé | Conservé |\n| Vous fermez l’onglet | Passe dans Récents, sauf si vous avez désactivé cette option | Conservé |\n| Vous effacez les cookies et les données de site | Supprimé | Conservé |\n| Vous fermez une fenêtre privée | Généralement supprimé | Conservé |\n| Vous passez sur un autre appareil | Absent | Disponible une fois que vous l’y avez copié |\n\nIl n’y a ni synchronisation ni sauvegarde dans le cloud. Le retour en ligne n’envoie vos notes nulle part : une note écrite sur votre ordinateur portable n’apparaîtra donc pas sur votre téléphone.\n\n## Quand un navigateur supprime les notes hors ligne\n\nQuatre situations peuvent supprimer à la fois les notes et la copie stockée du bloc-notes.\n\nLa première est l’effacement des données de site. Dans Chrome, l’option **Cookies et autres données des sites** de la fenêtre **Supprimer les données de navigation** inclut le stockage utilisé par les applications web. Laissez cette case décochée si vous voulez conserver vos notes.\n\nLa deuxième est l’utilisation d’une fenêtre privée. Les données stockées en navigation privée ou en mode InPrivate sont généralement supprimées à la fin de la session.\n\nLa troisième est un appareil qui manque d’espace. Par défaut, le stockage du navigateur est dit « best effort » (conservation sans garantie). Lorsque l’espace vient à manquer, le navigateur peut supprimer les données des sites que vous avez utilisés le moins récemment, et il efface alors tout ce que le site concerné avait stocké. MDN détaille les règles dans son guide sur les [quotas de stockage et l’éviction des données](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria).\n\nLa quatrième est de rester un certain temps sans utiliser le site dans Safari. Lorsque la prévention du suivi intersite est activée, Safari supprime les données créées par des scripts après sept jours d’utilisation du navigateur sans aucune interaction de votre part avec le site. Cela concerne le stockage local et le cache du service worker. Les apps web de l’écran d’accueil en sont exemptées, d’après la [politique de prévention du suivi](https://webkit.org/tracking-prevention/) de WebKit. Si vous prenez des notes hors ligne sur un iPhone, c’est une bonne raison d’ajouter l’icône.\n\nSous Windows, Mac ou Linux, la désinstallation de l’application dans Chrome conserve ses données, sauf si vous sélectionnez aussi **Supprimer également les données de Chrome**.\n\n## Mettre vos notes à l’abri hors ligne\n\nÉcrivez dans le navigateur, mais gardez dans un fichier tout ce qui compte.\n\n1. Sélectionnez **Enregistrer** (ou appuyez sur Ctrl+S, ⌘S sur Mac) dès qu’une note devient importante. L’enregistrement ne nécessite pas de connexion.\n2. Sachez comment votre navigateur enregistre. Dans Chrome, Edge et les autres navigateurs Chromium sur ordinateur, Enregistrer réécrit le fichier que vous avez ouvert, après que le navigateur vous a demandé l’autorisation. Dans Firefox et Safari, chaque enregistrement télécharge une copie : cherchez donc la plus récente dans vos téléchargements. Avec Safari sur un iPhone, regardez dans le dossier **Téléchargements** de l’app Fichiers.\n3. Choisissez des noms de fichiers clairs. Un nom comme `2026-12-14-site-visit.txt` se trie par date et se retrouve facilement.\n4. Ne comptez pas sur Récents comme sauvegarde. Ce menu vous dépanne quand vous fermez un onglet par erreur, mais il réside dans le même stockage du navigateur, qui peut être effacé.\n5. Faites une seconde copie. Une fois de retour en ligne, ajoutez le fichier à votre sauvegarde habituelle ou envoyez-le sur un autre appareil.\n6. Avant un voyage, ouvrez le bloc-notes en mode Avion la veille, tant que vous avez encore le temps de régler un problème.\n\nPour reprendre une note enregistrée, sélectionnez **Ouvrir** (ou appuyez sur Ctrl+O, ⌘O sur Mac) et choisissez le fichier. Sur ordinateur, vous pouvez aussi déposer le fichier sur la page. Les deux méthodes fonctionnent hors ligne.\n\n## Quand un autre outil convient mieux\n\nUn bloc-notes dans le navigateur convient au texte brut écrit sur le vif : notes de réunion, brouillons, listes, extraits de code et texte à nettoyer. Ce n’est pas le bon outil si vous avez besoin de la même note sur plusieurs appareils, d’une édition à plusieurs ou de documents mis en forme à exporter en PDF ou en Word. Quick Web Notepad ne fait rien de tout cela.\n\nPour des notes qui doivent être synchronisées, choisissez une application avec un compte et vérifiez avant de partir que les notes dont vous avez besoin sont disponibles hors ligne.",
+  "faq": [
+    {
+      "q": "Existe-t-il un bloc-notes qui fonctionne hors ligne dans le navigateur ?",
+      "a": "Oui. Quick Web Notepad s’ouvre sans connexion dès lors que vous l’avez visité en ligne dans ce navigateur. Il est gratuit et ne demande aucun compte."
+    },
+    {
+      "q": "Faut-il installer une application web pour l’utiliser hors ligne ?",
+      "a": "Non. La copie hors ligne est stockée quand vous visitez le site : un onglet ordinaire convient donc aussi. L’installation ajoute une icône et, sur un iPhone, exempte en plus l’application du nettoyage des données que Safari effectue au bout de sept jours."
+    },
+    {
+      "q": "Mes notes hors ligne seront-elles synchronisées à la reconnexion ?",
+      "a": "Pas dans Quick Web Notepad. Les notes restent dans le navigateur où vous les avez écrites : enregistrez un fichier et copiez-le vous-même sur vos autres appareils."
+    },
+    {
+      "q": "Puis-je écrire des notes hors ligne en navigation privée ?",
+      "a": "C’est possible, mais c’est un mauvais choix pour des notes que vous voulez garder. Les données stockées sont généralement supprimées à la fin de la session privée : enregistrez le texte dans un fichier avant de fermer la fenêtre."
+    },
+    {
+      "q": "Pourquoi mon bloc-notes hors ligne affiche-t-il une erreur de connexion ?",
+      "a": "Le navigateur n’a aucune copie stockée du site. Cela peut arriver si vous ne l’avez jamais ouvert en ligne dans ce navigateur, ou si les données du site ont été effacées. Reconnectez-vous, chargez la page une fois et réessayez."
+    }
+  ],
+  "cta": {
+    "lead": "Ouvrez le bloc-notes une fois pendant que vous êtes en ligne : il sera prêt la prochaine fois que vous n’aurez pas de connexion.",
+    "text": "Ouvrir le bloc-notes",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "Utiliser les service workers (MDN Web Docs, en anglais)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers"
+    },
+    {
+      "title": "Quotas de stockage et critères d’éviction (MDN Web Docs, en anglais)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "Utiliser des applications web (Aide Google Chrome, en anglais)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "title": "Transformer un site web en app dans Safari sur l’iPhone (assistance Apple, en anglais)",
+      "url": "https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios"
+    },
+    {
+      "title": "Prévention du suivi dans WebKit (WebKit, en anglais)",
+      "url": "https://webkit.org/tracking-prevention/"
+    }
+  ]
+}

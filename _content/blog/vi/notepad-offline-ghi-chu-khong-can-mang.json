@@ -1,0 +1,72 @@
+{
+  "slug": "notepad-offline-ghi-chu-khong-can-mang",
+  "lang": "vi",
+  "group": "offline-notepad",
+  "title": "Notepad offline: cách ghi chú khi không có mạng",
+  "description": "Dùng notepad offline trên trình duyệt: mở trang một lần, cài đặt nếu muốn và biết ghi chú nào vẫn còn sau khi tải lại trang, đóng tab hay xóa dữ liệu.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "notepad offline",
+    "ghi chú không cần mạng",
+    "ghi chú offline",
+    "notepad pwa",
+    "notepad trên trình duyệt dùng ngoại tuyến"
+  ],
+  "image": {
+    "file": "offline-notepad.jpg",
+    "alt": "Sổ ghi chép và bút chì trên bàn gập của máy bay, bên cạnh là cửa sổ nhìn ra mây và một sợi cáp mạng đã rút",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Notepad trên trình duyệt có thể chạy mà không cần kết nối Internet nếu nó lưu các tệp của chính nó vào thiết bị của bạn ngay lần mở đầu tiên. Chỉ cần tải trang một lần khi đang trực tuyến, sau đó đúng địa chỉ ấy sẽ mở được trên máy bay, trong đường hầm hay lúc mất mạng. Ghi chú của bạn thì không được bảo đảm như vậy: văn bản do trình duyệt giữ có thể bị xóa cùng với các dữ liệu trang web khác, nên hãy lưu mọi nội dung quan trọng thành tệp.\n\n## Thiết lập notepad offline trong hai phút\n\nHãy làm việc này khi bạn vẫn còn mạng. Các bước dưới đây dùng [Quick Web Notepad](/), công cụ miễn phí, không cần tài khoản và hoạt động ngoại tuyến sau lần truy cập đầu tiên.\n\n1. Hãy mở notepad trong cửa sổ trình duyệt thông thường, không dùng cửa sổ riêng tư.\n2. Chờ trang tải xong.\n3. Bật chế độ máy bay, hoặc ngắt Wi-Fi và rút hết cáp mạng.\n4. Mở đúng địa chỉ đó trong một tab mới. Notepad sẽ tải như bình thường.\n5. Gõ một dòng rồi chọn **Lưu** (hoặc nhấn Ctrl+S, ⌘S trên Mac) để kiểm tra xem bạn có lưu được tệp không.\n6. Kết nối mạng lại.\n\nLặp lại phần thiết lập này trên từng trình duyệt và từng thiết bị bạn định dùng. Việc bạn đã mở trang bằng Chrome trên laptop không có tác dụng gì với Safari trên điện thoại.\n\n## Vì sao một trang web mở được khi không có Internet\n\nNotepad mở được ngoại tuyến là nhờ service worker, một tập lệnh mà trình duyệt giữ lại cho trang web và chạy giữa trang đó và mạng. MDN mô tả nó [hoạt động giống như một máy chủ proxy](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers): nó có thể phản hồi một yêu cầu bằng tệp lấy từ bộ nhớ đệm của riêng nó.\n\nỞ lần truy cập đầu tiên, service worker lưu lại các tệp mà notepad cần, chẳng hạn như trang, kiểu trình bày và tập lệnh. Sau này, khi bạn mở địa chỉ đó mà không có kết nối, trình duyệt sẽ dùng các tệp đã lưu.\n\nTrên thực tế:\n\n- Lần truy cập đầu tiên phải có mạng, vì chưa có gì được lưu cho đến khi bạn tải trang một lần.\n- Mỗi trang web phải tự hỗ trợ tính năng này. Một trang web thông thường sẽ báo lỗi kết nối khi bạn mở lúc ngoại tuyến.\n- Bản đã lưu có thể bị gỡ bỏ. Nếu bạn xóa dữ liệu của trang web, bạn cần truy cập trực tuyến thêm một lần.\n\nNotepad offline cũng phải xử lý công việc ngay trên thiết bị của bạn. Quick Web Notepad không có backend (máy chủ xử lý phía sau), nên việc gõ, tìm và thay thế, cùng chế độ xem Markdown đều chạy trong trình duyệt. Ngoại lệ là ghi chú Markdown có nhúng hình ảnh từ trang web khác, vì trình duyệt phải yêu cầu các hình đó từ những trang ấy.\n\n## Cài đặt notepad như một ứng dụng\n\nBạn không bắt buộc phải cài đặt. Việc cài đặt sẽ tạo cho notepad một biểu tượng riêng, để bạn mở mà không phải gõ địa chỉ. Ứng dụng web kiểu này thường được gọi là PWA, viết tắt của progressive web app (ứng dụng web tiến bộ).\n\n**Chrome trên máy tính**\n\n1. Mở notepad.\n2. Chọn **Tuỳ chọn khác** (biểu tượng ba chấm) ở trên cùng bên phải.\n3. Chọn **Truyền, lưu và chia sẻ** > **Cài đặt trang dưới dạng ứng dụng...** trong trình đơn. Một số trang web còn hiện biểu tượng **Cài đặt** trên thanh địa chỉ.\n4. Làm theo hướng dẫn trên màn hình.\n\n**Chrome trên Android**\n\n1. Mở notepad rồi chạm vào **Tuỳ chọn khác** bên cạnh thanh địa chỉ.\n2. Chạm vào **Cài đặt và tạo lối tắt**, rồi chạm vào **Cài đặt**.\n3. Làm theo hướng dẫn trên màn hình.\n\nGoogle trình bày cả hai phần hướng dẫn này trong trang về [cách dùng ứng dụng web trong Chrome](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop).\n\n**Edge trên máy tính**\n\n1. Mở notepad và chọn **Cài đặt và nhiều hơn nữa** (biểu tượng ba chấm).\n2. Chọn **Các công cụ khác** > **Ứng dụng**.\n3. Chọn **Cài đặt site này dưới dạng ứng dụng**.\n\n**Safari trên iPhone**\n\n1. Mở notepad trong Safari.\n2. Chạm vào nút **Menu của trang**, rồi chạm vào **Chia sẻ**. Nếu bố cục tab của bạn là **Dưới cùng** hoặc **Trên cùng**, hãy chạm thẳng vào nút **Chia sẻ**.\n3. Chạm vào **Thêm vào Màn hình chính**.\n4. Bật **Mở dưới dạng ứng dụng web**, rồi chạm vào **Thêm**.\n\nHướng dẫn sử dụng iPhone của Apple cũng có các bước này ở mục [biến trang web thành ứng dụng](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios).\n\nTrên iPhone, hãy mở biểu tượng mới một lần khi vẫn còn mạng. Ứng dụng web trên Màn hình chính giữ dữ liệu trang web tách biệt với Safari, nên đừng mong những ghi chú đã gõ trong Safari sẽ xuất hiện trong đó.\n\n## Những gì được lưu và những gì không\n\n“Hoạt động ngoại tuyến” chỉ có nghĩa là notepad mở được khi không có kết nối. Về sau ghi chú có còn hay không là tùy vào nơi văn bản của nó được lưu. Trong Quick Web Notepad, văn bản có thể nằm ở ba chỗ:\n\n- Tab đang mở. Văn bản hiện tại vẫn còn sau khi tải lại trang. Tab mới thì trống.\n- Trình đơn **Gần đây**. Ghi chú từ các tab đã đóng được giữ trong trình duyệt này, tối đa 30 ghi chú. Ghi chú dài hơn một triệu ký tự không được giữ, và bạn có thể tắt tính năng này.\n- Một tệp trên thiết bị của bạn. Tệp được tạo khi bạn chọn **Lưu** (hoặc nhấn Ctrl+S, ⌘S trên Mac).\n\n| Tình huống | Văn bản do trình duyệt giữ | Tệp đã lưu |\n| --- | --- | --- |\n| Mất kết nối | Còn | Còn |\n| Bạn tải lại tab | Còn | Còn |\n| Bạn đóng tab | Chuyển sang Gần đây, trừ khi bạn đã tắt tính năng đó | Còn |\n| Bạn xóa cookie và dữ liệu trang web | Bị xóa | Còn |\n| Bạn đóng cửa sổ riêng tư | Thường bị xóa | Còn |\n| Bạn chuyển sang thiết bị khác | Không có ở đó | Dùng được sau khi bạn chép sang |\n\nKhông có tính năng đồng bộ và không có bản sao lưu trên đám mây. Có mạng trở lại cũng không gửi ghi chú của bạn đi đâu cả, nên ghi chú viết trên laptop sẽ không xuất hiện trên điện thoại.\n\n## Khi nào trình duyệt xóa ghi chú ngoại tuyến\n\nCó bốn tình huống có thể xóa cả ghi chú lẫn bản notepad đã lưu.\n\nThứ nhất là xóa dữ liệu trang web. Trong Chrome, tùy chọn **Cookie và các dữ liệu trang web khác** trong **Xoá dữ liệu duyệt web** bao gồm cả bộ nhớ mà ứng dụng web sử dụng. Nếu muốn giữ ghi chú, đừng đánh dấu vào ô đó.\n\nThứ hai là dùng cửa sổ riêng tư. Dữ liệu lưu trong Chế độ ẩn danh (Incognito) hoặc InPrivate thường bị xóa khi phiên kết thúc.\n\nThứ ba là thiết bị sắp hết dung lượng. Theo mặc định, bộ nhớ của trình duyệt thuộc loại “best effort” (cố gắng hết mức, không bảo đảm). Khi thiếu dung lượng, trình duyệt có thể xóa dữ liệu của những trang bạn không dùng đến lâu nhất, và khi đó nó xóa toàn bộ những gì trang ấy đã lưu. MDN giải thích các quy tắc này trong bài hướng dẫn về [hạn mức lưu trữ và việc thu hồi dữ liệu](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria).\n\nThứ tư là một thời gian không dùng trang đó trong Safari. Khi tính năng **Ngăn chặn theo dõi web chéo** đang bật, Safari xóa dữ liệu do tập lệnh tạo ra sau bảy ngày bạn có dùng trình duyệt nhưng không tương tác với trang đó. Phạm vi này gồm bộ nhớ cục bộ (local storage) và bộ nhớ đệm của service worker. Ứng dụng web trên Màn hình chính được miễn trừ, theo [chính sách ngăn chặn theo dõi](https://webkit.org/tracking-prevention/) của WebKit. Nếu bạn ghi chú ngoại tuyến trên iPhone, đó là một lý do chính đáng để thêm biểu tượng.\n\nTrên Windows, Mac hoặc Linux, khi gỡ cài đặt ứng dụng trong Chrome, dữ liệu của ứng dụng vẫn được giữ lại, trừ khi bạn chọn thêm **Also delete data from Chrome** (Cũng xoá dữ liệu khỏi Chrome).\n\n## Giữ ghi chú an toàn khi ngoại tuyến\n\nCứ viết trong trình duyệt, nhưng nội dung nào quan trọng thì hãy giữ trong tệp.\n\n1. Chọn **Lưu** (hoặc nhấn Ctrl+S, ⌘S trên Mac) ngay khi một ghi chú trở nên quan trọng. Việc lưu không cần kết nối.\n2. Nắm rõ cách trình duyệt của bạn lưu tệp. Trong Chrome, Edge và các trình duyệt Chromium khác trên máy tính, lệnh **Lưu** sẽ ghi thẳng vào tệp bạn đã mở, sau khi trình duyệt xin phép. Trong Firefox và Safari, mỗi lần lưu sẽ tải xuống một bản sao, vì vậy hãy tìm bản mới nhất trong các tệp đã tải xuống. Với Safari trên iPhone, hãy xem trong thư mục **Tải về** của ứng dụng Tệp.\n3. Đặt tên tệp rõ ràng. Tên như `2026-12-14-site-visit.txt` sắp xếp được theo ngày và dễ tìm lại sau này.\n4. Đừng coi mục **Gần đây** là bản sao lưu. Nó giúp ích khi bạn lỡ đóng tab, nhưng lại nằm trong cùng bộ nhớ trình duyệt có thể bị xóa.\n5. Tạo bản sao thứ hai. Khi có mạng trở lại, hãy đưa tệp vào nơi sao lưu bạn vẫn dùng hoặc gửi sang thiết bị khác.\n6. Trước chuyến đi, hãy mở notepad ở chế độ máy bay từ ngày hôm trước, lúc bạn còn thời gian khắc phục sự cố.\n\nĐể viết tiếp một ghi chú đã lưu, chọn **Mở** (hoặc nhấn Ctrl+O, ⌘O trên Mac) rồi chọn tệp. Trên máy tính, bạn cũng có thể kéo thả tệp vào trang. Cả hai cách đều dùng được khi ngoại tuyến.\n\n## Khi nào nên dùng công cụ khác\n\nNotepad trên trình duyệt hợp với việc viết nhanh văn bản thuần túy: ghi chép cuộc họp, bản nháp, danh sách, đoạn mã và văn bản cần dọn lại. Đây không phải công cụ phù hợp nếu bạn cần cùng một ghi chú trên nhiều thiết bị, cần nhiều người cùng chỉnh sửa, hoặc cần tài liệu có định dạng để xuất ra PDF hay Word. Quick Web Notepad không làm được việc nào trong số đó.\n\nVới những ghi chú bắt buộc phải đồng bộ, hãy chọn một ứng dụng có tài khoản, và trước khi đi, hãy kiểm tra xem các ghi chú bạn cần đã có sẵn để dùng ngoại tuyến chưa.",
+  "faq": [
+    {
+      "q": "Có notepad nào chạy offline ngay trên trình duyệt không?",
+      "a": "Có. Quick Web Notepad mở được khi không có kết nối, miễn là bạn đã truy cập trang này lúc trực tuyến bằng chính trình duyệt đó. Công cụ miễn phí và không cần tài khoản."
+    },
+    {
+      "q": "Có phải cài đặt ứng dụng web mới dùng ngoại tuyến được không?",
+      "a": "Không. Bản ngoại tuyến được lưu khi bạn truy cập trang, nên một tab thông thường cũng dùng được. Cài đặt giúp thêm biểu tượng, và trên iPhone còn giúp ứng dụng không bị Safari dọn dữ liệu sau bảy ngày."
+    },
+    {
+      "q": "Ghi chú ngoại tuyến có tự đồng bộ khi tôi có mạng lại không?",
+      "a": "Với Quick Web Notepad thì không. Ghi chú nằm lại trong trình duyệt nơi bạn viết, vì vậy hãy lưu thành tệp rồi tự chép sang các thiết bị khác."
+    },
+    {
+      "q": "Tôi có thể ghi chú offline trong Chế độ ẩn danh không?",
+      "a": "Được, nhưng đó là lựa chọn không tốt cho những ghi chú bạn muốn giữ. Dữ liệu đã lưu thường bị xóa khi phiên riêng tư kết thúc, nên hãy lưu văn bản thành tệp trước khi đóng cửa sổ."
+    },
+    {
+      "q": "Vì sao notepad offline của tôi lại báo lỗi kết nối?",
+      "a": "Trình duyệt không có bản đã lưu của trang. Điều này có thể xảy ra nếu bạn chưa từng mở trang lúc trực tuyến bằng trình duyệt đó, hoặc dữ liệu của trang đã bị xóa. Hãy kết nối lại, tải trang một lần rồi thử lại."
+    }
+  ],
+  "cta": {
+    "lead": "Hãy mở notepad một lần khi còn mạng, để lần tới mất kết nối là đã có sẵn để dùng.",
+    "text": "Mở notepad",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "Cách sử dụng Service Worker (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers"
+    },
+    {
+      "title": "Hạn mức lưu trữ và tiêu chí thu hồi dữ liệu (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "Sử dụng ứng dụng web (Trợ giúp Google Chrome)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "title": "Biến trang web thành ứng dụng trong Safari trên iPhone (Bộ phận hỗ trợ của Apple)",
+      "url": "https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios"
+    },
+    {
+      "title": "Ngăn chặn theo dõi trong WebKit (WebKit)",
+      "url": "https://webkit.org/tracking-prevention/"
+    }
+  ]
+}

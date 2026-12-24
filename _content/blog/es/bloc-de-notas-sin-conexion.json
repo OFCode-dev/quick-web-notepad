@@ -1,0 +1,72 @@
+{
+  "slug": "bloc-de-notas-sin-conexion",
+  "lang": "es",
+  "group": "offline-notepad",
+  "title": "Bloc de notas sin conexión: cómo escribir notas sin internet",
+  "description": "Usa un bloc de notas sin internet en el navegador: cárgalo una vez, instálalo si quieres y mira qué notas sobreviven si recargas, cierras la pestaña o borras datos.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "bloc de notas sin conexión",
+    "bloc de notas sin internet",
+    "escribir notas sin internet",
+    "bloc de notas pwa",
+    "bloc de notas offline"
+  ],
+  "image": {
+    "file": "offline-notepad.jpg",
+    "alt": "Libreta y lápiz sobre la bandeja de un avión, junto a una ventanilla con nubes y un cable de red desenchufado",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Un bloc de notas en el navegador puede funcionar sin conexión a internet si guarda sus propios archivos en tu dispositivo la primera vez que lo abres. Carga la página una vez mientras tengas conexión y, a partir de entonces, la misma dirección se abrirá en un avión, en un túnel o durante un corte del servicio. Tus notas, en cambio, no están tan a salvo: el texto que conserva el navegador puede borrarse junto con otros datos del sitio, así que guarda como archivo todo lo importante.\n\n## Prepara un bloc de notas sin conexión en dos minutos\n\nHaz esto mientras todavía tengas conexión. Para estos pasos se usa [Quick Web Notepad](/), que es gratis, no necesita cuenta y funciona sin conexión después de la primera visita.\n\n1. Abre el bloc de notas en una ventana normal del navegador, no en una privada.\n2. Deja que la página termine de cargarse.\n3. Activa el modo avión, o desconéctate de la wifi y desenchufa cualquier cable de red.\n4. Abre la misma dirección en una pestaña nueva. El bloc de notas debería cargarse como siempre.\n5. Escribe una línea y selecciona **Guardar** (o pulsa Ctrl+S, ⌘S en un Mac) para comprobar que puedes guardar un archivo.\n6. Vuelve a conectarte.\n\nRepite la preparación en cada navegador y en cada dispositivo que vayas a usar. Una visita con Chrome en el portátil no sirve de nada para Safari en el móvil.\n\n## Por qué una página web puede abrirse sin internet\n\nEl bloc de notas se abre sin conexión gracias a un service worker, un script que el navegador conserva para un sitio y que se ejecuta entre la página y la red. MDN explica que [funciona como un servidor proxy](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers): puede responder a una petición con un archivo de su propia caché.\n\nEn tu primera visita, el service worker guarda los archivos que necesita el bloc de notas, como la página, los estilos y los scripts. Cuando abres la dirección más tarde sin conexión, el navegador usa esos archivos guardados.\n\nEn la práctica:\n\n- La primera visita tiene que ser con conexión, porque no se guarda nada hasta que has cargado el sitio una vez.\n- Cada sitio tiene que ofrecer esta función. Una página web corriente muestra un error de conexión si la abres sin internet.\n- La copia guardada se puede eliminar. Si borras los datos del sitio, necesitarás otra visita con conexión.\n\nAdemás, un bloc de notas sin conexión tiene que hacer su trabajo en tu dispositivo. Quick Web Notepad no tiene backend, así que la escritura, la función de buscar y reemplazar y la vista Markdown se ejecutan en el navegador. La excepción es una nota en Markdown que inserte imágenes de otros sitios web, porque el navegador tiene que pedírselas a esos sitios.\n\n## Instala el bloc de notas como aplicación\n\nLa instalación es opcional. Da al bloc de notas su propio icono, para que puedas abrirlo sin escribir ninguna dirección. Una aplicación web de este tipo suele llamarse PWA, siglas de progressive web app (aplicación web progresiva).\n\n**Chrome en un ordenador**\n\n1. Abre el bloc de notas.\n2. Haz clic en **Más** (los tres puntos), arriba a la derecha.\n3. Selecciona **Enviar, guardar y compartir** y, después, **Instalar página como aplicación...** En algunos sitios también aparece un icono **Instalar** en la barra de direcciones.\n4. Sigue las instrucciones que aparecen en pantalla.\n\n**Chrome en Android**\n\n1. Abre el bloc de notas y toca **Más**, junto a la barra de direcciones.\n2. Toca **Instalar y crear acceso directo** y, después, **Instalar**.\n3. Sigue las instrucciones que aparecen en pantalla.\n\nGoogle recoge ambos procedimientos en su página sobre [cómo usar aplicaciones web en Chrome](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop).\n\n**Edge en un ordenador**\n\n1. Abre el bloc de notas y selecciona **Configuración y más** (los tres puntos).\n2. Selecciona **Más herramientas** y, después, **Aplicaciones**.\n3. Selecciona **Instala este sitio como una aplicación**.\n\n**Safari en el iPhone**\n\n1. Abre el bloc de notas en Safari.\n2. Toca el botón **Menú de página** y, después, **Compartir**. Si el diseño de las pestañas está en **Abajo** o **Arriba**, toca directamente el botón **Compartir**.\n3. Toca **Añadir a pantalla de inicio**.\n4. Activa **Abrir como app web** y toca **Añadir**.\n\nLa guía del iPhone de Apple explica estos mismos pasos en el apartado sobre [cómo convertir un sitio web en una app](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios).\n\nEn un iPhone, abre el nuevo icono una vez mientras sigas teniendo conexión. Una aplicación web de la pantalla de inicio guarda los datos de su sitio web separados de los de Safari, así que no esperes ver en ella las notas que escribiste en Safari.\n\n## Qué se guarda y qué no\n\n«Funciona sin conexión» solo significa que el bloc de notas se abre sin internet. Que una nota siga ahí más tarde depende de dónde esté guardado su texto. En Quick Web Notepad, el texto puede estar en tres lugares:\n\n- La pestaña abierta. El texto actual se conserva al recargar. Una pestaña nueva empieza vacía.\n- El menú **Recientes**. Las notas de las pestañas cerradas se conservan en este navegador, hasta un máximo de 30. Las notas de más de un millón de caracteres no se conservan, y puedes desactivar esta función.\n- Un archivo en tu dispositivo. Lo creas al seleccionar **Guardar** (o al pulsar Ctrl+S, ⌘S en un Mac).\n\n| Qué ocurre | Texto que conserva el navegador | Archivo guardado |\n| --- | --- | --- |\n| Se corta la conexión | Se mantiene | Se mantiene |\n| Recargas la pestaña | Se mantiene | Se mantiene |\n| Cierras la pestaña | Pasa a Recientes, salvo que lo hayas desactivado | Se mantiene |\n| Borras las cookies y los datos de sitios | Se elimina | Se mantiene |\n| Cierras una ventana privada | Normalmente se elimina | Se mantiene |\n| Cambias de dispositivo | No aparece | Disponible cuando lo copies |\n\nNo hay sincronización ni copia de seguridad en la nube. Recuperar la conexión no envía tus notas a ningún sitio, así que una nota escrita en el portátil no aparecerá en el móvil.\n\n## Cuándo borra un navegador las notas sin conexión\n\nHay cuatro situaciones que pueden eliminar tanto las notas como la copia guardada del bloc de notas.\n\nLa primera es borrar los datos de sitios. En Chrome, la opción **Cookies y otros datos de sitios** de **Eliminar datos de navegación** incluye el almacenamiento que usan las aplicaciones web. Deja esa casilla sin marcar si quieres conservar tus notas.\n\nLa segunda es usar una ventana privada. Los datos guardados en el modo Incógnito o InPrivate suelen eliminarse cuando termina la sesión.\n\nLa tercera es que el dispositivo se esté quedando sin espacio. De forma predeterminada, el almacenamiento del navegador es «best effort», es decir, sin garantías. Cuando falta espacio, el navegador puede eliminar datos de los sitios que hace más tiempo que no usas, y entonces borra todo lo que había guardado cada sitio afectado. MDN explica las reglas en su guía sobre [cuotas de almacenamiento y criterios de desalojo](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria).\n\nLa cuarta es pasar un tiempo sin usar el sitio en Safari. Con la prevención del rastreo entre sitios activada, Safari elimina los datos creados por scripts tras siete días de uso del navegador en los que no hayas interactuado con el sitio. Esto incluye el almacenamiento local y la caché del service worker. Las aplicaciones web de la pantalla de inicio están exentas, según la [política de prevención del rastreo](https://webkit.org/tracking-prevention/) de WebKit. Si tomas notas sin conexión en un iPhone, es una buena razón para añadir el icono.\n\nEn Windows, Mac o Linux, si desinstalas la aplicación en Chrome, sus datos se conservan a menos que marques **Eliminar también los datos de Chrome**.\n\n## Protege tus notas mientras no tengas conexión\n\nEscribe en el navegador, pero guarda en un archivo todo lo que importe.\n\n1. Selecciona **Guardar** (o pulsa Ctrl+S, ⌘S en un Mac) en cuanto una nota sea importante. Para guardar no necesitas conexión.\n2. Averigua cómo guarda tu navegador. En Chrome, Edge y otros navegadores de escritorio basados en Chromium, **Guardar** escribe los cambios en el archivo que abriste, después de que el navegador te pida permiso. En Firefox y Safari, cada vez que guardas se descarga una copia, así que busca la más reciente en tus descargas. Si usas Safari en un iPhone, mira en la carpeta **Descargas** de la app **Archivos**.\n3. Usa nombres de archivo claros. Un nombre como `2026-12-14-site-visit.txt` se ordena por fecha y es fácil de encontrar más adelante.\n4. No te fíes de **Recientes** como copia de seguridad. Ayuda si cierras una pestaña por error, pero está en el mismo almacenamiento del navegador que se puede borrar.\n5. Haz una segunda copia. Cuando vuelvas a tener conexión, incluye el archivo en tu copia de seguridad habitual o envíalo a otro dispositivo.\n6. Antes de viajar, abre el bloc de notas en modo avión el día anterior, cuando aún tienes tiempo de solucionar cualquier problema.\n\nPara continuar una nota guardada, selecciona **Abrir** (o pulsa Ctrl+O, ⌘O en un Mac) y elige el archivo. En un ordenador, también puedes arrastrar el archivo y soltarlo en la página. Ambas opciones funcionan sin conexión.\n\n## Cuándo conviene otra herramienta\n\nUn bloc de notas en el navegador va bien para trabajar rápido con texto sin formato: notas de reuniones, borradores, listas, fragmentos de código y texto que necesitas limpiar. No es la herramienta adecuada si necesitas la misma nota en varios dispositivos, edición compartida o documentos con formato exportados a PDF o Word. Quick Web Notepad no hace nada de eso.\n\nPara notas que deban sincronizarse, elige una aplicación con cuenta y comprueba antes de salir que las notas que necesitas están disponibles sin conexión.",
+  "faq": [
+    {
+      "q": "¿Hay algún bloc de notas para el navegador que funcione sin conexión?",
+      "a": "Sí. Quick Web Notepad se abre sin conexión una vez que lo hayas visitado con internet en ese navegador. Es gratis y no necesita cuenta."
+    },
+    {
+      "q": "¿Tengo que instalar una aplicación web para usarla sin conexión?",
+      "a": "No. La copia sin conexión se guarda al visitar el sitio, así que una pestaña normal también sirve. Al instalarla se añade un icono y, en un iPhone, la aplicación además queda exenta de la limpieza de datos que Safari hace a los siete días."
+    },
+    {
+      "q": "¿Se sincronizarán mis notas sin conexión cuando vuelva a conectarme?",
+      "a": "En Quick Web Notepad, no. Las notas se quedan en el navegador donde las escribiste, así que guarda un archivo y cópialo tú a tus otros dispositivos."
+    },
+    {
+      "q": "¿Puedo escribir notas sin conexión en modo Incógnito?",
+      "a": "Puedes, pero es mala idea para las notas que quieras conservar. Los datos guardados suelen eliminarse cuando termina la sesión privada, así que guarda el texto como archivo antes de cerrar la ventana."
+    },
+    {
+      "q": "¿Por qué mi bloc de notas sin conexión muestra un error de conexión?",
+      "a": "El navegador no tiene ninguna copia guardada del sitio. Puede pasar si nunca lo abriste con internet en ese navegador o si se borraron los datos del sitio. Vuelve a conectarte, carga la página una vez e inténtalo de nuevo."
+    }
+  ],
+  "cta": {
+    "lead": "Abre el bloc de notas una vez mientras tengas conexión y estará listo la próxima vez que te quedes sin internet.",
+    "text": "Abrir el bloc de notas",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "Uso de service workers (MDN Web Docs, en inglés)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers"
+    },
+    {
+      "title": "Cuotas de almacenamiento y criterios de desalojo (MDN Web Docs, en inglés)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "Usar aplicaciones web (Ayuda de Google Chrome, en inglés)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "title": "Convertir un sitio web en una app en Safari en el iPhone (Soporte de Apple, en inglés)",
+      "url": "https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios"
+    },
+    {
+      "title": "Prevención del rastreo en WebKit (WebKit, en inglés)",
+      "url": "https://webkit.org/tracking-prevention/"
+    }
+  ]
+}
