@@ -1,0 +1,71 @@
+{
+  "slug": "trinh-soan-thao-van-ban-online",
+  "lang": "vi",
+  "group": "editor-de-texto-online",
+  "title": "Trình soạn thảo văn bản online: cần so sánh gì trước khi chọn",
+  "description": "So sánh trình soạn thảo văn bản online cho văn bản thuần túy, Markdown và mã: tài khoản, quyền riêng tư, dùng ngoại tuyến, cách mở và lưu tệp.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "trình soạn thảo văn bản online",
+    "soạn thảo văn bản online miễn phí",
+    "trình soạn thảo văn bản thuần túy",
+    "notepad online"
+  ],
+  "image": {
+    "file": "editor-de-texto-online.jpg",
+    "alt": "Tờ giấy trắng bên cạnh một thư mục, một ổ khóa và một đám mây bị gạch chéo, minh họa trình soạn thảo văn bản lưu tệp ngay trên thiết bị của bạn.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Trình soạn thảo văn bản online chạy ngay trong trình duyệt, không cần cài đặt: bạn mở trang, gõ nội dung hoặc mở một tệp `.txt`, `.md` hay `.json` rồi lưu kết quả. Với văn bản thuần túy, Markdown và các đoạn mã lẻ, hãy chọn công cụ không đòi tài khoản, giữ văn bản trên thiết bị của bạn, chạy được ngoại tuyến và lưu thẳng vào chính tệp đó. Còn với dự án có nhiều thư mục, hãy dùng một trình soạn thảo mã đầy đủ.\n\n## Cần so sánh gì trước khi chọn\n\n### Tài khoản và đồng bộ\n\nTrình soạn thảo yêu cầu đăng ký sẽ lưu văn bản của bạn trong một tài khoản. Nhờ vậy, bạn có thể làm tiếp trên thiết bị khác, nhưng nội dung của bạn lại nằm trên máy chủ của người khác. Trình soạn thảo không cần tài khoản thường chỉ giữ văn bản trên thiết bị: bạn được thêm quyền riêng tư nhưng mất khả năng đồng bộ. Tuy nhiên, điều này không phải lúc nào cũng đúng, vì một trình soạn thảo không cần đăng ký vẫn có thể gửi văn bản lên máy chủ. Nếu bạn cần cùng một văn bản trên cả điện thoại lẫn máy tính, tài khoản sẽ có ích.\n\n### Quyền riêng tư\n\nHãy tìm hiểu xem văn bản được xử lý ở đâu. Một số trình soạn thảo gửi nội dung lên máy chủ sau mỗi thay đổi. Số khác giữ mọi thứ trong trình duyệt, và văn bản chỉ rời khỏi đó khi bạn lưu ra tệp. Chính sách quyền riêng tư cho biết trang web tuyên bố điều gì. Còn trong trình duyệt, bảng **Network** (Mạng) của DevTools cho thấy những gì thực sự được gửi đi. Với mật khẩu, tài liệu của khách hàng và dữ liệu cá nhân, hãy chọn trình soạn thảo mà bạn có thể tự kiểm chứng cách hoạt động.\n\n### Dùng ngoại tuyến\n\nTrình soạn thảo online chỉ chạy được khi không có internet nếu trang được giữ lại trên thiết bị sau lần truy cập đầu tiên, thông qua service worker. Không phải công cụ nào cũng làm vậy. Nếu thiếu tính năng này, trình duyệt sẽ báo lỗi kết nối khi bạn tải lại trang. Hãy thử trước khi trông cậy vào nó.\n\n### Mở và lưu tệp\n\nTrình soạn thảo online lưu tệp theo một trong hai cách:\n\n- Ghi thẳng vào chính tệp đó: dùng File System Access API. Theo [tài liệu của Chrome về File System Access API](https://developer.chrome.com/docs/capabilities/web-apis/file-system-access), API này hoạt động trên Chrome và Edge từ phiên bản 86 và trên phần lớn trình duyệt Chromium. Trình duyệt sẽ xin phép trước khi thay đổi tệp, và chỉ hiện yêu cầu đó sau một thao tác của bạn, chẳng hạn nhấp vào **Lưu**.\n- Tải xuống một bản sao: khi không có API này, trình soạn thảo chỉ có thể kích hoạt một lượt tải xuống, và lượt tải đó không ghi đè lên tệp gốc. Rốt cuộc bạn sẽ có nhiều phiên bản trong thư mục tải xuống.\n\nCùng một trình soạn thảo có thể hoạt động theo cách này trên Chrome và theo cách khác trên Firefox hay Safari. Nếu bạn sửa đi sửa lại cùng một tệp, hãy thử trước điều này.\n\n## Lựa chọn theo công việc\n\n| Công việc | Điều quan trọng | Loại trình soạn thảo |\n|---|---|---|\n| Ghi chú hoặc dán nhanh văn bản | Mở không cần tài khoản, không gửi văn bản đi | Trình soạn thảo văn bản thuần túy trong trình duyệt |\n| Sửa tệp `.txt`, `.log`, `.csv` hoặc `.json` trên máy tính | Lưu vào đúng tệp đó, tìm và thay thế | Trình soạn thảo đơn giản trên trình duyệt Chromium (Chrome, Edge) |\n| Đọc tệp Markdown | Bản xem trước có định dạng, hiển thị bảng và danh sách | Trình xem Markdown |\n| Lập trình trên nhiều tệp | Thư mục, tiện ích mở rộng, quản lý phiên bản | Visual Studio Code for the Web hoặc trình soạn thảo cài trên máy |\n| Văn bản có định dạng, PDF, Word hoặc soạn chung theo nhóm | Kiểu định dạng, xuất tệp, cộng tác | Trình xử lý văn bản |\n| Làm việc hoàn toàn không có mạng | Ứng dụng của hệ thống, không phụ thuộc vào trang web | Notepad (Windows), TextEdit (Mac) |\n\nKhi làm việc với mã, [tài liệu về Visual Studio Code for the Web](https://code.visualstudio.com/docs/setup/vscode-web) cho biết công cụ này chạy trên các phiên bản mới của Chrome, Edge, Firefox và Safari. Trang đó cũng nêu rằng chỉ một phần tiện ích mở rộng hoạt động được trong trình duyệt, còn terminal và trình gỡ lỗi thì không có. Để mở một thư mục trên máy, trình duyệt phải cung cấp API truy cập tệp. Nếu không, bạn chỉ mở được các tệp riêng lẻ.\n\n## Văn bản thuần túy, Markdown và mã\n\nVăn bản thuần túy là tệp chỉ gồm các ký tự, không có chữ đậm, phông chữ hay màu sắc. Đây là định dạng phù hợp cho ghi chú, tệp nhật ký (log) và tệp cấu hình. Trên Mac, ứng dụng soạn thảo có sẵn là TextEdit, mặc định tạo tài liệu mới ở định dạng RTF, một định dạng có lưu kiểu chữ và cách trình bày. Để tài liệu mới được tạo dưới dạng văn bản thuần túy, hãy mở **TextEdit > Cài đặt**, nhấp vào **Tài liệu mới**, rồi trong mục **Định dạng**, chọn **Văn bản thuần túy**, như mô tả trên [trang trợ giúp của Apple về cài đặt TextEdit](https://support.apple.com/pt-br/guide/textedit/txted1063/mac). Với tài liệu đang mở, chọn **Định dạng > Tạo văn bản thuần túy**: tài liệu sẽ mất toàn bộ kiểu văn bản cùng định dạng và được lưu thành tệp `.txt`, theo trang [Tạo, mở và chuyển đổi tài liệu trong TextEdit](https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac).\n\nMarkdown cũng là văn bản thuần túy. Các ký hiệu `#`, `**` và `-` đánh dấu tiêu đề, chữ đậm và danh sách, còn tệp `.md` thì mở được bằng bất kỳ trình soạn thảo nào. Điểm khác nhau giữa các trình soạn thảo là bản xem trước có định dạng: công cụ này hiển thị kết quả, công cụ khác chỉ hiện các ký hiệu.\n\nVới mã, bạn cần tô sáng cú pháp để đọc cho dễ: từ khóa, chuỗi ký tự và chú thích mang màu khác nhau. Để đọc một đoạn mã hay một tệp riêng lẻ, tô sáng cú pháp là đủ. Để sửa cả một dự án, bạn cần di chuyển qua lại giữa các tệp, tìm kiếm trong thư mục và dùng tiện ích mở rộng, nghĩa là cần một trình soạn thảo mã.\n\n## Quick Web Notepad phù hợp ở đâu\n\n[Quick Web Notepad](/pt/) là notepad văn bản thuần túy, miễn phí và mã nguồn mở (MIT), chạy trong trình duyệt. Không có tài khoản, không cần đăng ký. Văn bản được xử lý trong trình duyệt và không bị tải lên đâu cả. Sau lần truy cập đầu tiên, công cụ chạy được ngoại tuyến, và bạn có thể cài đặt nó như một ứng dụng trên Chrome và Edge (tùy chọn cài đặt trên thanh địa chỉ hoặc trong trình đơn) hoặc trên iPhone và iPad (**Chia sẻ**, rồi **Thêm vào Màn hình chính**).\n\nNhững việc nó làm được:\n\n- Tệp: mở bằng Ctrl+O (⌘O trên Mac) hoặc kéo tệp thả vào trang. Lưu bằng Ctrl+S (⌘S). Trên Chrome, Edge và các trình duyệt Chromium khác cho máy tính, **Lưu** sẽ ghi vào tệp đang mở, sau khi trình duyệt xin phép bạn. Trên Firefox và Safari, **Lưu** sẽ tải xuống một bản sao. Khi ứng dụng được cài đặt trên trình duyệt Chromium cho máy tính, nó xuất hiện trong trình đơn **Mở bằng** đối với các tệp `.txt`, `.log`, `.md`, `.markdown`, `.csv` và `.json`.\n- Tìm kiếm: Ctrl+F (⌘F) mở công cụ tìm và thay thế, hỗ trợ phân biệt chữ hoa chữ thường và biểu thức chính quy.\n- Markdown và mã: Alt+M (⌥M) hiển thị bản xem trước có định dạng theo GitHub Flavored Markdown, với bảng, danh sách công việc và khối mã được tô sáng. [Trang trình xem Markdown](/markdown-viewer/) hiển thị ngay văn bản đã định dạng khi bạn mở tệp, thả tệp hoặc dán vào một ghi chú trống. Ctrl+Shift+H (⌘⇧H) bật tô sáng cú pháp cho JavaScript, Python, HTML, CSS, JSON, SQL, shell, C và Markdown. Cả hai chế độ xem này đều chỉ để đọc. Muốn sửa, bạn quay lại chế độ văn bản.\n- Ghi chú gần đây: văn bản của mỗi tab vẫn còn khi bạn tải lại trang. Ghi chú từ các tab đã đóng được giữ trong trình duyệt này (tối đa 30) và có thể được mở lại hoặc xóa từ trình đơn **Gần đây**. Bạn có thể tắt việc lưu giữ này.\n\nNhững việc nó không làm: không đồng bộ giữa các thiết bị, không sao lưu lên đám mây, không chia sẻ qua liên kết, không xuất ra PDF hay Word, không có trình kiểm tra chính tả riêng (trình kiểm tra của trình duyệt có thể hoạt động) và không hỗ trợ soạn chung theo nhóm. Mỗi tab chỉ chứa một tài liệu. Trang web có hiển thị quảng cáo Google AdSense, trong đó có một dải mỏng bên dưới khung soạn thảo. Xem thêm chi tiết tại [Giới thiệu](/pt/sobre.html) và [chính sách quyền riêng tư](/privacy.html).\n\n## Kiểm tra một trình soạn thảo bất kỳ qua sáu bước\n\n1. Xem có bắt đăng nhập không. Mở trang và kiểm tra xem nó có đòi email hay đăng ký trước khi bạn gõ hay không.\n2. Kiểm tra những gì được gửi đi. Trong Chrome, hãy nhấn Ctrl+Shift+J (⌘⌥J trên Mac) để mở DevTools rồi nhấp vào thẻ **Network** (Mạng). Bảng này chỉ ghi lại hoạt động khi DevTools đang mở, như giải thích trong [tài liệu Chrome DevTools về hoạt động mạng](https://developer.chrome.com/docs/devtools/network). Mở DevTools trước khi gõ. Dán một đoạn văn bản rồi quan sát. Quảng cáo và các tài nguyên khác của trang cũng tạo ra yêu cầu riêng, nên không phải dòng mới nào cũng là văn bản của bạn. Nếu cứ mỗi lần gõ phím lại xuất hiện một yêu cầu, hãy mở yêu cầu đó và xem nó gửi gì.\n3. Thử ngoại tuyến. Mở trang một lần, tắt Wi-Fi rồi tải lại. Nếu trang không mở được thì trình soạn thảo đó phụ thuộc vào mạng.\n4. Thử với tệp. Mở một tệp `.txt` bằng phím tắt mở tệp của trình soạn thảo, sửa một dòng rồi lưu. Kiểm tra xem tệp gốc đã thay đổi hay có một bản sao xuất hiện trong thư mục tải xuống. Làm lại trên trình duyệt mà bạn thực sự dùng.\n5. Thử khả năng lưu giữ. Đóng tab rồi mở lại. Xem văn bản còn không, được lưu ở đâu và xóa bằng cách nào.\n6. Dùng nội dung thật của bạn. Mở một tệp `.md` có bảng và một tệp `.json` lớn, rồi xem thao tác mở và đọc tệp có còn nhanh không.",
+  "faq": [
+    {
+      "q": "Trình soạn thảo văn bản online miễn phí nào tốt nhất?",
+      "a": "Tùy vào công việc. Để ghi chú và sửa tệp văn bản mà không cần đăng ký, một trình soạn thảo đơn giản chạy trong trình duyệt là đủ. Để lập trình với nhiều thư mục và tiện ích mở rộng, hãy dùng trình soạn thảo mã, chẳng hạn Visual Studio Code for the Web hoặc bản cài trên máy."
+    },
+    {
+      "q": "Có dùng được trình soạn thảo văn bản online khi không có internet không?",
+      "a": "Được, nếu trình soạn thảo giữ lại chính trang đó trên thiết bị sau lần truy cập đầu tiên. Những công cụ phụ thuộc vào máy chủ sẽ không mở được khi mất mạng, và ngay cả công cụ chạy ngoại tuyến cũng không đồng bộ được gì cho đến khi bạn kết nối lại."
+    },
+    {
+      "q": "Trình soạn thảo văn bản online có lưu tệp vào máy tính của tôi không?",
+      "a": "Có, nhưng kết quả tùy vào trình duyệt và trình soạn thảo. Nếu công cụ ghi thẳng vào chính tệp đó, tệp gốc sẽ thay đổi sau khi bạn cấp quyền trong trình duyệt. Nếu nó chỉ tải xuống một bản sao, bản đó nằm trong thư mục tải xuống của trình duyệt, còn tệp gốc vẫn giữ nguyên."
+    },
+    {
+      "q": "Notepad online khác gì trình soạn thảo văn bản thuần túy?",
+      "a": "Trên thực tế, cả hai đều làm việc với văn bản không định dạng. Khác biệt nằm ở những thứ đi kèm: mở và lưu tệp, tìm và thay thế, xem trước Markdown và tô sáng mã."
+    },
+    {
+      "q": "Dán dữ liệu nhạy cảm vào trình soạn thảo online có an toàn không?",
+      "a": "Chỉ an toàn khi văn bản không rời khỏi thiết bị của bạn. Trình soạn thảo không cần tài khoản và xử lý mọi thứ trong trình duyệt thì ít làm lộ dữ liệu hơn, nhưng bạn vẫn nên xóa nội dung khi xong việc. Với mật khẩu và dữ liệu khách hàng, chỉ dùng công cụ mà bạn có thể kiểm chứng cách hoạt động."
+    }
+  ],
+  "cta": {
+    "lead": "Để mở một tệp hoặc dán văn bản ngay, không cần tài khoản hay đăng ký, hãy dùng trình soạn thảo ngay trong trình duyệt.",
+    "text": "Mở trình soạn thảo",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "Visual Studio Code for the Web (tài liệu chính thức)",
+      "url": "https://code.visualstudio.com/docs/setup/vscode-web"
+    },
+    {
+      "title": "File System Access API: đơn giản hóa việc truy cập tệp trên máy (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/capabilities/web-apis/file-system-access"
+    },
+    {
+      "title": "Thay đổi cài đặt trong TextEdit trên máy Mac (Bộ phận hỗ trợ của Apple)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txted1063/mac"
+    },
+    {
+      "title": "Tạo, mở và chuyển đổi tài liệu trong TextEdit trên máy Mac (Bộ phận hỗ trợ của Apple)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac"
+    },
+    {
+      "title": "Bảng Network trong Chrome DevTools (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/devtools/network"
+    }
+  ]
+}

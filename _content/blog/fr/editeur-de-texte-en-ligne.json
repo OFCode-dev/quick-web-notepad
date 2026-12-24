@@ -1,0 +1,71 @@
+{
+  "slug": "editeur-de-texte-en-ligne",
+  "lang": "fr",
+  "group": "editor-de-texto-online",
+  "title": "Éditeur de texte en ligne : que comparer avant de choisir",
+  "description": "Comparez les éditeurs de texte en ligne pour le texte brut, Markdown et le code : compte, confidentialité, mode hors connexion, ouverture et enregistrement.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "éditeur de texte en ligne",
+    "éditeur de texte en ligne gratuit",
+    "éditeur de texte simple",
+    "bloc-notes en ligne"
+  ],
+  "image": {
+    "file": "editor-de-texto-online.jpg",
+    "alt": "Feuille blanche à côté d’un dossier, d’un cadenas et d’un nuage barré, illustrant un éditeur de texte qui garde les fichiers sur l’appareil.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Un éditeur de texte en ligne fonctionne dans le navigateur, sans installation : vous ouvrez la page, vous saisissez du texte ou ouvrez un fichier `.txt`, `.md` ou `.json`, puis vous enregistrez le résultat. Pour du texte brut, du Markdown ou un bout de code, choisissez-en un qui n’exige pas de compte, garde le texte sur votre appareil, fonctionne hors connexion et enregistre dans le fichier d’origine. Pour un projet réparti dans plusieurs dossiers, utilisez un éditeur de code complet.\n\n## Les critères à comparer avant de choisir\n\n### Compte et synchronisation\n\nUn éditeur avec inscription conserve votre texte dans un compte. Vous pouvez ainsi continuer sur un autre appareil, mais votre contenu se retrouve alors sur le serveur de quelqu’un d’autre. Un éditeur sans compte garde généralement le texte uniquement sur l’appareil : vous gagnez en confidentialité et perdez la synchronisation. Ce n’est pas une règle, car un éditeur sans inscription peut lui aussi envoyer le texte à un serveur. Si vous avez besoin du même texte sur votre téléphone et sur votre ordinateur, un compte est utile.\n\n### Confidentialité\n\nCherchez à savoir où le texte est traité. Certains éditeurs envoient le contenu à un serveur à chaque modification. D’autres gardent tout dans le navigateur, et le texte n’en sort que si vous enregistrez un fichier. La politique de confidentialité indique ce que le site affirme. Dans le navigateur, le panneau « Network » (« Réseau ») des DevTools montre ce qui est réellement envoyé. Pour des mots de passe, des documents de clients ou des données personnelles, choisissez un éditeur dont vous pouvez vérifier le comportement.\n\n### Utilisation hors connexion\n\nUn éditeur en ligne ne fonctionne sans Internet que si la page reste stockée sur l’appareil après la première visite, au moyen d’un service worker. Tous ne le font pas. Sans ce mécanisme, le navigateur affiche une erreur de connexion quand vous rechargez la page. Faites le test avant d’en dépendre.\n\n### Ouverture et enregistrement des fichiers\n\nUn éditeur en ligne enregistre de deux façons :\n\n- Écriture dans le fichier d’origine : elle s’appuie sur la File System Access API. Selon la [documentation de Chrome sur la File System Access API](https://developer.chrome.com/docs/capabilities/web-apis/file-system-access), celle-ci fonctionne dans Chrome et Edge à partir de la version 86 et dans la plupart des navigateurs Chromium. Le navigateur demande l’autorisation avant de modifier le fichier et n’affiche cette demande qu’après une action de votre part, comme un clic sur « Enregistrer ».\n- Téléchargement d’une copie : sans cette API, l’éditeur ne peut que déclencher un téléchargement, qui n’écrase pas le fichier d’origine. Vous vous retrouvez avec plusieurs versions dans le dossier des téléchargements.\n\nUn même éditeur peut se comporter d’une façon dans Chrome et d’une autre dans Firefox ou Safari. Si vous modifiez plusieurs fois le même fichier, testez ce point au préalable.\n\n## Les options selon la tâche\n\n| Tâche | Ce qui compte | Type d’éditeur |\n|---|---|---|\n| Noter ou coller rapidement du texte | Ouvrir sans compte, ne pas envoyer le texte | Éditeur de texte simple dans le navigateur |\n| Modifier un fichier `.txt`, `.log`, `.csv` ou `.json` de votre ordinateur | Enregistrer dans le même fichier, rechercher et remplacer | Éditeur simple dans un navigateur Chromium (Chrome, Edge) |\n| Lire un fichier Markdown | Aperçu mis en forme avec tableaux et listes | Visionneuse Markdown |\n| Programmer sur plusieurs fichiers | Dossiers, extensions, gestion de versions | Visual Studio Code pour le Web ou éditeur installé |\n| Texte mis en forme, PDF, Word ou travail à plusieurs | Styles, exportation, collaboration | Traitement de texte |\n| Travailler sans aucun réseau | Application du système, sans dépendre d’une page | Bloc-notes (Windows), TextEdit (Mac) |\n\nPour le code, la [documentation de Visual Studio Code pour le Web](https://code.visualstudio.com/docs/setup/vscode-web) indique qu’il fonctionne dans les versions récentes de Chrome, Edge, Firefox et Safari. La même page précise que seule une partie des extensions fonctionne dans le navigateur, et que le terminal et le débogueur ne sont pas disponibles. Pour ouvrir un dossier local, le navigateur doit proposer l’API d’accès aux fichiers. Sans elle, vous ne pouvez ouvrir que des fichiers isolés.\n\n## Texte brut, Markdown et code\n\nLe texte brut est un fichier composé uniquement de caractères, sans gras, police ni couleur. C’est le bon format pour les notes, les journaux et les fichiers de configuration. Sur Mac, l’app TextEdit crée par défaut les nouveaux documents au format RTF, qui conserve les styles et la mise en forme. Pour que les nouveaux documents soient en texte brut, ouvrez TextEdit > Réglages, cliquez sur « Nouveau document » puis, sous « Format », choisissez le format Texte, comme le décrit la [page d’aide d’Apple sur les réglages de TextEdit](https://support.apple.com/pt-br/guide/textedit/txted1063/mac). Pour un document déjà ouvert, choisissez Format > Convertir au format Texte : il perd alors tous ses styles et options de formatage et est enregistré comme fichier `.txt`, d’après la page [Créer, ouvrir et convertir des documents dans TextEdit](https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac).\n\nLe Markdown est lui aussi du texte brut. Les symboles `#`, `**` et `-` marquent les titres, le gras et les listes, et un fichier `.md` s’ouvre dans n’importe quel éditeur. Ce qui change d’un éditeur à l’autre, c’est l’aperçu mis en forme : certains affichent le résultat, d’autres seulement les symboles.\n\nLe code demande une coloration syntaxique pour être lu confortablement : mots-clés, chaînes de texte et commentaires dans des couleurs différentes. Pour lire un extrait ou un fichier isolé, la coloration suffit. Pour modifier un projet, il vous faut la navigation entre les fichiers, la recherche dans les dossiers et des extensions, ce qui suppose un éditeur de code.\n\n## La place de Quick Web Notepad\n\n[Quick Web Notepad](/pt/) est un bloc-notes en texte brut, gratuit et open source (MIT), qui fonctionne dans le navigateur. Il ne demande ni compte ni inscription. Le texte est traité dans le navigateur et n’est pas envoyé. Après la première visite, il fonctionne hors connexion, et vous pouvez l’installer comme application dans Chrome et Edge (option dans la barre d’adresse ou dans le menu) ou sur iPhone et iPad (« Partager », puis « Sur l’écran d’accueil »).\n\nCe qu’il fait :\n\n- Fichiers : ouvrez un fichier avec Ctrl+O (⌘O sur Mac) ou faites-le glisser sur la page. Enregistrez avec Ctrl+S (⌘S). Dans Chrome, Edge et les autres navigateurs Chromium pour ordinateur, « Enregistrer » écrit dans le fichier ouvert, une fois que vous avez accordé l’autorisation demandée par le navigateur. Dans Firefox et Safari, « Enregistrer » télécharge une copie. Lorsque l’application est installée depuis un navigateur Chromium pour ordinateur, elle apparaît dans le menu « Ouvrir avec » pour les fichiers `.txt`, `.log`, `.md`, `.markdown`, `.csv` et `.json`.\n- Recherche : Ctrl+F (⌘F) ouvre la fonction de recherche et de remplacement, avec respect de la casse et expressions régulières.\n- Markdown et code : Alt+M (⌥M) affiche un aperçu mis en forme en GitHub Flavored Markdown, avec tableaux, listes de tâches et blocs de code avec coloration syntaxique. La [page de la visionneuse Markdown](/markdown-viewer/) affiche directement le texte mis en forme lorsque vous l’ouvrez, le déposez ou le collez dans une note vide. Ctrl+Maj+H (⌘⇧H) active la coloration syntaxique pour JavaScript, Python, HTML, CSS, JSON, SQL, shell, C et Markdown. Ces deux vues sont en lecture seule. Pour modifier, revenez au texte.\n- Notes récentes : le texte de chaque onglet survit au rechargement de la page. Les notes des onglets fermés sont conservées dans ce navigateur (jusqu’à 30) et peuvent être rouvertes ou supprimées depuis le menu « Récents ». Vous pouvez désactiver cette conservation.\n\nCe qu’il ne fait pas : il ne synchronise pas entre appareils, ne fait pas de sauvegarde dans le cloud, ne partage pas par lien, n’exporte ni en PDF ni en Word, n’a pas de correcteur orthographique propre (celui du navigateur peut fonctionner) et ne permet pas le travail à plusieurs. Chaque onglet contient un seul document. Le site affiche des annonces Google AdSense, dont une fine bande sous l’éditeur. Pour en savoir plus, consultez la page [À propos](/pt/sobre.html) et la [politique de confidentialité](/privacy.html).\n\n## Tester un éditeur en six étapes\n\n1. Regardez s’il vous demande de vous connecter. Ouvrez la page et vérifiez si elle exige une adresse e-mail ou une inscription avant que vous puissiez saisir du texte.\n2. Vérifiez ce qui est envoyé. Dans Chrome, appuyez sur Ctrl+Maj+J (⌘⌥J sur Mac) pour ouvrir les DevTools, puis cliquez sur l’onglet « Network » (« Réseau »). Le panneau n’enregistre l’activité que lorsque les DevTools sont ouverts, comme l’explique la [documentation des Chrome DevTools sur le réseau](https://developer.chrome.com/docs/devtools/network). Ouvrez-les avant de commencer à taper. Collez un texte et observez. Les annonces et d’autres ressources de la page génèrent leurs propres requêtes : une nouvelle ligne ne correspond donc pas forcément à votre texte. Si une requête apparaît à chaque frappe, ouvrez-la et regardez ce qu’elle envoie.\n3. Testez le mode hors connexion. Ouvrez la page une fois, coupez le Wi-Fi et rechargez. Si la page ne s’ouvre pas, l’éditeur dépend du réseau.\n4. Testez le fichier. Ouvrez un `.txt` avec le raccourci d’ouverture de l’éditeur, modifiez une ligne et enregistrez. Vérifiez si le fichier d’origine a changé ou si une copie est apparue dans le dossier des téléchargements. Recommencez dans le navigateur que vous utilisez réellement.\n5. Testez la conservation du texte. Fermez l’onglet, puis rouvrez la page. Regardez si le texte est toujours là, où il a été stocké et comment le supprimer.\n6. Utilisez votre propre contenu. Ouvrez un `.md` contenant un tableau et un gros `.json`, et vérifiez que la lecture reste fluide.",
+  "faq": [
+    {
+      "q": "Quel est le meilleur éditeur de texte en ligne gratuit ?",
+      "a": "Cela dépend de la tâche. Pour prendre des notes et modifier des fichiers texte sans inscription, un éditeur simple qui fonctionne dans le navigateur suffit. Pour programmer avec plusieurs dossiers et extensions, utilisez un éditeur de code, comme Visual Studio Code pour le Web ou la version installée."
+    },
+    {
+      "q": "Peut-on utiliser un éditeur de texte en ligne sans Internet ?",
+      "a": "Oui, si l’éditeur conserve sa propre page sur l’appareil après la première visite. Ceux qui dépendent du serveur ne s’ouvrent plus sans réseau, et même ceux qui fonctionnent hors connexion ne synchronisent rien tant que vous n’êtes pas reconnecté."
+    },
+    {
+      "q": "Un éditeur de texte en ligne enregistre-t-il le fichier sur mon ordinateur ?",
+      "a": "Oui, mais le résultat dépend du navigateur et de l’éditeur. S’il écrit dans le fichier d’origine, celui-ci change après que vous avez donné votre autorisation dans le navigateur. S’il se contente de télécharger une copie, elle va dans le dossier des téléchargements du navigateur et l’original reste tel quel."
+    },
+    {
+      "q": "Quelle est la différence entre un bloc-notes en ligne et un éditeur de texte simple ?",
+      "a": "En pratique, les deux travaillent avec du texte sans mise en forme. La différence tient à ce qui s’y ajoute : ouverture et enregistrement de fichiers, recherche et remplacement, aperçu Markdown et coloration du code."
+    },
+    {
+      "q": "Est-il sûr de coller des données sensibles dans un éditeur en ligne ?",
+      "a": "Seulement si le texte ne quitte pas votre appareil. Un éditeur sans compte qui traite tout dans le navigateur vous expose moins, mais mieux vaut tout de même effacer le contenu une fois que vous avez terminé. Pour les mots de passe et les données de clients, utilisez uniquement un outil dont vous pouvez vérifier le comportement."
+    }
+  ],
+  "cta": {
+    "lead": "Pour ouvrir un fichier ou coller un texte tout de suite, sans compte ni inscription, utilisez l’éditeur directement dans le navigateur.",
+    "text": "Ouvrir l’éditeur",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "Visual Studio Code pour le Web (documentation officielle)",
+      "url": "https://code.visualstudio.com/docs/setup/vscode-web"
+    },
+    {
+      "title": "File System Access API : accès simplifié aux fichiers locaux (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/capabilities/web-apis/file-system-access"
+    },
+    {
+      "title": "Modifier les réglages dans TextEdit sur Mac (Assistance Apple)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txted1063/mac"
+    },
+    {
+      "title": "Créer, ouvrir et convertir des documents dans TextEdit sur Mac (Assistance Apple)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac"
+    },
+    {
+      "title": "Panneau Réseau des Chrome DevTools (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/devtools/network"
+    }
+  ]
+}

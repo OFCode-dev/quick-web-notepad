@@ -1,0 +1,71 @@
+{
+  "slug": "editor-di-testo-online",
+  "lang": "it",
+  "group": "editor-de-texto-online",
+  "title": "Editor di testo online: cosa confrontare prima di scegliere",
+  "description": "Confronta gli editor di testo online per testo semplice, Markdown e codice: account, privacy, uso offline e come aprire e salvare i file.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "editor di testo online",
+    "editor di testo online gratis",
+    "editor di testo semplice",
+    "blocco note online"
+  ],
+  "image": {
+    "file": "editor-de-texto-online.jpg",
+    "alt": "Foglio bianco accanto a una cartella, un lucchetto e una nuvola barrata, a illustrare un editor di testo che conserva i file sul dispositivo.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Un editor di testo online funziona nel browser, senza installazione: apri la pagina, scrivi oppure apri un file `.txt`, `.md` o `.json` e salvi il risultato. Per testo semplice, Markdown e frammenti di codice, scegline uno che non richieda un account, tenga il testo sul tuo dispositivo, funzioni offline e salvi direttamente nel file originale. Per un progetto con più cartelle, usa un editor di codice completo.\n\n## Cosa confrontare prima di scegliere\n\n### Account e sincronizzazione\n\nUn editor con registrazione conserva il tuo testo in un account. Così puoi continuare su un altro dispositivo, ma i tuoi contenuti finiscono sul server di qualcun altro. Un editor senza account di solito tiene il testo solo sul dispositivo: guadagni in privacy e perdi la sincronizzazione. Non è una regola, perché anche un editor senza registrazione può inviare il testo a un server. Se ti serve lo stesso testo sul telefono e sul computer, l'account aiuta.\n\n### Privacy\n\nScopri dove viene elaborato il testo. Alcuni editor inviano il contenuto a un server a ogni modifica. Altri tengono tutto nel browser, e il testo ne esce solo se salvi un file. L'informativa sulla privacy riporta ciò che il sito dichiara. Nel browser, il pannello Network (Rete) di DevTools mostra che cosa viene inviato davvero. Per password, documenti di clienti e dati personali, scegli un editor di cui puoi verificare il comportamento.\n\n### Uso offline\n\nUn editor online funziona senza internet solo se la pagina viene conservata sul dispositivo dopo la prima visita, tramite un service worker. Non tutti lo fanno. Senza questa funzione, quando ricarichi la pagina il browser mostra un errore di connessione. Fai una prova prima di farci affidamento.\n\n### Aprire e salvare i file\n\nUn editor online salva in due modi:\n\n- Scrittura nel file originale: usa la File System Access API. Secondo la [documentazione di Chrome sulla File System Access API](https://developer.chrome.com/docs/capabilities/web-apis/file-system-access), funziona in Chrome ed Edge dalla versione 86 e nella maggior parte dei browser Chromium. Il browser chiede il permesso prima di modificare il file e mostra la richiesta solo dopo una tua azione, per esempio un clic su Salva.\n- Download di una copia: senza questa API, l'editor può solo avviare un download, che non sovrascrive il file originale. Ti ritrovi con diverse versioni nella cartella dei download.\n\nLo stesso editor può comportarsi in un modo in Chrome e in un altro in Firefox o Safari. Se modifichi più volte lo stesso file, verificalo prima.\n\n## Le opzioni in base a cosa devi fare\n\n| Attività | Cosa conta | Tipo di editor |\n|---|---|---|\n| Annotare o incollare testo al volo | Aprire senza account, non inviare il testo | Editor di testo semplice nel browser |\n| Modificare file `.txt`, `.log`, `.csv` o `.json` del tuo computer | Salvare nello stesso file, trova e sostituisci | Editor semplice in un browser Chromium (Chrome, Edge) |\n| Leggere un file Markdown | Anteprima formattata con tabelle ed elenchi | Visualizzatore Markdown |\n| Programmare su più file | Cartelle, estensioni, controllo di versione | Visual Studio Code per il Web o un editor installato |\n| Testo formattato, PDF, Word o modifica di gruppo | Stili, esportazione, collaborazione | Programma di videoscrittura |\n| Lavorare senza alcuna rete | App di sistema, senza dipendere da una pagina | Blocco note (Windows), TextEdit (Mac) |\n\nPer il codice, la [documentazione di Visual Studio Code per il Web](https://code.visualstudio.com/docs/setup/vscode-web) spiega che funziona nelle versioni recenti di Chrome, Edge, Firefox e Safari. La stessa pagina dice che nel browser si può eseguire solo un sottoinsieme delle estensioni e che il terminale e il debugger non sono disponibili. Per aprire una cartella locale, il browser deve offrire l'API di accesso ai file. In caso contrario, puoi aprire solo singoli file.\n\n## Testo semplice, Markdown e codice\n\nIl testo semplice è un file fatto di soli caratteri, senza grassetto, font o colori. È il formato giusto per appunti, log e file di configurazione. Sul Mac l'app si chiama TextEdit e per impostazione predefinita crea i nuovi documenti in RTF, un formato che conserva stili e formattazione. Per creare quelli nuovi in testo semplice, apri TextEdit > Impostazioni, fai clic su Nuovo documento e, in Formato, scegli Solo testo, come descrive la [pagina di aiuto Apple sulle impostazioni di TextEdit](https://support.apple.com/pt-br/guide/textedit/txted1063/mac). Per un documento già aperto, usa Formato > Converti in formato solo testo: il documento perde tutti gli stili di testo e la formattazione e viene salvato come file `.txt`, secondo la pagina [Creare, aprire e convertire documenti in TextEdit](https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac).\n\nAnche Markdown è testo semplice. I simboli `#`, `**` e `-` indicano titoli, grassetto ed elenchi, e un file `.md` si apre in qualsiasi editor. A cambiare da un editor all'altro è l'anteprima formattata: alcuni mostrano il risultato, altri solo i simboli.\n\nPer leggere comodamente il codice serve l'evidenziazione della sintassi: parole chiave, stringhe e commenti in colori diversi. Per leggere un frammento o un singolo file, l'evidenziazione basta. Per modificare un progetto ti servono la navigazione tra i file, la ricerca nelle cartelle e le estensioni, quindi un editor di codice.\n\n## Dove si colloca Quick Web Notepad\n\n[Quick Web Notepad](/pt/) è un blocco note di testo semplice, gratuito e open source (MIT), che funziona nel browser. Non ha account né registrazione. Il testo viene elaborato nel browser e non viene inviato. Dopo la prima visita funziona offline, e puoi installarlo come app in Chrome ed Edge (opzione nella barra degli indirizzi o nel menu) oppure su iPhone e iPad (Condividi, poi Aggiungi alla schermata Home).\n\nCosa fa:\n\n- File: apri con Ctrl+O (⌘O sul Mac) o trascina il file sulla pagina. Salva con Ctrl+S (⌘S). In Chrome, Edge e negli altri browser Chromium per computer, il salvataggio scrive nel file aperto, dopo che il browser ha chiesto il permesso. In Firefox e Safari, invece, scarica una copia. Con l'app installata in un browser Chromium per computer, la trovi nel menu \"Apri con\" per i file `.txt`, `.log`, `.md`, `.markdown`, `.csv` e `.json`.\n- Ricerca: Ctrl+F (⌘F) apre trova e sostituisci, con distinzione tra maiuscole e minuscole ed espressioni regolari.\n- Markdown e codice: Alt+M (⌥M) mostra un'anteprima formattata in GitHub Flavored Markdown, con tabelle, elenchi di attività e blocchi di codice con evidenziazione. La [pagina del visualizzatore Markdown](/markdown-viewer/) mostra il testo già formattato quando apri, trascini o incolli in una nota vuota. Ctrl+Shift+H (⌘⇧H) attiva l'evidenziazione della sintassi per JavaScript, Python, HTML, CSS, JSON, SQL, shell, C e Markdown. Le due viste sono di sola lettura. Per modificare, torni al testo.\n- Note recenti: il testo di ogni scheda sopravvive al ricaricamento della pagina. Le note delle schede chiuse restano salvate in questo browser (fino a 30) e si possono riaprire o eliminare dal menu Recent. Puoi disattivare questa cronologia.\n\nCosa non fa: non sincronizza tra dispositivi, non fa backup nel cloud, non condivide tramite link, non esporta in PDF o Word, non ha un correttore ortografico proprio (quello del browser può funzionare) e non permette la modifica di gruppo. Ogni scheda ha un solo documento. Il sito mostra annunci Google AdSense, compresa una striscia sottile sotto l'editor. Trovi altri dettagli in [Informazioni](/pt/sobre.html) e nell'[informativa sulla privacy](/privacy.html).\n\n## Prova qualsiasi editor in sei passaggi\n\n1. Controlla se chiede l'accesso. Apri la pagina e verifica se pretende un'email o una registrazione prima di lasciarti scrivere.\n2. Verifica cosa viene inviato. In Chrome, premi Ctrl+Shift+J (⌘⌥J sul Mac) per aprire DevTools e fai clic sulla scheda Network (Rete). Il pannello registra l'attività solo mentre DevTools è aperto, come spiega la [documentazione di Chrome DevTools sulla rete](https://developer.chrome.com/docs/devtools/network). Aprilo prima di scrivere. Incolla un testo e osserva. Annunci e altre risorse della pagina generano richieste proprie, quindi non tutte le nuove righe riguardano il tuo testo. Se compare una richiesta a ogni tasto premuto, aprila e guarda che cosa invia.\n3. Prova offline. Apri la pagina una volta, disattiva il Wi-Fi e ricaricala. Se la pagina non si apre, l'editor dipende dalla rete.\n4. Prova con un file. Apri un `.txt` con la scorciatoia da tastiera dell'editor per aprire i file, cambia una riga e salva. Controlla se è cambiato il file originale o se è comparsa una copia nella cartella dei download. Ripeti la prova nel browser che usi davvero.\n5. Prova la persistenza. Chiudi la scheda e riaprila. Guarda se il testo c'è ancora, dove è stato conservato e come eliminarlo.\n6. Usa i tuoi contenuti reali. Apri un `.md` con una tabella e un `.json` grande, e controlla se la lettura resta fluida.",
+  "faq": [
+    {
+      "q": "Qual è il miglior editor di testo online gratis?",
+      "a": "Dipende da cosa devi fare. Per prendere appunti e modificare file di testo senza registrazione, basta un editor semplice che funziona nel browser. Per programmare con più cartelle ed estensioni, usa un editor di codice, come Visual Studio Code per il Web o la versione installata."
+    },
+    {
+      "q": "Si può usare un editor di testo online senza internet?",
+      "a": "Sì, se l'editor conserva la propria pagina sul dispositivo dopo la prima visita. Quelli che dipendono dal server non si aprono più senza rete, e anche quelli che funzionano offline non sincronizzano nulla finché non torni online."
+    },
+    {
+      "q": "Un editor di testo online salva il file sul mio computer?",
+      "a": "Sì, ma il risultato dipende dal browser e dall'editor. Se scrive nel file originale, questo cambia dopo che hai dato l'autorizzazione nel browser. Se scarica solo una copia, la copia va nella cartella dei download del browser e l'originale resta com'era."
+    },
+    {
+      "q": "Che differenza c'è tra un blocco note online e un editor di testo semplice?",
+      "a": "In pratica, entrambi lavorano con testo senza formattazione. A cambiare è ciò che offrono in più: aprire e salvare file, trovare e sostituire, anteprima Markdown ed evidenziazione del codice."
+    },
+    {
+      "q": "È sicuro incollare dati sensibili in un editor online?",
+      "a": "Solo se il testo non lascia il tuo dispositivo. Un editor senza account che elabora tutto nel browser ti espone a meno rischi, ma conviene comunque cancellare il contenuto quando hai finito. Per password e dati dei clienti, usa solo uno strumento di cui puoi verificare il comportamento."
+    }
+  ],
+  "cta": {
+    "lead": "Per aprire un file o incollare un testo subito, senza account né registrazione, usa l'editor direttamente nel browser.",
+    "text": "Apri l'editor",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "Visual Studio Code per il Web (documentazione ufficiale)",
+      "url": "https://code.visualstudio.com/docs/setup/vscode-web"
+    },
+    {
+      "title": "File System Access API: accesso semplificato ai file locali (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/capabilities/web-apis/file-system-access"
+    },
+    {
+      "title": "Modificare le impostazioni in TextEdit sul Mac (Supporto Apple)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txted1063/mac"
+    },
+    {
+      "title": "Creare, aprire e convertire documenti in TextEdit sul Mac (Supporto Apple)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac"
+    },
+    {
+      "title": "Pannello Network di Chrome DevTools (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/devtools/network"
+    }
+  ]
+}
