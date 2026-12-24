@@ -1,0 +1,73 @@
+{
+  "slug": "aide-memoire-syntaxe-markdown",
+  "lang": "fr",
+  "group": "markdown-cheat-sheet",
+  "title": "Aide-mémoire Markdown : syntaxe, tableaux GFM et blocs de code",
+  "description": "La syntaxe Markdown du quotidien, les tableaux GFM, listes de tâches et blocs de code, les erreurs qui les cassent et comment prévisualiser.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "aide-mémoire markdown",
+    "syntaxe markdown",
+    "aperçu markdown",
+    "tableau markdown github",
+    "liste de tâches markdown",
+    "bloc de code markdown"
+  ],
+  "image": {
+    "file": "markdown-cheat-sheet.jpg",
+    "alt": "Illustration en aplats d’un carnet, d’une fiche quadrillée, de cases à cocher et d’un crayon sur un bureau.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "L’essentiel de la syntaxe Markdown tient en une douzaine de marques : `#` pour les titres, `**` pour le gras, `-` pour les listes, `[text](https://example.com)` pour les liens et trois accents graves pour le code. GitHub Flavored Markdown (GFM) y ajoute les tableaux, les listes de tâches, le texte barré et les liens automatiques. Laissez une ligne vide entre les blocs et vérifiez l’aperçu avant de publier.\n\n## Syntaxe Markdown de base\n\n| Pour obtenir | Saisissez | Remarque |\n| :--- | :--- | :--- |\n| Titre | De `# Title` à `###### Title` | Mettez un espace après les signes `#` |\n| Gras | `**bold**` ou `__bold__` | |\n| Italique | `*italic*` ou `_italic_` | |\n| Gras et italique | `***both***` | |\n| Texte barré | `~~deleted~~` | GFM uniquement |\n| Code en ligne | `` `code` `` | Accents graves simples |\n| Lien | `[link text](https://example.com)` | |\n| Image | `![alt text](https://example.com/image.png)` | Le texte alternatif se place entre les crochets |\n| Liste à puces | `- item` | `*` et `+` fonctionnent aussi |\n| Liste numérotée | `1. item` | |\n| Citation | `> quoted text` | |\n| Ligne horizontale | `---` seul sur sa ligne | Laissez une ligne vide au-dessus |\n| Saut de ligne | Terminez la ligne par `\\` ou par deux espaces | |\n| Caractère littéral | `\\*` | La barre oblique inverse échappe la marque |\n| Commentaire masqué | `<!-- note -->` | N’apparaît pas au rendu |\n\nUne ligne vide commence un nouveau paragraphe. Pour créer un lien vers un titre de la même page, utilisez `[text](#heading-name)`. Sur GitHub, l’ancre reprend le titre en minuscules, les espaces étant remplacés par des traits d’union et la ponctuation supprimée.\n\n## Tableaux en GitHub Flavored Markdown\n\nUn tableau GFM comprend une ligne d’en-tête, une ligne de séparation faite de traits d’union et un nombre quelconque de lignes de contenu. Des barres verticales séparent les cellules.\n\n```markdown\n| Item     | Qty | Price  |\n| :------- | :-: | -----: |\n| Notebook |  2  |  $4.50 |\n| Pen      | 10  |  $0.80 |\n```\n\nLes deux-points de la ligne de séparation définissent l’alignement :\n\n| Séparateur | Alignement |\n| :--- | :--- |\n| `:---` | À gauche |\n| `:---:` | Centré |\n| `---:` | À droite |\n| `---` | Par défaut (généralement à gauche) |\n\nCes règles déterminent si un tableau s’affiche :\n\n- La ligne d’en-tête et la ligne de séparation doivent compter le même nombre de cellules. Sinon, vous obtenez du texte brut au lieu d’un tableau.\n- GitHub demande au moins trois traits d’union dans chaque cellule de séparation.\n- Les lignes de contenu peuvent compter moins de cellules que l’en-tête : les cellules manquantes restent vides. Les cellules en trop sont ignorées.\n- Les barres verticales au début et à la fin de chaque ligne sont facultatives. Comme elles facilitent la lecture du texte source, conservez-les.\n- Il n’est pas nécessaire d’aligner les colonnes dans le texte source.\n- Sur GitHub, mettez une ligne vide avant le tableau, sans quoi il ne s’affichera pas.\n- Le tableau se termine à la première ligne vide.\n- Pour afficher une barre verticale littérale dans une cellule, écrivez `\\|`. Cela vaut aussi pour le code en ligne placé dans une cellule.\n- Les cellules peuvent contenir des liens, du code en ligne, du gras et de l’italique.\n\n## Listes de tâches, texte barré et liens automatiques\n\nUne tâche est un élément de liste ordinaire qui commence par une marque de case à cocher :\n\n```markdown\n- [x] Write the README\n- [ ] Add screenshots\n- [ ] Publish the release\n```\n\nUn espace entre les crochets donne une case vide, et un `x` une case cochée. GitHub précise que, si le texte d’une tâche commence par une parenthèse, il faut placer une barre oblique inverse devant celle-ci.\n\nPour barrer du texte, encadrez-le d’un ou de deux tildes : `~~old price~~`. Avec trois tildes ou plus, rien n’est barré.\n\nGFM transforme aussi en liens les adresses web écrites telles quelles. Un texte qui commence par `www.`, `http://` ou `https://`, suivi d’un domaine valide, devient cliquable, et la ponctuation finale, comme un point ou une virgule, reste en dehors du lien.\n\nCertaines syntaxes sont des extensions de GitHub absentes de la spécification GFM, et leur prise en charge varie d’un moteur de rendu à l’autre. C’est le cas des notes de bas de page (`text[^1]`, avec `[^1]: the note` plus bas), des alertes (une citation dont la première ligne est `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]` ou `> [!CAUTION]`) et des mentions `@username`. Vérifiez leur rendu là où votre texte sera publié.\n\n## Blocs de code délimités\n\nPlacez une ligne de trois accents graves avant et après le code, puis ajoutez le nom du langage après le délimiteur d’ouverture pour activer la coloration syntaxique :\n\n````markdown\n```python\ndef greet(name):\n    return f\"Hello, {name}\"\n```\n````\n\n- Un délimiteur se compose d’au moins trois accents graves ou d’au moins trois tildes (`~~~`). Vous ne pouvez pas mélanger les deux dans un même délimiteur.\n- Le délimiteur de fermeture doit utiliser le même caractère et être au moins aussi long que celui d’ouverture.\n- Pour afficher un bloc qui contient trois accents graves, encadrez-le de quatre accents graves, comme dans l’exemple ci-dessus.\n- GitHub choisit la coloration d’après le nom du langage (par exemple `python`, `javascript`, `json` ou `bash`). Il s’appuie sur sa bibliothèque Linguist pour associer ce nom à un langage.\n- Laissez une ligne vide avant et après le bloc. Le texte source est plus lisible et vous évitez les surprises.\n- Des lignes indentées de quatre espaces forment également un bloc de code, à condition d’être précédées d’une ligne vide. Les délimiteurs se repèrent plus facilement et permettent la coloration syntaxique.\n\n## Erreurs fréquentes en Markdown\n\n- Pas d’espace après `#` : `#Title` reste du texte brut. Écrivez `# Title`.\n- Compter sur la touche Entrée pour aller à la ligne : dans les fichiers `.md`, un simple saut de ligne réunit les deux lignes en un seul paragraphe. Pour un nouveau paragraphe, laissez une ligne vide. Pour un saut de ligne à l’intérieur d’un paragraphe, terminez la ligne par `\\` ou par deux espaces. La barre oblique inverse est plus sûre, car les espaces en fin de ligne sont invisibles et s’effacent facilement par mégarde. (Les issues, les pull requests et les discussions de GitHub font exception : un simple saut de ligne y est bien affiché comme tel.)\n- `---` juste sous une ligne de texte : la ligne du dessus devient un titre. Laissez une ligne vide au-dessus de `---` si vous voulez une ligne horizontale.\n- Un tableau sans ligne vide avant lui, ou dont les nombres de cellules ne concordent pas : dans les deux cas, vous ne voyez que des barres verticales brutes au lieu du tableau.\n- Une barre verticale non échappée dans une cellule : elle coupe la cellule en deux. Écrivez `\\|`.\n- Un bloc de code non refermé : si le délimiteur de fermeture manque, tout ce qui suit le délimiteur d’ouverture devient du code, jusqu’à la fin du document.\n- Des tirets bas et des astérisques à l’intérieur des mots : `snake_case_name` reste tel quel, car `_` ne crée pas de mise en évidence au milieu d’un mot. `*`, en revanche, en crée une : avec `file*name*`, « name » s’affiche en italique. Échappez l’astérisque avec `\\*` si vous voulez le conserver.\n- Numéroter à la main : seul le premier numéro d’une liste ordonnée compte. `1.`, `1.`, `1.` donne 1, 2, 3. Une liste qui commence par un autre nombre que 1 ne peut pas interrompre un paragraphe ; mettez donc une ligne vide avant elle.\n- Des listes imbriquées qui ne s’imbriquent pas : indentez l’élément enfant pour que sa marque se place sous la première lettre du texte de l’élément parent, soit deux espaces sous `- ` et trois sous `1. `.\n\n## Afficher l’aperçu Markdown pendant la rédaction\n\nUn aperçu permet de repérer la plupart de ces erreurs avant que d’autres ne les voient. Dans Quick Web Notepad, vous écrivez en texte brut et passez à l’affichage mis en forme avec un seul raccourci :\n\n1. Ouvrez la [page de la visionneuse Markdown](/markdown-viewer/). Collez du texte dans une note vide, appuyez sur Ctrl+O (⌘O sur Mac) pour ouvrir un fichier `.md`, ou déposez-en un sur la page. Il s’affiche aussitôt mis en forme.\n2. Appuyez sur Alt+M (⌥M sur Mac) pour revenir au texte et le modifier.\n3. Appuyez de nouveau sur Alt+M (⌥M sur Mac) pour vérifier le résultat. Répétez aussi souvent que nécessaire.\n4. Enregistrez avec Ctrl+S (⌘S sur Mac). Dans Chrome, Edge et les autres navigateurs Chromium pour ordinateur, Enregistrer écrit dans le fichier que vous avez ouvert, après que le navigateur vous en a demandé l’autorisation. Dans Firefox et Safari, cette commande télécharge une copie.\n\nLa vue Markdown affiche le GitHub Flavored Markdown, y compris les tableaux, les listes de tâches et les blocs de code délimités avec coloration syntaxique. Le rendu se fait sur votre appareil : le texte n’est pas téléversé, et le HTML est nettoyé avant d’être affiché. Les images intégrées depuis d’autres sites sont tout de même chargées par votre navigateur depuis ces sites.\n\nLa vue mise en forme est en lecture seule : les modifications se font dans la vue texte. Il n’y a pas d’export en PDF ni en Word, et rien n’est synchronisé entre les appareils. Pour les extensions de GitHub, comme les alertes ou les notes de bas de page, vérifiez le résultat final sur GitHub même. La [page À propos](/about.html) répertorie les autres raccourcis, comme Ctrl+F (⌘F sur Mac) pour rechercher et remplacer, bien pratique pour corriger une même erreur à plusieurs endroits.",
+  "faq": [
+    {
+      "q": "Comment créer un tableau en Markdown ?",
+      "a": "Écrivez une ligne d’en-tête dont les cellules sont séparées par des barres verticales, puis une ligne de traits d’union comptant le même nombre de cellules, puis vos lignes de données. Ajoutez des deux-points à la ligne de traits d’union pour aligner les colonnes à gauche, au centre ou à droite."
+    },
+    {
+      "q": "Quelle est la différence entre Markdown et GitHub Flavored Markdown ?",
+      "a": "GitHub Flavored Markdown s’appuie sur CommonMark et y ajoute les tableaux, les listes de tâches, le texte barré, les liens automatiques et un filtre pour certaines balises HTML brutes : un même texte peut donc s’afficher différemment avec l’un et avec l’autre. GitHub prend aussi en charge sur son site des compléments, comme les notes de bas de page et les alertes, qui ne font pas partie de la spécification GFM."
+    },
+    {
+      "q": "Comment faire un saut de ligne en Markdown sans commencer un nouveau paragraphe ?",
+      "a": "Terminez la ligne par une barre oblique inverse ou par deux espaces. Une ligne vide entre deux lignes commence au contraire un nouveau paragraphe."
+    },
+    {
+      "q": "Pourquoi mon tableau Markdown ne s’affiche-t-il pas ?",
+      "a": "Le plus souvent, la ligne d’en-tête et la ligne de traits d’union n’ont pas le même nombre de cellules, ou il manque une ligne vide avant le tableau. Une barre verticale non échappée dans une cellule peut aussi découper les colonnes."
+    },
+    {
+      "q": "Comment prévisualiser un fichier Markdown sans rien installer ?",
+      "a": "Ouvrez une visionneuse Markdown dans votre navigateur, collez le texte ou déposez le fichier .md, puis lisez le résultat mis en forme. Dans Quick Web Notepad, Alt+M (⌥M sur Mac) permet de basculer entre le texte et l’aperçu."
+    }
+  ],
+  "cta": {
+    "lead": "Collez votre brouillon ou déposez un fichier .md pour vérifier vos tableaux, listes de tâches et blocs de code avant de publier.",
+    "text": "Prévisualisez votre Markdown",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "GitHub Docs : syntaxe de base pour l’écriture et la mise en forme (en anglais)",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+    },
+    {
+      "title": "GitHub Docs : organiser les informations avec des tableaux (en anglais)",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables"
+    },
+    {
+      "title": "GitHub Docs : créer des blocs de code avec coloration syntaxique (en anglais)",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks"
+    },
+    {
+      "title": "Spécification GitHub Flavored Markdown (en anglais)",
+      "url": "https://github.github.com/gfm/"
+    },
+    {
+      "title": "Spécification CommonMark 0.31.2 (en anglais)",
+      "url": "https://spec.commonmark.org/0.31.2/"
+    }
+  ]
+}

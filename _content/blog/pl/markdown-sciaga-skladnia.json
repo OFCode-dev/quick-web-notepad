@@ -1,0 +1,73 @@
+{
+  "slug": "markdown-sciaga-skladnia",
+  "lang": "pl",
+  "group": "markdown-cheat-sheet",
+  "title": "Markdown – ściąga: składnia, tabele GFM i bloki kodu",
+  "description": "Ściąga z Markdowna: codzienna składnia, tabele GFM, listy zadań i bloki kodu, błędy, które je psują, oraz sposób na podgląd pliku .md.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "markdown ściąga",
+    "składnia markdown",
+    "podgląd markdown",
+    "tabela w markdown",
+    "markdown lista zadań",
+    "markdown blok kodu"
+  ],
+  "image": {
+    "file": "markdown-cheat-sheet.jpg",
+    "alt": "Płaska ilustracja przedstawiająca notatnik, kartę z siatką, pola wyboru i ołówek na biurku.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Większość Markdowna sprowadza się do około tuzina znaczników: `#` to nagłówki, `**` to pogrubienie, `-` to listy, `[text](https://example.com)` to linki, a trzy odwrotne apostrofy (backticki) to kod. GitHub Flavored Markdown (GFM) dodaje tabele, listy zadań, przekreślenie i automatyczne linki. Oddzielaj bloki pustym wierszem i przed publikacją sprawdzaj podgląd.\n\n## Podstawowa składnia Markdown\n\n| Co chcesz uzyskać | Wpisz | Uwagi |\n| :--- | :--- | :--- |\n| Nagłówek | od `# Title` do `###### Title` | Po znakach `#` wstaw spację |\n| Pogrubienie | `**bold**` lub `__bold__` | |\n| Kursywa | `*italic*` lub `_italic_` | |\n| Pogrubienie i kursywa | `***both***` | |\n| Przekreślenie | `~~deleted~~` | Tylko GFM |\n| Kod w tekście | `` `code` `` | Pojedyncze odwrotne apostrofy |\n| Link | `[link text](https://example.com)` | |\n| Obraz | `![alt text](https://example.com/image.png)` | Tekst alternatywny wpisz w nawiasach kwadratowych |\n| Lista punktowana | `- item` | Działają też `*` i `+` |\n| Lista numerowana | `1. item` | |\n| Cytat | `> quoted text` | |\n| Linia pozioma | `---` w osobnym wierszu | Zostaw nad nią pusty wiersz |\n| Łamanie wiersza | Zakończ wiersz znakiem `\\` lub dwiema spacjami | |\n| Znak dosłowny | `\\*` | Ukośnik odwrotny wyłącza działanie znacznika |\n| Ukryty komentarz | `<!-- note -->` | Nie widać go po wyrenderowaniu |\n\nPusty wiersz zaczyna nowy akapit. Aby dodać link do nagłówka na tej samej stronie, użyj `[text](#heading-name)`. Na GitHubie kotwica to treść nagłówka zapisana małymi literami, ze spacjami zamienionymi na łączniki i bez znaków interpunkcyjnych.\n\n## Tabele w GitHub Flavored Markdown\n\nTabela GFM składa się z wiersza nagłówka, wiersza separatora z myślników i dowolnej liczby wierszy z danymi. Komórki oddzielają pionowe kreski.\n\n```markdown\n| Item     | Qty | Price  |\n| :------- | :-: | -----: |\n| Notebook |  2  |  $4.50 |\n| Pen      | 10  |  $0.80 |\n```\n\nDwukropki w wierszu separatora ustawiają wyrównanie:\n\n| Separator | Wyrównanie |\n| :--- | :--- |\n| `:---` | Do lewej |\n| `:---:` | Do środka |\n| `---:` | Do prawej |\n| `---` | Domyślne (zwykle do lewej) |\n\nO tym, czy tabela się wyświetli, decydują następujące zasady:\n\n- Wiersz nagłówka i wiersz separatora muszą mieć tyle samo komórek. W przeciwnym razie zamiast tabeli zobaczysz zwykły tekst.\n- GitHub wymaga co najmniej trzech myślników w każdej komórce separatora.\n- Wiersze z danymi mogą mieć mniej komórek niż nagłówek – brakujące pozostaną puste. Nadmiarowe komórki są pomijane.\n- Kreski na początku i końcu każdego wiersza są opcjonalne. Ułatwiają czytanie źródła, więc lepiej je zostaw.\n- Kolumny w źródle nie muszą być równo ułożone.\n- Na GitHubie wstaw przed tabelą pusty wiersz, inaczej tabela się nie wyświetli.\n- Tabela kończy się na pierwszym pustym wierszu.\n- Aby pokazać w komórce dosłowną pionową kreskę, wpisz `\\|`. Dotyczy to także kodu w tekście wewnątrz komórki.\n- Komórki mogą zawierać linki, kod w tekście, pogrubienie i kursywę.\n\n## Listy zadań, przekreślenie i automatyczne linki\n\nPozycja listy zadań to zwykły element listy, który zaczyna się od znacznika pola wyboru:\n\n```markdown\n- [x] Write the README\n- [ ] Add screenshots\n- [ ] Publish the release\n```\n\nSpacja między nawiasami kwadratowymi daje puste pole, a `x` – zaznaczone. GitHub zaznacza, że jeśli treść zadania zaczyna się od nawiasu okrągłego, trzeba przed nim postawić ukośnik odwrotny.\n\nAby przekreślić tekst, otocz go jedną lub dwiema tyldami: `~~old price~~`. Trzy lub więcej tyld niczego nie przekreśli.\n\nGFM zamienia też w linki adresy internetowe wpisane wprost. Tekst zaczynający się od `www.`, `http://` lub `https://`, po którym następuje poprawna domena, staje się klikalny, a końcowe znaki interpunkcyjne, takie jak kropka czy przecinek, pozostają poza linkiem.\n\nCzęść składni to rozszerzenia GitHuba spoza specyfikacji GFM, a ich obsługa zależy od renderera. Należą do nich przypisy (`text[^1]`, a niżej `[^1]: the note`), alerty (cytat, którego pierwszy wiersz to `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]` lub `> [!CAUTION]`) oraz wzmianki `@username`. Sprawdź je tam, gdzie opublikujesz tekst.\n\n## Wydzielone bloki kodu\n\nWstaw przed kodem i po nim wiersz z trzema odwrotnymi apostrofami, a za ogranicznikiem otwierającym dopisz nazwę języka, aby włączyć podświetlanie składni:\n\n````markdown\n```python\ndef greet(name):\n    return f\"Hello, {name}\"\n```\n````\n\n- Ogranicznik to co najmniej trzy odwrotne apostrofy albo co najmniej trzy tyldy (`~~~`). W jednym ograniczniku nie można mieszać tych znaków.\n- Ogranicznik zamykający musi składać się z tego samego znaku i być co najmniej tak długi jak otwierający.\n- Aby pokazać blok zawierający potrójne odwrotne apostrofy, otocz go czterema, tak jak w przykładzie powyżej.\n- GitHub dobiera podświetlanie na podstawie nazwy języka (na przykład `python`, `javascript`, `json` lub `bash`). Do dopasowania nazwy do języka używa biblioteki Linguist.\n- Zostaw pusty wiersz przed blokiem i po nim. Źródło jest wtedy czytelniejsze i unikasz niespodzianek.\n- Wiersze wcięte o cztery spacje też tworzą blok kodu, ale trzeba je poprzedzić pustym wierszem. Bloki z ogranicznikami są lepiej widoczne i obsługują podświetlanie składni.\n\n## Typowe błędy w Markdownie\n\n- Brak spacji po `#`: `#Title` pozostaje zwykłym tekstem. Wpisz `# Title`.\n- Liczenie na to, że Enter złamie wiersz: w plikach `.md` pojedyncze przejście do nowego wiersza łączy oba wiersze w jeden akapit. Aby zacząć nowy akapit, zostaw pusty wiersz. Aby wstawić złamanie wiersza wewnątrz akapitu, zakończ wiersz znakiem `\\` lub dwiema spacjami. Ukośnik odwrotny jest bezpieczniejszy, bo spacji na końcu wiersza nie widać i łatwo je przypadkiem usunąć. (Wyjątkiem są zgłoszenia [issues], pull requesty i dyskusje na GitHubie: tam pojedyncze przejście do nowego wiersza jest widoczne jako złamanie wiersza.)\n- `---` tuż pod wierszem tekstu: zamienia wiersz powyżej w nagłówek. Jeśli chcesz uzyskać linię poziomą, zostaw nad `---` pusty wiersz.\n- Tabela bez pustego wiersza przed nią albo z niezgodną liczbą komórek: w obu przypadkach zamiast tabeli zostają surowe kreski.\n- Pionowa kreska w komórce bez ukośnika odwrotnego: dzieli komórkę na dwie. Wpisz `\\|`.\n- Niezamknięty blok kodu: jeśli brakuje ogranicznika zamykającego, wszystko po otwierającym staje się kodem, aż do końca dokumentu.\n- Znaki podkreślenia i gwiazdki wewnątrz słów: `snake_case_name` zostaje bez zmian, bo `_` nie tworzy wyróżnienia wewnątrz słowa. `*` je tworzy, więc w `file*name*` fragment „name” będzie zapisany kursywą. Jeśli chcesz zachować gwiazdkę, zapisz ją jako `\\*`.\n- Ręczne numerowanie: na liście numerowanej liczy się tylko pierwszy numer. `1.`, `1.`, `1.` wyświetli się jako 1, 2, 3. Lista zaczynająca się od liczby innej niż 1 nie może przerwać akapitu, więc wstaw przed nią pusty wiersz.\n- Listy, które nie chcą się zagnieździć: dodaj przed elementem podrzędnym takie wcięcie, aby jego znacznik znalazł się pod pierwszą literą tekstu elementu nadrzędnego, czyli dwie spacje pod `- ` i trzy pod `1. `.\n\n## Podgląd Markdowna podczas pisania\n\nPodgląd pozwala wyłapać większość tych błędów, zanim zobaczy je ktoś inny. W Quick Web Notepad piszesz zwykły tekst i jednym skrótem klawiszowym przełączasz się na widok sformatowany:\n\n1. Otwórz [stronę z podglądem Markdowna](/markdown-viewer/). Wklej tekst do pustej notatki, naciśnij Ctrl+O (⌘O na Macu), aby otworzyć plik `.md`, albo upuść plik na stronę. Od razu zobaczysz sformatowaną treść.\n2. Naciśnij Alt+M (⌥M na Macu), aby wrócić do tekstu i go edytować.\n3. Ponownie naciśnij Alt+M (⌥M na Macu), aby sprawdzić efekt. Powtarzaj tyle razy, ile trzeba.\n4. Zapisz plik skrótem Ctrl+S (⌘S na Macu). W Chrome, Edge i innych przeglądarkach komputerowych opartych na Chromium zapis trafia z powrotem do otwartego pliku, gdy przeglądarka poprosi o zgodę i ją otrzyma. W przeglądarkach Firefox i Safari pobierana jest kopia.\n\nWidok Markdown wyświetla GitHub Flavored Markdown, w tym tabele, listy zadań i wydzielone bloki kodu z podświetlaniem. Działa na twoim urządzeniu: tekst nie jest przesyłany na serwer, a HTML przed wyświetleniem przechodzi sanityzację. Obrazy osadzone z innych witryn przeglądarka nadal pobiera z tych witryn.\n\nWidok sformatowany jest tylko do odczytu, więc edytujesz w widoku tekstowym. Nie ma eksportu do PDF ani Worda i nic nie synchronizuje się między urządzeniami. Jeśli używasz rozszerzeń GitHuba, takich jak alerty czy przypisy, sprawdź końcowy efekt na samym GitHubie. Na stronie [o aplikacji](/about.html) znajdziesz pozostałe skróty, na przykład Ctrl+F (⌘F na Macu) do znajdowania i zamieniania – ta funkcja przydaje się, gdy trzeba poprawić ten sam błąd w wielu miejscach.",
+  "faq": [
+    {
+      "q": "Jak zrobić tabelę w Markdownie?",
+      "a": "Napisz wiersz nagłówka z komórkami oddzielonymi pionowymi kreskami, pod nim wiersz z myślników o tej samej liczbie komórek, a dalej wiersze z danymi. Dodaj dwukropki w wierszu z myślników, aby wyrównać kolumny do lewej, do środka lub do prawej."
+    },
+    {
+      "q": "Czym różni się Markdown od GitHub Flavored Markdown?",
+      "a": "GitHub Flavored Markdown bazuje na specyfikacji CommonMark i dodaje tabele, listy zadań, przekreślenie, automatyczne linki oraz filtr niektórych surowych znaczników HTML, więc ten sam tekst może w każdym z nich wyglądać inaczej. GitHub obsługuje też w swoim serwisie dodatki, takie jak przypisy i alerty, które nie należą do specyfikacji GFM."
+    },
+    {
+      "q": "Jak złamać wiersz w Markdownie bez rozpoczynania nowego akapitu?",
+      "a": "Zakończ wiersz ukośnikiem odwrotnym lub dwiema spacjami. Pusty wiersz między wierszami rozpoczyna natomiast nowy akapit."
+    },
+    {
+      "q": "Dlaczego moja tabela w Markdownie się nie wyświetla?",
+      "a": "Zwykle wiersz nagłówka i wiersz z myślników mają różną liczbę komórek albo przed tabelą brakuje pustego wiersza. Kolumny może też rozbić pionowa kreska wewnątrz komórki, jeśli nie poprzedzisz jej ukośnikiem odwrotnym."
+    },
+    {
+      "q": "Jak zobaczyć podgląd pliku Markdown bez instalowania czegokolwiek?",
+      "a": "Otwórz działający w przeglądarce podgląd Markdowna, wklej tekst lub upuść plik .md i zobacz sformatowany wynik. W Quick Web Notepad skrót Alt+M (⌥M na Macu) przełącza między tekstem a podglądem."
+    }
+  ],
+  "cta": {
+    "lead": "Wklej szkic lub upuść plik .md, aby przed publikacją sprawdzić tabele, listy zadań i bloki kodu.",
+    "text": "Zobacz podgląd Markdowna",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "GitHub Docs: podstawowa składnia pisania i formatowania",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+    },
+    {
+      "title": "GitHub Docs: porządkowanie informacji za pomocą tabel",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables"
+    },
+    {
+      "title": "GitHub Docs: tworzenie i podświetlanie bloków kodu",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks"
+    },
+    {
+      "title": "Specyfikacja GitHub Flavored Markdown",
+      "url": "https://github.github.com/gfm/"
+    },
+    {
+      "title": "Specyfikacja CommonMark 0.31.2",
+      "url": "https://spec.commonmark.org/0.31.2/"
+    }
+  ]
+}

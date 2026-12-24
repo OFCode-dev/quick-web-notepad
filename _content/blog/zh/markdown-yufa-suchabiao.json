@@ -1,0 +1,73 @@
+{
+  "slug": "markdown-yufa-suchabiao",
+  "lang": "zh",
+  "group": "markdown-cheat-sheet",
+  "title": "Markdown 语法速查表：GFM 表格与代码块",
+  "description": "Markdown 语法速查表：日常会用到的写法，加上 GFM 表格、任务列表和围栏代码块，以及常见的出错原因和预览方法。",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "markdown 语法速查表",
+    "markdown 语法大全",
+    "markdown 预览",
+    "markdown 表格语法",
+    "markdown 任务列表",
+    "markdown 代码块"
+  ],
+  "image": {
+    "file": "markdown-cheat-sheet.jpg",
+    "alt": "扁平风格插画：桌面上有一本笔记本、一张网格卡片、几个复选框和一支铅笔。",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Markdown 的常用语法归结起来就是十来个标记：`#` 表示标题，`**` 表示粗体，`-` 表示列表，`[text](https://example.com)` 表示链接，三个反引号表示代码。GitHub Flavored Markdown（GFM）在此基础上增加了表格、任务列表、删除线和自动链接。区块之间记得空一行，发布前先预览一下效果。\n\n## Markdown 基本语法\n\n| 想要的效果 | 输入内容 | 说明 |\n| :--- | :--- | :--- |\n| 标题 | `# Title` 到 `###### Title` | `#` 后面要加空格 |\n| 粗体 | `**bold**` 或 `__bold__` | |\n| 斜体 | `*italic*` 或 `_italic_` | |\n| 粗斜体 | `***both***` | |\n| 删除线 | `~~deleted~~` | 仅限 GFM |\n| 行内代码 | `` `code` `` | 单个反引号 |\n| 链接 | `[link text](https://example.com)` | |\n| 图片 | `![alt text](https://example.com/image.png)` | 替代文字写在方括号里 |\n| 无序列表 | `- item` | 也可以用 `*` 和 `+` |\n| 有序列表 | `1. item` | |\n| 引用 | `> quoted text` | |\n| 分隔线 | 单独一行写 `---` | 上方要空一行 |\n| 换行 | 行尾加 `\\` 或两个空格 | |\n| 显示符号本身 | `\\*` | 用反斜杠转义标记 |\n| 隐藏注释 | `<!-- note -->` | 渲染后不显示 |\n\n空一行即开始新段落。要链接到同一页面内的标题，用 `[text](#heading-name)`。在 GitHub 上，锚点就是标题文字转为小写、空格换成连字符、去掉标点后的结果。\n\n## GitHub Flavored Markdown 表格\n\nGFM 表格由一个表头行、一个由连字符组成的分隔行和任意数量的数据行构成。单元格之间用竖线分隔。\n\n```markdown\n| Item     | Qty | Price  |\n| :------- | :-: | -----: |\n| Notebook |  2  |  $4.50 |\n| Pen      | 10  |  $0.80 |\n```\n\n分隔行里的冒号决定对齐方式：\n\n| 分隔符 | 对齐方式 |\n| :--- | :--- |\n| `:---` | 左对齐 |\n| `:---:` | 居中 |\n| `---:` | 右对齐 |\n| `---` | 默认（通常为左对齐） |\n\n表格能否正常渲染，取决于以下规则：\n\n- 表头行和分隔行的单元格数量必须相同，否则显示出来的是纯文本，而不是表格。\n- GitHub 要求分隔行的每个单元格里至少有三个连字符。\n- 数据行的单元格可以比表头少，缺少的部分显示为空；多出的单元格会被丢弃。\n- 每行首尾的竖线可以省略。不过保留它们能让源文本更易读，建议写上。\n- 源文本中的各列不需要对齐。\n- 在 GitHub 上，表格前要空一行，否则无法渲染。\n- 表格到第一个空行处结束。\n- 要在单元格里显示竖线本身，写成 `\\|`。单元格内的行内代码也是如此。\n- 单元格里可以放链接、行内代码、粗体和斜体。\n\n## 任务列表、删除线和自动链接\n\n任务列表项就是以复选框标记开头的普通列表项：\n\n```markdown\n- [x] Write the README\n- [ ] Add screenshots\n- [ ] Publish the release\n```\n\n方括号里是空格时显示空复选框，是 `x` 时显示为已勾选。GitHub 还提到：如果任务项的内容以圆括号开头，需要在括号前加反斜杠。\n\n删除线的写法是用一个或两个波浪号把文字包起来，例如 `~~old price~~`。三个及以上的波浪号不会产生删除线效果。\n\nGFM 还会把直接写出的网址变成链接。以 `www.`、`http://` 或 `https://` 开头并跟着有效域名的文字会变成可点击的链接，末尾的英文句号、逗号等标点不会算进链接里。\n\n有些语法是 GFM 规范之外的 GitHub 扩展，各渲染器的支持情况不一。比如脚注（正文写 `text[^1]`，后文写 `[^1]: the note`）、警报（alert，即首行为 `> [!NOTE]`、`> [!TIP]`、`> [!IMPORTANT]`、`> [!WARNING]` 或 `> [!CAUTION]` 的引用块）以及 `@username` 提及。请在文字实际发布的平台上确认这些语法的效果。\n\n## 围栏代码块\n\n在代码的前一行和后一行各写三个反引号；在起始围栏后写上语言名称，即可启用语法高亮：\n\n````markdown\n```python\ndef greet(name):\n    return f\"Hello, {name}\"\n```\n````\n\n- 围栏可以是三个及以上的反引号，也可以是三个及以上的波浪号（`~~~`），但同一个围栏内不能混用这两种符号。\n- 结束围栏必须使用相同的字符，且长度不短于起始围栏。\n- 要展示本身含有三个反引号的代码块，用四个反引号把它包起来，就像上面的示例那样。\n- GitHub 根据语言名称（如 `python`、`javascript`、`json` 或 `bash`）决定高亮方式，并借助 Linguist 库把名称匹配到具体语言。\n- 代码块前后各空一行。这样源文本更易读，也能避免意外情况。\n- 缩进四个空格的行同样会形成代码块，但前面需要空一行。围栏写法更醒目，还支持语法高亮。\n\n## Markdown 常见错误\n\n- `#` 后面没加空格：`#Title` 只会显示为纯文本，应写成 `# Title`。\n- 以为按一下 Enter 就能换行：在 `.md` 文件里，单个换行会把两行并成同一段落。要分段就空一行；要在段落内换行，就在行尾加 `\\` 或两个空格。用反斜杠更稳妥，因为行尾空格看不见，很容易被误删。（GitHub 的 Issue、Pull Request 和 Discussion 是例外：在这些地方，单个换行就会显示为换行。）\n- `---` 紧贴在一行文字下面：上面那行会变成标题。想要分隔线，就在 `---` 上方空一行。\n- 表格前没有空行，或单元格数量对不上：两种情况都会让表格原样显示成一堆竖线。\n- 单元格里的竖线没有转义：单元格会被一分为二。应写成 `\\|`。\n- 代码围栏没有闭合：如果缺少结束围栏，起始围栏之后直到文档末尾的内容都会变成代码。\n- 单词内部的下划线和星号：`snake_case_name` 会原样显示，因为 `_` 在单词内部不产生强调效果；`*` 则会，所以 `file*name*` 里的“name”会变成斜体。想保留星号，就写成 `\\*` 进行转义。\n- 手动编号：有序列表只有第一个数字起作用。`1.`、`1.`、`1.` 会渲染为 1、2、3。起始数字不是 1 的列表不能直接接在段落后面开始，所以要在它前面空一行。\n- 嵌套列表没有正确嵌套：子项的缩进要使其标记与父项文字的第一个字符对齐，`- ` 下缩进两个空格，`1. ` 下缩进三个空格。\n\n## 如何边写边预览 Markdown\n\n上述错误大多一预览就能发现，赶在别人看到之前改掉。在 Quick Web Notepad 里，你编写纯文本，用一个快捷键即可切换到排版后的视图：\n\n1. 打开 [Markdown 查看器页面](/markdown-viewer/)。把文本粘贴到空白笔记中，按 Ctrl+O（Mac 上为 ⌘O）打开 `.md` 文件，或者把文件拖到页面上，内容会立即以排版后的效果显示。\n2. 按 Alt+M（Mac 上为 ⌥M）切换回文本进行编辑。\n3. 再按一次 Alt+M（Mac 上为 ⌥M）查看结果。按需重复即可。\n4. 按 Ctrl+S（Mac 上为 ⌘S）保存。在 Chrome、Edge 和其他基于 Chromium 的桌面浏览器中，经浏览器请求并获得你的授权后，“保存”会把内容写回你打开的文件；在 Firefox 和 Safari 中，则会下载一份副本。\n\nMarkdown 视图可以渲染 GitHub Flavored Markdown，包括表格、任务列表和带语法高亮的围栏代码块。渲染在你的设备上完成：文本不会上传，HTML 在显示前会经过安全过滤。嵌入的其他网站图片仍然由浏览器从相应网站加载。\n\n排版视图是只读的，编辑要在文本视图中进行。不支持导出为 PDF 或 Word，也不会在设备之间同步任何内容。警报、脚注这类 GitHub 扩展语法，请直接在 GitHub 上确认最终效果。[关于页面](/about.html)列出了其他快捷键，例如用于查找和替换的 Ctrl+F（Mac 上为 ⌘F），需要在多处修正同一个错误时很方便。",
+  "faq": [
+    {
+      "q": "如何在 Markdown 中制作表格？",
+      "a": "先写表头行，单元格之间用竖线分隔；接着写一行连字符，单元格数量与表头相同；然后写数据行。在连字符行中加冒号，可以让列左对齐、居中或右对齐。"
+    },
+    {
+      "q": "Markdown 和 GitHub Flavored Markdown 有什么区别？",
+      "a": "GitHub Flavored Markdown 以 CommonMark 为基础，增加了表格、任务列表、删除线、自动链接，以及针对部分原始 HTML 标签的过滤器，因此同一段文本在两者中的渲染结果可能不同。GitHub 网站还支持脚注、警报等额外功能，它们不属于 GFM 规范。"
+    },
+    {
+      "q": "如何在 Markdown 中换行而不另起一段？",
+      "a": "在行尾加一个反斜杠或两个空格。如果在两行之间空一行，则会开始新段落。"
+    },
+    {
+      "q": "为什么我的 Markdown 表格无法正常显示？",
+      "a": "通常是因为表头行和连字符行的单元格数量不同，或者表格前没有空行。单元格里未转义的竖线也会把列拆开。"
+    },
+    {
+      "q": "不安装任何软件，如何预览 Markdown 文件？",
+      "a": "打开一个基于浏览器的 Markdown 查看器，粘贴文本或拖入 .md 文件，即可阅读排版后的结果。在 Quick Web Notepad 中，按 Alt+M（Mac 上为 ⌥M）可在文本和预览之间切换。"
+    }
+  ],
+  "cta": {
+    "lead": "发布前，粘贴草稿或拖入 .md 文件，检查表格、任务列表和代码块是否正常。",
+    "text": "预览你的 Markdown",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "GitHub 文档：基本撰写和格式语法",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+    },
+    {
+      "title": "GitHub 文档：使用表格组织信息",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables"
+    },
+    {
+      "title": "GitHub 文档：创建和突出显示代码块",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks"
+    },
+    {
+      "title": "GitHub Flavored Markdown 规范",
+      "url": "https://github.github.com/gfm/"
+    },
+    {
+      "title": "CommonMark 规范 0.31.2",
+      "url": "https://spec.commonmark.org/0.31.2/"
+    }
+  ]
+}

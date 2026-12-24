@@ -1,0 +1,74 @@
+{
+  "slug": "markdown-spickzettel",
+  "lang": "de",
+  "group": "markdown-cheat-sheet",
+  "title": "Markdown-Spickzettel: Syntax, GFM-Tabellen und Codeblöcke",
+  "description": "Markdown-Spickzettel: Syntax für den Alltag, Tabellen, Aufgabenlisten und Codeblöcke in GitHub Flavored Markdown, typische Fehler und die Markdown-Vorschau.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "markdown spickzettel",
+    "markdown cheat sheet",
+    "markdown syntax",
+    "markdown vorschau",
+    "github flavored markdown tabelle",
+    "markdown aufgabenliste",
+    "markdown codeblock"
+  ],
+  "image": {
+    "file": "markdown-cheat-sheet.jpg",
+    "alt": "Flache Illustration eines Notizbuchs, einer Karte mit Raster, mehrerer Kontrollkästchen und eines Bleistifts auf einem Schreibtisch.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Für das meiste in Markdown genügt rund ein Dutzend Zeichen: `#` für Überschriften, `**` für Fettdruck, `-` für Listen, `[text](https://example.com)` für Links und drei Backticks für Code. GitHub Flavored Markdown (GFM) ergänzt Tabellen, Aufgabenlisten, Durchstreichungen und automatische Links. Lassen Sie zwischen Blöcken eine Leerzeile und prüfen Sie das Ergebnis in der Vorschau, bevor Sie es veröffentlichen.\n\n## Grundlegende Markdown-Syntax\n\n| Gewünschtes Ergebnis | Eingabe | Hinweis |\n| :--- | :--- | :--- |\n| Überschrift | `# Title` bis `###### Title` | Nach den `#`-Zeichen ein Leerzeichen setzen |\n| Fett | `**bold**` oder `__bold__` | |\n| Kursiv | `*italic*` oder `_italic_` | |\n| Fett und kursiv | `***both***` | |\n| Durchgestrichen | `~~deleted~~` | Nur GFM |\n| Inline-Code | `` `code` `` | Einfache Backticks |\n| Link | `[link text](https://example.com)` | |\n| Bild | `![alt text](https://example.com/image.png)` | Der Alternativtext steht in den eckigen Klammern |\n| Aufzählung | `- item` | `*` und `+` funktionieren auch |\n| Nummerierte Liste | `1. item` | |\n| Zitat (Blockquote) | `> quoted text` | |\n| Horizontale Linie | `---` in einer eigenen Zeile | Darüber eine Leerzeile lassen |\n| Zeilenumbruch | Zeile mit `\\` oder zwei Leerzeichen beenden | |\n| Zeichen wörtlich anzeigen | `\\*` | Ein Backslash maskiert das Zeichen |\n| Unsichtbarer Kommentar | `<!-- note -->` | Wird in der Darstellung nicht angezeigt |\n\nEine Leerzeile beginnt einen neuen Absatz. Um auf eine Überschrift derselben Seite zu verlinken, verwenden Sie `[text](#heading-name)`. Auf GitHub ist der Anker die Überschrift in Kleinbuchstaben, wobei Leerzeichen zu Bindestrichen werden und Satzzeichen entfallen.\n\n## Tabellen in GitHub Flavored Markdown\n\nEine GFM-Tabelle besteht aus einer Kopfzeile, einer Trennzeile aus Bindestrichen und beliebig vielen Datenzeilen. Senkrechte Striche (Pipes) trennen die Zellen.\n\n```markdown\n| Item     | Qty | Price  |\n| :------- | :-: | -----: |\n| Notebook |  2  |  $4.50 |\n| Pen      | 10  |  $0.80 |\n```\n\nDoppelpunkte in der Trennzeile legen die Ausrichtung fest:\n\n| Trennmarkierung | Ausrichtung |\n| :--- | :--- |\n| `:---` | Linksbündig |\n| `:---:` | Zentriert |\n| `---:` | Rechtsbündig |\n| `---` | Standard (meist linksbündig) |\n\nDiese Regeln entscheiden, ob eine Tabelle dargestellt wird:\n\n- Kopfzeile und Trennzeile müssen gleich viele Zellen haben. Andernfalls erhalten Sie reinen Text statt einer Tabelle.\n- GitHub verlangt in jeder Zelle der Trennzeile mindestens drei Bindestriche.\n- Datenzeilen dürfen weniger Zellen haben als die Kopfzeile, die fehlenden Zellen bleiben dann leer. Überzählige Zellen werden verworfen.\n- Die Pipes am Anfang und Ende jeder Zeile sind optional. Sie machen den Quelltext lesbarer, behalten Sie sie also bei.\n- Die Spalten müssen im Quelltext nicht bündig untereinanderstehen.\n- Auf GitHub muss vor der Tabelle eine Leerzeile stehen, sonst wird sie nicht dargestellt.\n- Die Tabelle endet an der ersten Leerzeile.\n- Um eine Pipe wörtlich in einer Zelle anzuzeigen, schreiben Sie `\\|`. Das gilt auch für Inline-Code innerhalb einer Zelle.\n- Zellen können Links, Inline-Code sowie fetten und kursiven Text enthalten.\n\n## Aufgabenlisten, Durchstreichen und Autolinks\n\nEin Eintrag einer Aufgabenliste ist ein normaler Listeneintrag, der mit einer Kontrollkästchen-Markierung beginnt:\n\n```markdown\n- [x] Write the README\n- [ ] Add screenshots\n- [ ] Publish the release\n```\n\nEin Leerzeichen zwischen den eckigen Klammern ergibt ein leeres Kästchen, ein `x` ein angehaktes. GitHub weist darauf hin: Beginnt ein Aufgabeneintrag mit einer runden Klammer, muss vor der Klammer ein Backslash stehen.\n\nZum Durchstreichen setzen Sie vor und hinter den Text je eine oder zwei Tilden: `~~old price~~`. Mit drei oder mehr Tilden wird nichts durchgestrichen.\n\nGFM macht außerdem aus bloßen Webadressen Links. Beginnt ein Text mit `www.`, `http://` oder `https://` und folgt darauf eine gültige Domain, wird er anklickbar. Abschließende Satzzeichen wie Punkt oder Komma bleiben außerhalb des Links.\n\nManche Syntaxelemente sind GitHub-Erweiterungen, die nicht zur GFM-Spezifikation gehören, und werden je nach Renderer unterschiedlich unterstützt. Beispiele sind Fußnoten (`text[^1]` mit `[^1]: the note` weiter unten), Hinweisboxen bzw. Alerts (ein Zitatblock, dessen erste Zeile `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]` oder `> [!CAUTION]` lautet) und Erwähnungen mit `@username`. Prüfen Sie diese Elemente dort, wo Ihr Text veröffentlicht wird.\n\n## Codeblöcke mit Begrenzung (Fenced Code Blocks)\n\nSetzen Sie vor und nach dem Code eine Zeile mit drei Backticks als Begrenzung (Fence). Für die Syntaxhervorhebung ergänzen Sie hinter der öffnenden Begrenzung den Namen der Sprache:\n\n````markdown\n```python\ndef greet(name):\n    return f\"Hello, {name}\"\n```\n````\n\n- Eine Begrenzung besteht aus drei oder mehr Backticks oder aus drei oder mehr Tilden (`~~~`). Beide Zeichen lassen sich in einer Begrenzung nicht mischen.\n- Die schließende Begrenzung muss aus demselben Zeichen bestehen und mindestens so lang sein wie die öffnende.\n- Um einen Block zu zeigen, der selbst dreifache Backticks enthält, umschließen Sie ihn mit vier Backticks, wie im Beispiel oben.\n- GitHub wählt die Hervorhebung anhand des Sprachnamens aus (zum Beispiel `python`, `javascript`, `json` oder `bash`). Mit seiner Bibliothek Linguist ordnet es den Namen einer Sprache zu.\n- Lassen Sie vor und nach dem Block eine Leerzeile. Das macht den Quelltext lesbarer und erspart Überraschungen.\n- Auch Zeilen, die mit vier Leerzeichen eingerückt sind, ergeben einen Codeblock, brauchen aber davor eine Leerzeile. Begrenzungen sind leichter zu erkennen und unterstützen die Syntaxhervorhebung.\n\n## Häufige Markdown-Fehler\n\n- Kein Leerzeichen nach `#`: `#Title` bleibt reiner Text. Schreiben Sie `# Title`.\n- Die Erwartung, dass die Eingabetaste die Zeile umbricht: In `.md`-Dateien verbindet ein einfacher Zeilenumbruch beide Zeilen zu einem Absatz. Für einen neuen Absatz verwenden Sie eine Leerzeile. Für einen Zeilenumbruch innerhalb eines Absatzes beenden Sie die Zeile mit `\\` oder zwei Leerzeichen. Der Backslash ist sicherer, weil Leerzeichen am Zeilenende unsichtbar sind und leicht versehentlich gelöscht werden. (Issues, Pull Requests und Diskussionen auf GitHub sind eine Ausnahme: Dort wird ein einfacher Zeilenumbruch auch als Umbruch angezeigt.)\n- `---` direkt unter einer Textzeile: Dadurch wird die Zeile darüber zur Überschrift. Lassen Sie über `---` eine Leerzeile, wenn Sie eine horizontale Linie möchten.\n- Eine Tabelle ohne Leerzeile davor oder mit nicht übereinstimmender Zellenzahl: In beiden Fällen bleiben statt der Tabelle nur die nackten Pipes stehen.\n- Eine nicht maskierte Pipe in einer Zelle: Sie teilt die Zelle in zwei Zellen. Schreiben Sie `\\|`.\n- Eine nicht geschlossene Code-Begrenzung: Fehlt die schließende Begrenzung, wird alles nach der öffnenden Begrenzung zu Code, und zwar bis zum Ende des Dokuments.\n- Unterstriche und Sternchen in Wörtern: `snake_case_name` bleibt unverändert, weil `_` innerhalb eines Wortes keine Hervorhebung erzeugt. `*` tut das sehr wohl, sodass bei `file*name*` das „name“ kursiv erscheint. Maskieren Sie das Zeichen als `\\*`, wenn Sie das Sternchen sehen möchten.\n- Von Hand nummerieren: Bei einer nummerierten Liste zählt nur die erste Zahl. `1.`, `1.`, `1.` wird als 1, 2, 3 dargestellt. Eine Liste, die mit einer anderen Zahl als 1 beginnt, kann keinen Absatz unterbrechen, setzen Sie also eine Leerzeile davor.\n- Verschachtelte Listen, die sich nicht verschachteln: Rücken Sie den untergeordneten Eintrag so ein, dass sein Listenzeichen unter dem ersten Buchstaben des übergeordneten Eintragstextes steht, also um zwei Leerzeichen bei `- ` und um drei bei `1. `.\n\n## Markdown-Vorschau direkt beim Schreiben\n\nEine Vorschau deckt die meisten dieser Fehler auf, bevor andere sie sehen. In Quick Web Notepad schreiben Sie reinen Text und wechseln mit einer Tastenkombination in die formatierte Ansicht:\n\n1. Öffnen Sie die [Seite mit dem Markdown-Viewer](/markdown-viewer/). Fügen Sie Text in eine leere Notiz ein, drücken Sie Strg+O (⌘O am Mac), um eine `.md`-Datei zu öffnen, oder ziehen Sie eine auf die Seite. Der Inhalt erscheint sofort formatiert.\n2. Drücken Sie Alt+M (⌥M am Mac), um zum Text zurückzuwechseln und ihn zu bearbeiten.\n3. Drücken Sie erneut Alt+M (⌥M am Mac), um das Ergebnis zu prüfen. Wiederholen Sie das so oft wie nötig.\n4. Speichern Sie mit Strg+S (⌘S am Mac). In Chrome, Edge und anderen Chromium-Browsern auf dem Desktop schreibt „Speichern“ die Änderungen in die geöffnete Datei zurück, nachdem der Browser Sie um Erlaubnis gefragt hat. In Firefox und Safari wird stattdessen eine Kopie heruntergeladen.\n\nDie Markdown-Ansicht stellt GitHub Flavored Markdown dar, einschließlich Tabellen, Aufgabenlisten und Codeblöcken mit Syntaxhervorhebung. Die Darstellung erfolgt auf Ihrem Gerät: Der Text wird nicht hochgeladen, und das HTML wird vor der Anzeige bereinigt. Bilder, die von anderen Websites eingebunden sind, lädt Ihr Browser dennoch von diesen Websites.\n\nDie formatierte Ansicht ist schreibgeschützt, bearbeitet wird also in der Textansicht. Es gibt keinen Export als PDF oder Word-Datei, und zwischen Geräten wird nichts synchronisiert. Bei GitHub-Erweiterungen wie Hinweisboxen oder Fußnoten prüfen Sie das Endergebnis direkt auf GitHub. Die [Über-Seite](/about.html) listet die übrigen Tastenkombinationen auf, etwa Strg+F (⌘F am Mac) zum Suchen und Ersetzen. Das hilft, wenn Sie denselben Fehler an vielen Stellen beheben müssen.",
+  "faq": [
+    {
+      "q": "Wie erstellt man eine Tabelle in Markdown?",
+      "a": "Schreiben Sie eine Kopfzeile, deren Zellen durch Pipes getrennt sind, darunter eine Zeile aus Bindestrichen mit gleich vielen Zellen und dann die Datenzeilen. Mit Doppelpunkten in der Bindestrichzeile richten Sie Spalten linksbündig, zentriert oder rechtsbündig aus."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Markdown und GitHub Flavored Markdown?",
+      "a": "GitHub Flavored Markdown baut auf CommonMark auf und ergänzt Tabellen, Aufgabenlisten, Durchstreichungen, Autolinks und einen Filter für bestimmte Roh-HTML-Tags. Derselbe Text kann daher unterschiedlich dargestellt werden. GitHub unterstützt auf seiner Website außerdem Extras wie Fußnoten und Hinweisboxen (Alerts), die nicht zur GFM-Spezifikation gehören."
+    },
+    {
+      "q": "Wie mache ich in Markdown einen Zeilenumbruch, ohne einen neuen Absatz zu beginnen?",
+      "a": "Beenden Sie die Zeile mit einem Backslash oder mit zwei Leerzeichen. Eine Leerzeile zwischen zwei Zeilen beginnt dagegen einen neuen Absatz."
+    },
+    {
+      "q": "Warum wird meine Markdown-Tabelle nicht angezeigt?",
+      "a": "Meist haben Kopfzeile und Bindestrichzeile unterschiedlich viele Zellen, oder vor der Tabelle fehlt eine Leerzeile. Auch eine nicht maskierte Pipe in einer Zelle kann die Spalten aufteilen."
+    },
+    {
+      "q": "Wie kann ich eine Markdown-Datei in der Vorschau ansehen, ohne etwas zu installieren?",
+      "a": "Öffnen Sie einen Markdown-Viewer im Browser, fügen Sie den Text ein oder ziehen Sie die .md-Datei hinein und lesen Sie das formatierte Ergebnis. In Quick Web Notepad wechseln Sie mit Alt+M (⌥M am Mac) zwischen Text und Vorschau."
+    }
+  ],
+  "cta": {
+    "lead": "Fügen Sie Ihren Entwurf ein oder ziehen Sie eine .md-Datei hinein und prüfen Sie Tabellen, Aufgabenlisten und Codeblöcke vor dem Veröffentlichen.",
+    "text": "Markdown-Vorschau öffnen",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "GitHub Docs: Basic writing and formatting syntax",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+    },
+    {
+      "title": "GitHub Docs: Organizing information with tables",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables"
+    },
+    {
+      "title": "GitHub Docs: Creating and highlighting code blocks",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks"
+    },
+    {
+      "title": "GitHub Flavored Markdown Spec",
+      "url": "https://github.github.com/gfm/"
+    },
+    {
+      "title": "CommonMark Spec 0.31.2",
+      "url": "https://spec.commonmark.org/0.31.2/"
+    }
+  ]
+}
