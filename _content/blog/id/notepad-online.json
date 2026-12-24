@@ -1,0 +1,72 @@
+{
+  "slug": "notepad-online",
+  "lang": "id",
+  "group": "bloco-de-notas-online",
+  "title": "Notepad Online: Cara Pakai Tanpa Daftar dan Offline",
+  "description": "Cara memakai notepad online gratis tanpa daftar: di mana teks disimpan, cara buka dan simpan file .txt, serta penggunaan offline dan di HP.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "notepad online",
+    "notepad online gratis",
+    "catatan online",
+    "editor teks online",
+    "notepad online tanpa daftar"
+  ],
+  "image": {
+    "file": "bloco-de-notas-online.jpg",
+    "alt": "Ilustrasi laptop yang terbuka di samping buku catatan, pensil, dan ponsel di atas meja.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Notepad online adalah editor teks sederhana yang berjalan di browser: Anda bisa mengetik, membuka, dan menyimpan file .txt tanpa menginstal apa pun. Di Quick Web Notepad tidak ada pendaftaran, dan teks tetap berada di browser Anda, tidak dikirim ke server. Jika ingin menyimpan sesuatu untuk seterusnya, simpan sebagai file .txt di perangkat Anda.\n\n## Cara mulai tanpa daftar\n\n1. Buka [notepad online versi bahasa Portugis](/pt/).\n2. Klik area teks, lalu mulai mengetik.\n3. Pantau statistik teks Anda: editor menampilkan jumlah kata, jumlah karakter, dan posisi kursor.\n\nAnda tidak akan dimintai email, kata sandi, atau akun. Quick Web Notepad gratis dan open source (lisensi MIT). Situs ini menampilkan iklan Google AdSense, di antaranya sebuah strip tipis tepat di bawah editor.\n\nSetiap tab menyimpan satu dokumen saja. Jika Anda memerlukan dua catatan sekaligus, buka dua tab.\n\n## Di mana teks disimpan\n\n- **Di tab yang terbuka:** teks tetap ada saat Anda memuat ulang halaman, karena disimpan di `sessionStorage` milik tab tersebut. Tab baru dimulai dalam keadaan kosong.\n- **Setelah tab ditutup:** catatan masuk ke `localStorage` di browser ini. Daya tampungnya hingga 30 catatan. Catatan dengan lebih dari satu juta karakter tidak disimpan. Anda dapat membuka kembali atau menghapus catatan tersebut dari menu catatan terbaru, dan fitur penyimpanan ini bisa dimatikan.\n- **Di server:** tidak ada apa pun. Quick Web Notepad tidak punya backend, sehingga teks diproses di browser dan tidak keluar dari sana. Rinciannya ada di [kebijakan privasi](/privacy.html).\n\nKarena itu, catatan Anda terikat pada browser ini, di perangkat ini. Catatan tidak muncul di ponsel, di browser lain, atau di komputer lain. Tidak ada sinkronisasi maupun cadangan cloud.\n\nDi jendela samaran atau pribadi, umur data lebih pendek. Menurut [dokumentasi localStorage di MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage), data sesi pribadi dihapus saat Anda menutup tab pribadi terakhir. Jika teksnya penting, simpan sebagai file.\n\n## Cara membuka dan menyimpan file .txt\n\n1. Tekan Ctrl+O (⌘O di Mac), lalu pilih file. Anda juga bisa menyeret file dan melepaskannya di bagian mana pun pada halaman.\n2. Edit teksnya.\n3. Tekan Ctrl+S (⌘S di Mac) untuk menyimpan.\n\nApa yang terjadi saat menyimpan bergantung pada browser:\n\n| Browser | Yang dilakukan Ctrl+S (⌘S) |\n|---|---|\n| Chrome, Edge, dan browser Chromium lainnya di komputer | Menulis langsung ke file yang Anda buka, setelah browser meminta izin Anda |\n| Firefox dan Safari | Mengunduh salinan file |\n\nPenyimpanan langsung ini memakai File System Access API (akses ke sistem file). [Halaman MDN tentang showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) menggolongkan API ini sebagai fitur dengan ketersediaan terbatas, tanpa dukungan di beberapa browser yang paling banyak dipakai. Di Firefox dan Safari, periksa salinan yang diunduh, lalu ganti file lama jika perlu.\n\nJika Anda menginstal aplikasinya di browser Chromium pada komputer, Anda bisa membuka file .txt, .log, .md, .markdown, .csv, dan .json langsung lewat menu \"Buka dengan\" di sistem.\n\n## Penggunaan offline dan instalasi sebagai aplikasi\n\nSetelah kunjungan pertama, notepad ini bisa dipakai tanpa internet. Cukup buka alamat yang sama di browser yang sama.\n\nJika diinstal sebagai aplikasi, notepad mendapat ikon sendiri dan terbuka di jendela terpisah. Untuk Chrome di komputer, [bantuan Google Chrome tentang aplikasi web](https://support.google.com/chrome/answer/9658361?hl=pt-BR) menjelaskan dua cara:\n\n1. Buka situsnya di Chrome.\n2. Klik ikon **Instal** di kanan atas kolom URL. Cara lain: buka menu **Lainnya**, lalu pilih **Transmisikan, simpan, dan bagikan** > **Instal halaman sebagai aplikasi...**.\n3. Ikuti petunjuk di layar.\n\nDi Edge, opsi instal juga ada di kolom URL atau di menu.\n\nDi Android dengan Chrome, langkah-langkahnya ada di [bantuan Chrome untuk Android](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid):\n\n1. Buka situsnya di Chrome.\n2. Ketuk **Lainnya** (tiga titik ⋮ di sebelah kanan kolom URL).\n3. Ketuk **Instal dan buat pintasan**, lalu **Instal**.\n4. Ikuti petunjuk di layar.\n\nUntuk menghapusnya, buka **Setelan** > **Aplikasi** > **Lihat semua aplikasi**, ketuk ikon aplikasinya, lalu ketuk **Uninstal**.\n\nDi iPhone, ikuti langkah-langkah dalam [panduan Apple untuk mengubah situs web menjadi app di Safari](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios):\n\n1. Buka situsnya di Safari.\n2. Ketuk **Menu Halaman**, lalu ketuk **Bagikan**. Jika tata letak tab berada di Bawah atau Atas, langsung ketuk **Bagikan**.\n3. Ketuk **Tambah ke Layar Utama**. Jika opsinya tidak muncul, gulir ke bagian bawah daftar, ketuk **Edit Tindakan**, lalu tambahkan opsi tersebut.\n4. Nyalakan **Buka sebagai App Web**, lalu ketuk **Tambah**.\n\nDi iPad, caranya sama: Bagikan, lalu Tambah ke Layar Utama.\n\n## Notepad online di HP\n\nDi ponsel, notepad ini berguna untuk catatan cepat, misalnya daftar belanja, nomor referensi layanan, atau teks yang akan Anda tempel di aplikasi lain. Aturan penyimpanannya sama: catatan tetap berada di browser ponsel dan tidak muncul di komputer.\n\nUntuk memindahkan teks dari ponsel ke komputer, salin teksnya lalu kirim lewat aplikasi pesan atau email yang sudah Anda pakai. Jika Anda menginstal situs ini lewat Chrome di Android atau menambahkannya ke Layar Utama di iPhone seperti dijelaskan di atas, notepad bisa dibuka dengan satu ketukan.\n\nQuick Web Notepad tidak memiliki pemeriksa ejaan sendiri. Pemeriksa ejaan milik browser atau keyboard mungkin berfungsi.\n\n## Fitur yang membantu selain mengetik\n\n- **Cari dan ganti:** Ctrl+F (⌘F di Mac). Mendukung pencocokan huruf besar/kecil dan ekspresi reguler. Anda bisa mengganti satu temuan atau semuanya. Enter dan Shift+Enter berpindah dari satu temuan ke temuan lain.\n- **Tampilan Markdown:** Alt+M (⌥M di Mac). Menampilkan teks berformat, dengan tabel, daftar tugas, dan blok kode, tetapi hanya untuk dibaca. [Halaman penampil Markdown](/markdown-viewer/) langsung menampilkan versi berformat dari teks yang Anda buka, seret dan lepas, atau tempel ke catatan kosong.\n- **Penyorotan sintaks:** Ctrl+Shift+H (⌘⇧H di Mac). Mewarnai JavaScript, Python, HTML, CSS, JSON, SQL, shell, C, dan Markdown, juga hanya untuk dibaca.\n- **Mode terkunci:** Ctrl+Shift+L (⌘⇧L di Mac). Mencegah pengetikan, penempelan, penggantian, dan pengosongan teks. Perhatian: menekan Esc tiga kali saat mode ini aktif akan membuka kunci dan menghapus teks.\n- **Bersihkan semua:** Esc dua kali. Simpan dulu jika teksnya penting.\n- **Bungkus kata:** Alt+Z (⌥Z di Mac).\n- **Zoom:** Ctrl+= (⌘= di Mac) untuk memperbesar, Ctrl+− (⌘− di Mac) untuk memperkecil, dan Ctrl+0 (⌘0 di Mac) untuk kembali ke ukuran default.\n- **Salin semua atau teks terpilih:** Ctrl+Shift+C (⌘⇧C di Mac).\n- **Tema:** tersedia tema terang dan gelap.\n\nDaftar lengkap pintasan keyboard ada di [halaman Tentang Quick Web Notepad](/pt/sobre.html).\n\n## Kapan memakai notepad online dan kapan tidak\n\n| Situasi | Cocok? | Yang perlu dilakukan |\n|---|---|---|\n| Draf cepat atau menempel teks untuk menghilangkan format | Ya | Ketik atau tempel, lalu salin kembali |\n| Mengedit .txt, .log, .csv, atau .json | Ya | Buka dengan Ctrl+O (⌘O) dan simpan dengan Ctrl+S (⌘S) |\n| Bekerja tanpa internet | Ya, setelah kunjungan pertama | Instal aplikasinya agar bisa dibuka dari ikon, bahkan tanpa internet |\n| Teks sensitif di komputer bersama | Dengan hati-hati | Matikan fitur penyimpanan catatan atau hapus catatan dari menu catatan terbaru |\n| Melihat catatan yang sama di beberapa perangkat | Tidak | Tidak ada sinkronisasi: simpan file lalu pindahkan |\n| Berbagi lewat tautan atau mengedit bersama orang lain | Tidak | Gunakan alat kolaborasi |\n| Dokumen berformat, PDF, atau Word | Tidak | Gunakan pengolah kata |",
+  "faq": [
+    {
+      "q": "Apakah notepad online menyimpan teks secara otomatis?",
+      "a": "Ya, di browser itu sendiri. Teks di tab tetap ada saat halaman dimuat ulang, dan catatan dari tab yang sudah ditutup disimpan di browser ini (hingga 30). Ini bukan pengganti cadangan: simpan file .txt untuk hal yang penting."
+    },
+    {
+      "q": "Apakah saya perlu membuat akun untuk memakai Quick Web Notepad?",
+      "a": "Tidak. Tidak ada pendaftaran, login, ataupun email. Anda cukup membuka halaman dan mulai mengetik."
+    },
+    {
+      "q": "Bisakah saya melihat catatan di ponsel dan komputer?",
+      "a": "Tidak. Catatan hanya ada di browser tempat catatan itu ditulis, tanpa sinkronisasi atau cloud. Untuk memindahkan teks dari satu perangkat ke perangkat lain, simpan sebagai file atau salin lalu kirim teksnya."
+    },
+    {
+      "q": "Apakah notepad online bisa dipakai tanpa internet?",
+      "a": "Bisa, setelah Anda membuka situsnya minimal sekali saat tersambung ke internet. Menginstalnya sebagai aplikasi di komputer atau Android, atau menambahkannya ke Layar Utama di iPhone, memudahkan Anda membukanya secara offline."
+    },
+    {
+      "q": "Mengapa Ctrl+S (⌘S di Mac) mengunduh file baru, bukan menyimpan ke file asli?",
+      "a": "Di Firefox dan Safari, Ctrl+S (⌘S di Mac) mengunduh salinan karena kedua browser tersebut tidak menyediakan penyimpanan langsung ke file di sistem. Di Chrome, Edge, dan browser Chromium lainnya di komputer, perubahan disimpan langsung ke file yang dibuka setelah Anda memberi izin."
+    }
+  ],
+  "cta": {
+    "lead": "Untuk membuat catatan sekarang, tanpa daftar dan tanpa menginstal apa pun, buka editor di browser Anda.",
+    "text": "Buka notepad",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Bantuan Google Chrome: menggunakan aplikasi web (komputer)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR"
+    },
+    {
+      "title": "Bantuan Google Chrome: menggunakan aplikasi web (Android)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "title": "Dukungan Apple: mengubah situs web menjadi app di Safari di iPhone",
+      "url": "https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios"
+    }
+  ]
+}

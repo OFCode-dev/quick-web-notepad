@@ -1,0 +1,72 @@
+{
+  "slug": "notizblock-online",
+  "lang": "de",
+  "group": "bloco-de-notas-online",
+  "title": "Notizblock online: ohne Anmeldung und offline nutzen",
+  "description": "Notizblock online kostenlos und ohne Anmeldung nutzen: wo Ihr Text gespeichert wird, .txt-Dateien öffnen und speichern, offline und am Handy arbeiten.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "notizblock online",
+    "online notizblock kostenlos",
+    "notepad online",
+    "online texteditor",
+    "notizblock online ohne anmeldung"
+  ],
+  "image": {
+    "file": "bloco-de-notas-online.jpg",
+    "alt": "Illustration eines aufgeklappten Laptops neben einem Notizblock aus Papier, einem Bleistift und einem Smartphone auf einem Tisch.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Ein Online-Notizblock ist ein einfacher Texteditor, der im Browser läuft: Sie tippen, öffnen und speichern .txt-Dateien, ohne etwas zu installieren. Bei Quick Web Notepad gibt es keine Anmeldung, und Ihr Text bleibt in Ihrem Browser, statt auf einen Server zu wandern. Was Sie dauerhaft behalten möchten, speichern Sie als .txt-Datei auf Ihrem Gerät.\n\n## Ohne Anmeldung loslegen\n\n1. Öffnen Sie [den Online-Notizblock](/pt/).\n2. Klicken Sie in das Textfeld und beginnen Sie zu tippen.\n3. Behalten Sie die Zahlen zum Text im Blick: Der Editor zeigt die Anzahl der Wörter und Zeichen sowie die Cursorposition an.\n\nNiemand fragt nach E-Mail-Adresse, Passwort oder Konto. Quick Web Notepad ist kostenlos und Open Source (MIT-Lizenz). Die Website zeigt Anzeigen von Google AdSense, darunter einen schmalen Streifen direkt unter dem Editor.\n\nJeder Tab enthält nur ein Dokument. Wenn Sie zwei Notizen gleichzeitig brauchen, öffnen Sie zwei Tabs.\n\n## Wo Ihr Text gespeichert wird\n\n- **Im geöffneten Tab:** Der Text bleibt erhalten, wenn Sie die Seite neu laden, weil er im `sessionStorage` des Tabs liegt. Ein neuer Tab ist zunächst leer.\n- **Nach dem Schließen des Tabs:** Die Notiz wandert in den `localStorage` dieses Browsers. Dort haben bis zu 30 Notizen Platz. Notizen mit mehr als einer Million Zeichen werden nicht aufbewahrt. Im Menü der letzten Notizen können Sie diese Notizen wieder öffnen oder löschen, und Sie können das Aufbewahren auch abschalten.\n- **Auf dem Server:** nichts. Quick Web Notepad hat kein Backend. Der Text wird also im Browser verarbeitet und verlässt ihn nicht. Einzelheiten stehen in der [Datenschutzerklärung](/privacy.html).\n\nDie Notizen sind deshalb an diesen Browser auf diesem Gerät gebunden. Sie erscheinen weder auf dem Handy noch in einem anderen Browser oder auf einem anderen Computer. Es gibt weder eine Synchronisierung noch ein Cloud-Backup.\n\nIn einem privaten Fenster (Inkognitomodus) bleiben die Daten weniger lange erhalten. Laut der [MDN-Dokumentation zu localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) werden die Daten einer privaten Sitzung gelöscht, sobald Sie den letzten privaten Tab schließen. Ist der Text wichtig, speichern Sie ihn als Datei.\n\n## .txt-Dateien öffnen und speichern\n\n1. Drücken Sie Strg+O (⌘O auf dem Mac) und wählen Sie die Datei aus. Alternativ ziehen Sie die Datei auf die Seite und lassen sie an einer beliebigen Stelle los.\n2. Bearbeiten Sie den Text.\n3. Drücken Sie Strg+S (⌘S auf dem Mac), um zu speichern.\n\nWas beim Speichern passiert, hängt vom Browser ab:\n\n| Browser | Das bewirkt Strg+S (⌘S) |\n|---|---|\n| Chrome, Edge und andere Chromium-Browser auf dem Computer | Schreibt direkt in die geöffnete Datei, nachdem der Browser um Ihre Erlaubnis gebeten hat |\n| Firefox und Safari | Lädt eine Kopie der Datei herunter |\n\nDas direkte Speichern nutzt die File System Access API (Zugriff auf das Dateisystem). Die [MDN-Seite zu showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) stuft diese API als eingeschränkt verfügbar ein: In einigen der meistgenutzten Browser fehlt die Unterstützung. Prüfen Sie in Firefox und Safari die heruntergeladene Kopie und ersetzen Sie bei Bedarf die alte Datei.\n\nWenn Sie die App in einem Chromium-Browser auf dem Computer installieren, können Sie .txt-, .log-, .md-, .markdown-, .csv- und .json-Dateien direkt über das Menü „Öffnen mit“ Ihres Systems öffnen.\n\n## Offline nutzen und als App installieren\n\nNach dem ersten Besuch funktioniert der Notizblock auch ohne Internet. Öffnen Sie dazu einfach dieselbe Adresse im selben Browser.\n\nAls App installiert, bekommt er ein eigenes Symbol und öffnet sich in einem separaten Fenster. Für Chrome auf dem Computer beschreibt die [Google-Chrome-Hilfe zu Web-Apps](https://support.google.com/chrome/answer/9658361?hl=pt-BR) zwei Wege:\n\n1. Öffnen Sie die Website in Chrome.\n2. Klicken Sie rechts oben in der Adressleiste auf das Symbol **Installieren**. Alternativ öffnen Sie das Menü **Mehr** und wählen **Streamen, speichern und teilen** > **Seite als App installieren…**.\n3. Folgen Sie der Anleitung auf dem Bildschirm.\n\nIn Edge finden Sie die Option zum Installieren ebenfalls in der Adressleiste oder im Menü.\n\nFür Android stehen die Schritte für Chrome in der [Chrome-Hilfe für Android](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid):\n\n1. Öffnen Sie die Website in Chrome.\n2. Tippen Sie auf **Mehr** (die drei Punkte ⋮ rechts neben der Adressleiste).\n3. Tippen Sie auf **Installieren und Verknüpfung erstellen** und dann auf **Installieren**.\n4. Folgen Sie der Anleitung auf dem Bildschirm.\n\nZum Entfernen öffnen Sie **Einstellungen** > **Apps** > **Alle Apps anzeigen**, tippen auf das Symbol der App und dann auf **Deinstallieren**.\n\nAuf dem iPhone folgen Sie den Schritten aus der [Apple-Anleitung, mit der Sie in Safari eine Website in eine App verwandeln](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios):\n\n1. Öffnen Sie die Website in Safari.\n2. Tippen Sie auf **Seitenmenü** und dann auf **Teilen**. Ist für die Tabs das Layout „Unten“ oder „Oben“ eingestellt, tippen Sie direkt auf **Teilen**.\n3. Tippen Sie auf **Zu Home-Bildschirm hinzufügen**. Fehlt die Option, scrollen Sie ans Ende der Liste, tippen Sie auf **Aktionen bearbeiten** und nehmen Sie die Option auf.\n4. Aktivieren Sie **Als Web-App öffnen** und tippen Sie auf **Hinzufügen**.\n\nAuf dem iPad ist der Weg derselbe: erst „Teilen“, dann „Zu Home-Bildschirm hinzufügen“.\n\n## Notizblock online auf dem Handy\n\nAuf dem Handy eignet sich der Notizblock für schnelle Notizen, etwa eine Einkaufsliste, eine Vorgangsnummer oder einen Text, den Sie in eine andere App einfügen möchten. Für die Speicherung gilt dieselbe Regel: Die Notiz bleibt im Browser des Handys und erscheint nicht auf dem Computer.\n\nUm einen Text vom Handy auf den Computer zu bringen, kopieren Sie ihn und schicken ihn über die Messenger- oder E-Mail-App, die Sie ohnehin nutzen. Wenn Sie die Website wie oben beschrieben unter Android über Chrome installieren oder auf dem iPhone zum Home-Bildschirm hinzufügen, öffnet sich der Notizblock mit einem Fingertipp.\n\nQuick Web Notepad hat keine eigene Rechtschreibprüfung. Die Rechtschreibprüfung des Browsers oder der Tastatur kann funktionieren.\n\n## Funktionen, die über das reine Tippen hinausgehen\n\n- **Suchen und Ersetzen:** Strg+F (⌘F auf dem Mac). Auf Wunsch wird die Groß-/Kleinschreibung beachtet, auch reguläre Ausdrücke sind möglich. Sie ersetzen einen Treffer oder alle. Mit Eingabetaste und Umschalt+Eingabetaste springen Sie von Treffer zu Treffer.\n- **Markdown-Ansicht:** Alt+M (⌥M auf dem Mac). Zeigt den Text formatiert an, mit Tabellen, Aufgabenlisten und Codeblöcken, allerdings nur zum Lesen. Die [Seite mit dem Markdown-Viewer](/markdown-viewer/) zeigt Text, den Sie in einer leeren Notiz öffnen, ablegen oder einfügen, gleich formatiert an.\n- **Syntaxhervorhebung:** Strg+Umschalt+H (⌘⇧H auf dem Mac). Färbt JavaScript, Python, HTML, CSS, JSON, SQL, Shell, C und Markdown ein, ebenfalls nur zum Lesen.\n- **Sperrmodus:** Strg+Umschalt+L (⌘⇧L auf dem Mac). Verhindert Tippen, Einfügen, Ersetzen und Leeren. Achtung: Wenn Sie im Sperrmodus dreimal Esc drücken, wird die Sperre aufgehoben und der Text gelöscht.\n- **Alles löschen:** zweimal Esc. Speichern Sie vorher, wenn der Text wichtig ist.\n- **Zeilenumbruch:** Alt+Z (⌥Z auf dem Mac).\n- **Zoom:** Strg+= (⌘= auf dem Mac) zum Vergrößern, Strg+− (⌘− auf dem Mac) zum Verkleinern und Strg+0 (⌘0 auf dem Mac) zum Zurücksetzen.\n- **Alles oder die Auswahl kopieren:** Strg+Umschalt+C (⌘⇧C auf dem Mac).\n- **Designs:** Es gibt ein helles und ein dunkles Design.\n\nDie vollständige Liste der Tastenkombinationen finden Sie auf der [Über-Seite von Quick Web Notepad](/pt/sobre.html).\n\n## Wann sich ein Online-Notizblock eignet und wann nicht\n\n| Situation | Geeignet? | Was tun |\n|---|---|---|\n| Schneller Entwurf oder Text einfügen, um die Formatierung zu entfernen | Ja | Tippen oder einfügen und wieder herauskopieren |\n| .txt, .log, .csv oder .json bearbeiten | Ja | Mit Strg+O (⌘O) öffnen und mit Strg+S (⌘S) speichern |\n| Ohne Internet arbeiten | Ja, nach dem ersten Besuch | App installieren und über das Symbol öffnen, auch ohne Internet |\n| Sensibler Text auf einem gemeinsam genutzten Computer | Mit Vorsicht | Das Aufbewahren von Notizen abschalten oder die Notizen im Menü der letzten Notizen löschen |\n| Dieselbe Notiz auf mehreren Geräten sehen | Nein | Es gibt keine Synchronisierung: Datei speichern und übertragen |\n| Per Link teilen oder gemeinsam bearbeiten | Nein | Ein Tool für die Zusammenarbeit verwenden |\n| Formatiertes Dokument, PDF oder Word | Nein | Eine Textverarbeitung verwenden |",
+  "faq": [
+    {
+      "q": "Speichert der Online-Notizblock den Text automatisch?",
+      "a": "Ja, im Browser selbst. Der Text des Tabs bleibt beim Neuladen der Seite erhalten, und Notizen aus geschlossenen Tabs werden in diesem Browser aufbewahrt (bis zu 30). Das ersetzt kein Backup: Speichern Sie Wichtiges als .txt-Datei."
+    },
+    {
+      "q": "Brauche ich ein Konto, um Quick Web Notepad zu nutzen?",
+      "a": "Nein. Es gibt weder Registrierung noch Login, und Sie müssen keine E-Mail-Adresse angeben. Sie öffnen die Seite und beginnen zu tippen."
+    },
+    {
+      "q": "Kann ich meine Notizen auf dem Handy und am Computer sehen?",
+      "a": "Nein. Die Notizen bleiben nur in dem Browser, in dem sie geschrieben wurden, ohne Synchronisierung oder Cloud. Um einen Text von einem Gerät auf ein anderes zu bringen, speichern Sie eine Datei oder kopieren Sie den Text und verschicken ihn."
+    },
+    {
+      "q": "Funktioniert der Online-Notizblock ohne Internet?",
+      "a": "Ja, sobald Sie die Website mindestens einmal mit Internetverbindung geöffnet haben. Wenn Sie ihn auf dem Computer oder unter Android als App installieren oder auf dem iPhone zum Home-Bildschirm hinzufügen, lässt er sich offline leichter öffnen."
+    },
+    {
+      "q": "Warum lädt Strg+S (⌘S auf dem Mac) eine neue Datei herunter, statt in die Originaldatei zu speichern?",
+      "a": "In Firefox und Safari lädt Strg+S (⌘S auf dem Mac) eine Kopie herunter, weil diese Browser kein direktes Speichern in Dateien auf Ihrem System bieten. In Chrome, Edge und anderen Chromium-Browsern auf dem Computer wird nach Ihrer Erlaubnis direkt in die geöffnete Datei gespeichert."
+    }
+  ],
+  "cta": {
+    "lead": "Wenn Sie jetzt gleich etwas notieren möchten, ohne Anmeldung und ohne Installation, öffnen Sie den Editor in Ihrem Browser.",
+    "text": "Notizblock öffnen",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Google-Chrome-Hilfe: Web-Apps verwenden (Computer)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR"
+    },
+    {
+      "title": "Google-Chrome-Hilfe: Web-Apps verwenden (Android)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "title": "Apple Support: Website in Safari auf dem iPhone in eine App verwandeln",
+      "url": "https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios"
+    }
+  ]
+}

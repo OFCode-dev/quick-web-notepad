@@ -1,0 +1,72 @@
+{
+  "slug": "online-not-defteri",
+  "lang": "tr",
+  "group": "bloco-de-notas-online",
+  "title": "Online Not Defteri: Üye Olmadan ve Çevrimdışı Nasıl Kullanılır?",
+  "description": "Ücretsiz, üyeliksiz online not defteri nasıl kullanılır? Metin nerede saklanır, .txt dosyası nasıl açılıp kaydedilir, çevrimdışı ve telefonda kullanım.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "online not defteri",
+    "ücretsiz online not defteri",
+    "online notepad",
+    "online metin düzenleyici",
+    "üyeliksiz online not defteri"
+  ],
+  "image": {
+    "file": "bloco-de-notas-online.jpg",
+    "alt": "Masanın üzerinde açık bir dizüstü bilgisayar ile yanında bir not bloğu, bir kalem ve bir telefonu gösteren illüstrasyon.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Online not defteri, tarayıcıda açılan basit bir metin düzenleyicidir: hiçbir şey yüklemeden yazabilir, .txt dosyalarını açıp kaydedebilirsiniz. Quick Web Notepad'de üyelik yoktur; metin tarayıcınızda kalır, bir sunucuya gönderilmez. Bir şeyi kalıcı olarak saklamak için cihazınıza bir .txt dosyası kaydedin.\n\n## Üye olmadan nasıl başlanır?\n\n1. [Not defterini](/pt/) açın.\n2. Metin alanına tıklayın ve yazmaya başlayın.\n3. Metninizle ilgili sayıları takip edin: düzenleyici sözcük sayısını, karakter sayısını ve imlecin konumunu gösterir.\n\nSizden e-posta, parola veya hesap istenmez. Quick Web Notepad ücretsiz ve açık kaynaklıdır (MIT lisansı). Sitede Google AdSense reklamları gösterilir; bunlardan biri de düzenleyicinin hemen altındaki ince şerittir.\n\nHer sekme tek bir belge tutar. Aynı anda iki nota ihtiyacınız varsa iki sekme açın.\n\n## Metin nerede saklanır?\n\n- **Açık sekmede:** Sayfayı yenileseniz de metin yerinde durur, çünkü sekmenin `sessionStorage` alanında tutulur. Yeni bir sekme boş açılır.\n- **Sekmeyi kapattıktan sonra:** Not, bu tarayıcının `localStorage` alanına geçer. En fazla 30 not saklanır. Bir milyon karakterden uzun notlar saklanmaz. Bu notları Son notlar menüsünden yeniden açabilir veya silebilirsiniz; bu özelliği kapatabilirsiniz de.\n- **Sunucuda:** Hiçbir şey. Quick Web Notepad'in arka ucu (backend) yoktur; metin tarayıcıda işlenir ve oradan çıkmaz. Ayrıntılar [gizlilik politikasında](/privacy.html) yer alır.\n\nBu nedenle notlar, bu cihazdaki bu tarayıcıya bağlıdır. Telefonda, başka bir tarayıcıda veya başka bir bilgisayarda görünmez. Eşitleme de bulut yedeği de yoktur.\n\nGizli pencerede veriler daha kısa ömürlüdür. [MDN'deki localStorage belgelerine](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) göre, gizli bir oturumun verileri son gizli sekmeyi kapattığınızda silinir. Metin önemliyse bir dosyaya kaydedin.\n\n## .txt dosyaları nasıl açılır ve kaydedilir?\n\n1. Ctrl+O (Mac'te ⌘O) tuşlarına basın ve dosyayı seçin. İsterseniz dosyayı sürükleyip sayfanın herhangi bir yerine de bırakabilirsiniz.\n2. Metni düzenleyin.\n3. Kaydetmek için Ctrl+S (Mac'te ⌘S) tuşlarına basın.\n\nKaydettiğinizde ne olacağı tarayıcıya bağlıdır:\n\n| Tarayıcı | Ctrl+S (⌘S) ne yapar? |\n|---|---|\n| Bilgisayarda Chrome, Edge ve diğer Chromium tarayıcıları | Tarayıcı izninizi aldıktan sonra açtığınız dosyanın kendisine yazar |\n| Firefox ve Safari | Dosyanın bir kopyasını indirir |\n\nDoğrudan yazma işlemi File System Access API'sini (dosya sistemine erişim) kullanır. [MDN'nin showSaveFilePicker sayfası](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) bu API'yi sınırlı kullanılabilirliğe sahip olarak sınıflandırır; en çok kullanılan tarayıcıların bazılarında desteklenmez. Firefox ve Safari'de indirilen kopyayı kontrol edin ve gerekiyorsa eski dosyanın yerine koyun.\n\nUygulamayı bilgisayarda bir Chromium tarayıcısı üzerinden yüklerseniz .txt, .log, .md, .markdown, .csv ve .json dosyalarını doğrudan sistemin \"Birlikte aç\" (Mac'te \"Şununla Aç\") menüsünden açabilirsiniz.\n\n## Çevrimdışı kullanım ve uygulama olarak yükleme\n\nİlk ziyaretten sonra not defteri internet olmadan da çalışır. Aynı adresi aynı tarayıcıda açmanız yeterlidir.\n\nUygulama olarak yüklendiğinde kendi simgesi olur ve ayrı bir pencerede açılır. Bilgisayardaki Chrome için [Google Chrome'un web uygulamalarıyla ilgili yardım sayfası](https://support.google.com/chrome/answer/9658361?hl=pt-BR) iki yol anlatır:\n\n1. Siteyi Chrome'da açın.\n2. Adres çubuğunun sağ üst köşesindeki **Yükle** simgesine tıklayın. Diğer yol: **Diğer** menüsünü açın ve **Yayınla, kaydet ve paylaş** > **Sayfayı uygulama olarak yükle...** seçeneğini belirleyin.\n3. Ekrandaki talimatları uygulayın.\n\nEdge'de de yükleme seçeneği adres çubuğunda veya menüde bulunur.\n\nAndroid'de Chrome kullanıyorsanız adımlar [Android için Chrome yardım sayfasında](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid) yer alır:\n\n1. Siteyi Chrome'da açın.\n2. **Diğer**'e (adres çubuğunun sağındaki üç nokta ⋮) dokunun.\n3. **Yükle ve kısayol oluştur**'a, ardından **Yükle**'ye dokunun.\n4. Ekrandaki talimatları uygulayın.\n\nKaldırmak için **Ayarlar** > **Uygulamalar** > **Tüm uygulamaları göster** yolunu izleyin, uygulamanın simgesine dokunun ve **Yüklemeyi kaldır**'a dokunun.\n\niPhone'da [Apple'ın bir web sitesini Safari'de uygulamaya dönüştürme kılavuzundaki](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios) adımları izleyin:\n\n1. Siteyi Safari'de açın.\n2. **Sayfa Menüsü**'ne, ardından **Paylaş**'a dokunun. Sekme yerleşiminiz Alt veya Üst ise doğrudan **Paylaş**'a dokunun.\n3. **Ana Ekrana Ekle**'ye dokunun. Bu seçenek görünmüyorsa listenin en altına kaydırın, **Eylemleri Düzenle**'ye dokunun ve seçeneği ekleyin.\n4. **Web Uygulaması Olarak Aç** seçeneğini etkinleştirin ve **Ekle**'ye dokunun.\n\niPad'de de yol aynıdır: önce Paylaş, sonra Ana Ekrana Ekle.\n\n## Telefonda online not defteri\n\nTelefonda kısa notlar için işe yarar: alışveriş listesi, başvuru numarası ya da başka bir uygulamaya yapıştıracağınız bir metin. Saklama kuralı aynıdır: not telefonun tarayıcısında kalır ve bilgisayarda görünmez.\n\nBir metni telefondan bilgisayara aktarmak için metni kopyalayın ve zaten kullandığınız mesajlaşma veya e-posta uygulamasıyla gönderin. Siteyi yukarıda gösterildiği gibi Android'de Chrome ile yükler ya da iPhone'da Ana Ekran'a eklerseniz not defteri tek dokunuşla açılır.\n\nQuick Web Notepad'in kendi yazım denetleyicisi yoktur. Tarayıcının veya klavyenin yazım denetimi çalışabilir.\n\n## Yazmanın ötesinde işe yarayan özellikler\n\n- **Bul ve değiştir:** Ctrl+F (Mac'te ⌘F). Büyük/küçük harf eşleştirmeyi ve düzenli ifadeleri destekler. Tek bir eşleşmeyi veya tümünü değiştirebilirsiniz. Enter ve Shift+Enter ile eşleşmeler arasında geçiş yapabilirsiniz.\n- **Markdown görünümü:** Alt+M (Mac'te ⌥M). Metni tablolar, görev listeleri ve kod bloklarıyla biçimlendirilmiş olarak gösterir, ancak yalnızca okumak içindir. [Markdown görüntüleyici sayfası](/markdown-viewer/) ise açtığınız, sürükleyip bıraktığınız veya boş bir nota yapıştırdığınız metni doğrudan biçimlendirilmiş halde gösterir.\n- **Söz dizimi vurgulama:** Ctrl+Shift+H (Mac'te ⌘⇧H). JavaScript, Python, HTML, CSS, JSON, SQL, shell, C ve Markdown'ı renklendirir; bu görünüm de yalnızca okumak içindir.\n- **Kilit modu:** Ctrl+Shift+L (Mac'te ⌘⇧L). Yazmayı, yapıştırmayı, değiştirmeyi ve temizlemeyi engeller. Dikkat: Bu mod açıkken Esc tuşuna üç kez basmak kilidi açar ve metni siler.\n- **Tümünü temizleme:** Esc tuşuna iki kez basın. Metin önemliyse önce kaydedin.\n- **Sözcük kaydırma:** Alt+Z (Mac'te ⌥Z).\n- **Yakınlaştırma:** Büyütmek için Ctrl+= (Mac'te ⌘=), küçültmek için Ctrl+− (Mac'te ⌘−), varsayılana dönmek için Ctrl+0 (Mac'te ⌘0).\n- **Tümünü veya seçimi kopyalama:** Ctrl+Shift+C (Mac'te ⌘⇧C).\n- **Temalar:** Açık ve koyu tema vardır.\n\nKısayolların tam listesi [Quick Web Notepad'in Hakkında sayfasındadır](/pt/sobre.html).\n\n## Online not defteri ne zaman kullanılır, ne zaman kullanılmaz?\n\n| Durum | Uygun mu? | Ne yapmalı? |\n|---|---|---|\n| Hızlı bir taslak veya biçimlendirmeyi kaldırmak için metin yapıştırma | Evet | Yazın veya yapıştırın, sonra metni yeniden kopyalayın |\n| .txt, .log, .csv veya .json düzenleme | Evet | Ctrl+O (⌘O) ile açın, Ctrl+S (⌘S) ile kaydedin |\n| İnternet olmadan çalışma | Evet, ilk ziyaretten sonra | İnternet yokken de simgesinden açmak için uygulamayı yükleyin |\n| Ortak kullanılan bir bilgisayarda hassas metin | Dikkatli olmak şartıyla | Not saklama özelliğini kapatın veya notları Son notlar menüsünden silin |\n| Aynı notu birkaç cihazda görme | Hayır | Eşitleme yoktur: bir dosyaya kaydedip aktarın |\n| Bağlantıyla paylaşma veya biriyle birlikte düzenleme | Hayır | Bir ortak çalışma aracı kullanın |\n| Biçimlendirilmiş belge, PDF veya Word | Hayır | Bir kelime işlemci kullanın |",
+  "faq": [
+    {
+      "q": "Online not defteri metni otomatik olarak kaydeder mi?",
+      "a": "Evet, tarayıcının içinde. Sayfayı yenilediğinizde sekmedeki metin yerinde durur; kapatılan sekmelerin notları da bu tarayıcıda saklanır (en fazla 30). Bu, yedeğin yerini tutmaz: önemli şeyler için bir .txt dosyası kaydedin."
+    },
+    {
+      "q": "Quick Web Notepad'i kullanmak için hesap açmam gerekir mi?",
+      "a": "Hayır. Üyelik, oturum açma veya e-posta gerekmez. Sayfayı açıp yazmaya başlarsınız."
+    },
+    {
+      "q": "Notlarımı hem telefonda hem bilgisayarda görebilir miyim?",
+      "a": "Hayır. Notlar yalnızca yazıldıkları tarayıcıda kalır; eşitleme veya bulut yoktur. Bir metni bir cihazdan diğerine taşımak için dosya olarak kaydedin ya da kopyalayıp gönderin."
+    },
+    {
+      "q": "Online not defteri internet olmadan çalışır mı?",
+      "a": "Evet, siteyi internete bağlıyken en az bir kez açtıktan sonra çalışır. Bilgisayarda veya Android'de uygulama olarak yüklemek ya da iPhone'da Ana Ekran'a eklemek, çevrimdışıyken açmayı kolaylaştırır."
+    },
+    {
+      "q": "Ctrl+S (Mac'te ⌘S) neden orijinal dosyaya kaydetmek yerine yeni bir dosya indiriyor?",
+      "a": "Firefox ve Safari'de Ctrl+S (Mac'te ⌘S) bir kopya indirir, çünkü bu tarayıcılar sistemdeki dosyalara doğrudan yazma olanağı sunmaz. Bilgisayarda Chrome, Edge ve diğer Chromium tarayıcılarında ise izin vermenizin ardından açtığınız dosyaya kaydedilir."
+    }
+  ],
+  "cta": {
+    "lead": "Üye olmadan ve hiçbir şey yüklemeden hemen bir not almak için düzenleyiciyi tarayıcınızda açın.",
+    "text": "Not defterini açın",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Google Chrome Yardım: web uygulamalarını kullanma (bilgisayar)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR"
+    },
+    {
+      "title": "Google Chrome Yardım: web uygulamalarını kullanma (Android)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "title": "Apple Destek: iPhone'da Safari ile bir web sitesini uygulamaya dönüştürme",
+      "url": "https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "zaixian-jishiben",
+  "lang": "zh",
+  "group": "bloco-de-notas-online",
+  "title": "在线记事本怎么用：免注册，离线也能用",
+  "description": "免费、免注册的在线记事本使用指南：文本保存在哪里，如何打开和保存 .txt 文件，以及怎样离线使用、在手机上记笔记。",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "在线记事本",
+    "免费在线记事本",
+    "网页记事本",
+    "在线文本编辑器",
+    "免注册在线记事本"
+  ],
+  "image": {
+    "file": "bloco-de-notas-online.jpg",
+    "alt": "插图：桌上有一台打开的笔记本电脑，旁边放着便笺本、铅笔和手机。",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "在线记事本是在浏览器里打开的简易文本编辑器：不用安装任何软件，就能打字、打开和保存 .txt 文件。使用 Quick Web Notepad 无需注册，文本留在你的浏览器里，不会发送到服务器。要长期保存内容，就在你的设备上存一个 .txt 文件。\n\n## 免注册，打开就能用\n\n1. 打开[葡萄牙语版在线记事本](/pt/)。\n2. 点击文本区域，开始输入。\n3. 留意文本统计：编辑器会显示词数、字符数和光标位置。\n\n全程不会要求你提供邮箱、密码或账号。Quick Web Notepad 免费且开源（MIT 许可证）。网站会展示 Google AdSense 广告，其中包括编辑器正下方的一条窄横幅。\n\n每个标签页只保存一份文档。如果需要同时写两条笔记，就开两个标签页。\n\n## 文本保存在哪里\n\n- **在打开的标签页里**：刷新页面后文本还在，因为它存在该标签页的 `sessionStorage` 中。新标签页则是空白的。\n- **关闭标签页之后**：笔记会存入当前浏览器的 `localStorage`。最多保留 30 条，超过 100 万个字符的笔记不会保留。你可以在最近笔记菜单中重新打开或删除这些笔记，也可以关闭这项功能。\n- **在服务器上**：什么都没有。Quick Web Notepad 没有后端，文本在浏览器中处理，不会传到外部。详情见[隐私政策](/privacy.html)。\n\n因此，笔记只存在于这台设备的这个浏览器里，不会出现在手机、其他浏览器或另一台电脑上。没有同步，也没有云备份。\n\n在无痕（隐私）窗口中，数据保留的时间更短。根据 [MDN 的 localStorage 文档](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)（英文），关闭最后一个隐私标签页时，隐私会话中的数据会被清除。如果文本很重要，就保存成文件。\n\n## 如何打开和保存 .txt 文件\n\n1. 按 Ctrl+O（Mac 上为 ⌘O），选择文件。也可以把文件拖到页面任意位置后松开。\n2. 编辑文本。\n3. 按 Ctrl+S（Mac 上为 ⌘S）保存。\n\n保存时具体会发生什么，取决于浏览器：\n\n| 浏览器 | Ctrl+S（⌘S）的作用 |\n|---|---|\n| 电脑版 Chrome、Edge 和其他 Chromium 浏览器 | 浏览器向你请求权限后，直接写回你打开的那个文件 |\n| Firefox 和 Safari | 下载一份文件副本 |\n\n直接写回文件用的是 File System Access API（文件系统访问 API）。[MDN 的 showSaveFilePicker 页面](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker)（英文）将这一 API 标为可用性有限，部分最常用的浏览器并不支持。在 Firefox 和 Safari 中，检查下载到的副本，需要的话用它替换旧文件。\n\n如果在电脑版 Chromium 浏览器中把它安装为应用，就能通过系统的“打开方式”菜单直接打开 .txt、.log、.md、.markdown、.csv 和 .json 文件。\n\n## 离线使用与安装为应用\n\n首次访问之后，记事本不联网也能用。在同一个浏览器中打开同一网址即可。\n\n安装为应用后，它会有自己的图标，并在独立窗口中打开。对于电脑版 Chrome，[Google Chrome 帮助中的网页应用说明](https://support.google.com/chrome/answer/9658361?hl=pt-BR)（葡萄牙语页面）介绍了两种方法：\n\n1. 在 Chrome 中打开网站。\n2. 点击地址栏右上角的“**安装**”图标。另一种方法：打开“**更多**”菜单，选择“**投放、保存和分享**” > “**将网页安装为应用…**”。\n3. 按照屏幕上的说明操作。\n\n在 Edge 中，安装选项同样位于地址栏或菜单中。\n\n在 Android 上使用 Chrome 时，步骤见 [Chrome Android 版帮助](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid)（葡萄牙语页面）：\n\n1. 在 Chrome 中打开网站。\n2. 点按“**更多**”（地址栏右侧的三点图标 ⋮）。\n3. 点按“**安装并创建快捷方式**”，再点按“**安装**”。\n4. 按照屏幕上的说明操作。\n\n要移除应用，打开“**设置**” > “**应用**” > “**查看所有应用**”，点按该应用的图标，然后点按“**卸载**”。\n\n在 iPhone 上，按照 [Apple 关于在 Safari 中将网站变为 App 的指南](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios)（葡萄牙语页面）操作：\n\n1. 在 Safari 中打开网站。\n2. 轻点“**页面菜单**”，再轻点“**共享**”。如果标签页使用“底部”或“顶部”布局，直接轻点“**共享**”。\n3. 轻点“**添加到主屏幕**”。如果没有这个选项，滑到列表底部，轻点“**编辑操作**”，把它添加进来。\n4. 开启“**作为网页 App 打开**”，然后轻点“**添加**”。\n\n在 iPad 上操作路径相同：先选“共享”，再选“添加到主屏幕”。\n\n## 在手机上使用在线记事本\n\n在手机上，它适合随手记点东西，比如购物清单、客服受理编号，或者准备粘贴到其他应用里的一段文字。存储规则相同：笔记留在手机浏览器里，电脑上看不到。\n\n要把文字从手机传到电脑，复制文本，再用你常用的聊天或邮件应用发送。如果按上面的方法，在 Android 上通过 Chrome 安装了网站，或在 iPhone 上把它添加到了主屏幕，点一下图标就能打开记事本。\n\nQuick Web Notepad 本身不带拼写检查。浏览器或键盘自带的拼写检查可能会起作用。\n\n## 除了打字，还有这些实用功能\n\n- **查找和替换**：Ctrl+F（Mac 上为 ⌘F）。支持区分大小写和正则表达式，可以只替换一处，也可以全部替换。按 Enter 和 Shift+Enter 在匹配项之间跳转。\n- **Markdown 视图**：Alt+M（Mac 上为 ⌥M）。显示排版后的文本，包括表格、任务列表和代码块，但只能阅读。在 [Markdown 查看器页面](/markdown-viewer/)上，打开、拖入或粘贴到空白笔记中的文本会直接以排版后的样子显示。\n- **语法高亮**：Ctrl+Shift+H（Mac 上为 ⌘⇧H）。为 JavaScript、Python、HTML、CSS、JSON、SQL、shell、C 和 Markdown 着色，同样只能阅读。\n- **锁定模式**：Ctrl+Shift+L（Mac 上为 ⌘⇧L）。禁止输入、粘贴、替换和清空。注意：在锁定状态下按三次 Esc，会解除锁定并删除文本。\n- **全部清空**：按两次 Esc。如果文本重要，先保存。\n- **自动换行**：Alt+Z（Mac 上为 ⌥Z）。\n- **缩放**：Ctrl+=（Mac 上为 ⌘=）放大，Ctrl+−（Mac 上为 ⌘−）缩小，Ctrl+0（Mac 上为 ⌘0）恢复默认大小。\n- **复制全部或所选内容**：Ctrl+Shift+C（Mac 上为 ⌘⇧C）。\n- **主题**：有浅色和深色两种。\n\n完整的快捷键列表见 [Quick Web Notepad 的“关于”页面](/pt/sobre.html)（葡萄牙语页面）。\n\n## 什么时候适合用在线记事本，什么时候不适合\n\n| 场景 | 适合吗？ | 怎么做 |\n|---|---|---|\n| 快速打草稿，或粘贴文本以去除格式 | 适合 | 输入或粘贴，再复制回去 |\n| 编辑 .txt、.log、.csv 或 .json | 适合 | 按 Ctrl+O（⌘O）打开，按 Ctrl+S（⌘S）保存 |\n| 没有网络时使用 | 适合，但需先访问过一次 | 安装应用，没网时也能从图标打开 |\n| 在公用电脑上处理敏感文本 | 谨慎使用 | 关闭保留笔记的功能，或在最近笔记菜单中删除笔记 |\n| 在多台设备上查看同一条笔记 | 不适合 | 没有同步功能：保存成文件再传过去 |\n| 通过链接分享，或与他人一起编辑 | 不适合 | 改用协作工具 |\n| 带格式的文档、PDF 或 Word | 不适合 | 改用文字处理软件 |",
+  "faq": [
+    {
+      "q": "在线记事本会自动保存文本吗？",
+      "a": "会，保存在浏览器里。刷新页面后，标签页中的文本还在；已关闭标签页的笔记会保留在当前浏览器中（最多 30 条）。但这不能代替备份：重要内容要保存成 .txt 文件。"
+    },
+    {
+      "q": "使用 Quick Web Notepad 需要注册账号吗？",
+      "a": "不需要。不用注册、登录，也不用填邮箱。打开页面就能开始输入。"
+    },
+    {
+      "q": "手机和电脑上能看到同样的笔记吗？",
+      "a": "不能。笔记只留在写下它的那个浏览器里，没有同步，也不存云端。要把文字转到另一台设备，可以保存成文件，或复制后发送过去。"
+    },
+    {
+      "q": "在线记事本能离线使用吗？",
+      "a": "能，前提是联网打开过网站至少一次。在电脑或 Android 上安装为应用，或在 iPhone 上添加到主屏幕，离线时打开会更方便。"
+    },
+    {
+      "q": "为什么按 Ctrl+S（Mac 上为 ⌘S）会下载新文件，而不是保存到原文件？",
+      "a": "在 Firefox 和 Safari 中，Ctrl+S（Mac 上为 ⌘S）下载的是副本，因为这两款浏览器不支持直接写入系统中的文件。在电脑版 Chrome、Edge 和其他 Chromium 浏览器中，经你许可后，保存会直接写入打开的文件。"
+    }
+  ],
+  "cta": {
+    "lead": "现在就想记点什么？无需注册，也不用安装，直接在浏览器里打开编辑器。",
+    "text": "打开记事本",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "MDN：Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN：Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Google Chrome 帮助：使用网页应用（电脑版，葡萄牙语页面）",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR"
+    },
+    {
+      "title": "Google Chrome 帮助：使用网页应用（Android 版，葡萄牙语页面）",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "title": "Apple 支持：在 iPhone 的 Safari 中将网站变为 App（葡萄牙语页面）",
+      "url": "https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios"
+    }
+  ]
+}

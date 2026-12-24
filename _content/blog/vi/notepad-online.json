@@ -1,0 +1,72 @@
+{
+  "slug": "notepad-online",
+  "lang": "vi",
+  "group": "bloco-de-notas-online",
+  "title": "Notepad online: ghi chú không cần đăng ký, dùng cả khi ngoại tuyến",
+  "description": "Cách dùng notepad online miễn phí, không cần đăng ký: văn bản được lưu ở đâu, cách mở và lưu tệp .txt, dùng ngoại tuyến và trên điện thoại.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "notepad online",
+    "notepad online miễn phí",
+    "ghi chú online",
+    "trình soạn thảo văn bản online",
+    "notepad online không cần đăng ký"
+  ],
+  "image": {
+    "file": "bloco-de-notas-online.jpg",
+    "alt": "Hình minh họa một chiếc máy tính xách tay đang mở bên cạnh tập giấy, bút chì và điện thoại trên bàn.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Notepad online là trình soạn thảo văn bản đơn giản chạy ngay trong trình duyệt: bạn gõ, mở và lưu tệp .txt mà không phải cài đặt gì. Với Quick Web Notepad, bạn không cần đăng ký, và văn bản nằm trong trình duyệt của bạn, không bị gửi lên máy chủ. Muốn giữ lại lâu dài, hãy lưu thành tệp .txt trên thiết bị.\n\n## Cách bắt đầu mà không cần đăng ký\n\n1. Hãy mở [Quick Web Notepad bản tiếng Bồ Đào Nha](/pt/).\n2. Nhấp vào vùng soạn thảo và bắt đầu gõ.\n3. Theo dõi số liệu của văn bản: trình soạn thảo hiển thị số từ, số ký tự và vị trí con trỏ.\n\nKhông ai yêu cầu bạn cung cấp email, mật khẩu hay tài khoản. Quick Web Notepad miễn phí và là phần mềm mã nguồn mở (giấy phép MIT). Trang web có hiển thị quảng cáo Google AdSense, trong đó có một dải mỏng ngay dưới trình soạn thảo.\n\nMỗi tab chỉ chứa một tài liệu. Nếu cần hai ghi chú cùng lúc, hãy mở hai tab.\n\n## Văn bản được lưu ở đâu\n\n- **Trong tab đang mở:** văn bản vẫn còn khi bạn tải lại trang, vì nó nằm trong `sessionStorage` của tab. Tab mới bắt đầu với trang trống.\n- **Sau khi bạn đóng tab:** ghi chú được chuyển vào `localStorage` của trình duyệt này. Có thể giữ tối đa 30 ghi chú. Ghi chú dài hơn một triệu ký tự sẽ không được giữ lại. Bạn mở lại hoặc xóa các ghi chú này trong trình đơn ghi chú gần đây và có thể tắt tính năng này.\n- **Trên máy chủ:** không có gì. Quick Web Notepad không có backend, nên văn bản được xử lý trong trình duyệt và không rời khỏi đó. Xem chi tiết trong [chính sách quyền riêng tư](/privacy.html).\n\nVì vậy, ghi chú gắn liền với trình duyệt này, trên thiết bị này. Chúng không xuất hiện trên điện thoại, trong trình duyệt khác hay trên máy tính khác. Không có đồng bộ, cũng không có sao lưu đám mây.\n\nTrong cửa sổ ẩn danh, dữ liệu tồn tại trong thời gian ngắn hơn. Theo [tài liệu về localStorage trên MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage), dữ liệu của phiên duyệt web riêng tư bị xóa khi bạn đóng tab riêng tư cuối cùng. Nếu văn bản quan trọng, hãy lưu thành tệp.\n\n## Cách mở và lưu tệp .txt\n\n1. Nhấn Ctrl+O (⌘O trên Mac) rồi chọn tệp. Bạn cũng có thể kéo tệp và thả vào vị trí bất kỳ trên trang.\n2. Chỉnh sửa văn bản.\n3. Nhấn Ctrl+S (⌘S trên Mac) để lưu.\n\nKết quả khi lưu tùy thuộc vào trình duyệt:\n\n| Trình duyệt | Ctrl+S (⌘S) làm gì |\n|---|---|\n| Chrome, Edge và các trình duyệt Chromium khác trên máy tính | Ghi thẳng vào chính tệp bạn đã mở, sau khi trình duyệt xin phép bạn |\n| Firefox và Safari | Tải xuống một bản sao của tệp |\n\nViệc ghi trực tiếp sử dụng API File System Access (truy cập hệ thống tệp). [Trang MDN về showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) xếp API này vào loại khả dụng hạn chế, không hoạt động trên một số trình duyệt được dùng phổ biến nhất. Trên Firefox và Safari, hãy kiểm tra bản sao đã tải xuống và thay thế tệp cũ nếu cần.\n\nNếu cài đặt ứng dụng bằng trình duyệt Chromium trên máy tính, bạn có thể mở tệp .txt, .log, .md, .markdown, .csv và .json ngay từ trình đơn **Mở bằng** của hệ thống.\n\n## Dùng ngoại tuyến và cài đặt như một ứng dụng\n\nSau lần truy cập đầu tiên, notepad hoạt động được mà không cần internet. Bạn chỉ cần mở đúng địa chỉ đó trong chính trình duyệt đó.\n\nKhi được cài đặt như một ứng dụng, notepad có biểu tượng riêng và mở trong cửa sổ riêng. Với Chrome trên máy tính, [trang trợ giúp của Google Chrome về ứng dụng web](https://support.google.com/chrome/answer/9658361?hl=pt-BR) mô tả hai cách:\n\n1. Mở trang web trong Chrome.\n2. Nhấp vào biểu tượng **Cài đặt** ở góc trên bên phải, trên thanh địa chỉ. Cách khác: mở trình đơn **Tuỳ chọn khác** rồi chọn **Truyền, lưu và chia sẻ** > **Cài đặt trang dưới dạng ứng dụng...**.\n3. Làm theo hướng dẫn trên màn hình.\n\nTrên Edge, tùy chọn cài đặt cũng nằm ở thanh địa chỉ hoặc trong trình đơn.\n\nTrên Android dùng Chrome, các bước thực hiện có trong [trang trợ giúp Chrome cho Android](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid):\n\n1. Mở trang web trong Chrome.\n2. Chạm vào **Tuỳ chọn khác** (biểu tượng ba chấm ⋮ bên phải thanh địa chỉ).\n3. Chạm vào **Cài đặt và tạo lối tắt**, rồi chạm **Cài đặt**.\n4. Làm theo hướng dẫn trên màn hình.\n\nĐể gỡ ứng dụng, mở **Cài đặt** > **Ứng dụng** > **Xem tất cả ứng dụng**, chạm vào biểu tượng của ứng dụng rồi chạm **Gỡ cài đặt**.\n\nTrên iPhone, hãy làm theo [hướng dẫn của Apple về cách biến trang web thành ứng dụng trong Safari](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios):\n\n1. Mở trang web trong Safari.\n2. Chạm vào nút **Menu của trang**, sau đó chạm **Chia sẻ**. Nếu các tab đang dùng bố cục **Dưới cùng** hoặc **Trên cùng**, hãy chạm thẳng vào **Chia sẻ**.\n3. Chạm **Thêm vào Màn hình chính**. Nếu không thấy tùy chọn này, cuộn xuống cuối danh sách, chạm **Sửa tác vụ** rồi thêm tùy chọn đó vào.\n4. Bật **Mở dưới dạng ứng dụng web** rồi chạm **Thêm**.\n\nTrên iPad, cách làm cũng vậy: **Chia sẻ**, sau đó **Thêm vào Màn hình chính**.\n\n## Notepad online trên điện thoại\n\nTrên điện thoại, notepad phù hợp để ghi nhanh, chẳng hạn danh sách mua sắm, một mã số hồ sơ hay đoạn văn bản bạn sẽ dán vào ứng dụng khác. Quy tắc lưu trữ vẫn như vậy: ghi chú nằm trong trình duyệt của điện thoại và không xuất hiện trên máy tính.\n\nĐể chuyển văn bản từ điện thoại sang máy tính, hãy sao chép rồi gửi qua ứng dụng nhắn tin hoặc email bạn vẫn dùng. Nếu bạn cài đặt trang web bằng Chrome trên Android hoặc thêm vào Màn hình chính trên iPhone như hướng dẫn ở trên, chỉ cần một chạm là mở được notepad.\n\nQuick Web Notepad không có trình kiểm tra chính tả riêng. Trình kiểm tra chính tả của trình duyệt hoặc bàn phím có thể vẫn hoạt động.\n\n## Các tính năng hữu ích ngoài việc gõ chữ\n\n- **Tìm và thay thế:** Ctrl+F (⌘F trên Mac). Hỗ trợ phân biệt chữ hoa, chữ thường và biểu thức chính quy. Bạn có thể thay một kết quả hoặc tất cả. Enter và Shift+Enter chuyển qua lại giữa các kết quả.\n- **Chế độ xem Markdown:** Alt+M (⌥M trên Mac). Hiển thị văn bản đã định dạng, gồm bảng, danh sách công việc và khối mã, nhưng chỉ để đọc. Trên [trang xem Markdown](/markdown-viewer/), văn bản bạn mở, thả hoặc dán vào một ghi chú trống sẽ được định dạng và hiển thị ngay.\n- **Tô sáng cú pháp:** Ctrl+Shift+H (⌘⇧H trên Mac). Tô màu JavaScript, Python, HTML, CSS, JSON, SQL, shell, C và Markdown, cũng chỉ để đọc.\n- **Chế độ khóa:** Ctrl+Shift+L (⌘⇧L trên Mac). Chặn gõ, dán, thay thế và xóa. Lưu ý: nhấn Esc ba lần khi chế độ này đang bật sẽ mở khóa và xóa văn bản.\n- **Xóa tất cả nội dung:** nhấn Esc hai lần. Nếu văn bản quan trọng, hãy lưu trước.\n- **Tự động xuống dòng:** Alt+Z (⌥Z trên Mac).\n- **Thu phóng:** Ctrl+= (⌘= trên Mac) để phóng to, Ctrl+− (⌘− trên Mac) để thu nhỏ và Ctrl+0 (⌘0 trên Mac) để trở về mặc định.\n- **Sao chép toàn bộ hoặc phần đã chọn:** Ctrl+Shift+C (⌘⇧C trên Mac).\n- **Giao diện:** có giao diện sáng và tối.\n\nDanh sách phím tắt đầy đủ có trên [trang Giới thiệu của Quick Web Notepad](/pt/sobre.html).\n\n## Khi nào nên và không nên dùng notepad online\n\n| Tình huống | Có phù hợp không? | Cách làm |\n|---|---|---|\n| Viết nháp nhanh hoặc dán văn bản để bỏ định dạng | Có | Gõ hoặc dán, rồi sao chép lại |\n| Sửa tệp .txt, .log, .csv hoặc .json | Có | Mở bằng Ctrl+O (⌘O) và lưu bằng Ctrl+S (⌘S) |\n| Làm việc khi không có internet | Có, sau lần truy cập đầu tiên | Cài đặt ứng dụng để mở từ biểu tượng, kể cả khi không có internet |\n| Văn bản nhạy cảm trên máy tính dùng chung | Cần thận trọng | Tắt tính năng giữ ghi chú hoặc xóa chúng trong trình đơn ghi chú gần đây |\n| Xem cùng một ghi chú trên nhiều thiết bị | Không | Không có đồng bộ: lưu thành tệp rồi chuyển sang thiết bị kia |\n| Chia sẻ bằng liên kết hoặc cùng chỉnh sửa với người khác | Không | Dùng công cụ cộng tác |\n| Tài liệu có định dạng, PDF hoặc Word | Không | Dùng trình xử lý văn bản |",
+  "faq": [
+    {
+      "q": "Notepad online có tự động lưu văn bản không?",
+      "a": "Có, ngay trong trình duyệt. Văn bản trong tab vẫn còn khi bạn tải lại trang, và ghi chú của các tab đã đóng được giữ trong trình duyệt này (tối đa 30). Cách lưu này không thay thế được bản sao lưu: với nội dung quan trọng, hãy lưu thành tệp .txt."
+    },
+    {
+      "q": "Tôi có cần tạo tài khoản để dùng Quick Web Notepad không?",
+      "a": "Không. Không cần đăng ký, đăng nhập hay email. Bạn chỉ cần mở trang và bắt đầu gõ."
+    },
+    {
+      "q": "Tôi có xem được ghi chú trên cả điện thoại và máy tính không?",
+      "a": "Không. Ghi chú chỉ nằm trong trình duyệt nơi bạn viết, không có đồng bộ hay lưu trữ đám mây. Để chuyển văn bản từ thiết bị này sang thiết bị khác, hãy lưu thành tệp hoặc sao chép rồi gửi đi."
+    },
+    {
+      "q": "Notepad online có dùng được khi không có internet không?",
+      "a": "Có, sau khi bạn đã mở trang web ít nhất một lần lúc có kết nối. Cài đặt như một ứng dụng trên máy tính hoặc Android, hay thêm vào Màn hình chính trên iPhone, sẽ giúp bạn mở ngoại tuyến thuận tiện hơn."
+    },
+    {
+      "q": "Vì sao Ctrl+S (⌘S trên Mac) tải xuống tệp mới thay vì lưu vào tệp gốc?",
+      "a": "Trên Firefox và Safari, Ctrl+S (⌘S trên Mac) tải xuống một bản sao, vì các trình duyệt này không hỗ trợ ghi trực tiếp vào tệp trên hệ thống. Trên Chrome, Edge và các trình duyệt Chromium khác trên máy tính, thao tác lưu sẽ ghi vào tệp đang mở sau khi bạn cho phép."
+    }
+  ],
+  "cta": {
+    "lead": "Để ghi chú ngay bây giờ, không cần đăng ký hay cài đặt, hãy mở trình soạn thảo trong trình duyệt của bạn.",
+    "text": "Mở notepad online",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Trợ giúp Google Chrome: sử dụng ứng dụng web (máy tính)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR"
+    },
+    {
+      "title": "Trợ giúp Google Chrome: sử dụng ứng dụng web (Android)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "title": "Hỗ trợ của Apple: biến trang web thành ứng dụng trong Safari trên iPhone",
+      "url": "https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "online-notepad",
+  "lang": "en",
+  "group": "bloco-de-notas-online",
+  "title": "Online notepad: how to use it with no sign-up and offline",
+  "description": "How to use a free online notepad with no sign-up: where your text is saved, how to open and save .txt files, and how to use it offline and on your phone.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "online notepad",
+    "free online notepad",
+    "notepad online",
+    "online text editor",
+    "online notepad no sign up"
+  ],
+  "image": {
+    "file": "bloco-de-notas-online.jpg",
+    "alt": "Illustration of an open laptop next to a paper notepad, a pencil, and a phone on a desk.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "An online notepad is a plain text editor that opens in your browser: you can type, open, and save .txt files without installing anything. Quick Web Notepad has no sign-up, and your text stays in your browser instead of going to a server. To keep something for good, save it as a .txt file on your device.\n\n## How to get started without signing up\n\n1. Open [the notepad](/pt/).\n2. Click in the text area and start typing.\n3. Keep an eye on your text stats: the editor shows the word count, character count, and cursor position.\n\nNobody asks you for an email address, password, or account. Quick Web Notepad is free and open source (MIT license). The site shows Google AdSense ads, including one thin strip right below the editor.\n\nEach tab holds a single document. If you need two notes at once, open two tabs.\n\n## Where your text is saved\n\n- **In the open tab:** your text is still there if you reload the page, because it's held in the tab's `sessionStorage`. A new tab starts empty.\n- **After you close the tab:** the note goes to this browser's `localStorage`. Up to 30 notes are kept. Notes over one million characters aren't kept. You can reopen or delete these notes from the **Recent** menu, and you can turn this feature off.\n- **On a server:** nothing. Quick Web Notepad has no backend, so your text is processed in the browser and never leaves it. See the [privacy policy](/privacy.html) for details.\n\nThat means your notes are tied to this browser on this device. They don't show up on your phone, in another browser, or on another computer. There's no sync and no cloud backup.\n\nIn a private window, data doesn't last as long. According to the [MDN documentation for localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage), data from a private session is cleared when you close the last private tab. If the text matters, save a file.\n\n## How to open and save .txt files\n\n1. Press Ctrl+O (⌘O on Mac) and pick the file. You can also drag the file and drop it anywhere on the page.\n2. Edit the text.\n3. Press Ctrl+S (⌘S on Mac) to save.\n\nWhat happens when you save depends on your browser:\n\n| Browser | What Ctrl+S (⌘S) does |\n|---|---|\n| Chrome, Edge, and other Chromium desktop browsers | Writes to the file you opened, after the browser asks for your permission |\n| Firefox and Safari | Downloads a copy of the file |\n\nWriting directly to the file uses the File System Access API. The [MDN page on showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) labels this API as having limited availability, because it doesn't work in some of the most widely used browsers. In Firefox and Safari, check the downloaded copy and replace the old file if needed.\n\nIf you install the app in a Chromium browser on your computer, you can open .txt, .log, .md, .markdown, .csv, and .json files straight from your system's **Open with** menu.\n\n## Using it offline and installing it as an app\n\nAfter your first visit, the notepad works without an internet connection. Just open the same address in the same browser.\n\nInstalled as an app, it gets its own icon and opens in a separate window. For Chrome on a computer, [Google Chrome Help on web apps](https://support.google.com/chrome/answer/9658361?hl=pt-BR) describes two ways to install it:\n\n1. Open the site in Chrome.\n2. Select the **Install** icon at the top right of the address bar. Or open the **More** menu and select **Cast, save, and share** > **Install page as app...**.\n3. Follow the on-screen instructions.\n\nIn Edge, the install option is also in the address bar or the menu.\n\nOn Android with Chrome, follow the steps in [Chrome Help for Android](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid):\n\n1. Open the site in Chrome.\n2. Tap **More** (the three dots ⋮ to the right of the address bar).\n3. Tap **Install and create shortcut**, then tap **Install**.\n4. Follow the on-screen instructions.\n\nTo remove it, tap **Settings** > **Apps** > **See all apps**, tap the app's icon, then tap **Uninstall**.\n\nOn iPhone, follow the steps in [Apple's guide to turning a website into an app in Safari](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios):\n\n1. Open the site in Safari.\n2. Tap the **Page Menu** button, then tap **Share**. If your tabs use the Bottom or Top layout, tap **Share** directly.\n3. Tap **Add to Home Screen**. If you don't see it, scroll to the bottom of the list, tap **Edit Actions**, and add the option.\n4. Turn on **Open as Web App**, then tap **Add**.\n\nOn iPad, it works the same way: Share, then Add to Home Screen.\n\n## Using an online notepad on your phone\n\nOn a phone, it's handy for quick notes, such as a shopping list, a reference number, or some text you're going to paste into another app. Storage works the same way: the note stays in your phone's browser and doesn't show up on your computer.\n\nTo move text from your phone to your computer, copy it and send it with the messaging or email app you already use. If you install the site through Chrome on Android or add it to your Home Screen on iPhone, as shown above, the notepad opens with one tap.\n\nQuick Web Notepad doesn't have its own spell checker. Your browser's or keyboard's spell checker may work.\n\n## Features that help beyond typing\n\n- **Find and replace:** Ctrl+F (⌘F on Mac). It supports case-sensitive search and regular expressions. You can replace one match or all of them. Enter and Shift+Enter move between matches.\n- **Markdown view:** Alt+M (⌥M on Mac). Shows your text formatted, including tables, task lists, and code blocks, but it's read-only. The [Markdown viewer page](/markdown-viewer/) shows text formatted right away when you open it, drop it, or paste it into an empty note.\n- **Syntax highlighting:** Ctrl+Shift+H (⌘⇧H on Mac). Highlights JavaScript, Python, HTML, CSS, JSON, SQL, shell, C, and Markdown, also read-only.\n- **Lock mode:** Ctrl+Shift+L (⌘⇧L on Mac). Blocks typing, pasting, replacing, and clearing. Careful: pressing Esc three times while it's on unlocks the note and erases the text.\n- **Clear everything:** press Esc twice. Save first if the text matters.\n- **Word wrap:** Alt+Z (⌥Z on Mac).\n- **Zoom:** Ctrl+= (⌘= on Mac) to zoom in, Ctrl+− (⌘− on Mac) to zoom out, and Ctrl+0 (⌘0 on Mac) to reset.\n- **Copy all or the selection:** Ctrl+Shift+C (⌘⇧C on Mac).\n- **Themes:** there's a light theme and a dark theme.\n\nYou'll find the full list of shortcuts on the [Quick Web Notepad About page](/pt/sobre.html).\n\n## When to use an online notepad and when not to\n\n| Situation | Good fit? | What to do |\n|---|---|---|\n| Quick draft, or pasting text to strip its formatting | Yes | Type or paste, then copy it back |\n| Editing .txt, .log, .csv, or .json files | Yes | Open with Ctrl+O (⌘O) and save with Ctrl+S (⌘S) |\n| Working without internet | Yes, after your first visit | Install the app to open it from its icon, even offline |\n| Sensitive text on a shared computer | With care | Turn off saving recent notes, or delete notes from the **Recent** menu |\n| Seeing the same note on several devices | No | There's no sync: save a file and transfer it |\n| Sharing by link or editing with someone else | No | Use a collaboration tool |\n| Formatted document, PDF, or Word file | No | Use a word processor |",
+  "faq": [
+    {
+      "q": "Does the online notepad save text automatically?",
+      "a": "Yes, in the browser itself. A tab's text is still there when you reload the page, and notes from closed tabs are kept in this browser (up to 30). That's no substitute for a backup: save a .txt file for anything important."
+    },
+    {
+      "q": "Do I need an account to use Quick Web Notepad?",
+      "a": "No. You don't need to sign up, log in, or give an email address. You open the page and start typing."
+    },
+    {
+      "q": "Can I see my notes on both my phone and my computer?",
+      "a": "No. Notes stay only in the browser where you wrote them, with no sync or cloud. To move text from one device to another, save a file, or copy the text and send it."
+    },
+    {
+      "q": "Does the online notepad work without internet?",
+      "a": "Yes, once you've opened the site at least one time while connected. Installing it as an app on a computer or Android device, or adding it to your Home Screen on iPhone, makes it easier to open offline."
+    },
+    {
+      "q": "Why does Ctrl+S (⌘S on Mac) download a new file instead of saving to the original?",
+      "a": "In Firefox and Safari, Ctrl+S (⌘S on Mac) downloads a copy, because those browsers don't support writing directly to files on your system. In Chrome, Edge, and other Chromium desktop browsers, saving writes to the opened file after you give permission."
+    }
+  ],
+  "cta": {
+    "lead": "To jot something down right now, with no sign-up and nothing to install, open the editor in your browser.",
+    "text": "Open the notepad",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Google Chrome Help: Use web apps (computer)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR"
+    },
+    {
+      "title": "Google Chrome Help: Use web apps (Android)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "title": "Apple Support: Turn a website into an app in Safari on iPhone",
+      "url": "https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios"
+    }
+  ]
+}
