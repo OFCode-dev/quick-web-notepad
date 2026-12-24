@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quick Web Notepad blog</title>
+  <link>https://quickwebnotepad.com/ja/blog/</link>
+  <description>プレーンテキスト、Markdown、ブラウザーでのプライベートなメモについてのガイド。Quick Web Notepad の開発チームがお届けします。</description>
+  <language>ja</language>
+  <atom:link href="https://quickwebnotepad.com/ja/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>エージェントが従うAGENTS.mdの書き方</title>
+    <link>https://quickwebnotepad.com/ja/blog/agents-md-kakikata/</link>
+    <guid>https://quickwebnotepad.com/ja/blog/agents-md-kakikata/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>AGENTS.mdの書き方を解説。書く内容と省く内容、短い記述例、研究で分かったこと、コーディングエージェントに無視されるときの対処法をまとめます。</description>
+  </item>
+</channel>
+</rss>

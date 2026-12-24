@@ -1,0 +1,80 @@
+{
+  "slug": "jak-napisac-plik-agents-md",
+  "lang": "pl",
+  "group": "agents-md",
+  "title": "Jak napisać plik AGENTS.md, do którego agent się stosuje",
+  "description": "Jak napisać plik AGENTS.md: co w nim umieścić, a co pominąć, krótki przykład, wyniki badań i co zrobić, gdy agent kodujący go ignoruje.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "agents.md",
+    "agents.md przykład",
+    "jak napisać agents.md",
+    "plik agents.md",
+    "agents.md a claude.md"
+  ],
+  "image": {
+    "file": "agents-md.jpg",
+    "alt": "Płaska ilustracja: krótka lista kontrolna na tle długiej, przygaszonej strony i kropkowana strzałka prowadząca do okna terminala.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Plik AGENTS.md działa, gdy jest krótki, napisany przez człowieka i ograniczony do tego, czego agent nie wywnioskuje z kodu: dokładnych poleceń do uruchomienia, konwencji odbiegających od typowych i plików, których nie wolno mu ruszać. Agenty traktują ten plik jako wskazówki, więc reguła, której nigdy nie wolno złamać, powinna trafić do lintera, hooka lub CI.\n\n## Czym jest AGENTS.md i które narzędzia go czytają\n\nAGENTS.md to zwykły plik Markdown w katalogu głównym repozytorium, który mówi agentom kodującym, jak mają w nim pracować. [Oficjalna strona](https://agents.md/) nazywa go plikiem README dla agentów. Nie ma wymaganych pól, więc nagłówki mogą być dowolne. Strona wymienia ponad 20 narzędzi, które go obsługują, m.in. Codex, Cursor, Gemini CLI, Zed i agenta kodującego GitHub Copilot, oraz podaje, że korzysta z niego ponad 60 000 projektów open source.\n\nO tym, co widzi agent, decydują dwie zasady:\n\n- **Wygrywa najbliższy plik.** W monorepo każdy pakiet może mieć własny AGENTS.md. Pierwszeństwo ma ten, który leży najbliżej edytowanego pliku.\n- **Twoja wiadomość wygrywa z plikiem.** To, co wpiszesz na czacie, ma pierwszeństwo przed zapisami w pliku.\n\nClaude Code sam czyta AGENTS.md od wersji 2.1.277, ale domyślnie tylko wtedy, gdy ani w katalogu roboczym, ani powyżej niego nie ma pliku `CLAUDE.md` lub `CLAUDE.local.md`. Jeśli trzymasz w projekcie `CLAUDE.md`, dodaj w nim wiersz `@AGENTS.md`, aby zaimportować ten plik. [Dokumentacja Claude Code](https://code.claude.com/docs/en/memory) wymienia wyjątki.\n\n## Czy plik AGENTS.md pomaga?\n\nTrochę pomaga, gdy pisze go człowiek, a może szkodzić, gdy pisze go model, choć żaden z tych efektów nie był istotny statystycznie. Badacze z ETH w Zurychu przetestowali agenty kodujące na 138 zadaniach z 12 repozytoriów, w których programiści napisali takie pliki. [Ich badanie](https://arxiv.org/abs/2602.11988) podaje:\n\n| Autor pliku | Rozwiązane zadania | Koszt uruchomienia |\n|---|---|---|\n| Model językowy | O ok. 2% mniej | Wyższy o 23% |\n| Programiści projektu | O ok. 2% więcej | Wyższy nawet o 19% |\n\nOgólne opisy repozytorium nie pomagały. Autorzy radzą na razie nie dołączać plików pisanych przez model, a w tych pisanych przez ludzi podawać tylko to, czego nie ma jeszcze w README, na przykład nietypowe konwencje.\n\nMniejszy test wskazuje ten sam kierunek. [Pewien programista uruchomił Copilot CLI pięć razy](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t) z 12-wierszowym plikiem AGENTS.md i bez niego. Przy niejasnym zadaniu medianowy przebieg był o 27% szybszy i zużył o 24% mniej kredytów. Przy jaśniejszym zadaniu, które obejmowało dwa pliki, zysk wyniósł od 9 do 10%. To tylko jedno repozytorium, więc traktuj ten wynik jako poszlakę.\n\n## Co umieścić, a co pominąć\n\nKażdy wiersz sprawdź jednym pytaniem: czy bez niego agent zrobiłby to źle? Jeśli nie, usuń ten wiersz.\n\n| Umieść | Pomiń |\n|---|---|\n| Dokładne polecenia wraz z flagami | Drzewo katalogów, które agent może sam wylistować |\n| Narzędzia inne niż domyślne, np. `pnpm` zamiast `npm` | Język i framework, które widać w pliku pakietu |\n| Konwencje, których nie sprawdza żadne narzędzie | Reguły stylu, które poprawia formater |\n| Pliki, których nie wolno edytować ręcznie | Rady w rodzaju „pisz czysty kod” |\n| Po czym poznać, że praca jest skończona | Hasła, klucze i adresy wewnętrzne |\n\nZapisuj reguły tak, żeby dało się sprawdzić ich przestrzeganie. „Przed commitem uruchom `npm test`” można zweryfikować. „Przetestuj swoje zmiany” już nie.\n\n## Krótki przykład pliku AGENTS.md\n\nTen dotyczy wymyślonego sklepu internetowego. Skopiuj układ, nie same reguły.\n\n```markdown\n# AGENTS.md\n\n## Commands\n- Install: `pnpm install` (never `npm install`)\n- Test one file: `pnpm vitest run path/to/file.test.ts`\n- Before you finish: `pnpm lint --fix && pnpm typecheck`\n\n## Conventions\n- Prices are integers in cents. Never use floats for money.\n- Every date is stored in UTC and formatted in `src/lib/date.ts`.\n- New API routes copy the error handling in `src/api/orders.ts`.\n\n## Do not touch\n- `src/generated/` is written by `pnpm codegen`.\n- Files in `migrations/` that are already merged. Add a new one.\n\n## Ask first\n- Adding a dependency\n- Changing the database schema\n```\n\nNie ma tu wstępu, historii projektu ani drzewa katalogów. Każdy wiersz zapobiega błędowi, przed którym sam kod by nie ostrzegł.\n\n## Jak napisać własny plik AGENTS.md\n\n1. Zacznij od pustego pliku. Jeśli szkic przygotowało ci polecenie takie jak `/init`, usuń wszystko, co agent może znaleźć sam.\n2. Daj agentowi małe, prawdziwe zadanie i zapisz, co robi źle.\n3. Dodaj po jednym wierszu na każdy błąd: polecenie, regułę lub ścieżkę.\n4. Otwórz nową sesję i powtórz zadanie, bo agenty wczytują plik na początku sesji.\n5. Usuwaj wiersze, które niczego już nie zmieniają, i przeglądaj plik w pull requestach tak jak kod.\n\n## Co zrobić, gdy agent ignoruje plik\n\nNajpierw sprawdź, czy plik został wczytany. W Claude Code uruchom `/memory` i poszukaj ścieżki. W przypadku Codexa przewodnik OpenAI sugeruje, żeby poprosić go o streszczenie aktualnych instrukcji. [Codex przestaje dołączać kolejne pliki](https://learn.chatgpt.com/docs/agent-configuration/agents-md), gdy ich łączny rozmiar osiągnie 32 KiB, chyba że zwiększysz ten limit.\n\nPotem przyjrzyj się długości, ale nie spodziewaj się zbyt wiele po skracaniu. Anthropic zaleca, aby każdy plik miał mniej niż 200 wierszy. Mimo to [badanie 1650 sesji Claude Code](https://arxiv.org/abs/2605.10039) nie wykryło różnicy w przestrzeganiu reguł między plikami o długości 25 i 500 wierszy. Znaczenie miał za to czas: im więcej kodu agent napisał w jednej sesji, tym rzadziej trzymał się reguły. Przy dłuższej pracy zaczynaj nową sesję dla każdej części.\n\nJeśli któraś reguła jest ciągle łamana, przenieś ją poza plik. W [wątku na forum Cursora](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964) pewna osoba skróciła plik z około 1000 do około 99 wierszy, a reguły nadal były łamane. Ktoś inny poradził, żeby zrobić z nich reguły lintera i kazać agentowi uruchamiać linter po każdym zadaniu. Błąd zgłoszony przy sprawdzaniu trudniej przeoczyć niż zdanie.\n\n## Sprawdź, jak wygląda plik\n\nTy i agent widzicie ten sam plik inaczej: agent dostaje surowy tekst, a osoby z zespołu zwykle oglądają go w sformatowanej postaci. Przed commitem obejrzyj obie wersje. Upuść AGENTS.md na [przeglądarkę plików Markdown](/markdown-viewer/) i naciśnij **Alt+M** (**⌥M** na Macu), aby przełączać się między nimi. Niezamknięty blok kodu albo rozsypana lista od razu rzucają się w oczy. Plik nie jest nigdzie wysyłany.\n\nJeśli formatowanie wygląda źle, [ściąga z Markdowna](/blog/markdown-cheat-sheet/) omawia typowe błędy. Osobom z zespołu, które nie używają edytora kodu, pomoże poradnik, jak [otworzyć plik MD](/blog/open-md-file/).",
+  "faq": [
+    {
+      "q": "Czym jest plik AGENTS.md?",
+      "a": "To zwykły plik Markdown w katalogu głównym repozytorium z instrukcjami dla agentów kodujących: jakie polecenia uruchamiać, jakich konwencji przestrzegać i czego nie ruszać. Nie ma wymaganych pól."
+    },
+    {
+      "q": "Czym różni się AGENTS.md od CLAUDE.md?",
+      "a": "AGENTS.md to otwarty format, który czyta wiele narzędzi. CLAUDE.md to plik stworzony dla Claude Code. Od wersji 2.1.277 Claude Code czyta też AGENTS.md, gdy projekt nie ma pliku CLAUDE.md, a CLAUDE.md może go zaimportować wierszem @AGENTS.md."
+    },
+    {
+      "q": "Jak długi powinien być plik AGENTS.md?",
+      "a": "Jak najkrótszy, o ile nadal zapobiega prawdziwym błędom. Anthropic zaleca, aby plik CLAUDE.md miał mniej niż 200 wierszy, a Codex domyślnie czyta łącznie najwyżej 32 KiB plików z instrukcjami. W małym projekcie może wystarczyć kilkanaście wierszy."
+    },
+    {
+      "q": "Czy warto zlecić AI wygenerowanie pliku AGENTS.md?",
+      "a": "Wygenerowany plik traktuj tylko jako szkic. W badaniu ETH w Zurychu pliki napisane przez model nieznacznie obniżyły odsetek rozwiązanych zadań i podniosły koszt. Usuń to, co agent sam znajdzie w kodzie, a zostaw to, co bez pomocy robił źle."
+    },
+    {
+      "q": "Jak otworzyć plik AGENTS.md?",
+      "a": "To zwykły tekst, więc otworzy go każdy edytor tekstu. Aby zobaczyć go z formatowaniem, otwórz go w przeglądarce plików Markdown albo w podglądzie w edytorze kodu."
+    }
+  ],
+  "cta": {
+    "lead": "Przeciągnij swój plik AGENTS.md do przeglądarki plików Markdown, żeby przeczytać go tak, jak zobaczy go zespół, a potem przełącz się na surowy tekst, który dostaje agent.",
+    "text": "Otwórz przeglądarkę plików Markdown",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "AGENTS.md, oficjalna strona",
+      "url": "https://agents.md/"
+    },
+    {
+      "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv)",
+      "url": "https://arxiv.org/abs/2602.11988"
+    },
+    {
+      "title": "Instruction Adherence in Coding Agent Configuration Files (arXiv)",
+      "url": "https://arxiv.org/abs/2605.10039"
+    },
+    {
+      "title": "Measuring AGENTS.md: what five runs show that one doesn't (Agentic AI Foundation)",
+      "url": "https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t"
+    },
+    {
+      "title": "How Claude remembers your project (dokumentacja Claude Code)",
+      "url": "https://code.claude.com/docs/en/memory"
+    },
+    {
+      "title": "Custom instructions with AGENTS.md (dokumentacja Codex)",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md"
+    },
+    {
+      "title": "AGENTS.md doesn't seem to work reliably, if at all (forum Cursora)",
+      "url": "https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964"
+    }
+  ]
+}

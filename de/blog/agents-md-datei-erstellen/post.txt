@@ -1,0 +1,127 @@
+# AGENTS.md erstellen: So halten sich Coding-Agenten daran
+
+> AGENTS.md-Datei erstellen: was hineingehört und was nicht, mit kurzem Beispiel, Studienergebnissen und Hilfe, wenn der Coding-Agent sie ignoriert.
+
+Vom Team von Quick Web Notepad · 2026-12-24 · https://quickwebnotepad.com/de/blog/agents-md-datei-erstellen/
+
+Eine AGENTS.md-Datei funktioniert, wenn sie kurz ist, von einem Menschen geschrieben wurde und sich auf das beschränkt, was der Agent nicht aus dem Code erschließen kann: die genauen Befehle, die er ausführen soll, die Konventionen, die vom Üblichen abweichen, und die Dateien, die er nicht anfassen darf. Agenten behandeln die Datei als Orientierungshilfe. Eine Regel, die niemals verletzt werden darf, gehört deshalb in einen Linter, einen Hook oder die CI.
+
+## Was AGENTS.md ist und welche Tools die Datei lesen
+
+AGENTS.md ist eine einfache Markdown-Datei im Stammverzeichnis eines Repositorys, die Coding-Agenten erklärt, wie sie dort arbeiten sollen. [Die offizielle Website](https://agents.md/) nennt sie ein README für Agenten. Pflichtfelder gibt es nicht, Sie können also beliebige Überschriften verwenden. Die Website führt mehr als 20 Tools auf, die die Datei unterstützen, darunter Codex, Cursor, Gemini CLI, Zed und den Coding-Agenten von GitHub Copilot, und gibt an, dass über 60.000 Open-Source-Projekte sie nutzen.
+
+Zwei Regeln bestimmen, was der Agent sieht:
+
+- **Die nächstgelegene Datei gewinnt.** In einem Monorepo kann jedes Paket seine eigene AGENTS.md haben. Vorrang hat diejenige, die der bearbeiteten Datei am nächsten liegt.
+- **Ihre Nachricht geht der Datei vor.** Was Sie in den Chat eingeben, hat Vorrang vor den Anweisungen darin.
+
+Claude Code liest AGENTS.md ab Version 2.1.277 von selbst, standardmäßig aber nur, wenn weder im Arbeitsverzeichnis noch darüber eine `CLAUDE.md` oder `CLAUDE.local.md` liegt. Wenn Sie eine `CLAUDE.md` behalten, fügen Sie darin die Zeile `@AGENTS.md` ein, um die Datei zu importieren. Die Ausnahmen nennt [die Dokumentation von Claude Code](https://code.claude.com/docs/en/memory).
+
+## Bringt eine AGENTS.md-Datei etwas?
+
+Sie hilft ein wenig, wenn ein Mensch sie schreibt, und kann schaden, wenn ein Modell sie schreibt. Statistisch signifikant war allerdings keiner der beiden Effekte. Forschende der ETH Zürich testeten Coding-Agenten an 138 Aufgaben aus 12 Repositorys, deren Entwickler solche Dateien geschrieben hatten. [Ihre Studie](https://arxiv.org/abs/2602.11988) berichtet:
+
+| Wer die Datei geschrieben hat | Gelöste Aufgaben | Kosten eines Durchlaufs |
+|---|---|---|
+| Ein Sprachmodell | Etwa 2 % weniger | 23 % höher |
+| Die Entwickler des Projekts | Etwa 2 % mehr | Bis zu 19 % höher |
+
+Überblicke über das Repository halfen nicht. Die Autoren raten, vorerst auf von Modellen geschriebene Dateien zu verzichten und in den von Menschen verfassten nur das festzuhalten, was nicht schon in der README steht, etwa ungewöhnliche Konventionen.
+
+Ein kleinerer Test weist in dieselbe Richtung. [Ein Entwickler ließ die Copilot CLI fünfmal](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t) mit einer 12 Zeilen langen AGENTS.md und ohne sie laufen. Bei einer vage formulierten Aufgabe war der Durchlauf im Median 27 % schneller und verbrauchte 24 % weniger Credits. Bei einer klareren Aufgabe, die zwei Dateien betraf, lag der Gewinn bei 9 bis 10 %. Das ist nur ein einziges Repository, werten Sie es also lediglich als Anhaltspunkt.
+
+## Was hineingehört und was nicht
+
+Prüfen Sie jede Zeile mit einer Frage: Würde der Agent das ohne sie falsch machen? Lautet die Antwort Nein, löschen Sie die Zeile.
+
+| Gehört hinein | Gehört nicht hinein |
+|---|---|
+| Genaue Befehle samt ihren Flags | Der Ordnerbaum, den der Agent selbst auflisten kann |
+| Tools, die vom Standard abweichen, etwa `pnpm` statt `npm` | Sprache und Framework, die aus der Paketdatei hervorgehen |
+| Konventionen, die kein Tool prüft | Stilregeln, die ein Formatter korrigiert |
+| Dateien, die nicht von Hand bearbeitet werden dürfen | Ratschläge wie „sauberen Code schreiben“ |
+| Woran man erkennt, dass die Arbeit erledigt ist | Passwörter, Schlüssel und interne Adressen |
+
+Formulieren Sie jede Regel so, dass man sie überprüfen kann. „Vor dem Commit `npm test` ausführen“ lässt sich prüfen. „Änderungen testen“ dagegen nicht.
+
+## Ein kurzes AGENTS.md-Beispiel
+
+Dieses hier ist für einen erfundenen Webshop. Übernehmen Sie den Aufbau, nicht die Regeln.
+
+```markdown
+# AGENTS.md
+
+## Commands
+- Install: `pnpm install` (never `npm install`)
+- Test one file: `pnpm vitest run path/to/file.test.ts`
+- Before you finish: `pnpm lint --fix && pnpm typecheck`
+
+## Conventions
+- Prices are integers in cents. Never use floats for money.
+- Every date is stored in UTC and formatted in `src/lib/date.ts`.
+- New API routes copy the error handling in `src/api/orders.ts`.
+
+## Do not touch
+- `src/generated/` is written by `pnpm codegen`.
+- Files in `migrations/` that are already merged. Add a new one.
+
+## Ask first
+- Adding a dependency
+- Changing the database schema
+```
+
+Es gibt keine Einleitung, keine Projektgeschichte und keinen Ordnerbaum. Jede Zeile verhindert einen Fehler, vor dem der Code allein nicht warnen würde.
+
+## Eigene AGENTS.md erstellen
+
+1. Beginnen Sie mit einer leeren Datei. Hat ein Befehl wie `/init` bereits einen Entwurf für Sie erzeugt, löschen Sie alles, was der Agent auch selbst hätte herausfinden können.
+2. Geben Sie dem Agenten eine kleine, echte Aufgabe und notieren Sie, was er falsch macht.
+3. Ergänzen Sie pro Fehler eine Zeile: einen Befehl, eine Regel oder einen Pfad.
+4. Öffnen Sie eine neue Sitzung und wiederholen Sie die Aufgabe, denn Agenten laden die Datei beim Start einer Sitzung.
+5. Entfernen Sie Zeilen, die nichts mehr bewirken, und prüfen Sie die Datei in Pull Requests wie Code.
+
+## Was tun, wenn der Agent die Datei ignoriert?
+
+Prüfen Sie zuerst, ob sie überhaupt geladen wurde. Führen Sie in Claude Code `/memory` aus und suchen Sie nach dem Pfad. Für Codex schlägt die Anleitung von OpenAI vor, das Tool um eine Zusammenfassung seiner aktuellen Anweisungen zu bitten. [Codex nimmt keine weiteren Dateien mehr auf](https://learn.chatgpt.com/docs/agent-configuration/agents-md), sobald sie zusammen 32 KiB erreichen, sofern Sie dieses Limit nicht erhöhen.
+
+Sehen Sie sich dann die Länge an, aber versprechen Sie sich vom Kürzen nicht zu viel. Anthropic empfiehlt weniger als 200 Zeilen pro Datei. Allerdings fand [eine Studie mit 1.650 Claude-Code-Sitzungen](https://arxiv.org/abs/2605.10039) keinen nachweisbaren Unterschied bei der Regeltreue zwischen Dateien mit 25 und mit 500 Zeilen. Einen Unterschied machte dagegen die Zeit: Je mehr Code der Agent in einer Sitzung schrieb, desto seltener hielt er sich an die Regel. Starten Sie bei einem längeren Auftrag für jeden Teil eine neue Sitzung.
+
+Wird eine Regel immer wieder verletzt, verlagern Sie sie aus der Datei heraus. In [einem Thread im Cursor-Forum](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964) kürzte ein Nutzer eine Datei von rund 1.000 auf rund 99 Zeilen und erlebte trotzdem, dass Regeln verletzt wurden. Die Antwort eines anderen Nutzers lautete, aus diesen Regeln Linter-Regeln zu machen und den Agenten nach jeder Aufgabe den Linter ausführen zu lassen. Eine fehlgeschlagene Prüfung übersieht man schwerer als einen Satz.
+
+## Darstellung der Datei prüfen
+
+Sie und der Agent sehen dieselbe Datei unterschiedlich: Der Agent erhält den Rohtext, Ihre Teammitglieder sehen sie meist formatiert. Sehen Sie sich vor dem Commit beides an. Ziehen Sie AGENTS.md auf den [Markdown-Viewer](https://quickwebnotepad.com/markdown-viewer/) und drücken Sie **Alt+M** (**⌥M** auf dem Mac), um zwischen beiden Ansichten zu wechseln. Ein nie geschlossener Codeblock oder eine kaputte Liste fällt sofort auf. Die Datei wird nicht hochgeladen.
+
+Sieht die Formatierung falsch aus, hilft der [Markdown-Spickzettel](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) weiter, der die üblichen Fehler behandelt. Teammitglieder, die keinen Code-Editor verwenden, können der Anleitung zum [Öffnen einer MD-Datei](https://quickwebnotepad.com/blog/open-md-file/) folgen.
+
+## Häufige Fragen
+
+### Was ist eine AGENTS.md-Datei?
+
+Eine einfache Markdown-Datei im Stammverzeichnis eines Repositorys, die Coding-Agenten Anweisungen gibt: welche Befehle sie ausführen, welche Konventionen sie befolgen und was sie nicht anfassen sollen. Pflichtfelder gibt es nicht.
+
+### Was ist der Unterschied zwischen AGENTS.md und CLAUDE.md?
+
+AGENTS.md ist ein offenes Format, das viele Tools lesen. CLAUDE.md ist die Datei, die für Claude Code gedacht ist. Ab Version 2.1.277 liest Claude Code auch AGENTS.md, wenn das Projekt keine CLAUDE.md hat, und eine CLAUDE.md kann sie mit der Zeile @AGENTS.md importieren.
+
+### Wie lang sollte eine AGENTS.md-Datei sein?
+
+So kurz wie möglich, solange sie noch echte Fehler verhindert. Anthropic empfiehlt für eine CLAUDE.md-Datei weniger als 200 Zeilen, und Codex liest standardmäßig höchstens 32 KiB an Anweisungsdateien insgesamt. Für ein kleines Projekt kann ein Dutzend Zeilen reichen.
+
+### Soll ich meine AGENTS.md von einer KI erzeugen lassen?
+
+Verwenden Sie eine erzeugte Datei nur als Entwurf. In der Studie der ETH Zürich senkten von einem Modell geschriebene Dateien den Anteil gelöster Aufgaben leicht und erhöhten die Kosten. Löschen Sie, was der Agent im Code finden kann, und behalten Sie, was er ohne Hilfe falsch gemacht hat.
+
+### Wie öffne ich eine AGENTS.md-Datei?
+
+Sie besteht aus reinem Text, daher lässt sie sich mit jedem Texteditor öffnen. Um sie formatiert zu lesen, öffnen Sie sie in einem Markdown-Viewer oder in der Vorschau Ihres Code-Editors.
+
+## Quellen
+
+- [AGENTS.md, die offizielle Website](https://agents.md/)
+- [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv)](https://arxiv.org/abs/2602.11988)
+- [Instruction Adherence in Coding Agent Configuration Files (arXiv)](https://arxiv.org/abs/2605.10039)
+- [Measuring AGENTS.md: what five runs show that one doesn't (Agentic AI Foundation)](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t)
+- [How Claude remembers your project (Claude-Code-Dokumentation)](https://code.claude.com/docs/en/memory)
+- [Custom instructions with AGENTS.md (Codex-Dokumentation)](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- [AGENTS.md doesn't seem to work reliably, if at all (Cursor-Forum)](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964)

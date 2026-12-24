@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quick Web Notepad blog</title>
+  <link>https://quickwebnotepad.com/vi/blog/</link>
+  <description>Hướng dẫn về văn bản thuần, Markdown và ghi chú riêng tư ngay trong trình duyệt, từ đội ngũ làm ra Quick Web Notepad.</description>
+  <language>vi</language>
+  <atom:link href="https://quickwebnotepad.com/vi/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Cách viết tệp AGENTS.md để coding agent làm theo</title>
+    <link>https://quickwebnotepad.com/vi/blog/cach-viet-agents-md/</link>
+    <guid>https://quickwebnotepad.com/vi/blog/cach-viet-agents-md/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Cách viết tệp AGENTS.md: nên ghi gì và bỏ gì, ví dụ ngắn, kết quả các nghiên cứu, và cách xử lý khi coding agent không làm theo tệp.</description>
+  </item>
+</channel>
+</rss>

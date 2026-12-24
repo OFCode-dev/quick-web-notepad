@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quick Web Notepad blog</title>
+  <link>https://quickwebnotepad.com/ru/blog/</link>
+  <description>Руководства о простом тексте, Markdown и личных заметках в браузере от создателей Quick Web Notepad.</description>
+  <language>ru</language>
+  <atom:link href="https://quickwebnotepad.com/ru/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Как написать файл AGENTS.md, правила которого ИИ-агенты соблюдают</title>
+    <link>https://quickwebnotepad.com/ru/blog/kak-napisat-fajl-agents-md/</link>
+    <guid>https://quickwebnotepad.com/ru/blog/kak-napisat-fajl-agents-md/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Как написать файл AGENTS.md: что в него включить и что убрать, короткий пример, выводы исследований и что делать, если ИИ-агент его игнорирует.</description>
+  </item>
+</channel>
+</rss>

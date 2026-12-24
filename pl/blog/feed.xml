@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quick Web Notepad blog</title>
+  <link>https://quickwebnotepad.com/pl/blog/</link>
+  <description>Poradniki o zwykłym tekście, Markdownie i prywatnych notatkach w przeglądarce od twórców Quick Web Notepad.</description>
+  <language>pl</language>
+  <atom:link href="https://quickwebnotepad.com/pl/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Jak napisać plik AGENTS.md, do którego agent się stosuje</title>
+    <link>https://quickwebnotepad.com/pl/blog/jak-napisac-plik-agents-md/</link>
+    <guid>https://quickwebnotepad.com/pl/blog/jak-napisac-plik-agents-md/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Jak napisać plik AGENTS.md: co w nim umieścić, a co pominąć, krótki przykład, wyniki badań i co zrobić, gdy agent kodujący go ignoruje.</description>
+  </item>
+</channel>
+</rss>

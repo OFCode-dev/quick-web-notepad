@@ -1,0 +1,127 @@
+# AGENTS.md Dosyası Nasıl Yazılır? Ajanların Uyacağı Kurallar
+
+> AGENTS.md dosyasına ne yazılır, ne yazılmaz? Kısa bir örnek, araştırmaların bulguları ve kodlama ajanı dosyayı yok saydığında yapılacaklar.
+
+Quick Web Notepad ekibi · 2026-12-24 · https://quickwebnotepad.com/tr/blog/agents-md-dosyasi-nasil-yazilir/
+
+Bir AGENTS.md dosyası kısaysa, bir insan tarafından yazılmışsa ve yalnızca ajanın koddan çıkaramayacağı bilgileri içeriyorsa işe yarar: çalıştırılacak komutların tam hali, alışılmıştan farklı kurallar ve dokunulmaması gereken dosyalar. Ajanlar dosyayı yol gösterici bir metin olarak görür. Bu yüzden asla çiğnenmemesi gereken bir kuralın yeri bir linter (kod denetleme aracı), bir hook (otomatik tetiklenen betik) veya CI (sürekli entegrasyon) sürecidir.
+
+## AGENTS.md nedir ve onu hangi araçlar okur?
+
+AGENTS.md, bir deponun kök dizininde duran ve kodlama ajanlarına (coding agent) o depoda nasıl çalışacaklarını anlatan düz bir Markdown dosyasıdır. [Resmi site](https://agents.md/) onu ajanlar için bir README olarak tanımlıyor. Zorunlu alanı yoktur, yani istediğiniz başlıkları kullanabilirsiniz. Sitede, aralarında Codex, Cursor, Gemini CLI, Zed ve GitHub Copilot'un kodlama ajanının da bulunduğu, dosyayı destekleyen 20'den fazla araç listeleniyor ve 60.000'den fazla açık kaynak projenin bu dosyayı kullandığı belirtiliyor.
+
+Ajanın ne göreceğini iki kural belirler:
+
+- **En yakın dosya geçerlidir.** Bir monorepo'da her paketin kendi AGENTS.md dosyası olabilir. Düzenlenen dosyaya en yakın olan önceliklidir.
+- **Mesajınız dosyadan üstündür.** Sohbete yazdıklarınız dosyadakileri geçersiz kılar.
+
+Claude Code, 2.1.277 sürümünden itibaren AGENTS.md dosyasını kendiliğinden okuyor; ancak varsayılan olarak bunu yalnızca çalışma dizininde ve üst dizinlerinde `CLAUDE.md` veya `CLAUDE.local.md` yoksa yapıyor. Bir `CLAUDE.md` dosyası kullanıyorsanız AGENTS.md'yi içe aktarmak için içine `@AGENTS.md` satırını ekleyin. İstisnalar [Claude Code belgelerinde](https://code.claude.com/docs/en/memory) listeleniyor.
+
+## AGENTS.md dosyası işe yarıyor mu?
+
+Dosyayı bir insan yazdığında biraz yardımcı oluyor, bir model yazdığında ise zarar verebiliyor; ancak iki etki de istatistiksel olarak anlamlı değildi. ETH Zürih araştırmacıları, geliştiricileri bu tür dosyalar yazmış olan 12 depodan alınan 138 görevle kodlama ajanlarını test etti. [Çalışmanın](https://arxiv.org/abs/2602.11988) bulguları şöyle:
+
+| Dosyayı kim yazdı | Çözülen görevler | Bir çalıştırmanın maliyeti |
+|---|---|---|
+| Bir dil modeli | Yaklaşık %2 daha az | %23 daha yüksek |
+| Projenin geliştiricileri | Yaklaşık %2 daha fazla | %19'a varan oranda daha yüksek |
+
+Depoyu genel hatlarıyla tanıtan bölümlerin faydası olmadı. Yazarlar, modelin yazdığı dosyaların şimdilik kullanılmamasını, insanların yazdıklarına ise yalnızca README'de henüz yer almayan bilgilerin, örneğin alışılmadık kuralların eklenmesini öneriyor.
+
+Daha küçük bir test de aynı yönü gösteriyor. [Bir geliştirici Copilot CLI'yi](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t) 12 satırlık bir AGENTS.md dosyasıyla ve bu dosya olmadan beşer kez çalıştırdı. Belirsiz tanımlanmış bir görevde medyan çalıştırma %27 daha hızlıydı ve %24 daha az kredi harcadı. İki dosyada değişiklik gerektiren, daha net tanımlanmış bir görevde ise kazanç %9 ile %10 arasındaydı. Bu yalnızca tek bir depo olduğundan sonucu bir ipucu olarak değerlendirin.
+
+## Dosyaya neler yazılmalı, neler yazılmamalı
+
+Her satırı tek bir soruyla sınayın: Bu satır olmasa ajan bu konuda hata yapar mıydı? Cevap hayırsa satırı silin.
+
+| Ekleyin | Dışarıda bırakın |
+|---|---|
+| Parametreleriyle birlikte komutların tam hali | Ajanın kendisinin listeleyebileceği klasör ağacı |
+| `npm` yerine `pnpm` gibi, varsayılandan farklı araçlar | Paket dosyasından zaten anlaşılan dil ve framework |
+| Hiçbir aracın denetlemediği kurallar | Bir biçimlendiricinin (formatter) düzelttiği stil kuralları |
+| Elle düzenlenmemesi gereken dosyalar | “Temiz kod yazın” gibi tavsiyeler |
+| İşin bittiğinin nasıl anlaşılacağı | Parolalar, anahtarlar ve dahili adresler |
+
+Her kuralı, uyulup uyulmadığı kontrol edilebilecek şekilde yazın. “Commit etmeden önce `npm test` çalıştırın” (commit: değişiklikleri depoya kaydetmek) kuralı kontrol edilebilir. “Değişikliklerinizi test edin” kuralı ise kontrol edilemez.
+
+## Kısa bir AGENTS.md örneği
+
+Bu örnek, hayali bir internet mağazası için hazırlandı. Kuralları değil, yapıyı örnek alın.
+
+```markdown
+# AGENTS.md
+
+## Commands
+- Install: `pnpm install` (never `npm install`)
+- Test one file: `pnpm vitest run path/to/file.test.ts`
+- Before you finish: `pnpm lint --fix && pnpm typecheck`
+
+## Conventions
+- Prices are integers in cents. Never use floats for money.
+- Every date is stored in UTC and formatted in `src/lib/date.ts`.
+- New API routes copy the error handling in `src/api/orders.ts`.
+
+## Do not touch
+- `src/generated/` is written by `pnpm codegen`.
+- Files in `migrations/` that are already merged. Add a new one.
+
+## Ask first
+- Adding a dependency
+- Changing the database schema
+```
+
+Örnekte giriş bölümü, proje geçmişi veya klasör ağacı yok. Her satır, yalnızca koda bakarak fark edilemeyecek bir hatayı önlüyor.
+
+## Kendi dosyanızı nasıl yazarsınız
+
+1. Boş bir dosyayla başlayın. `/init` gibi bir komut sizin için bir taslak oluşturduysa ajanın kendi başına bulabileceği her şeyi silin.
+2. Ajana küçük ve gerçek bir görev verin, neleri yanlış yaptığını not edin.
+3. Her hata için bir satır ekleyin: bir komut, bir kural veya bir dosya yolu.
+4. Yeni bir oturum açıp görevi tekrarlayın, çünkü ajanlar dosyayı oturum başlarken yükler.
+5. Artık hiçbir şeyi değiştirmeyen satırları çıkarın ve dosyayı pull request'lerde (değişiklik isteği) kod gibi gözden geçirin.
+
+## Ajan dosyayı dikkate almadığında ne yapmalı
+
+Önce dosyanın yüklendiğinden emin olun. Claude Code'da `/memory` komutunu çalıştırıp dosyanın yolunu arayın. Codex'te ise OpenAI'ın kılavuzu, ajandan mevcut talimatlarını özetlemesini istemeyi öneriyor. Dosyaların toplam boyutu 32 KiB'a ulaştığında, bu sınırı yükseltmediyseniz [Codex yeni dosya eklemeyi bırakır](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
+
+Ardından uzunluğa bakın, ama kısaltmaktan çok şey beklemeyin. Anthropic, dosya başına 200 satırın altında kalmayı öneriyor. Buna karşın [1.650 Claude Code oturumunu inceleyen bir çalışma](https://arxiv.org/abs/2605.10039), 25 satırlık ve 500 satırlık dosyalar arasında kurallara uyma açısından tespit edilebilir bir fark bulmadı. Asıl değişim zamanla ortaya çıktı: Ajan tek bir oturumda ne kadar çok kod yazdıysa kurala o kadar seyrek uydu. Uzun bir işte her bölüm için yeni bir oturum başlatın.
+
+Bir kural sürekli çiğneniyorsa onu dosyadan çıkarıp başka bir yere taşıyın. [Cursor forumundaki bir başlıkta](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964) bir kullanıcı, yaklaşık 1.000 satırlık dosyasını yaklaşık 99 satıra indirdiği halde kuralların yine çiğnendiğini gördü. Başka bir kullanıcının önerisi, bunları lint kuralına dönüştürmek ve ajana her görevden sonra linter'ı çalıştırtmaktı. Başarısız olan bir denetimi gözden kaçırmak, bir cümleyi gözden kaçırmaktan daha zordur.
+
+## Dosyanın nasıl göründüğünü kontrol edin
+
+Aynı dosyayı siz ve ajan farklı görürsünüz: Ajan ham metni alır, ekip arkadaşlarınız ise genellikle biçimlendirilmiş halini görür. Commit etmeden önce ikisine de bakın. AGENTS.md dosyasını [Markdown görüntüleyicisine](https://quickwebnotepad.com/markdown-viewer/) sürükleyip bırakın ve iki görünüm arasında geçiş yapmak için **Alt+M** tuşlarına (Mac'te **⌥M**) basın. Kapatılmamış bir kod bloğu veya dağılmış bir liste hemen göze çarpar. Dosya hiçbir sunucuya yüklenmez.
+
+Biçimlendirme yanlış görünüyorsa [Markdown hızlı başvuru rehberi](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) sık yapılan hataları ele alıyor. Kod düzenleyici kullanmayan ekip arkadaşlarınız [MD dosyası açma](https://quickwebnotepad.com/blog/open-md-file/) rehberini izleyebilir.
+
+## Sık sorulan sorular
+
+### AGENTS.md dosyası nedir?
+
+Bir deponun kök dizininde bulunan ve kodlama ajanlarına talimat veren düz bir Markdown dosyasıdır: hangi komutların çalıştırılacağını, hangi kurallara uyulacağını ve nelere dokunulmayacağını belirtir. Zorunlu alanı yoktur.
+
+### AGENTS.md ile CLAUDE.md arasındaki fark nedir?
+
+AGENTS.md, birçok aracın okuduğu açık bir biçimdir. CLAUDE.md ise Claude Code için hazırlanan dosyadır. Claude Code, 2.1.277 sürümünden itibaren projede CLAUDE.md yoksa AGENTS.md dosyasını da okur; bir CLAUDE.md dosyası da @AGENTS.md satırıyla onu içe aktarabilir.
+
+### AGENTS.md dosyası ne kadar uzun olmalı?
+
+Gerçek hataları önlemeye devam ettiği sürece olabildiğince kısa olmalı. Anthropic, bir CLAUDE.md dosyasının 200 satırın altında kalmasını öneriyor; Codex ise varsayılan olarak talimat dosyalarından toplamda en fazla 32 KiB okur. Küçük bir proje için bir düzine satır yeterli olabilir.
+
+### AGENTS.md dosyamı yapay zekâya yazdırmalı mıyım?
+
+Üretilen dosyayı yalnızca taslak olarak kullanın. ETH Zürih çalışmasında bir modelin yazdığı dosyalar, çözülen görevlerin oranını bir miktar düşürdü ve maliyeti artırdı. Ajanın kodda bulabileceklerini silin, yardım almadan hata yaptığı konulara ilişkin satırları ise koruyun.
+
+### AGENTS.md dosyası nasıl açılır?
+
+Düz metin olduğu için herhangi bir metin düzenleyiciyle açılır. Biçimlendirilmiş halini okumak için dosyayı bir Markdown görüntüleyicide veya kod düzenleyicinizin önizlemesinde açın.
+
+## Kaynaklar
+
+- [AGENTS.md, resmi site](https://agents.md/)
+- [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv)](https://arxiv.org/abs/2602.11988)
+- [Instruction Adherence in Coding Agent Configuration Files (arXiv)](https://arxiv.org/abs/2605.10039)
+- [Measuring AGENTS.md: what five runs show that one doesn't (Agentic AI Foundation)](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t)
+- [How Claude remembers your project (Claude Code belgeleri)](https://code.claude.com/docs/en/memory)
+- [Custom instructions with AGENTS.md (Codex belgeleri)](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- [AGENTS.md doesn't seem to work reliably, if at all (Cursor forumu)](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964)

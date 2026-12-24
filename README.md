@@ -47,7 +47,10 @@ Quick Web Notepad is a free, open-source notepad that runs entirely in your brow
 index.html              the app page (English, and the template for the language pages)
 es/ tr/ ja/ ...         generated per-language copies of the app page; do not edit by hand
 markdown-viewer/        generated copy of the app page that opens text in the Markdown view; do not edit by hand
-_tools/                 build-locales.mjs (generator), locales.mjs (search-result strings), monitor.mjs (search and performance report)
+_tools/                 build-locales.mjs (generator), build-blog.mjs and blog-langs.mjs (blog and its interface strings),
+                        locales.mjs (search-result strings), monitor.mjs (search and performance report)
+_content/blog/          blog posts: <slug>.json as written, <lang>/<slug>.json translated; "group" ties the versions of a post together
+blog/ */blog/           generated blog pages, with a Markdown copy (post.txt) beside each post; do not edit by hand
 assets/app.css          styles; the color palette is the token block at the top
 assets/app.js           app logic (ES module)
 assets/i18n.js          interface strings

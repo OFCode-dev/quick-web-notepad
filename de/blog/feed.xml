@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quick Web Notepad blog</title>
+  <link>https://quickwebnotepad.com/de/blog/</link>
+  <description>Anleitungen zu reinem Text, Markdown und privaten Notizen im Browser, von den Machern von Quick Web Notepad.</description>
+  <language>de</language>
+  <atom:link href="https://quickwebnotepad.com/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AGENTS.md erstellen: So halten sich Coding-Agenten daran</title>
+    <link>https://quickwebnotepad.com/de/blog/agents-md-datei-erstellen/</link>
+    <guid>https://quickwebnotepad.com/de/blog/agents-md-datei-erstellen/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>AGENTS.md-Datei erstellen: was hineingehört und was nicht, mit kurzem Beispiel, Studienergebnissen und Hilfe, wenn der Coding-Agent sie ignoriert.</description>
+  </item>
+</channel>
+</rss>

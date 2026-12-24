@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quick Web Notepad blog</title>
+  <link>https://quickwebnotepad.com/zh/blog/</link>
+  <description>关于纯文本、Markdown 以及在浏览器中私密记笔记的指南，由 Quick Web Notepad 团队撰写。</description>
+  <language>zh-Hans</language>
+  <atom:link href="https://quickwebnotepad.com/zh/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AGENTS.md 怎么写：让编程智能体照着做</title>
+    <link>https://quickwebnotepad.com/zh/blog/agents-md-zenme-xie/</link>
+    <guid>https://quickwebnotepad.com/zh/blog/agents-md-zenme-xie/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>AGENTS.md 怎么写：该写什么、不该写什么，附简短示例和相关研究结论，以及编程智能体不照做时的处理办法。</description>
+  </item>
+</channel>
+</rss>

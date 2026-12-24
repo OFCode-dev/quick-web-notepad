@@ -1,0 +1,138 @@
+# Bloco de notas online: como usar sem cadastro e offline
+
+> Como usar um bloco de notas online grátis e sem cadastro: onde o texto fica salvo, como abrir e salvar arquivos .txt, uso offline e no celular.
+
+Pela equipe do Quick Web Notepad · 2026-11-24 · https://quickwebnotepad.com/pt/blog/bloco-de-notas-online/
+
+Um bloco de notas online é um editor de texto simples que abre no navegador: você digita, abre e salva arquivos .txt sem instalar nada. No Quick Web Notepad não existe cadastro, e o texto fica no seu navegador, sem ir para um servidor. Para guardar algo de vez, salve um arquivo .txt no seu aparelho.
+
+## Como começar sem cadastro
+
+1. Abra [o bloco de notas em português](https://quickwebnotepad.com/pt/).
+2. Clique na área de texto e comece a digitar.
+3. Acompanhe os números do texto: o editor mostra a contagem de palavras, a de caracteres e a posição do cursor.
+
+Ninguém pede e-mail, senha ou conta. O Quick Web Notepad é gratuito e de código aberto (licença MIT). O site exibe anúncios do Google AdSense, entre eles uma faixa fina logo abaixo do editor.
+
+Cada aba guarda um único documento. Se você precisa de duas notas ao mesmo tempo, abra duas abas.
+
+## Onde o texto fica salvo
+
+- **Na aba aberta:** o texto continua lá se você recarregar a página, porque fica no `sessionStorage` da aba. Uma aba nova começa vazia.
+- **Depois que você fecha a aba:** a nota vai para o `localStorage` deste navegador. Cabem até 30 notas. Notas com mais de um milhão de caracteres não são guardadas. Você reabre ou apaga essas notas no menu de notas recentes e pode desligar esse recurso.
+- **No servidor:** nada. O Quick Web Notepad não tem backend, então o texto é processado no navegador e não sai dele. Os detalhes estão na [política de privacidade](https://quickwebnotepad.com/privacy.html).
+
+Por isso, as notas ficam presas a este navegador, neste aparelho. Elas não aparecem no celular, em outro navegador ou em outro computador. Não há sincronização nem backup em nuvem.
+
+Em janela anônima, os dados duram menos. Segundo a [documentação do localStorage na MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage), os dados de uma sessão privada são apagados quando você fecha a última aba privada. Se o texto for importante, salve um arquivo.
+
+## Como abrir e salvar arquivos .txt
+
+1. Pressione Ctrl+O (⌘O no Mac) e escolha o arquivo. Se preferir, arraste o arquivo e solte em qualquer ponto da página.
+2. Edite o texto.
+3. Pressione Ctrl+S (⌘S no Mac) para salvar.
+
+O que acontece ao salvar depende do navegador:
+
+| Navegador | O que Ctrl+S (⌘S) faz |
+|---|---|
+| Chrome, Edge e outros navegadores Chromium no computador | Grava no próprio arquivo que você abriu, depois que o navegador pede sua permissão |
+| Firefox e Safari | Baixa uma cópia do arquivo |
+
+A gravação direta usa a API File System Access (acesso ao sistema de arquivos). A [página da MDN sobre showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) classifica essa API como de disponibilidade limitada, sem suporte em alguns dos navegadores mais usados. No Firefox e no Safari, confira a cópia baixada e substitua o arquivo antigo se for o caso.
+
+Se você instalar o app em um navegador Chromium no computador, pode abrir arquivos .txt, .log, .md, .markdown, .csv e .json direto pelo menu "Abrir com" do sistema.
+
+## Uso offline e instalação como app
+
+Depois da primeira visita, o bloco de notas funciona sem internet. Basta abrir o mesmo endereço no mesmo navegador.
+
+Instalado como app, ele ganha um ícone próprio e abre em uma janela separada. No Chrome para computador, a [ajuda do Google Chrome sobre apps da web](https://support.google.com/chrome/answer/9658361?hl=pt-BR) descreve dois caminhos:
+
+1. Abra o site no Chrome.
+2. Clique no ícone **Instalar**, no canto superior direito da barra de endereço. Outro caminho: abra o menu **Mais** e escolha **Transmitir, salvar e compartilhar** > **Instalar esta página como um app…**.
+3. Siga as instruções na tela.
+
+No Edge, a opção de instalar também fica na barra de endereço ou no menu.
+
+No Android, com o Chrome, os passos estão na [ajuda do Chrome para Android](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid):
+
+1. Abra o site no Chrome.
+2. Toque em **Mais** (os três pontos ⋮ à direita da barra de endereço).
+3. Toque em **Instalar e criar atalho** e depois em **Instalar**.
+4. Siga as instruções na tela.
+
+Para remover, abra **Configurações** > **Apps** > **Mostrar todos os apps**, toque no ícone do app e em **Desinstalar**.
+
+No iPhone, siga as etapas do [guia da Apple para transformar um site em app no Safari](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios):
+
+1. Abra o site no Safari.
+2. Toque em **Menu da Página** e depois em **Compartilhar**. Se as abas estiverem no layout Inferior ou Superior, toque direto em **Compartilhar**.
+3. Toque em **Adicionar à Tela de Início**. Se a opção não aparecer, role até o fim da lista, toque em **Editar Ações** e inclua a opção.
+4. Ative **Abrir como App da Web** e toque em **Adicionar**.
+
+No iPad, o caminho é o mesmo: Compartilhar e depois Adicionar à Tela de Início.
+
+## Bloco de notas online no celular
+
+No celular, ele serve para anotações rápidas, como uma lista de compras, um número de protocolo ou um texto que você vai colar em outro app. A regra de armazenamento é a mesma: a nota fica no navegador do celular e não aparece no computador.
+
+Para passar um texto do celular para o computador, copie o texto e envie pelo app de mensagens ou de e-mail que você já usa. Se você instalar o site pelo Chrome no Android ou pela Tela de Início no iPhone, como mostrado acima, o bloco de notas abre com um toque.
+
+O Quick Web Notepad não tem corretor ortográfico próprio. O corretor do navegador ou do teclado pode funcionar.
+
+## Recursos que ajudam além de digitar
+
+- **Localizar e substituir:** Ctrl+F (⌘F no Mac). Aceita diferenciar maiúsculas e minúsculas e expressões regulares. Você troca uma ocorrência ou todas. Enter e Shift+Enter passam de uma ocorrência para outra.
+- **Visualização Markdown:** Alt+M (⌥M no Mac). Mostra o texto formatado, com tabelas, listas de tarefas e blocos de código, mas só para leitura. A [página do visualizador de Markdown](https://quickwebnotepad.com/markdown-viewer/) já exibe formatado o texto que você abre, solta ou cola em uma nota vazia.
+- **Destaque de sintaxe:** Ctrl+Shift+H (⌘⇧H no Mac). Colore JavaScript, Python, HTML, CSS, JSON, SQL, shell, C e Markdown, também só para leitura.
+- **Modo bloqueado:** Ctrl+Shift+L (⌘⇧L no Mac). Impede digitar, colar, substituir e limpar. Atenção: pressionar Esc três vezes com o modo ativo desbloqueia e apaga o texto.
+- **Limpar tudo:** Esc duas vezes. Salve antes se o texto importar.
+- **Quebra de linha:** Alt+Z (⌥Z no Mac).
+- **Zoom:** Ctrl+= (⌘= no Mac) para aumentar, Ctrl+− (⌘− no Mac) para diminuir e Ctrl+0 (⌘0 no Mac) para voltar ao padrão.
+- **Copiar tudo ou a seleção:** Ctrl+Shift+C (⌘⇧C no Mac).
+- **Temas:** há tema claro e escuro.
+
+A lista completa de atalhos está na [página Sobre do Quick Web Notepad](https://quickwebnotepad.com/pt/sobre.html).
+
+## Quando usar um bloco de notas online e quando não usar
+
+| Situação | Serve? | O que fazer |
+|---|---|---|
+| Rascunho rápido ou colar texto para tirar a formatação | Sim | Digite ou cole e copie de volta |
+| Editar .txt, .log, .csv ou .json | Sim | Abra com Ctrl+O (⌘O) e salve com Ctrl+S (⌘S) |
+| Trabalhar sem internet | Sim, depois da primeira visita | Instale o app para abrir pelo ícone, mesmo sem internet |
+| Texto sensível em computador compartilhado | Com cuidado | Desligue o recurso de guardar notas ou apague-as no menu de notas recentes |
+| Ver a mesma nota em vários aparelhos | Não | Não há sincronização: salve um arquivo e transfira |
+| Compartilhar por link ou editar junto com alguém | Não | Use uma ferramenta de colaboração |
+| Documento formatado, PDF ou Word | Não | Use um processador de texto |
+
+## Perguntas frequentes
+
+### O bloco de notas online salva o texto automaticamente?
+
+Sim, no próprio navegador. O texto da aba continua lá ao recarregar a página, e as notas de abas fechadas ficam guardadas neste navegador (até 30). Isso não substitui um backup: salve um arquivo .txt para o que for importante.
+
+### Preciso criar conta para usar o Quick Web Notepad?
+
+Não. Não há cadastro, login nem e-mail. Você abre a página e começa a digitar.
+
+### Consigo ver minhas notas no celular e no computador?
+
+Não. As notas ficam só no navegador onde foram escritas, sem sincronização ou nuvem. Para levar um texto de um aparelho para outro, salve um arquivo ou copie e envie o texto.
+
+### O bloco de notas online funciona sem internet?
+
+Funciona, depois que você abre o site pelo menos uma vez com conexão. Instalar como app no computador ou no Android, ou adicionar à Tela de Início no iPhone, facilita abrir offline.
+
+### Por que o Ctrl+S (⌘S no Mac) baixa um arquivo novo em vez de salvar no original?
+
+No Firefox e no Safari, Ctrl+S (⌘S no Mac) baixa uma cópia, porque esses navegadores não oferecem a gravação direta em arquivos do sistema. No Chrome, no Edge e em outros navegadores Chromium no computador, o salvamento grava no arquivo aberto depois da sua permissão.
+
+## Fontes
+
+- [MDN: Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
+- [MDN: Window.showSaveFilePicker()](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker)
+- [Ajuda do Google Chrome: usar apps da Web (computador)](https://support.google.com/chrome/answer/9658361?hl=pt-BR)
+- [Ajuda do Google Chrome: usar apps da Web (Android)](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid)
+- [Suporte da Apple: transformar um site em app no Safari do iPhone](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios)

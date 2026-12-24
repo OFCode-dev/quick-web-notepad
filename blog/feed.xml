@@ -14,6 +14,13 @@
     <description>Where does a no-login online notepad keep your text? Compare server, localStorage, sessionStorage and files, then check any site yourself.</description>
   </item>
   <item>
+    <title>How to Write an AGENTS.md File That Agents Follow</title>
+    <link>https://quickwebnotepad.com/blog/agents-md/</link>
+    <guid>https://quickwebnotepad.com/blog/agents-md/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>What to put in an AGENTS.md file and what to leave out, with a short example, what the studies found, and what to do when a coding agent ignores it.</description>
+  </item>
+  <item>
     <title>Offline Notepad: How to Write Notes Without Internet</title>
     <link>https://quickwebnotepad.com/blog/offline-notepad/</link>
     <guid>https://quickwebnotepad.com/blog/offline-notepad/</guid>

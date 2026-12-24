@@ -1,0 +1,127 @@
+# Cómo escribir un archivo AGENTS.md que los agentes sigan
+
+> Cómo escribir un archivo AGENTS.md: qué incluir y qué dejar fuera, un ejemplo corto, lo que dicen los estudios y qué hacer si el agente lo ignora.
+
+Por el equipo de Quick Web Notepad · 2026-12-24 · https://quickwebnotepad.com/es/blog/como-escribir-archivo-agents-md/
+
+Un archivo AGENTS.md funciona cuando es corto, lo ha escrito una persona y se limita a lo que el agente no puede deducir del código: los comandos exactos que hay que ejecutar, las convenciones que se apartan de lo habitual y los archivos que no debe tocar. Los agentes tratan el archivo como una orientación, así que las reglas que no se pueden romper bajo ningún concepto deben estar en un linter, un hook o la CI.
+
+## Qué es AGENTS.md y qué herramientas lo leen
+
+AGENTS.md es un simple archivo Markdown, situado en la raíz de un repositorio, que explica a los agentes de programación cómo trabajar en él. [La web oficial](https://agents.md/) lo describe como un README para agentes. No tiene campos obligatorios, así que vale cualquier encabezado. La web enumera más de 20 herramientas compatibles, entre ellas Codex, Cursor, Gemini CLI, Zed y el agente de programación de GitHub Copilot, y afirma que lo usan más de 60.000 proyectos de código abierto.
+
+Dos reglas deciden qué ve el agente:
+
+- **Gana el archivo más cercano.** En un monorepo, cada paquete puede tener su propio AGENTS.md. Tiene prioridad el que esté más cerca del archivo que se edita.
+- **Tu mensaje gana al archivo.** Lo que escribas en el chat prevalece sobre él.
+
+Claude Code lee AGENTS.md por sí solo a partir de la versión 2.1.277, pero de forma predeterminada solo cuando no hay ningún `CLAUDE.md` ni `CLAUDE.local.md` en el directorio de trabajo ni por encima de él. Si mantienes un `CLAUDE.md`, añade en él la línea `@AGENTS.md` para importar el archivo. [Su documentación](https://code.claude.com/docs/en/memory) recoge las excepciones.
+
+## ¿Sirve de algo un archivo AGENTS.md?
+
+Ayuda un poco cuando lo escribe una persona y puede perjudicar cuando lo escribe un modelo, aunque ninguno de los dos efectos fue estadísticamente significativo. Investigadores de la ETH de Zúrich probaron agentes de programación en 138 tareas de 12 repositorios cuyos desarrolladores habían escrito archivos de este tipo. [Su estudio](https://arxiv.org/abs/2602.11988) recoge estos datos:
+
+| Quién escribió el archivo | Tareas resueltas | Coste de una ejecución |
+|---|---|---|
+| Un modelo de lenguaje | Alrededor de un 2 % menos | Un 23 % más |
+| Los desarrolladores del proyecto | Alrededor de un 2 % más | Hasta un 19 % más |
+
+Las descripciones generales del repositorio no ayudaron. Los autores aconsejan prescindir por ahora de los archivos escritos por modelos y, en los que escriben las personas, incluir solo lo que el README no dice ya, como las convenciones poco habituales.
+
+Una prueba más pequeña apunta en la misma dirección. [Un desarrollador ejecutó Copilot CLI cinco veces](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t) con y sin un AGENTS.md de 12 líneas. En una tarea vaga, la ejecución correspondiente a la mediana fue un 27 % más rápida y gastó un 24 % menos de créditos. En una tarea más clara que afectaba a dos archivos, la mejora fue de entre el 9 y el 10 %. Se trata de un solo repositorio, así que tómalo como un indicio.
+
+## Qué incluir y qué dejar fuera
+
+Somete cada línea a una pregunta: ¿se equivocaría el agente sin ella? Si la respuesta es no, bórrala.
+
+| Incluye | Deja fuera |
+|---|---|
+| Los comandos exactos con sus opciones | El árbol de carpetas, que el agente puede listar |
+| Las herramientas que no son las habituales, como `pnpm` en lugar de `npm` | El lenguaje y el framework, que ya se ven en el manifiesto del paquete |
+| Las convenciones que ninguna herramienta comprueba | Las reglas de estilo que corrige un formateador |
+| Los archivos que no se deben editar a mano | Consejos del tipo «escribe código limpio» |
+| Cómo saber que el trabajo está terminado | Contraseñas, claves y direcciones internas |
+
+Redacta cada regla de modo que alguien pueda comprobarla. «Ejecuta `npm test` antes de hacer commit» se puede comprobar. «Prueba tus cambios», no.
+
+## Un ejemplo corto de AGENTS.md
+
+Este es para una tienda web inventada. Copia la estructura, no las reglas.
+
+```markdown
+# AGENTS.md
+
+## Commands
+- Install: `pnpm install` (never `npm install`)
+- Test one file: `pnpm vitest run path/to/file.test.ts`
+- Before you finish: `pnpm lint --fix && pnpm typecheck`
+
+## Conventions
+- Prices are integers in cents. Never use floats for money.
+- Every date is stored in UTC and formatted in `src/lib/date.ts`.
+- New API routes copy the error handling in `src/api/orders.ts`.
+
+## Do not touch
+- `src/generated/` is written by `pnpm codegen`.
+- Files in `migrations/` that are already merged. Add a new one.
+
+## Ask first
+- Adding a dependency
+- Changing the database schema
+```
+
+No tiene introducción, ni historia del proyecto, ni árbol de carpetas. Cada línea evita un error que no se podría prever solo con leer el código.
+
+## Cómo escribir el tuyo
+
+1. Empieza con un archivo vacío. Si un comando como `/init` te ha generado un borrador, borra todo lo que el agente habría podido averiguar por sí mismo.
+2. Encarga al agente una tarea pequeña y real, y anota en qué se equivoca.
+3. Añade una línea por cada error: un comando, una regla o una ruta.
+4. Abre una sesión nueva y repite la tarea, porque los agentes cargan el archivo al iniciar la sesión.
+5. Quita las líneas que ya no cambien nada y revisa el archivo en las pull requests, igual que el código.
+
+## Qué hacer cuando el agente ignora el archivo
+
+Primero comprueba que se ha cargado. En Claude Code, ejecuta `/memory` y busca la ruta. En Codex, la guía de OpenAI propone pedirle que resuma sus instrucciones actuales. [Codex deja de añadir archivos](https://learn.chatgpt.com/docs/agent-configuration/agents-md) cuando entre todos alcanzan los 32 KiB, a menos que subas ese límite.
+
+Después, fíjate en la longitud, pero no esperes demasiado de los recortes. Anthropic recomienda menos de 200 líneas por archivo. Sin embargo, [un estudio de 1650 sesiones de Claude Code](https://arxiv.org/abs/2605.10039) no detectó diferencias en el cumplimiento de las reglas entre archivos de 25 y de 500 líneas. Lo que sí influyó fue el tiempo: cuanto más código había escrito el agente en una sesión, menos a menudo respetaba la regla. En un trabajo largo, inicia una sesión nueva para cada parte.
+
+Si una regla se incumple una y otra vez, sácala del archivo. En [un hilo del foro de Cursor](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964), un usuario recortó un archivo de unas 1000 líneas hasta dejarlo en unas 99 y siguió viendo cómo se incumplían reglas. La respuesta de otro usuario fue convertirlas en reglas de linter y hacer que el agente ejecutara el linter después de cada tarea. Una comprobación que falla es más difícil de pasar por alto que una frase.
+
+## Comprueba cómo se lee el archivo
+
+El agente y tú veis el mismo archivo de forma distinta: el agente recibe el texto en bruto y tus compañeros suelen verlo con formato. Revisa las dos versiones antes de hacer commit. Arrastra AGENTS.md al [visor de Markdown](https://quickwebnotepad.com/markdown-viewer/) y pulsa **Alt+M** (**⌥M** en Mac) para cambiar de una a otra. Un bloque de código sin cerrar o una lista mal formada saltan a la vista enseguida. El archivo no se sube a ningún servidor.
+
+Si el formato se ve mal, la [chuleta de Markdown](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) repasa los errores habituales. Los compañeros que no usen un editor de código pueden seguir la guía para [abrir un archivo MD](https://quickwebnotepad.com/blog/open-md-file/).
+
+## Preguntas frecuentes
+
+### ¿Qué es un archivo AGENTS.md?
+
+Es un simple archivo Markdown en la raíz de un repositorio que da instrucciones a los agentes de programación: qué comandos ejecutar, qué convenciones seguir y qué no tocar. No tiene campos obligatorios.
+
+### ¿Qué diferencia hay entre AGENTS.md y CLAUDE.md?
+
+AGENTS.md es un formato abierto que leen muchas herramientas. CLAUDE.md es el archivo creado para Claude Code. A partir de la versión 2.1.277, Claude Code también lee AGENTS.md cuando el proyecto no tiene CLAUDE.md, y un CLAUDE.md puede importarlo con la línea @AGENTS.md.
+
+### ¿Qué longitud debe tener un archivo AGENTS.md?
+
+La menor posible sin dejar de evitar errores reales. Anthropic recomienda menos de 200 líneas para un archivo CLAUDE.md, y Codex lee de forma predeterminada como máximo 32 KiB de archivos de instrucciones en total. En un proyecto pequeño puede bastar con una docena de líneas.
+
+### ¿Debo dejar que la IA genere mi AGENTS.md?
+
+Usa un archivo generado solo como borrador. En el estudio de la ETH de Zúrich, los archivos escritos por un modelo redujeron ligeramente la proporción de tareas resueltas y aumentaron el coste. Borra lo que el agente puede encontrar en el código y conserva aquello en lo que se equivocó sin ayuda.
+
+### ¿Cómo abro un archivo AGENTS.md?
+
+Es texto sin formato, así que lo abre cualquier editor de texto. Para leerlo con formato, ábrelo en un visor de Markdown o en la vista previa de tu editor de código.
+
+## Fuentes
+
+- [AGENTS.md, web oficial](https://agents.md/)
+- [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv)](https://arxiv.org/abs/2602.11988)
+- [Instruction Adherence in Coding Agent Configuration Files (arXiv)](https://arxiv.org/abs/2605.10039)
+- [Measuring AGENTS.md: what five runs show that one doesn't (Agentic AI Foundation)](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t)
+- [How Claude remembers your project (documentación de Claude Code)](https://code.claude.com/docs/en/memory)
+- [Custom instructions with AGENTS.md (documentación de Codex)](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- [AGENTS.md doesn't seem to work reliably, if at all (foro de Cursor)](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964)

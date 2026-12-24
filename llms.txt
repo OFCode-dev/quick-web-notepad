@@ -28,5 +28,16 @@
 - [Blog: guides to plain text, Markdown and private notes](https://quickwebnotepad.com/blog/)
 - [Privacy policy](https://quickwebnotepad.com/privacy.html)
 
+## Blog posts as plain Markdown
+Each post has a Markdown copy at `post.txt` in its folder.
+- [Online Notepad No Login: Where Your Text Is Stored](https://quickwebnotepad.com/blog/online-notepad-no-login/post.txt): Where does a no-login online notepad keep your text? Compare server, localStorage, sessionStorage and files, then check any site yourself.
+- [How to Write an AGENTS.md File That Agents Follow](https://quickwebnotepad.com/blog/agents-md/post.txt): What to put in an AGENTS.md file and what to leave out, with a short example, what the studies found, and what to do when a coding agent ignores it.
+- [Editor de texto online: o que comparar antes de escolher](https://quickwebnotepad.com/pt/blog/editor-de-texto-online/post.txt): Compare editores de texto online para texto simples, Markdown e código: conta, privacidade, uso offline e como abrir e salvar arquivos.
+- [Offline Notepad: How to Write Notes Without Internet](https://quickwebnotepad.com/blog/offline-notepad/post.txt): Use an offline notepad in your browser: load it once, install it if you like, and learn which notes survive a reload, a closed tab, or cleared data.
+- [Markdown Cheat Sheet: Syntax, GFM Tables and Code Blocks](https://quickwebnotepad.com/blog/markdown-cheat-sheet/post.txt): The Markdown syntax you use every day, plus GitHub Flavored Markdown tables, task lists and fenced code, the mistakes that break them, and how to preview.
+- [Bloco de notas online: como usar sem cadastro e offline](https://quickwebnotepad.com/pt/blog/bloco-de-notas-online/post.txt): Como usar um bloco de notas online grátis e sem cadastro: onde o texto fica salvo, como abrir e salvar arquivos .txt, uso offline e no celular.
+- [How to Open an MD File and Read It Formatted](https://quickwebnotepad.com/blog/open-md-file/post.txt): How to open a .md file on Windows, Mac, Linux, your phone or in a browser, switch between plain text and formatted view, and why Notepad shows # and *.
+- The blog in other languages: [Bahasa Indonesia](https://quickwebnotepad.com/id/blog/), [Deutsch](https://quickwebnotepad.com/de/blog/), [Español](https://quickwebnotepad.com/es/blog/), [Français](https://quickwebnotepad.com/fr/blog/), [Italiano](https://quickwebnotepad.com/it/blog/), [Polski](https://quickwebnotepad.com/pl/blog/), [Português](https://quickwebnotepad.com/pt/blog/), [Tiếng Việt](https://quickwebnotepad.com/vi/blog/), [Türkçe](https://quickwebnotepad.com/tr/blog/), [Русский](https://quickwebnotepad.com/ru/blog/), [العربية](https://quickwebnotepad.com/ar/blog/), [हिन्दी](https://quickwebnotepad.com/hi/blog/), [ภาษาไทย](https://quickwebnotepad.com/th/blog/), [中文](https://quickwebnotepad.com/zh/blog/), [日本語](https://quickwebnotepad.com/ja/blog/), [한국어](https://quickwebnotepad.com/ko/blog/)
+
 ## Source
 - [GitHub repository (MIT)](https://github.com/OFCode-dev/quick-web-notepad)

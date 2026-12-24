@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quick Web Notepad blog</title>
+  <link>https://quickwebnotepad.com/ko/blog/</link>
+  <description>브라우저에서 쓰는 일반 텍스트, Markdown, 개인 메모에 관한 가이드. Quick Web Notepad 제작진이 전합니다.</description>
+  <language>ko</language>
+  <atom:link href="https://quickwebnotepad.com/ko/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AGENTS.md 작성법: 에이전트가 따르는 지침 파일</title>
+    <link>https://quickwebnotepad.com/ko/blog/agents-md-jakseongbeop/</link>
+    <guid>https://quickwebnotepad.com/ko/blog/agents-md-jakseongbeop/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>AGENTS.md 작성법: 넣을 내용과 뺄 내용, 짧은 예시, 연구 결과, 코딩 에이전트가 파일을 무시할 때의 대처법까지 정리했습니다.</description>
+  </item>
+</channel>
+</rss>
