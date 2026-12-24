@@ -1,0 +1,80 @@
+{
+  "slug": "cara-membuat-file-agents-md",
+  "lang": "id",
+  "group": "agents-md",
+  "title": "Cara Membuat File AGENTS.md yang Dipatuhi Agen Coding",
+  "description": "Cara membuat file AGENTS.md: apa yang perlu dan tidak perlu dimasukkan, contoh singkat, temuan penelitian, dan solusi jika agen coding mengabaikannya.",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "keywords": [
+    "agents.md",
+    "contoh agents.md",
+    "cara membuat agents.md",
+    "file agents.md",
+    "agents.md vs claude.md"
+  ],
+  "image": {
+    "file": "agents-md.jpg",
+    "alt": "Ilustrasi datar berupa daftar periksa pendek di depan halaman panjang yang redup, dengan panah putus-putus yang mengarah ke jendela terminal.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "File AGENTS.md bekerja dengan baik jika isinya singkat, ditulis oleh manusia, dan terbatas pada hal yang tidak bisa disimpulkan agen dari kode: perintah persis yang harus dijalankan, konvensi yang berbeda dari kebiasaan umum, dan file yang tidak boleh disentuh. Agen memperlakukan file ini sebagai panduan, jadi aturan yang sama sekali tidak boleh dilanggar sebaiknya ditegakkan lewat linter, hook, atau CI.\n\n## Apa itu AGENTS.md dan alat apa saja yang membacanya\n\nAGENTS.md adalah file Markdown biasa di root repositori yang memberi tahu agen coding cara bekerja di sana. [Situs resminya](https://agents.md/) menyebutnya README untuk agen. Tidak ada field yang wajib diisi, jadi heading (judul bagian) apa pun boleh dipakai. Situs itu mencantumkan lebih dari 20 alat yang mendukungnya, termasuk Codex, Cursor, Gemini CLI, Zed, dan agen coding GitHub Copilot, serta menyatakan bahwa lebih dari 60.000 proyek open source menggunakannya.\n\nAda dua aturan yang menentukan apa yang dilihat agen:\n\n- **File terdekat yang berlaku.** Di monorepo, setiap paket bisa memiliki AGENTS.md sendiri. File yang paling dekat dengan file yang sedang diedit mendapat prioritas.\n- **Pesan Anda mengalahkan isi file.** Apa yang Anda ketik di chat akan mengesampingkannya.\n\nClaude Code membaca AGENTS.md dengan sendirinya sejak versi 2.1.277, tetapi secara default hanya jika tidak ada `CLAUDE.md` atau `CLAUDE.local.md` di folder kerja atau folder mana pun di atasnya. Jika Anda tetap memakai `CLAUDE.md`, tambahkan baris `@AGENTS.md` di dalamnya untuk mengimpor file tersebut. [Dokumentasinya](https://code.claude.com/docs/en/memory) mencantumkan pengecualiannya.\n\n## Apakah file AGENTS.md benar-benar membantu?\n\nFile ini sedikit membantu jika ditulis manusia, dan bisa merugikan jika ditulis model, meskipun kedua efek tersebut tidak signifikan secara statistik. Peneliti di ETH Zurich menguji agen coding pada 138 tugas dari 12 repositori yang developernya telah menulis file semacam itu. [Penelitian mereka](https://arxiv.org/abs/2602.11988) melaporkan:\n\n| Penulis file | Tugas yang berhasil diselesaikan | Biaya per eksekusi |\n|---|---|---|\n| Model bahasa | Sekitar 2% lebih rendah | 23% lebih tinggi |\n| Developer proyek | Sekitar 4% lebih tinggi | Hingga 19% lebih tinggi |\n\nGambaran umum tentang repositori tidak membantu. Para penulis penelitian menyarankan agar file buatan model tidak dipakai dulu, dan agar file yang ditulis manusia hanya menjelaskan \"persyaratan minimal\".\n\nPengujian yang lebih kecil menunjukkan arah yang sama. [Seorang developer menjalankan Copilot CLI lima kali](https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t) dengan dan tanpa AGENTS.md sepanjang 12 baris. Pada tugas yang rumusannya kabur, median eksekusinya 27% lebih cepat dan memakai kredit 24% lebih sedikit. Pada tugas yang lebih jelas dan menyentuh dua file, peningkatannya 9 sampai 10%. Ini hanya satu repositori, jadi anggap saja sebagai petunjuk awal.\n\n## Apa yang perlu dan tidak perlu dimasukkan\n\nUji setiap baris dengan satu pertanyaan: tanpa baris ini, apakah agen akan melakukan kesalahan? Jika jawabannya tidak, hapus baris tersebut.\n\n| Masukkan | Jangan masukkan |\n|---|---|\n| Perintah persis beserta flag-nya | Struktur folder, yang bisa dilihat sendiri oleh agen |\n| Alat yang berbeda dari default, misalnya `pnpm` sebagai pengganti `npm` | Bahasa dan framework, yang sudah terlihat di file paket |\n| Konvensi yang tidak diperiksa oleh alat apa pun | Aturan gaya yang sudah dibereskan oleh formatter |\n| File yang tidak boleh diedit secara manual | Nasihat seperti \"tulis kode yang bersih\" |\n| Cara mengetahui bahwa pekerjaan sudah selesai | Kata sandi, kunci, dan alamat internal |\n\nTulis setiap aturan sedemikian rupa sehingga bisa diperiksa. \"Jalankan `npm test` sebelum commit\" bisa diperiksa. \"Uji perubahan Anda\" tidak bisa.\n\n## Contoh AGENTS.md singkat\n\nContoh ini dibuat untuk toko online rekaan. Tiru bentuknya, bukan aturannya.\n\n```markdown\n# AGENTS.md\n\n## Commands\n- Install: `pnpm install` (never `npm install`)\n- Test one file: `pnpm vitest run path/to/file.test.ts`\n- Before you finish: `pnpm lint --fix && pnpm typecheck`\n\n## Conventions\n- Prices are integers in cents. Never use floats for money.\n- Every date is stored in UTC and formatted in `src/lib/date.ts`.\n- New API routes copy the error handling in `src/api/orders.ts`.\n\n## Do not touch\n- `src/generated/` is written by `pnpm codegen`.\n- Files in `migrations/` that are already merged. Add a new one.\n\n## Ask first\n- Adding a dependency\n- Changing the database schema\n```\n\nTidak ada pendahuluan, riwayat proyek, atau struktur folder di dalamnya. Setiap baris mencegah kesalahan yang tidak akan ketahuan hanya dari kode.\n\n## Cara menulis AGENTS.md Anda sendiri\n\n1. Mulailah dengan file kosong. Jika perintah seperti `/init` sudah membuatkan drafnya, hapus semua hal yang sebenarnya bisa ditemukan sendiri oleh agen.\n2. Beri agen tugas kecil yang nyata, lalu catat kesalahan yang dibuatnya.\n3. Tambahkan satu baris untuk setiap kesalahan: sebuah perintah, aturan, atau path.\n4. Buka sesi baru dan ulangi tugasnya, karena agen memuat file saat sesi dimulai.\n5. Hapus baris yang tidak lagi berpengaruh, dan tinjau file ini di pull request seperti halnya kode.\n\n## Yang perlu dilakukan jika agen mengabaikan file\n\nPertama, pastikan file tersebut sudah dimuat. Di Claude Code, jalankan `/memory` dan cari path file itu. Di Codex, panduan OpenAI menyarankan untuk memintanya merangkum instruksi yang sedang berlaku. [Codex berhenti menambahkan file](https://learn.chatgpt.com/docs/agent-configuration/agents-md) setelah total ukurannya mencapai 32 KiB, kecuali Anda menaikkan batas tersebut.\n\nSetelah itu, periksa panjangnya, tetapi jangan terlalu berharap pada pemangkasan. Anthropic menyarankan kurang dari 200 baris per file. Namun, [sebuah penelitian terhadap 1.650 sesi Claude Code](https://arxiv.org/abs/2605.10039) tidak menemukan perbedaan yang dapat dideteksi dalam kepatuhan terhadap aturan antara file berisi 25 baris dan 500 baris. Yang justru berpengaruh adalah waktu: makin banyak kode yang ditulis agen dalam satu sesi, makin jarang ia mematuhi aturan tersebut. Untuk pekerjaan panjang, mulailah sesi baru untuk setiap bagian.\n\nJika satu aturan terus dilanggar, keluarkan aturan itu dari file. Dalam [sebuah utas di forum Cursor](https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964), seorang pengguna memangkas file dari sekitar 1.000 baris menjadi sekitar 99 baris dan masih melihat aturan dilanggar. Jawaban pengguna lain: jadikan aturan-aturan itu aturan linter, lalu minta agen menjalankan linter setelah setiap tugas. Pemeriksaan yang gagal lebih sulit terlewat daripada sebuah kalimat.\n\n## Periksa tampilan file saat dibaca\n\nAnda dan agen melihat file yang sama secara berbeda: agen menerima teks mentah, sedangkan rekan tim Anda biasanya melihat versi terformat. Periksa keduanya sebelum commit. Seret dan lepas AGENTS.md ke [penampil Markdown](/markdown-viewer/), lalu tekan **Alt+M** (**⌥M** di Mac) untuk beralih di antara keduanya. Blok kode yang tidak ditutup atau daftar yang berantakan akan langsung terlihat. File tidak diunggah.\n\nJika formatnya tampak salah, [cheat sheet Markdown](/blog/markdown-cheat-sheet/) membahas kesalahan yang umum terjadi. Rekan tim yang tidak memakai editor kode bisa mengikuti panduan [cara membuka file MD](/blog/open-md-file/).",
+  "faq": [
+    {
+      "q": "Apa itu file AGENTS.md?",
+      "a": "File AGENTS.md adalah file Markdown biasa di root repositori yang berisi instruksi untuk agen coding: perintah yang harus dijalankan, konvensi yang harus diikuti, dan hal yang tidak boleh disentuh. Tidak ada field yang wajib diisi."
+    },
+    {
+      "q": "Apa perbedaan AGENTS.md dan CLAUDE.md?",
+      "a": "AGENTS.md adalah format terbuka yang dibaca banyak alat. CLAUDE.md adalah file yang dibuat untuk Claude Code. Sejak versi 2.1.277, Claude Code juga membaca AGENTS.md jika proyek tidak memiliki CLAUDE.md, dan CLAUDE.md dapat mengimpornya dengan baris @AGENTS.md."
+    },
+    {
+      "q": "Seberapa panjang sebaiknya file AGENTS.md?",
+      "a": "Sependek mungkin selama masih mencegah kesalahan yang nyata. Anthropic menyarankan kurang dari 200 baris untuk file CLAUDE.md, dan secara default Codex membaca gabungan file instruksi paling banyak 32 KiB. Selusin baris bisa cukup untuk proyek kecil."
+    },
+    {
+      "q": "Bolehkah saya meminta AI membuatkan AGENTS.md?",
+      "a": "Gunakan file buatan AI hanya sebagai draf. Dalam penelitian ETH Zurich, file yang ditulis model sedikit menurunkan persentase tugas yang berhasil diselesaikan dan menaikkan biaya. Hapus hal yang bisa ditemukan agen di dalam kode, dan pertahankan hal yang salah dikerjakannya tanpa bantuan."
+    },
+    {
+      "q": "Bagaimana cara membuka file AGENTS.md?",
+      "a": "File ini berupa teks biasa, jadi editor teks apa pun bisa membukanya. Untuk membacanya dalam bentuk terformat, buka di penampil Markdown atau di pratinjau editor kode Anda."
+    }
+  ],
+  "cta": {
+    "lead": "Seret AGENTS.md Anda ke penampil untuk membacanya seperti yang akan dilihat rekan tim, lalu beralih ke teks mentah yang diterima agen Anda.",
+    "text": "Buka penampil Markdown",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "AGENTS.md, situs resmi",
+      "url": "https://agents.md/"
+    },
+    {
+      "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv)",
+      "url": "https://arxiv.org/abs/2602.11988"
+    },
+    {
+      "title": "Instruction Adherence in Coding Agent Configuration Files (arXiv)",
+      "url": "https://arxiv.org/abs/2605.10039"
+    },
+    {
+      "title": "Measuring AGENTS.md: what five runs show that one doesn't (Agentic AI Foundation)",
+      "url": "https://aaif.io/blog/measuring-agents-md-what-five-runs-show-that-one-doesn-t"
+    },
+    {
+      "title": "How Claude remembers your project (dokumentasi Claude Code)",
+      "url": "https://code.claude.com/docs/en/memory"
+    },
+    {
+      "title": "Custom instructions with AGENTS.md (dokumentasi Codex)",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md"
+    },
+    {
+      "title": "AGENTS.md doesn't seem to work reliably, if at all (forum Cursor)",
+      "url": "https://forum.cursor.com/t/agents-md-doesnt-seem-to-work-reliably-if-at-all/147964"
+    }
+  ]
+}
