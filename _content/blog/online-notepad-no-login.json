@@ -1,0 +1,71 @@
+{
+  "slug": "online-notepad-no-login",
+  "lang": "en",
+  "title": "Online Notepad No Login: Where Your Text Is Stored",
+  "description": "Where does a no-login online notepad keep your text? Compare server, localStorage, sessionStorage and files, then check any site yourself.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "online notepad no login",
+    "is online notepad safe",
+    "localstorage notes",
+    "private notepad",
+    "sessionStorage vs localStorage"
+  ],
+  "image": {
+    "file": "online-notepad-no-login.jpg",
+    "alt": "A notepad surrounded by a server box, a drawer and a folder, showing the places a notepad can keep text.",
+    "width": 1200,
+    "height": 630
+  },
+  "body": "A no-login online notepad usually keeps your text in one of four places: the site's server, your browser's localStorage, your tab's sessionStorage, or a file on your own disk. The place decides who can read the text and what makes it disappear. You can find out which one a site uses in a few minutes with your browser's developer tools.\n\n## The places your text can live\n\n| Where | Survives a reload | Survives closing the tab | Main risk |\n|---|---|---|---|\n| The site's server | Yes | Yes, while the operator keeps it | Your text leaves your device |\n| localStorage | Yes | Yes | Cleared with site data, or when a private window closes |\n| sessionStorage | Yes | No | Gone when the tab closes |\n| A file on your disk | Yes | Yes | Exists only if you save it, and only on that device |\n\nA notepad can combine these. Some sites also use IndexedDB (a larger database in your browser), cookies, or the web address itself, with the note encoded into the link. Chrome's Application panel and Firefox's Storage tab list IndexedDB and cookies next to localStorage and sessionStorage.\n\n## \"No login\" does not mean \"not on a server\"\n\nA login controls who can reach a note. Without one, a site can still keep your text on a server and hand you a link, and anyone with that link can open the note.\n\nOne test needs no tools. Type a note, copy the full address, and open it in a private window or another browser.\n\n- Your text appears. It is on a server or in the address itself. A very long address, or one with a `#` followed by a long string, means the note is probably encoded in the link. A short address points to a server.\n- The page is empty. The text may live only in the first browser, or on a server tied to a cookie. The network check below tells them apart.\n\n## localStorage: what keeps it and what removes it\n\nlocalStorage is a key-value store inside your browser. It stores values as strings and has no expiration time. It is specific to the origin and protocol: the `http` and `https` versions of a site do not see each other's notes, and other origins cannot read them.\n\nThese things remove your notes or stop them from being saved:\n\n- Clearing site data. Deleting a site's data in your browser settings, or deleting the keys in developer tools, removes the notes.\n- Private windows. The [MDN localStorage reference](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) says localStorage data from a private browsing or incognito session is cleared when the last private tab is closed.\n- The size limit. [MDN's page on storage quotas and eviction](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) says browsers can store up to 5 MiB of local storage per origin.\n- Safari's seven-day rule. The same page says that with cross-site tracking prevention on, Safari deletes a site's script-created data if you have not clicked or tapped on that site in the last seven days of browser use.\n\nTwo privacy points follow. Any script on the page can read localStorage, so a notepad could send your note somewhere. And anyone who can use your unlocked browser can read the values in developer tools.\n\n## sessionStorage and files: short-lived and durable\n\n### sessionStorage: one tab, gone when it closes\n\nsessionStorage belongs to a single tab. It survives reloads and restores, but closing the tab destroys it, and a second tab on the same site gets its own copy. If a notepad loses your text after you close the tab, sessionStorage is the likely cause.\n\n### A file: the only copy you control\n\nA file does not depend on browser storage or on someone's server, and you can back it up.\n\nSome browsers let a page save to a file you choose, through the File System API. [MDN's showSaveFilePicker page](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) says the method shows a picker where the user selects an existing file or enters a name for a new one. It works only on HTTPS, needs a user action such as a button press, and is not available in some of the most widely used browsers. Where it is missing, a page can offer a download, so each save creates a new copy.\n\n## How to check a site yourself\n\nUse a throwaway phrase, not real notes.\n\n1. Open the notepad page, then open developer tools. In Chrome, press F12 or Ctrl+Shift+I (Fn+F12 or ⌘⌥I on a Mac). In Firefox, press F12 or Ctrl+Shift+I (⌘⌥I on a Mac), or choose Menu (☰), More tools, Web Developer Tools. In Safari, turn on \"Show features for web developers\" under Settings, Advanced, then choose Develop, then Show Web Inspector.\n2. Click the **Network** tab. DevTools records requests only while it is open, so reload the page now. In Chrome, you can filter by **Fetch/XHR** to hide images and scripts, but switch to **All** before you decide that nothing was sent.\n3. Type a unique phrase such as `zebra-4821-test` into the note, then wait a few seconds.\n4. Look for your phrase in the requests. A match means the site sent your text out.\n   - Chrome: Press Ctrl+F (⌘F on a Mac) in the Network panel. This opens the Search tab, which searches request headers, payloads and responses ([Chrome DevTools network reference](https://developer.chrome.com/docs/devtools/network/reference)). Search before you reload the page, or check **Preserve log** to keep requests across page loads.\n   - Firefox and Safari: Watch the request list while you type, then select each new request. In Firefox, read the **Request** and **Response** tabs in the details pane. In Safari, read the request and response in the details sidebar.\n5. Open the **Application** panel in Chrome, or the **Storage** tab in Firefox and Safari. In Chrome, expand **Local Storage**, **Session Storage**, **IndexedDB** and **Cookies** under **Storage**, select the site's address in each, and look for your phrase in the **Value** column. For IndexedDB, open a database, then an object store. A site can encode text before saving it, so treat an entry that grows as you type as a match even if you cannot read it.\n6. Click the browser's reload button. If the phrase is still in the note, the site keeps it somewhere that survives a reload. If the note is empty, the site does not save it.\n7. Close the tab, then open the site again in a fresh tab at the same address. If the note comes back, it sits somewhere that outlasts the tab: localStorage, IndexedDB, a cookie, the server or the address, and step 5 shows which. To separate a server or an address from browser storage, repeat the earlier address test: open the copied address in a private window or another browser. Text that appears there lives on a server or in the address. If the note survived the reload but is gone now, it was in sessionStorage.\n\nIgnore ad and analytics requests unless one contains your phrase.\n\nTo confirm localStorage holds the note, click **Clear all** in the Local Storage view and reload. Use test text only, because this deletes the site's data. Also read the site's privacy page for what it collects and whether text is uploaded.\n\n## Private windows do not change what a site does with your text\n\nA private window usually clears browser storage when the session ends. It does not stop a site from receiving what you type. [Chrome's Incognito help](https://support.google.com/chrome/answer/95464) says the websites you visit and organizations that manage your network, such as a school, employer or internet provider, may be able to see your activity.\n\nFor a private notepad, you want three things:\n\n- The text stays on your device, which the network check can confirm.\n- Nobody else uses your browser profile.\n- You decide when the data is deleted.\n\n## How Quick Web Notepad stores your text\n\nQuick Web Notepad has no account and no backend. It processes text in the browser and does not upload it, so you can run the network check above on it. The site shows Google AdSense ads, so expect ad requests in the list.\n\nStorage works in two layers:\n\n- Open note. Each tab's text survives a reload and sits in sessionStorage. A new tab starts empty.\n- Recent notes. Notes from closed tabs go to this browser's localStorage. It keeps up to 30 and skips notes over one million characters. You can reopen or delete them from the **Recent** menu, and you can turn keeping off.\n\nFor a durable copy, save a file with Ctrl+S (⌘S on a Mac). In Chrome, Edge and other Chromium desktop browsers, Save writes back to the opened file after the browser asks for permission. In Firefox and Safari, Save downloads a copy.\n\nNotes do not sync between devices, there is no cloud backup, and each tab holds one document. Clearing this site's data removes the Recent notes, so save anything you need as a file. The [about page](/about.html) lists the storage details. You can also read the [privacy page](/privacy.html).",
+  "faq": [
+    {
+      "q": "Is an online notepad with no login safe?",
+      "a": "It depends on where the text is stored. A notepad that keeps text only in your browser never hands it to another machine, while one that uploads notes holds them on the operator's server. Open the Network panel in developer tools, type a test phrase and see whether it appears in any request, then check the Application or Storage panel to see where it is kept."
+    },
+    {
+      "q": "Does localStorage send my notes to a server?",
+      "a": "Saving to localStorage happens inside your browser and sends nothing by itself. A script on the page could still read the notes and send them, which is why the Network panel check matters."
+    },
+    {
+      "q": "How long do localStorage notes last?",
+      "a": "They have no expiration time, so they stay until something removes them. That includes clearing site data, closing a private window, or Safari's cleanup when tracking prevention is on and you have not clicked or tapped on the site for seven days of browser use."
+    },
+    {
+      "q": "What happens to my text if I close the tab?",
+      "a": "With sessionStorage, the text is destroyed when the tab closes. With localStorage, it stays unless you clear site data or close a private window. With a server, it stays for as long as the operator keeps it."
+    },
+    {
+      "q": "How can I back up notes from a browser notepad?",
+      "a": "Save them as a file. Browser storage can be cleared at any time, and a file on your disk does not depend on it."
+    }
+  ],
+  "cta": {
+    "lead": "Open a notepad with no account and no backend, where your text stays in your browser.",
+    "text": "Open the notepad",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Storage quotas and eviction criteria",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Google Chrome Help: Browse in private (Incognito mode)",
+      "url": "https://support.google.com/chrome/answer/95464"
+    },
+    {
+      "title": "Chrome DevTools: Network features reference",
+      "url": "https://developer.chrome.com/docs/devtools/network/reference"
+    }
+  ]
+}

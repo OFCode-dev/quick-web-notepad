@@ -7,6 +7,13 @@
   <language>en-US</language>
   <atom:link href="https://quickwebnotepad.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Online Notepad No Login: Where Your Text Is Stored</title>
+    <link>https://quickwebnotepad.com/blog/online-notepad-no-login/</link>
+    <guid>https://quickwebnotepad.com/blog/online-notepad-no-login/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Where does a no-login online notepad keep your text? Compare server, localStorage, sessionStorage and files, then check any site yourself.</description>
+  </item>
+  <item>
     <title>Offline Notepad: How to Write Notes Without Internet</title>
     <link>https://quickwebnotepad.com/blog/offline-notepad/</link>
     <guid>https://quickwebnotepad.com/blog/offline-notepad/</guid>
