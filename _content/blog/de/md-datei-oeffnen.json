@@ -1,0 +1,72 @@
+{
+  "slug": "md-datei-oeffnen",
+  "lang": "de",
+  "group": "open-md-file",
+  "title": "MD-Datei öffnen und formatiert lesen: So geht’s",
+  "description": "MD-Datei öffnen unter Windows, macOS, Linux, am Handy oder im Browser: zwischen reinem Text und formatierter Ansicht wechseln. Darum zeigt der Editor # und *.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "md datei öffnen",
+    "md datei viewer",
+    "md viewer",
+    "markdown viewer",
+    "markdown datei öffnen"
+  ],
+  "image": {
+    "file": "open-md-file.jpg",
+    "alt": "Flache Illustration eines Laptops mit einem formatierten Dokument, daneben ein Blatt Papier mit kurzen grauen Linien und Punkten.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Eine .md-Datei ist reiner Text in Markdown-Schreibweise und lässt sich deshalb mit jedem Texteditor öffnen. Formatiert, also mit Überschriften, Fettdruck, Listen und Tabellen, sehen Sie sie im aktuellen Editor (Notepad) von Windows 11, in VS Code oder in einem Markdown-Viewer im Browser. Sehen Sie Zeichen wie `#`, `*` und `-`, zeigt die App den Quelltext an, und mit der Datei ist alles in Ordnung.\n\n## Warum eine .md-Datei im Editor voller Sonderzeichen ist\n\nMarkdown kennzeichnet Formatierungen mit gewöhnlichen Tastaturzeichen. Ein bis sechs `#`-Zeichen am Zeilenanfang ergeben eine Überschrift. Text zwischen `**` wird fett. Ein `>` leitet ein Zitat ein, und drei Backticks umschließen einen Codeblock.\n\nEin Markdown-Renderer macht aus diesen Zeichen eine Formatierung. Ein reiner Texteditor zeigt sie genau so, wie sie getippt wurden. Hier dieselben Zeilen in beiden Ansichten:\n\n| Das zeigt ein Texteditor | Das zeigt ein Markdown-Viewer |\n|---|---|\n| `# Setup` | Eine große Überschrift: Setup |\n| `**important**` | **important** in Fettschrift |\n| `- first item` | Ein Aufzählungspunkt |\n| `[docs](https://example.com)` | Ein anklickbarer Link mit der Beschriftung „docs“ |\n| `- [ ] buy milk` | Ein Eintrag mit Kontrollkästchen (in GitHub Flavored Markdown) |\n\nNutzen Sie die Textansicht, um die genauen Zeichen zu sehen oder zu bearbeiten, und die formatierte Ansicht zum Lesen.\n\n## MD-Datei unter Windows öffnen\n\nMicrosoft hat den Editor (Notepad) von Windows 11 im Jahr 2025 um Markdown-Unterstützung erweitert. Laut der [Windows-Insider-Ankündigung zur Textformatierung im Editor](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/) (englisch) unterstützt er „Markdown style input and files“, also Eingaben und Dateien im Markdown-Stil. Es gibt zwei Ansichten: formatiertes Markdown und Markdown-Syntax. Zwischen ihnen wechseln Sie über das Menü **Ansicht** oder mit dem Umschalter in der Statusleiste am unteren Fensterrand. In den Einstellungen des Editors lässt sich die Formatierung auch abschalten. Zeigt ein aktueller Editor nur die rohen Zeichen an, prüfen Sie also zuerst den Umschalter und diese Einstellung.\n\nSo öffnen Sie eine .md-Datei im Editor:\n\n1. Klicken Sie im Datei-Explorer mit der rechten Maustaste auf die .md-Datei.\n2. Wählen Sie **Öffnen mit** und dann aus der Liste den **Editor** (**Notepad**) oder eine andere App.\n3. Erscheint die Datei als Rohtext, wechseln Sie über das Menü **Ansicht** oder den Umschalter in der Statusleiste zur formatierten Ansicht.\n\nSoll eine bestimmte App alle .md-Dateien öffnen, folgen Sie Microsofts Anleitung zum [Ändern der Standard-Apps in Windows](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows) (englisch):\n\n1. Öffnen Sie die **Einstellungen** und wählen Sie **Apps** > **Standard-Apps**.\n2. Geben Sie in die Suchleiste `.md` ein.\n3. Wählen Sie das Ergebnis und dann die gewünschte App aus, und klicken Sie auf **Als Standard festlegen**.\n\nAnfangs umfasste die Formatierung im Editor Überschriften, Fett- und Kursivschrift, Links und einfache Listen. Mit einem Update vom November 2025 (Version 11.2510.6.0) kamen Tabellen hinzu. Neue Editor-Funktionen erreichen zuerst die Windows Insider, daher sind in Ihrer Version vielleicht noch nicht alle vorhanden.\n\nInstallieren Sie Updates für den Editor, sobald sie erscheinen. Im Februar 2026 hat Microsoft die Sicherheitslücke CVE-2026-20841 geschlossen, die den Umgang des Editors mit Links in Markdown-Dateien betraf: Ein Klick auf einen präparierten Link in einer .md-Datei in der formatierten Ansicht konnte Dateien auf Ihrem PC ausführen. Klicken Sie in .md-Dateien, denen Sie nicht vertrauen, auf keine Links, ganz gleich, welche App Sie verwenden.\n\n## MD-Datei auf dem Mac oder unter Linux öffnen\n\nTextEdit ist auf jedem Mac vorhanden und zeigt die Datei als reinen Text an. Für eine formatierte Ansicht nehmen Sie VS Code oder einen Viewer im Browser. [Apples Mac-Benutzerhandbuch](https://support.apple.com/en-us/guide/mac-help/mh35597/mac) (englisch) nennt diese Wege, um eine Datei in einer bestimmten App zu öffnen:\n\n- Klicken Sie bei gedrückter Control-Taste auf die .md-Datei, wählen Sie **Öffnen mit** und dann eine App.\n- Wählen Sie die Datei im Finder aus und dann **Ablage** > **Öffnen mit**.\n- Ziehen Sie die Datei auf das Symbol der App im Finder oder im Dock.\n- Öffnen Sie die App, wählen Sie **Ablage** > **Öffnen** und dann die Datei aus.\n\nDamit alle .md-Dateien mit derselben App geöffnet werden, wählen Sie eine davon aus und dann **Ablage** > **Informationen**. Klicken Sie auf den Pfeil neben **Öffnen mit**, wählen Sie eine App und klicken Sie auf **Alle ändern**.\n\nUnter Linux klicken Sie in der GNOME-App „Dateien“ mit der rechten Maustaste auf die Datei und wählen oben im Menü eine App aus. Fehlt die gewünschte App, wählen Sie **Öffnen mit …** und klicken dann auf **Alle Anwendungen anzeigen**. Was Sie sehen, hängt von der gewählten App ab; der Texteditor von GNOME zeigt den reinen Text. Im Terminal gibt auch `less README.md` den reinen Text aus. Mit `q` beenden Sie die Anzeige.\n\n## MD-Datei unter Android oder auf dem iPhone öffnen\n\nAuf dem iPhone gehen Sie so vor, wie es [Apples Anleitung zur App „Dateien“](https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios) (englisch) beschreibt:\n\n1. Öffnen Sie die App **Dateien** und tippen Sie auf **Durchsuchen** oder auf **Verlauf**.\n2. Tippen Sie auf die .md-Datei. Ist die App, mit der sie erstellt wurde, nicht auf Ihrem Gerät, öffnet „Dateien“ eine Vorschau mit „Übersicht“ (Quick Look).\n3. Möchten Sie die App selbst auswählen, halten Sie die Datei gedrückt und wählen Sie **Öffnen mit**.\n\nUnter Android:\n\n1. Öffnen Sie die App **Files by Google**.\n2. Suchen Sie die .md-Datei unter **Zuletzt verwendet**, oder tippen Sie unter **Kategorien** auf eine Kategorie, um deren Dateien als Liste zu sehen.\n3. Tippen Sie auf die Datei, um sie zu öffnen. Welche App sie öffnet, hängt davon ab, welche Apps auf Ihrem Smartphone installiert sind.\n\nZeigt die Datei `#`- und `*`-Zeichen, sehen Sie den Quelltext. Liegt Ihnen Markdown bereits als Text vor, etwa in einer Chatnachricht oder auf einer Webseite, kopieren Sie ihn und fügen Sie ihn in eine leere Notiz im unten beschriebenen Browser-Viewer ein, um ihn formatiert zu lesen.\n\n## Markdown-Vorschau in VS Code\n\nVisual Studio Code läuft unter Windows, macOS und Linux. In der [Markdown-Dokumentation](https://code.visualstudio.com/docs/languages/markdown) (englisch) heißt es: „VS Code supports Markdown files out of the box“, auf Deutsch: VS Code unterstützt Markdown-Dateien von Haus aus. Sie brauchen also keine Erweiterung.\n\n1. Öffnen Sie die .md-Datei in VS Code.\n2. Drücken Sie **Strg+Umschalt+V** (auf dem Mac **⇧⌘V**), um den Editor auf die Vorschau umzuschalten.\n3. Um Text und Vorschau nebeneinander anzuzeigen und den Text dabei zu bearbeiten, drücken Sie **Strg+K** und dann **V** (auf dem Mac **⌘K** und dann **V**).\n\nVS Code zu installieren lohnt sich, wenn Sie oft mit README-Dateien arbeiten. Wenn Sie nur eine einzelne Datei lesen möchten, geht es mit einer schlankeren Lösung schneller.\n\n## MD-Datei in einem beliebigen Browser öffnen\n\nDie [Markdown-Viewer-Seite](/markdown-viewer/) von Quick Web Notepad läuft im Browser. Sie können sie daher auch auf einem Computer nutzen, auf dem Sie keine Software installieren können. Text, den Sie dort öffnen oder in eine leere Notiz ziehen oder einfügen, wird sofort formatiert angezeigt.\n\n1. Öffnen Sie den Markdown-Viewer in Ihrem Browser.\n2. Ziehen Sie am Computer die .md-Datei an eine beliebige Stelle der Seite, oder drücken Sie **Strg+O** (**⌘O** auf dem Mac) und wählen Sie die Datei aus.\n3. Haben Sie Markdown-Text kopiert, fügen Sie ihn in die leere Notiz ein.\n4. Mit **Alt+M** (**⌥M** auf dem Mac) wechseln Sie zwischen der formatierten Ansicht und dem reinen Text.\n\nDer Viewer stellt GitHub Flavored Markdown dar, einschließlich Tabellen, Aufgabenlisten und Codeblöcken mit Syntaxhervorhebung. Die Darstellung erfolgt auf Ihrem Gerät, Ihr Text wird nicht hochgeladen, und das HTML wird vor der Anzeige bereinigt. Eine Ausnahme sind Bilder, die von anderen Websites eingebettet sind: Diese ruft Ihr Browser bei den jeweiligen Websites ab. Nach dem ersten Besuch funktioniert die Seite auch offline.\n\nDie formatierte Ansicht ist schreibgeschützt. Für Änderungen wechseln Sie mit **Alt+M** (**⌥M** auf dem Mac) zur Textansicht, bearbeiten dort den Text und speichern mit **Strg+S** (**⌘S** auf dem Mac). In Chrome, Edge und anderen Chromium-Browsern für den Desktop schreibt „Speichern“ direkt in die geöffnete Datei zurück, nachdem der Browser um Erlaubnis gefragt und sie erhalten hat. In Firefox und Safari lädt „Speichern“ eine Kopie herunter. Der [Haupt-Notizblock](/) ist dieselbe App unter einer anderen Adresse.\n\nDer Viewer kann nicht als PDF oder Word exportieren. Er verwaltet ein Dokument pro Tab und synchronisiert nicht zwischen Geräten. In Chrome oder Edge auf dem Desktop können Sie ihn als App installieren. Er erscheint dann für .md- und .markdown-Dateien im Menü **Öffnen mit** des Systems. Auf dem iPhone oder iPad tippen Sie auf **Teilen** und dann auf **Zu Home-Bildschirm hinzufügen**.\n\n## Welche Option die richtige ist\n\n| Option | Plattformen | Formatierte Ansicht | Datei bearbeiten | Installation nötig |\n|---|---|---|---|---|\n| Editor (Notepad) in Windows 11 | Windows 11 | Ja, Tabellen in neueren Versionen | Ja | Nein (vorinstalliert) |\n| TextEdit oder ein anderer reiner Texteditor | Alle Desktop-Systeme | Nein, nur Quelltext | Ja | Meist vorinstalliert |\n| VS Code | Windows, macOS, Linux | Ja, Text und Vorschau nebeneinander | Ja | Ja |\n| Markdown-Viewer im Browser | Jedes Gerät mit Browser | Ja, GitHub Flavored Markdown | In der Textansicht | Nein |\n\nAuf dem Smartphone ist der Browser-Viewer die einzige Option in dieser Tabelle, die Markdown formatiert. Unter Windows 11 sollten Sie prüfen, welche Funktionen Ihr Editor bereits hat, bevor Sie etwas anderes installieren.",
+  "faq": [
+    {
+      "q": "Welches Programm öffnet eine MD-Datei?",
+      "a": "Jeder Texteditor kann das: der Editor (Notepad) unter Windows, TextEdit auf dem Mac oder ein Texteditor unter Linux. Der aktuelle Editor von Windows 11 kann Markdown auch formatiert anzeigen, und mit VS Code oder einem Markdown-Viewer im Browser geht das auf jedem Desktop-System."
+    },
+    {
+      "q": "Ist es sicher, eine MD-Datei zu öffnen?",
+      "a": "Eine .md-Datei enthält nur Text, und ein reiner Texteditor zeigt ihn an, ohne etwas auszuführen. Das Risiko liegt in den Links. Im Februar 2026 hat Microsoft eine Sicherheitslücke im Editor (CVE-2026-20841) geschlossen, durch die ein präparierter Link beim Anklicken Dateien ausführen konnte. Halten Sie Ihre Apps deshalb aktuell und klicken Sie in Dateien, denen Sie nicht vertrauen, auf keine Links."
+    },
+    {
+      "q": "Wie wandle ich eine MD-Datei in lesbaren Text um?",
+      "a": "Öffnen Sie die Datei in einem Markdown-Viewer. Er macht aus den Zeichen Überschriften, Fettdruck, Listen und Links. Ein Viewer zeigt die Datei nur an. Für eine PDF- oder Word-Datei brauchen Sie ein Werkzeug mit Exportfunktion."
+    },
+    {
+      "q": "Warum zeigt meine MD-Datei Zeichen wie # und *?",
+      "a": "Diese Zeichen sind die Markdown-Formatierung, und Ihre App zeigt den Quelltext an. Wechseln Sie zur formatierten Ansicht oder zur Vorschau, oder öffnen Sie die Datei in einem Markdown-Viewer."
+    },
+    {
+      "q": "Wie öffne ich eine MD-Datei auf dem Handy?",
+      "a": "Auf dem iPhone suchen Sie die Datei in der App „Dateien“ unter „Durchsuchen“ und tippen darauf, oder Sie halten sie gedrückt und wählen „Öffnen mit“. Unter Android öffnen Sie Files by Google, suchen die Datei unter „Zuletzt verwendet“ oder „Kategorien“ und tippen darauf. Liegt Ihnen Markdown als Text vor, etwa in einer Chatnachricht, fügen Sie ihn in einen Markdown-Viewer im Browser ein, um ihn formatiert zu lesen."
+    }
+  ],
+  "cta": {
+    "lead": "Ziehen Sie die Datei in den Viewer oder fügen Sie ihren Text ein, um Ihr Markdown formatiert im Browser zu lesen.",
+    "text": "Markdown-Viewer öffnen",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "Textformatierung im Editor wird für Windows Insider eingeführt (Windows Insider Blog, englisch)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Standard-Apps in Windows ändern (Microsoft-Support, englisch)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    },
+    {
+      "title": "Markdown und Visual Studio Code (VS-Code-Dokumentation, englisch)",
+      "url": "https://code.visualstudio.com/docs/languages/markdown"
+    },
+    {
+      "title": "App zum Öffnen einer Datei auf dem Mac auswählen (Apple Support, englisch)",
+      "url": "https://support.apple.com/en-us/guide/mac-help/mh35597/mac"
+    },
+    {
+      "title": "Dateien und Ordner in der App „Dateien“ auf dem iPhone suchen und anzeigen (Apple Support, englisch)",
+      "url": "https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios"
+    }
+  ]
+}
