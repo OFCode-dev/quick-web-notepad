@@ -1,0 +1,72 @@
+{
+  "slug": "jak-otworzyc-plik-md",
+  "lang": "pl",
+  "group": "open-md-file",
+  "title": "Jak otworzyć plik MD i przeczytać go z formatowaniem",
+  "description": "Jak otworzyć plik .md w Windows, na Macu, w Linuksie, na telefonie i w przeglądarce, przełączać widok tekstu i formatowania oraz dlaczego Notatnik pokazuje # i *.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "jak otworzyć plik md",
+    "czym otworzyć plik md",
+    "czytnik plików md",
+    "przeglądarka markdown",
+    "jak otworzyć plik markdown"
+  ],
+  "image": {
+    "file": "open-md-file.jpg",
+    "alt": "Płaska ilustracja laptopa ze sformatowanym dokumentem obok kartki papieru z krótkimi szarymi kreskami i kropkami.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Plik .md to zwykły tekst zapisany w języku Markdown, więc otworzy go każdy edytor tekstu. Aby zobaczyć go z formatowaniem (nagłówkami, pogrubieniami, listami i tabelami), otwórz go w aktualnym Notatniku w Windows 11, w VS Code albo w czytniku Markdown działającym w przeglądarce. Jeśli widzisz znaki `#`, `*` i `-`, aplikacja pokazuje surowe źródło, a z plikiem wszystko jest w porządku.\n\n## Dlaczego plik .md w Notatniku jest pełen symboli\n\nMarkdown zapisuje formatowanie za pomocą zwykłych znaków z klawiatury. Od jednego do sześciu znaków `#` na początku wiersza tworzy nagłówek. Tekst otoczony znakami `**` staje się pogrubiony. Znak `>` rozpoczyna cytat, a potrójne odwrotne apostrofy wyznaczają początek i koniec bloku kodu.\n\nRenderer Markdowna zamienia te oznaczenia w formatowanie. Edytor zwykłego tekstu pokazuje je dokładnie tak, jak zostały wpisane. Oto te same wiersze w obu widokach:\n\n| Co pokazuje edytor tekstu | Co pokazuje czytnik Markdown |\n|---|---|\n| `# Setup` | Duży nagłówek: Setup |\n| `**important**` | Pogrubione słowo **important** |\n| `- first item` | Element listy punktowanej |\n| `[docs](https://example.com)` | Klikalny link z tekstem „docs” |\n| `- [ ] buy milk` | Pozycja z polem wyboru (w GitHub Flavored Markdown) |\n\nWidoku zwykłego tekstu używaj, gdy chcesz zobaczyć lub edytować dokładnie te znaki, które są w pliku, a widoku sformatowanego do czytania.\n\n## Jak otworzyć plik MD w Windows\n\nMicrosoft dodał obsługę Markdowna do Notatnika w Windows 11 w 2025 roku. W [ogłoszeniu programu Windows Insider o formatowaniu tekstu w Notatniku](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/) można przeczytać, że Notatnik obsługuje wpisywanie tekstu w stylu Markdown oraz pliki Markdown. Ma dwa widoki: sformatowany Markdown i składnię Markdown. Przełączasz je w menu **Widok** albo przełącznikiem na pasku stanu u dołu okna. Formatowanie można też wyłączyć w ustawieniach Notatnika, więc jeśli aktualna wersja pokazuje surowe symbole, najpierw sprawdź przełącznik i to ustawienie.\n\nAby otworzyć plik .md w Notatniku:\n\n1. W **Eksploratorze plików** kliknij plik .md prawym przyciskiem myszy.\n2. Wybierz **Otwórz za pomocą**, a potem wskaż na liście **Notatnik** lub inną aplikację.\n3. Jeśli plik wyświetla się jako surowy tekst, przejdź do widoku sformatowanego za pomocą menu **Widok** lub przełącznika na pasku stanu.\n\nAby jedna aplikacja otwierała wszystkie pliki .md, wykonaj kroki z instrukcji Microsoftu o tym, jak [zmienić aplikacje domyślne w systemie Windows](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows):\n\n1. Otwórz **Ustawienia** i wybierz **Aplikacje** > **Aplikacje domyślne**.\n2. W pasku wyszukiwania wpisz `.md`.\n3. Wybierz znaleziony wynik, wskaż aplikację, której chcesz używać, i wybierz **Ustaw domyślną**.\n\nNa początku formatowanie w Notatniku obejmowało nagłówki, pogrubienie, kursywę, linki i proste listy. Aktualizacja Notatnika z listopada 2025 roku (wersja 11.2510.6.0) dodała tabele. Nowe funkcje Notatnika trafiają najpierw do uczestników programu Windows Insider, więc twoja wersja może jeszcze nie mieć ich wszystkich.\n\nInstaluj aktualizacje Notatnika, gdy się pojawiają. W lutym 2026 roku Microsoft załatał CVE-2026-20841, czyli lukę w obsłudze linków w plikach Markdown przez Notatnik: kliknięcie spreparowanego linku w pliku .md w widoku sformatowanym mogło uruchomić pliki na komputerze. Niezależnie od tego, jakiej aplikacji używasz, nie klikaj linków w plikach .md, którym nie ufasz.\n\n## Jak otworzyć plik MD na Macu lub w Linuksie\n\nTextEdit jest na każdym Macu i pokazuje plik jako zwykły tekst. Aby zobaczyć formatowanie, użyj VS Code lub czytnika w przeglądarce. [Podręcznik użytkownika Maca od Apple](https://support.apple.com/en-us/guide/mac-help/mh35597/mac) wymienia takie sposoby otwierania pliku w wybranej aplikacji:\n\n- Kliknij plik .md z naciśniętym klawiszem Control, wybierz **Otwórz w aplikacji**, a potem wskaż aplikację.\n- Zaznacz plik w Finderze i wybierz **Plik** > **Otwórz w aplikacji**.\n- Przeciągnij plik na ikonę aplikacji w Finderze lub w Docku.\n- Otwórz aplikację, wybierz **Plik** > **Otwórz** i zaznacz plik.\n\nAby każdy plik .md otwierał się w tej samej aplikacji, zaznacz jeden z nich i wybierz **Plik** > **Informacje**. Kliknij strzałkę obok **Otwórz w aplikacji**, wybierz aplikację, a następnie kliknij **Zmień wszystkie**.\n\nW Linuksie z aplikacją Pliki (GNOME) kliknij plik prawym przyciskiem myszy i wybierz aplikację z górnej części menu. Jeśli nie ma tam tej, której szukasz, wybierz **Otwórz za pomocą…**, a potem kliknij **Wyświetl wszystkie aplikacje**. To, co zobaczysz, zależy od wybranej aplikacji; Edytor tekstu z GNOME pokazuje zwykły tekst. W terminalu polecenie `less README.md` też wyświetla zwykły tekst. Aby wyjść, naciśnij `q`.\n\n## Jak otworzyć plik MD na Androidzie lub iPhonie\n\nNa iPhonie, zgodnie z [przewodnikiem Apple po aplikacji Pliki](https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios):\n\n1. Otwórz aplikację **Pliki** i stuknij w **Przeglądaj** albo w **Ostatnie**.\n2. Stuknij w plik .md. Jeśli nie masz aplikacji, w której powstał, Pliki otworzą jego podgląd w narzędziu **Szybki przegląd** (Quick Look).\n3. Aby samodzielnie wybrać aplikację, dotknij i przytrzymaj plik, a następnie wybierz **Otwórz w**.\n\nNa Androidzie:\n\n1. Otwórz aplikację **Files by Google**.\n2. Znajdź plik .md w sekcji **Ostatnie** albo stuknij w kategorię w sekcji **Kategorie**, aby zobaczyć listę należących do niej plików.\n3. Stuknij w plik, aby go otworzyć. To, która aplikacja go otworzy, zależy od aplikacji zainstalowanych w telefonie.\n\nJeśli widzisz w pliku znaki `#` i `*`, patrzysz na surowe źródło. Jeśli masz już Markdown w postaci tekstu, na przykład w wiadomości na czacie lub na stronie internetowej, skopiuj go i wklej do pustej notatki w opisanym niżej czytniku w przeglądarce, aby przeczytać go z formatowaniem.\n\n## Podgląd Markdowna w VS Code\n\nVisual Studio Code działa w systemach Windows, macOS i Linux. Według [dokumentacji VS Code o Markdownie](https://code.visualstudio.com/docs/languages/markdown) program obsługuje pliki Markdown od razu po instalacji, więc nie potrzebujesz rozszerzenia.\n\n1. Otwórz plik .md w VS Code.\n2. Naciśnij **Ctrl+Shift+V** (na Macu **⇧⌘V**), aby przełączyć edytor na podgląd.\n3. Aby edytować plik i widzieć obok podgląd, naciśnij **Ctrl+K**, a potem **V** (na Macu **⌘K**, a potem **V**).\n\nVS Code warto zainstalować, jeśli często pracujesz z plikami README. Do przeczytania pojedynczego pliku szybciej będzie użyć czegoś lżejszego.\n\n## Jak otworzyć plik MD w dowolnej przeglądarce\n\n[Strona czytnika Markdown](/markdown-viewer/) w Quick Web Notepad działa w przeglądarce, więc możesz z niej korzystać na komputerze, na którym nie da się instalować programów. Tekst, który tam otworzysz, upuścisz lub wkleisz do pustej notatki, od razu wyświetla się z formatowaniem.\n\n1. Otwórz czytnik Markdown w przeglądarce.\n2. Na komputerze przeciągnij plik .md w dowolne miejsce na stronie albo naciśnij **Ctrl+O** (na Macu **⌘O**) i wybierz plik.\n3. Jeśli masz skopiowany tekst w Markdownie, wklej go do pustej notatki.\n4. Naciśnij **Alt+M** (na Macu **⌥M**), aby przełączać się między widokiem sformatowanym a zwykłym tekstem.\n\nCzytnik renderuje GitHub Flavored Markdown, w tym tabele, listy zadań i bloki kodu z podświetlaniem składni. Robi to na twoim urządzeniu, nie wysyła tekstu na serwer i przed wyświetleniem oczyszcza HTML. Wyjątkiem są obrazy osadzone z innych witryn: przeglądarka pobiera je z serwisów, które je udostępniają. Po pierwszej wizycie strona działa offline.\n\nWidok sformatowany służy tylko do odczytu. Aby coś zmienić, przełącz się na widok tekstu skrótem **Alt+M** (na Macu **⌥M**), wprowadź poprawki i zapisz je skrótem **Ctrl+S** (na Macu **⌘S**). W Chrome, Edge i innych komputerowych przeglądarkach opartych na Chromium zmiany są zapisywane bezpośrednio w otwartym pliku, gdy przeglądarka poprosi o zgodę i ją otrzyma. W Firefoksie i Safari zapisanie powoduje pobranie kopii pliku. [Główny notatnik](/) to ta sama aplikacja pod innym adresem.\n\nCzytnik nie eksportuje do formatu PDF ani Word. Mieści jeden dokument na kartę i nie synchronizuje danych między urządzeniami. W przeglądarce Chrome lub Edge na komputerze możesz zainstalować go jako aplikację, a wtedy pojawi się w systemowym menu **Otwórz za pomocą** (w macOS: **Otwórz w aplikacji**) dla plików .md i .markdown. Na iPhonie lub iPadzie stuknij w **Udostępnij**, a potem w **Do ekranu głównego**.\n\n## Który sposób wybrać\n\n| Rozwiązanie | Platformy | Widok sformatowany | Edycja pliku | Wymagana instalacja |\n|---|---|---|---|---|\n| Notatnik w Windows 11 | Windows 11 | Tak, tabele w nowszych wersjach | Tak | Nie (wbudowany) |\n| TextEdit lub inny edytor zwykłego tekstu | Wszystkie systemy komputerowe | Nie, tylko źródło | Tak | Zwykle wbudowany |\n| VS Code | Windows, macOS, Linux | Tak, podgląd obok tekstu | Tak | Tak |\n| Czytnik Markdown w przeglądarce | Każde urządzenie z przeglądarką | Tak, GitHub Flavored Markdown | W widoku tekstu | Nie |\n\nNa telefonie czytnik w przeglądarce to jedyne rozwiązanie z tej tabeli, które formatuje Markdown. W Windows 11 sprawdź, jakie funkcje ma już twój Notatnik, zanim zainstalujesz cokolwiek innego.",
+  "faq": [
+    {
+      "q": "Jakim programem otworzyć plik MD?",
+      "a": "Dowolnym edytorem tekstu: Notatnikiem w Windows, programem TextEdit na Macu lub edytorem tekstu w Linuksie. Aktualny Notatnik w Windows 11 potrafi też pokazać Markdown z formatowaniem, a na każdym systemie komputerowym to samo zrobi VS Code albo czytnik Markdown w przeglądarce."
+    },
+    {
+      "q": "Czy otwieranie pliku MD jest bezpieczne?",
+      "a": "Plik .md zawiera wyłącznie tekst, a edytor zwykłego tekstu wyświetla go, niczego nie uruchamiając. Ryzyko kryje się w linkach. W lutym 2026 roku Microsoft załatał lukę w Notatniku (CVE-2026-20841), przez którą kliknięcie spreparowanego linku mogło uruchomić pliki, dlatego aktualizuj aplikacje i nie klikaj linków w plikach, którym nie ufasz."
+    },
+    {
+      "q": "Jak zamienić plik MD na czytelny tekst?",
+      "a": "Otwórz go w czytniku Markdown, który zamienia symbole w nagłówki, pogrubienia, listy i linki. Czytnik tylko wyświetla plik, więc aby uzyskać plik PDF lub Word, potrzebujesz narzędzia z funkcją eksportu."
+    },
+    {
+      "q": "Dlaczego w pliku MD widać znaki # i *?",
+      "a": "Te znaki to formatowanie Markdown, a aplikacja pokazuje źródło. Przełącz się na widok sformatowany lub podgląd albo otwórz plik w czytniku Markdown."
+    },
+    {
+      "q": "Jak otworzyć plik MD na telefonie?",
+      "a": "Na iPhonie znajdź plik w aplikacji Pliki w sekcji Przeglądaj i stuknij w niego albo dotknij go i przytrzymaj, a potem wybierz Otwórz w. Na Androidzie otwórz Files by Google, znajdź plik w sekcji Ostatnie lub Kategorie i stuknij w niego. Jeśli masz Markdown w postaci tekstu, na przykład w wiadomości na czacie, wklej go do czytnika Markdown w przeglądarce, aby przeczytać go z formatowaniem."
+    }
+  ],
+  "cta": {
+    "lead": "Przeciągnij plik lub wklej jego tekst do czytnika, aby przeczytać Markdown z formatowaniem w przeglądarce.",
+    "text": "Otwórz czytnik Markdown",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "Formatowanie tekstu w Notatniku trafia do uczestników programu Windows Insider (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Zmienianie aplikacji domyślnych w systemie Windows (pomoc techniczna Microsoft)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    },
+    {
+      "title": "Markdown w Visual Studio Code (dokumentacja VS Code)",
+      "url": "https://code.visualstudio.com/docs/languages/markdown"
+    },
+    {
+      "title": "Wybieranie aplikacji do otwierania pliku na Macu (wsparcie Apple)",
+      "url": "https://support.apple.com/en-us/guide/mac-help/mh35597/mac"
+    },
+    {
+      "title": "Znajdowanie i wyświetlanie plików i folderów w aplikacji Pliki na iPhonie (wsparcie Apple)",
+      "url": "https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios"
+    }
+  ]
+}

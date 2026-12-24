@@ -7,6 +7,13 @@
   <language>ko</language>
   <atom:link href="https://quickwebnotepad.com/ko/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>MD 파일 여는 방법: 서식 적용해서 읽기</title>
+    <link>https://quickwebnotepad.com/ko/blog/md-pail-yeoneun-bangbeop/</link>
+    <guid>https://quickwebnotepad.com/ko/blog/md-pail-yeoneun-bangbeop/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Windows, Mac, Linux, 휴대전화, 브라우저에서 MD 파일 여는 방법, 텍스트·서식 보기 전환, 메모장에 #과 *가 보이는 이유를 안내합니다.</description>
+  </item>
+  <item>
     <title>AGENTS.md 작성법: 에이전트가 따르는 지침 파일</title>
     <link>https://quickwebnotepad.com/ko/blog/agents-md-jakseongbeop/</link>
     <guid>https://quickwebnotepad.com/ko/blog/agents-md-jakseongbeop/</guid>

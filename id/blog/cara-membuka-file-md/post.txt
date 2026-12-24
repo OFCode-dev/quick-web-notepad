@@ -1,0 +1,138 @@
+# Cara Membuka File MD dan Membacanya dengan Format Rapi
+
+> Cara membuka file MD (.md) di Windows, Mac, Linux, HP, atau browser, beralih antara teks biasa dan tampilan berformat, serta alasan Notepad memunculkan # dan *.
+
+Oleh tim Quick Web Notepad · 2026-12-24 · https://quickwebnotepad.com/id/blog/cara-membuka-file-md/
+
+File .md adalah teks biasa yang ditulis dengan Markdown, jadi editor teks apa pun bisa membukanya. Untuk melihatnya dalam tampilan berformat, lengkap dengan heading (judul bagian), teks tebal, daftar, dan tabel, buka file tersebut di Notepad Windows 11 versi terkini, di VS Code, atau di Markdown viewer (penampil Markdown) berbasis browser. Jika Anda melihat karakter `#`, `*`, dan `-`, berarti aplikasi sedang menampilkan sumber mentahnya dan tidak ada yang salah dengan file Anda.
+
+## Mengapa file .md tampak penuh simbol di Notepad
+
+Markdown menandai format dengan karakter keyboard biasa. Satu hingga enam tanda `#` di awal baris membentuk heading. Teks yang diapit `**` menjadi tebal. Tanda `>` mengawali kutipan, dan tiga backtick mengapit blok kode.
+
+Perender Markdown mengubah tanda-tanda itu menjadi format. Editor teks biasa menampilkannya persis seperti yang diketik. Berikut baris yang sama dalam kedua tampilan:
+
+| Yang ditampilkan editor teks | Yang ditampilkan Markdown viewer |
+|---|---|
+| `# Setup` | Heading besar: Setup |
+| `**important**` | **important** dalam huruf tebal |
+| `- first item` | Item daftar berpoin |
+| `[docs](https://example.com)` | Tautan yang bisa diklik berlabel "docs" |
+| `- [ ] buy milk` | Item dengan kotak centang (di GitHub Flavored Markdown) |
+
+Gunakan tampilan teks biasa untuk melihat atau mengedit karakter aslinya, dan tampilan berformat untuk membaca.
+
+## Membuka file MD di Windows
+
+Microsoft menambahkan dukungan Markdown ke Notepad Windows 11 pada 2025. [Pengumuman Windows Insider tentang pemformatan teks di Notepad](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/) menyebutkan bahwa Notepad "supports Markdown style input and files" (mendukung input dan file bergaya Markdown). Ada dua tampilan: Markdown berformat dan sintaks Markdown. Anda dapat beralih di antara keduanya lewat menu **Tampilan** (View) atau dengan tombol alih di bilah status di bagian bawah jendela. Pemformatan juga bisa dimatikan di pengaturan Notepad. Jadi, jika Notepad versi terbaru masih menampilkan simbol mentah, periksa dulu tombol alih dan pengaturan tersebut.
+
+Untuk membuka file .md di Notepad:
+
+1. Di File Explorer, klik kanan file .md.
+2. Pilih **Buka dengan**, lalu pilih **Notepad** atau aplikasi lain dari daftar.
+3. Jika file tampil sebagai teks mentah, gunakan menu **Tampilan** (View) atau tombol alih di bilah status untuk beralih ke tampilan berformat.
+
+Agar semua file .md dibuka dengan satu aplikasi, ikuti langkah dari Microsoft untuk [mengubah aplikasi default di Windows](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows):
+
+1. Buka **Pengaturan**, lalu pilih **Aplikasi** > **Aplikasi default**.
+2. Di bilah pencarian, ketik `.md`.
+3. Pilih hasilnya, pilih aplikasi yang Anda inginkan, lalu pilih **Atur default**.
+
+Pada awalnya, pemformatan Notepad mencakup heading, huruf tebal, huruf miring, tautan, dan daftar sederhana. Pembaruan Notepad pada November 2025 (versi 11.2510.6.0) menambahkan tabel. Fitur baru Notepad lebih dulu tersedia bagi Windows Insider, jadi Notepad Anda mungkin belum memiliki semuanya.
+
+Instal pembaruan Notepad begitu tersedia. Pada Februari 2026, Microsoft menambal CVE-2026-20841, celah dalam cara Notepad menangani tautan di file Markdown: mengeklik tautan yang sengaja direkayasa di file .md dalam tampilan berformat bisa menjalankan file di PC Anda. Apa pun aplikasi yang Anda pakai, jangan klik tautan di file .md yang tidak Anda percayai.
+
+## Membuka file MD di Mac atau Linux
+
+TextEdit tersedia di setiap Mac dan menampilkan file sebagai teks biasa. Untuk tampilan berformat, gunakan VS Code atau viewer di browser. [Panduan Pengguna Mac dari Apple](https://support.apple.com/en-us/guide/mac-help/mh35597/mac) mencantumkan cara berikut untuk membuka file dengan aplikasi tertentu:
+
+- Klik file .md sambil menekan tombol Control, pilih **Buka Dengan**, lalu pilih aplikasi.
+- Pilih file di Finder, lalu pilih **File** > **Buka Dengan**.
+- Seret file ke ikon aplikasi di Finder atau Dock.
+- Buka aplikasinya, pilih **File** > **Buka**, lalu pilih file tersebut.
+
+Untuk memakai aplikasi yang sama bagi semua file .md, pilih salah satu file, lalu pilih **File** > **Dapatkan Info**. Klik panah di samping **Buka dengan**, pilih aplikasi, lalu klik **Ubah Semua**.
+
+Di Linux dengan GNOME Files, klik kanan file dan pilih aplikasi dari bagian atas menu. Jika aplikasi yang Anda inginkan tidak tercantum, pilih **Open With…** (Buka Dengan…), lalu klik **View All Apps** (Lihat Semua Aplikasi). Apa yang Anda lihat bergantung pada aplikasi yang dipilih; Text Editor bawaan GNOME menampilkan teks biasa. Di terminal, `less README.md` juga menampilkan teks biasa. Tekan `q` untuk keluar.
+
+## Membuka file MD di HP Android atau iPhone
+
+Di iPhone, seperti dijelaskan dalam [panduan Apple tentang aplikasi File](https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios):
+
+1. Buka aplikasi **File** dan ketuk **Telusuri**, atau ketuk **Terbaru**.
+2. Ketuk file .md. Jika Anda tidak memiliki aplikasi yang membuatnya, aplikasi File membuka pratinjau di Lihat Cepat.
+3. Untuk memilih aplikasi sendiri, sentuh dan tahan file, lalu pilih **Buka Dengan**.
+
+Di Android:
+
+1. Buka aplikasi **Files by Google**.
+2. Cari file .md di bagian **Terbaru**, atau ketuk salah satu kategori di bagian **Kategori** untuk melihat file-filenya dalam daftar.
+3. Ketuk file untuk membukanya. Aplikasi yang membukanya bergantung pada aplikasi yang terinstal di ponsel Anda.
+
+Jika file menampilkan tanda `#` dan `*`, berarti Anda sedang melihat sumber mentahnya. Jika Anda sudah memiliki Markdown dalam bentuk teks, misalnya di pesan chat atau halaman web, salin lalu tempel ke catatan kosong di viewer browser yang dijelaskan di bawah untuk membacanya dalam tampilan berformat.
+
+## Pratinjau Markdown di VS Code
+
+Visual Studio Code berjalan di Windows, macOS, dan Linux. [Dokumentasi Markdown VS Code](https://code.visualstudio.com/docs/languages/markdown) menyatakan "VS Code supports Markdown files out of the box" (VS Code langsung mendukung file Markdown), jadi Anda tidak memerlukan ekstensi.
+
+1. Buka file .md di VS Code.
+2. Tekan **Ctrl+Shift+V** (**⇧⌘V** di Mac) untuk mengganti tampilan editor ke pratinjau.
+3. Untuk mengedit sambil melihat pratinjau secara berdampingan, tekan **Ctrl+K**, lalu **V** (di Mac, **⌘K**, lalu **V**).
+
+VS Code layak diinstal jika Anda sering bekerja dengan file README. Untuk membaca satu file saja, pilihan yang lebih ringan akan lebih cepat.
+
+## Membuka file MD di browser apa pun
+
+[Halaman Markdown viewer](https://quickwebnotepad.com/markdown-viewer/) dari Quick Web Notepad berjalan di browser, jadi Anda bisa memakainya di komputer yang tidak mengizinkan instalasi software. Teks yang Anda buka, seret, atau tempel ke catatan kosong di sana langsung tampil berformat.
+
+1. Buka Markdown viewer di browser Anda.
+2. Di komputer, seret file .md ke bagian mana pun di halaman, atau tekan **Ctrl+O** (**⌘O** di Mac) lalu pilih file tersebut.
+3. Jika Anda menyalin teks Markdown, tempel ke catatan kosong.
+4. Tekan **Alt+M** (**⌥M** di Mac) untuk beralih antara tampilan berformat dan teks biasa.
+
+Viewer ini merender GitHub Flavored Markdown, termasuk tabel, daftar tugas, dan blok kode (fenced code block) dengan penyorotan sintaks. Proses render berlangsung di perangkat Anda, teks Anda tidak diunggah, dan HTML-nya disanitasi sebelum ditampilkan. Pengecualiannya adalah gambar yang disematkan dari situs web lain: browser Anda memintanya dari situs tempat gambar itu berada. Setelah kunjungan pertama, halaman ini bisa digunakan secara offline.
+
+Tampilan berformat hanya untuk dibaca. Untuk membuat perubahan, beralihlah ke tampilan teks dengan **Alt+M** (**⌥M** di Mac), edit di sana, lalu simpan dengan **Ctrl+S** (**⌘S** di Mac). Di Chrome, Edge, dan browser desktop berbasis Chromium lainnya, perintah simpan menyimpan perubahan langsung ke file yang Anda buka setelah browser meminta dan mendapatkan izin. Di Firefox dan Safari, perintah simpan mengunduh salinan. [Notepad utama](https://quickwebnotepad.com/id/) adalah aplikasi yang sama di alamat yang berbeda.
+
+Viewer ini tidak bisa mengekspor ke PDF atau Word. Satu tab menampung satu dokumen, dan tidak ada sinkronisasi antarperangkat. Di Chrome atau Edge versi desktop, Anda bisa menginstalnya sebagai aplikasi, lalu aplikasi tersebut akan muncul di menu **Buka dengan** pada sistem untuk file .md dan .markdown. Di iPhone atau iPad, ketuk **Bagikan**, lalu **Tambah ke Layar Utama**.
+
+## Pilihan mana yang sebaiknya dipakai
+
+| Pilihan | Platform | Tampilan berformat | Mengedit file | Perlu diinstal |
+|---|---|---|---|---|
+| Notepad Windows 11 | Windows 11 | Ya, tabel di versi terbaru | Ya | Tidak (bawaan) |
+| TextEdit atau editor teks biasa lainnya | Semua desktop | Tidak, hanya sumber | Ya | Biasanya sudah bawaan |
+| VS Code | Windows, macOS, Linux | Ya, pratinjau berdampingan | Ya | Ya |
+| Markdown viewer di browser | Perangkat apa pun yang memiliki browser | Ya, GitHub Flavored Markdown | Di tampilan teks | Tidak |
+
+Di ponsel, viewer di browser adalah satu-satunya pilihan dalam tabel ini yang menampilkan format Markdown. Di Windows 11, periksa dulu fitur Notepad yang sudah Anda miliki sebelum menginstal aplikasi lain.
+
+## Pertanyaan yang sering diajukan
+
+### Program apa yang bisa membuka file MD?
+
+Editor teks apa pun bisa: Notepad di Windows, TextEdit di Mac, atau editor teks di Linux. Notepad Windows 11 versi terkini juga bisa menampilkan Markdown berformat, dan VS Code atau Markdown viewer di browser bisa melakukan hal yang sama di sistem desktop mana pun.
+
+### Apakah file MD aman dibuka?
+
+File .md hanya berisi teks, dan editor teks biasa menampilkannya tanpa menjalankan apa pun. Risikonya ada pada tautan. Pada Februari 2026, Microsoft menambal celah Notepad (CVE-2026-20841) yang memungkinkan tautan yang direkayasa menjalankan file saat diklik, jadi selalu perbarui aplikasi Anda dan jangan klik tautan di file yang tidak Anda percayai.
+
+### Bagaimana cara mengubah file MD menjadi teks yang mudah dibaca?
+
+Buka file di Markdown viewer, yang mengubah simbol-simbolnya menjadi heading, teks tebal, daftar, dan tautan. Viewer hanya menampilkan file, jadi untuk mendapatkan file PDF atau Word, Anda memerlukan alat yang bisa mengekspor.
+
+### Mengapa file MD saya menampilkan tanda # dan *?
+
+Karakter tersebut adalah format Markdown, dan aplikasi Anda sedang menampilkan sumbernya. Beralihlah ke tampilan berformat atau pratinjau, atau buka file di Markdown viewer.
+
+### Bagaimana cara membuka file MD di HP?
+
+Di iPhone, cari file di aplikasi File lewat Telusuri lalu ketuk, atau sentuh dan tahan file lalu pilih Buka Dengan. Di Android, buka Files by Google, cari file di bagian Terbaru atau Kategori, lalu ketuk. Jika Anda memiliki Markdown dalam bentuk teks, misalnya di pesan chat, tempel ke Markdown viewer berbasis browser untuk membacanya dalam tampilan berformat.
+
+## Sumber
+
+- [Pemformatan teks di Notepad mulai digulirkan ke Windows Insider (Windows Insider Blog)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/)
+- [Mengubah aplikasi default di Windows (Dukungan Microsoft)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows)
+- [Markdown dan Visual Studio Code (dokumentasi VS Code)](https://code.visualstudio.com/docs/languages/markdown)
+- [Memilih aplikasi untuk membuka file di Mac (Dukungan Apple)](https://support.apple.com/en-us/guide/mac-help/mh35597/mac)
+- [Menemukan dan melihat file dan folder di File di iPhone (Dukungan Apple)](https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios)

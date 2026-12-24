@@ -92,7 +92,7 @@ Wird eine Regel immer wieder verletzt, verlagern Sie sie aus der Datei heraus. I
 
 Sie und der Agent sehen dieselbe Datei unterschiedlich: Der Agent erhält den Rohtext, Ihre Teammitglieder sehen sie meist formatiert. Sehen Sie sich vor dem Commit beides an. Ziehen Sie AGENTS.md auf den [Markdown-Viewer](https://quickwebnotepad.com/markdown-viewer/) und drücken Sie **Alt+M** (**⌥M** auf dem Mac), um zwischen beiden Ansichten zu wechseln. Ein nie geschlossener Codeblock oder eine kaputte Liste fällt sofort auf. Die Datei wird nicht hochgeladen.
 
-Sieht die Formatierung falsch aus, hilft der [Markdown-Spickzettel](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) weiter, der die üblichen Fehler behandelt. Teammitglieder, die keinen Code-Editor verwenden, können der Anleitung zum [Öffnen einer MD-Datei](https://quickwebnotepad.com/blog/open-md-file/) folgen.
+Sieht die Formatierung falsch aus, hilft der [Markdown-Spickzettel](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) weiter, der die üblichen Fehler behandelt. Teammitglieder, die keinen Code-Editor verwenden, können der Anleitung zum [Öffnen einer MD-Datei](https://quickwebnotepad.com/de/blog/md-datei-oeffnen/) folgen.
 
 ## Häufige Fragen
 

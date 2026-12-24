@@ -92,7 +92,7 @@ AGENTS.md 是放在代码仓库根目录的一个普通 Markdown 文件，用来
 
 同一个文件，你和智能体看到的样子并不一样：智能体拿到的是原始文本，而你的队友通常看到的是排版后的效果。提交之前两种都看一看。把 AGENTS.md 拖到 [Markdown 查看器](https://quickwebnotepad.com/markdown-viewer/)上，按 **Alt+M**（Mac 上为 **⌥M**）即可在两者之间切换。没有闭合的代码块或散了架的列表，一眼就能看出来。文件不会被上传。
 
-如果格式看起来不对，[Markdown 速查表](https://quickwebnotepad.com/blog/markdown-cheat-sheet/)讲解了常见错误。不用代码编辑器的队友，可以参考[打开 MD 文件](https://quickwebnotepad.com/blog/open-md-file/)的指南。
+如果格式看起来不对，[Markdown 速查表](https://quickwebnotepad.com/blog/markdown-cheat-sheet/)讲解了常见错误。不用代码编辑器的队友，可以参考[打开 MD 文件](https://quickwebnotepad.com/zh/blog/md-wenjian-zenme-dakai/)的指南。
 
 ## 常见问题
 
