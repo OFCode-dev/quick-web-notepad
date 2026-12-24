@@ -1,0 +1,71 @@
+{
+  "slug": "online-text-editor",
+  "lang": "en",
+  "group": "editor-de-texto-online",
+  "title": "Online text editor: what to compare before you choose",
+  "description": "Compare online text editors for plain text, Markdown, and code: accounts, privacy, offline use, and how they open and save your files.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "online text editor",
+    "free online text editor",
+    "plain text editor",
+    "online notepad"
+  ],
+  "image": {
+    "file": "editor-de-texto-online.jpg",
+    "alt": "A blank sheet next to a folder, a padlock, and a crossed-out cloud, illustrating a text editor that keeps files on your own device.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "An online text editor runs in your browser, with nothing to install: you open the page, type or open a `.txt`, `.md`, or `.json` file, and save the result. For plain text, Markdown, and the odd code file, pick one that doesn't require an account, keeps your text on your device, works offline, and saves to the original file. For a project with several folders, use a full code editor.\n\n## What to compare before you choose\n\n### Accounts and sync\n\nAn editor with sign-up stores your text in an account. That lets you pick up where you left off on another device, but your content now lives on someone else's server. An editor without accounts usually keeps the text only on your device: you gain privacy and lose sync. That isn't always the case, though, because an editor with no sign-up can also send your text to a server. If you need the same text on your phone and your computer, an account helps.\n\n### Privacy\n\nFind out where your text is processed. Some editors send the content to a server on every change. Others keep everything in the browser, and the text only leaves it if you save a file. The privacy policy shows what the site claims. In the browser, the **Network** panel in DevTools shows what's actually sent. For passwords, client documents, and personal data, choose an editor whose behavior you can verify.\n\n### Offline use\n\nAn online editor only works without internet if the page is stored on your device after the first visit, using a service worker. Not all of them do this. Without it, the browser shows a connection error when you reload the page. Test this before you depend on it.\n\n### Opening and saving files\n\nAn online editor saves in one of two ways:\n\n- Writing to the original file: this uses the File System Access API. According to [Chrome's documentation on the File System Access API](https://developer.chrome.com/docs/capabilities/web-apis/file-system-access), it works in Chrome and Edge from version 86 and in most Chromium browsers. The browser asks for permission before changing the file, and only shows the request after an action on your part, such as clicking **Save**.\n- Downloading a copy: without this API, the editor can only trigger a download, which doesn't overwrite the original file. You end up with several versions in your downloads folder.\n\nThe same editor can behave one way in Chrome and another in Firefox or Safari. If you edit the same file repeatedly, test this first.\n\n## Options by task\n\n| Task | What matters | Type of editor |\n|---|---|---|\n| Jotting down or pasting text quickly | Opens without an account, doesn't upload your text | Plain text editor in the browser |\n| Editing `.txt`, `.log`, `.csv`, or `.json` files on your computer | Saving to the same file, find and replace | Simple editor in a Chromium browser (Chrome, Edge) |\n| Reading a Markdown file | Formatted preview with tables and lists | Markdown viewer |\n| Programming across several files | Folders, extensions, version control | Visual Studio Code for the Web or an installed editor |\n| Formatted text, PDF, Word, or group editing | Styles, export, collaboration | Word processor |\n| Working with no network at all | A system app that doesn't depend on a web page | Notepad (Windows), TextEdit (Mac) |\n\nFor code, the [Visual Studio Code for the Web documentation](https://code.visualstudio.com/docs/setup/vscode-web) says it runs in recent versions of Chrome, Edge, Firefox, and Safari. The same page says that only a subset of extensions works in the browser and that the terminal and debugger aren't available. To open a local folder, the browser has to offer the file API. Without it, you can only open individual files.\n\n## Plain text, Markdown, and code\n\nPlain text is a file that holds only characters, with no bold, fonts, or colors. It's the right format for notes, logs, and configuration files. On a Mac, TextEdit creates new documents in rich text format (RTF) by default, which stores styles and formatting. To make new documents plain text, choose **TextEdit** > **Settings**, click **New Document**, then select **Plain text** under **Format**, as described in [Apple's help page on TextEdit settings](https://support.apple.com/pt-br/guide/textedit/txted1063/mac). For a document that's already open, choose **Format** > **Make Plain Text**: it loses all text styles and formatting and is saved as a `.txt` file, according to [Create, open, and convert documents in TextEdit](https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac).\n\nMarkdown is plain text too. The `#`, `**`, and `-` symbols mark headings, bold, and lists, and a `.md` file opens in any editor. What differs from one editor to another is the formatted preview: some show the result, others only the symbols.\n\nCode needs syntax highlighting to be comfortable to read: keywords, strings, and comments in different colors. For reading a snippet or a single file, highlighting is enough. For editing a project, you need navigation between files, search across folders, and extensions, which calls for a code editor.\n\n## Where Quick Web Notepad fits\n\n[Quick Web Notepad](/pt/) is a free, open-source (MIT) plain-text notepad that runs in your browser. There's no account and no sign-up. Your text is processed in the browser and isn't uploaded. After the first visit, it works offline, and you can install it as an app in Chrome and Edge (install option in the address bar or menu) or on iPhone and iPad (**Share**, then **Add to Home Screen**).\n\nWhat it does:\n\n- Files: open one with Ctrl+O (⌘O on Mac) or drag it onto the page. Save with Ctrl+S (⌘S). In Chrome, Edge, and other Chromium desktop browsers, **Save** writes to the opened file, after the browser asks for permission. In Firefox and Safari, **Save** downloads a copy. With the app installed in a Chromium desktop browser, it appears in the **Open with** menu for `.txt`, `.log`, `.md`, `.markdown`, `.csv`, and `.json` files.\n- Search: Ctrl+F (⌘F) opens find and replace, with case sensitivity and regular expressions.\n- Markdown and code: Alt+M (⌥M) shows a formatted preview in GitHub Flavored Markdown, with tables, task lists, and highlighted code blocks. In an empty note on the [Markdown viewer page](/markdown-viewer/), text you open, drop, or paste shows up already formatted. Ctrl+Shift+H (⌘⇧H) turns on syntax highlighting for JavaScript, Python, HTML, CSS, JSON, SQL, shell, C, and Markdown. Both views are read-only. To edit, you switch back to the text.\n- Recent notes: each tab's text survives a page reload. Notes from closed tabs are kept in this browser (up to 30) and can be reopened or deleted from the **Recent** menu. You can turn this off.\n\nWhat it doesn't do: it doesn't sync between devices, back up to the cloud, share by link, or export to PDF or Word. It has no spell checker of its own (your browser's may work) and no group editing. Each tab holds a single document. The site shows Google AdSense ads, including a thin strip below the editor. You'll find more details in [About](/pt/sobre.html) and the [privacy policy](/privacy.html).\n\n## Test any editor in six steps\n\n1. See whether it asks you to log in. Open the page and check whether it requires an email address or sign-up before you can type.\n2. Check what gets sent. In Chrome, press Ctrl+Shift+J (⌘⌥J on Mac) to open DevTools, then click the **Network** tab. The panel only records activity while DevTools is open, as the [Chrome DevTools network documentation](https://developer.chrome.com/docs/devtools/network) explains. Open it before you type. Paste some text and watch. Ads and other page resources make their own requests, so not every new row is your text. If a request shows up with every keystroke, open it and see what it sends.\n3. Test it offline. Open the page once, turn off Wi-Fi, and reload. If the page doesn't open, the editor depends on the network.\n4. Test file handling. Open a `.txt` file with the editor's open shortcut, change a line, and save. Check whether the original file changed or a copy appeared in your downloads folder. Repeat this in the browser you actually use.\n5. Test persistence. Close the tab and open it again. See whether the text is still there, where it was stored, and how to delete it.\n6. Use your real content. Open a `.md` file with a table and a large `.json` file, and see whether viewing stays responsive.",
+  "faq": [
+    {
+      "q": "What's the best free online text editor?",
+      "a": "It depends on the task. For taking notes and editing text files without signing up, a simple editor that runs in the browser is enough. For programming with several folders and extensions, use a code editor, such as Visual Studio Code for the Web or the installed version."
+    },
+    {
+      "q": "Can I use an online text editor without an internet connection?",
+      "a": "Yes, if the editor stores its own page on your device after the first visit. Editors that depend on a server won't open without a network, and even those that work offline don't sync anything until you're back online."
+    },
+    {
+      "q": "Does an online text editor save the file to my computer?",
+      "a": "Yes, but the result depends on the browser and the editor. If it writes to the original file, that file changes after you give permission in the browser. If it only downloads a copy, the copy goes to your browser's downloads folder and the original stays as it was."
+    },
+    {
+      "q": "What's the difference between an online notepad and a plain text editor?",
+      "a": "In practice, both work with unformatted text. The difference is what comes on top of that: opening and saving files, find and replace, Markdown preview, and code highlighting."
+    },
+    {
+      "q": "Is it safe to paste sensitive data into an online editor?",
+      "a": "Only if the text doesn't leave your device. An editor without accounts that processes everything in the browser exposes less of your data, but it's still worth clearing the content when you're done. For passwords and client data, only use a tool whose behavior you can verify."
+    }
+  ],
+  "cta": {
+    "lead": "To open a file or paste some text right now, with no account and no sign-up, use the editor right in your browser.",
+    "text": "Open the editor",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "Visual Studio Code for the Web (official documentation)",
+      "url": "https://code.visualstudio.com/docs/setup/vscode-web"
+    },
+    {
+      "title": "The File System Access API: simplifying access to local files (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/capabilities/web-apis/file-system-access"
+    },
+    {
+      "title": "Change settings in TextEdit on Mac (Apple Support)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txted1063/mac"
+    },
+    {
+      "title": "Create, open, and convert documents in TextEdit on Mac (Apple Support)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac"
+    },
+    {
+      "title": "Chrome DevTools Network panel (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/devtools/network"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "editor-teks-online",
+  "lang": "id",
+  "group": "editor-de-texto-online",
+  "title": "Editor Teks Online: Apa yang Perlu Dibandingkan Sebelum Memilih",
+  "description": "Bandingkan editor teks online untuk teks biasa, Markdown, dan kode: akun, privasi, pemakaian offline, serta cara membuka dan menyimpan file.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "editor teks online",
+    "editor teks online gratis",
+    "editor teks biasa",
+    "notepad online"
+  ],
+  "image": {
+    "file": "editor-de-texto-online.jpg",
+    "alt": "Selembar kertas kosong di samping folder, gembok, dan awan yang dicoret, menggambarkan editor teks yang menyimpan file di perangkat Anda sendiri.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Editor teks online berjalan di browser tanpa instalasi: Anda membuka halamannya, mengetik atau membuka file `.txt`, `.md`, atau `.json`, lalu menyimpan hasilnya. Untuk teks biasa, Markdown, dan potongan kode, pilih editor yang tidak mewajibkan akun, menjaga teks tetap di perangkat Anda, berfungsi offline, dan menyimpan langsung ke file aslinya. Untuk proyek dengan banyak folder, gunakan editor kode yang lengkap.\n\n## Yang perlu dibandingkan sebelum memilih\n\n### Akun dan sinkronisasi\n\nEditor dengan pendaftaran menyimpan teks Anda di sebuah akun. Dengan begitu, Anda bisa melanjutkan pekerjaan di perangkat lain, tetapi isinya kini berada di server milik pihak lain. Editor tanpa akun biasanya menyimpan teks hanya di perangkat: Anda mendapat privasi, tetapi kehilangan sinkronisasi. Ini bukan aturan pasti, karena editor tanpa pendaftaran pun bisa mengirim teks ke server. Jika Anda membutuhkan teks yang sama di ponsel dan di komputer, akun akan membantu.\n\n### Privasi\n\nCari tahu di mana teks diproses. Sebagian editor mengirim isinya ke server setiap kali ada perubahan. Sebagian lain menyimpan semuanya di browser, dan teks baru keluar dari sana jika Anda menyimpannya sebagai file. Kebijakan privasi menunjukkan apa yang dinyatakan oleh situs tersebut. Di browser, panel Network (jaringan) di DevTools menunjukkan apa yang benar-benar dikirim. Untuk kata sandi, dokumen klien, dan data pribadi, pilih editor yang perilakunya bisa Anda periksa sendiri.\n\n### Pemakaian offline\n\nEditor online hanya berfungsi tanpa internet jika halamannya disimpan di perangkat setelah kunjungan pertama, melalui service worker. Tidak semua editor melakukannya. Tanpa fitur itu, browser menampilkan pesan kesalahan koneksi saat halaman dimuat ulang. Uji dulu sebelum mengandalkannya.\n\n### Membuka dan menyimpan file\n\nEditor online menyimpan dengan dua cara:\n\n- Menulis langsung ke file asli: memakai File System Access API. Menurut [dokumentasi Chrome tentang File System Access API](https://developer.chrome.com/docs/capabilities/web-apis/file-system-access), API ini berfungsi di Chrome dan Edge mulai versi 86 serta di sebagian besar browser Chromium. Browser meminta izin sebelum mengubah file dan hanya menampilkan permintaan itu setelah ada tindakan dari Anda, misalnya mengeklik Simpan.\n- Mengunduh salinan: tanpa API tersebut, editor hanya bisa memicu unduhan, yang tidak menimpa file asli. Akibatnya, beberapa versi menumpuk di folder unduhan.\n\nEditor yang sama bisa berperilaku lain di Chrome dibandingkan di Firefox atau Safari. Jika Anda berulang kali mengedit file yang sama, uji hal ini dulu.\n\n## Pilihan menurut tugasnya\n\n| Tugas | Yang penting | Jenis editor |\n|---|---|---|\n| Mencatat atau menempelkan teks dengan cepat | Bisa dibuka tanpa akun, teks tidak dikirim | Editor teks biasa di browser |\n| Mengedit `.txt`, `.log`, `.csv`, atau `.json` dari komputer Anda | Menyimpan ke file yang sama, cari dan ganti | Editor sederhana di browser Chromium (Chrome, Edge) |\n| Membaca file Markdown | Pratinjau berformat dengan tabel dan daftar | Penampil Markdown |\n| Memprogram dengan banyak file | Folder, ekstensi, kontrol versi | Visual Studio Code for the Web atau editor yang diinstal |\n| Teks berformat, PDF, Word, atau pengeditan bersama | Gaya, ekspor, kolaborasi | Pengolah kata |\n| Bekerja tanpa jaringan sama sekali | Aplikasi bawaan sistem, tidak bergantung pada halaman web | Notepad (Windows), TextEdit (Mac) |\n\nUntuk kode, [dokumentasi Visual Studio Code for the Web](https://code.visualstudio.com/docs/setup/vscode-web) menyebutkan bahwa editor ini berjalan di versi terbaru Chrome, Edge, Firefox, dan Safari. Halaman yang sama menjelaskan bahwa hanya sebagian ekstensi yang berfungsi di browser, sedangkan terminal dan debugger tidak tersedia. Untuk membuka folder lokal, browser harus menyediakan API file. Tanpa API itu, Anda hanya bisa membuka file satu per satu.\n\n## Teks biasa, Markdown, dan kode\n\nTeks biasa adalah file yang hanya berisi karakter, tanpa huruf tebal, jenis font, atau warna. Format ini tepat untuk catatan, log, dan file konfigurasi. Di Mac, aplikasinya bernama TextEdit, yang secara default membuat dokumen baru dalam RTF, format yang menyimpan gaya dan pemformatan. Agar dokumen baru dibuat sebagai teks biasa, pilih TextEdit > Pengaturan, klik Dokumen Baru, lalu di bagian Format pilih Teks biasa, seperti dijelaskan di [halaman bantuan Apple tentang pengaturan TextEdit](https://support.apple.com/pt-br/guide/textedit/txted1063/mac). Untuk dokumen yang sudah terbuka, pilih Format > Buat Teks Biasa: dokumen kehilangan semua gaya dan pemformatan teks, lalu disimpan sebagai file `.txt`, menurut halaman [Membuat, membuka, dan mengonversi dokumen di TextEdit](https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac).\n\nMarkdown juga teks biasa. Simbol `#`, `**`, dan `-` menandai heading (judul bagian), huruf tebal, dan daftar, dan file `.md` bisa dibuka di editor apa pun. Yang membedakan satu editor dengan editor lain adalah pratinjau berformat: sebagian menampilkan hasilnya, sebagian hanya simbolnya.\n\nKode membutuhkan penyorotan sintaks agar nyaman dibaca: kata kunci, teks, dan komentar diberi warna berbeda. Untuk membaca potongan kode atau satu file saja, penyorotan sudah cukup. Untuk mengedit proyek, Anda memerlukan navigasi antarfile, pencarian di seluruh folder, dan ekstensi, yang berarti butuh editor kode.\n\n## Di mana posisi Quick Web Notepad\n\n[Quick Web Notepad](/pt/) adalah notepad teks biasa yang gratis dan open source (MIT), serta berjalan di browser. Tidak ada akun maupun pendaftaran. Teks diproses di browser dan tidak dikirim. Setelah kunjungan pertama, notepad ini berfungsi offline, dan bisa diinstal sebagai aplikasi di Chrome dan Edge (opsi di bilah alamat atau di menu) atau di iPhone dan iPad (Bagikan, lalu Tambah ke Layar Utama).\n\nYang bisa dilakukannya:\n\n- File: buka dengan Ctrl+O (⌘O di Mac) atau seret file ke halaman. Simpan dengan Ctrl+S (⌘S). Di Chrome, Edge, dan browser Chromium desktop lainnya, Simpan menulis ke file yang dibuka, setelah browser meminta izin. Di Firefox dan Safari, Simpan mengunduh salinan. Jika aplikasinya diinstal di browser Chromium desktop, aplikasi itu muncul di menu \"Buka dengan\" untuk file `.txt`, `.log`, `.md`, `.markdown`, `.csv`, dan `.json`.\n- Pencarian: Ctrl+F (⌘F) membuka cari dan ganti, dengan opsi membedakan huruf besar-kecil dan ekspresi reguler.\n- Markdown dan kode: Alt+M (⌥M) menampilkan pratinjau berformat GitHub Flavored Markdown, dengan tabel, daftar tugas, dan blok kode dengan penyorotan sintaks. [Halaman penampil Markdown](/markdown-viewer/) langsung menampilkan teks dalam bentuk berformat saat Anda membuka file, melepas file, atau menempelkan teks ke catatan kosong. Ctrl+Shift+H (⌘⇧H) mengaktifkan penyorotan sintaks untuk JavaScript, Python, HTML, CSS, JSON, SQL, shell, C, dan Markdown. Kedua tampilan itu hanya untuk dibaca. Untuk mengedit, Anda kembali ke teks.\n- Catatan terbaru: teks di setiap tab tetap ada setelah halaman dimuat ulang. Catatan dari tab yang sudah ditutup disimpan di browser ini (hingga 30) dan bisa dibuka lagi atau dihapus lewat menu Terbaru. Penyimpanan ini bisa dinonaktifkan.\n\nYang tidak bisa dilakukannya: tidak menyinkronkan antarperangkat, tidak membuat cadangan di cloud, tidak bisa berbagi lewat tautan, tidak mengekspor ke PDF atau Word, tidak punya pemeriksa ejaan sendiri (milik browser mungkin berfungsi), dan tidak mendukung pengeditan bersama. Setiap tab hanya berisi satu dokumen. Situs ini menampilkan iklan Google AdSense, termasuk satu strip tipis di bawah editor. Detail lainnya ada di [Tentang](/pt/sobre.html) dan di [kebijakan privasi](/privacy.html).\n\n## Uji editor apa pun dalam enam langkah\n\n1. Periksa apakah Anda diminta login. Buka halamannya dan lihat apakah editor meminta email atau pendaftaran sebelum Anda mengetik.\n2. Periksa apa yang dikirim. Di Chrome, tekan Ctrl+Shift+J (⌘⌥J di Mac) untuk membuka DevTools, lalu klik tab Network (jaringan). Panel ini hanya merekam aktivitas selama DevTools terbuka, seperti dijelaskan dalam [dokumentasi Chrome DevTools tentang jaringan](https://developer.chrome.com/docs/devtools/network). Buka DevTools sebelum mengetik. Tempelkan teks dan amati. Iklan dan sumber daya halaman lainnya membuat permintaan sendiri, jadi tidak setiap baris baru berarti teks Anda. Jika muncul satu permintaan setiap kali Anda menekan tombol keyboard, buka permintaan itu dan lihat apa yang dikirimnya.\n3. Uji secara offline. Buka halamannya sekali, matikan Wi-Fi, lalu muat ulang. Jika halaman tidak terbuka, editor itu bergantung pada jaringan.\n4. Uji penanganan file. Buka file `.txt` dengan pintasan buka file di editor, ubah satu baris, lalu simpan. Periksa apakah file asli berubah atau muncul salinan di folder unduhan. Ulangi di browser yang benar-benar Anda pakai.\n5. Uji apakah teks tetap tersimpan. Tutup tab dan buka lagi. Lihat apakah teksnya masih ada, di mana disimpan, dan bagaimana cara menghapusnya.\n6. Gunakan konten asli Anda. Buka file `.md` yang berisi tabel dan file `.json` berukuran besar, lalu lihat apakah membacanya tetap lancar.",
+  "faq": [
+    {
+      "q": "Apa editor teks online gratis terbaik?",
+      "a": "Tergantung tugasnya. Untuk mencatat dan mengedit file teks tanpa pendaftaran, editor sederhana yang berjalan di browser sudah cukup. Untuk memprogram dengan banyak folder dan ekstensi, gunakan editor kode, seperti Visual Studio Code for the Web atau versi yang diinstal."
+    },
+    {
+      "q": "Bisakah editor teks online dipakai tanpa internet?",
+      "a": "Bisa, jika editor menyimpan halamannya di perangkat setelah kunjungan pertama. Editor yang bergantung pada server tidak bisa dibuka tanpa jaringan, dan yang berfungsi offline pun tidak menyinkronkan apa pun sampai Anda kembali terhubung."
+    },
+    {
+      "q": "Apakah editor teks online menyimpan file di komputer saya?",
+      "a": "Ya, tetapi hasilnya tergantung pada browser dan editornya. Jika editor menulis langsung ke file asli, file tersebut berubah setelah Anda memberi izin di browser. Jika editor hanya mengunduh salinan, salinan itu masuk ke folder unduhan browser dan file asli tetap seperti semula."
+    },
+    {
+      "q": "Apa bedanya notepad online dengan editor teks biasa?",
+      "a": "Dalam praktiknya, keduanya bekerja dengan teks tanpa pemformatan. Bedanya ada pada fitur tambahan: membuka dan menyimpan file, cari dan ganti, pratinjau Markdown, serta penyorotan sintaks untuk kode."
+    },
+    {
+      "q": "Amankah menempelkan data sensitif ke editor online?",
+      "a": "Hanya jika teksnya tidak keluar dari perangkat Anda. Editor tanpa akun yang memproses semuanya di browser memiliki risiko paparan data yang lebih kecil, tetapi isinya tetap sebaiknya dihapus setelah selesai. Untuk kata sandi dan data klien, gunakan hanya alat yang perilakunya bisa Anda verifikasi."
+    }
+  ],
+  "cta": {
+    "lead": "Untuk membuka file atau menempelkan teks sekarang juga, tanpa akun dan tanpa pendaftaran, gunakan editor langsung di browser.",
+    "text": "Buka editor",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "Visual Studio Code for the Web (dokumentasi resmi)",
+      "url": "https://code.visualstudio.com/docs/setup/vscode-web"
+    },
+    {
+      "title": "File System Access API: akses file lokal yang disederhanakan (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/capabilities/web-apis/file-system-access"
+    },
+    {
+      "title": "Mengubah pengaturan TextEdit di Mac (Dukungan Apple)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txted1063/mac"
+    },
+    {
+      "title": "Membuat, membuka, dan mengonversi dokumen di TextEdit (Dukungan Apple)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac"
+    },
+    {
+      "title": "Panel Network di Chrome DevTools (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/devtools/network"
+    }
+  ]
+}

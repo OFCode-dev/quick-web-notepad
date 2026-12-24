@@ -1,0 +1,71 @@
+{
+  "slug": "online-texteditor",
+  "lang": "de",
+  "group": "editor-de-texto-online",
+  "title": "Online-Texteditor: Was Sie vor der Auswahl vergleichen sollten",
+  "description": "Online-Texteditoren für reinen Text, Markdown und Code vergleichen: Konto, Datenschutz, Offline-Nutzung sowie Dateien öffnen und speichern.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "keywords": [
+    "online texteditor",
+    "texteditor online kostenlos",
+    "einfacher texteditor",
+    "notepad online"
+  ],
+  "image": {
+    "file": "editor-de-texto-online.jpg",
+    "alt": "Leeres Blatt neben einem Ordner, einem Schloss und einer durchgestrichenen Wolke als Sinnbild für einen Texteditor, der Dateien auf dem eigenen Gerät speichert.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Ein Online-Texteditor läuft ohne Installation im Browser: Sie öffnen die Seite, tippen Text ein oder öffnen eine `.txt`-, `.md`- oder `.json`-Datei und speichern das Ergebnis. Für reinen Text, Markdown und einzelne Code-Schnipsel wählen Sie am besten einen Editor, der kein Konto verlangt, den Text auf Ihrem Gerät lässt, offline funktioniert und direkt in der geöffneten Datei speichert. Für ein Projekt mit mehreren Ordnern nehmen Sie einen vollwertigen Code-Editor.\n\n## Was Sie vor der Auswahl vergleichen sollten\n\n### Konto und Synchronisierung\n\nEin Editor mit Registrierung speichert Ihren Text in einem Konto. So können Sie auf einem anderen Gerät weiterarbeiten, doch Ihre Inhalte liegen dann auf einem fremden Server. Ein Editor ohne Konto behält den Text meist nur auf dem Gerät: Sie gewinnen mehr Privatsphäre und verzichten auf die Synchronisierung. Eine Regel ist das allerdings nicht, denn auch ein Editor ohne Anmeldung kann den Text an einen Server senden. Wenn Sie denselben Text auf dem Smartphone und am Computer brauchen, hilft ein Konto.\n\n### Datenschutz\n\nFinden Sie heraus, wo der Text verarbeitet wird. Manche Editoren senden den Inhalt bei jeder Änderung an einen Server. Andere behalten alles im Browser, und der Text verlässt ihn nur, wenn Sie eine Datei speichern. Die Datenschutzerklärung zeigt, was die Website zusichert. Was tatsächlich gesendet wird, sehen Sie im Browser in den DevTools im Bereich „Netzwerk“ (Network). Für Passwörter, Kundendokumente und personenbezogene Daten sollten Sie einen Editor wählen, dessen Verhalten Sie selbst überprüfen können.\n\n### Offline-Nutzung\n\nEin Online-Editor funktioniert nur dann ohne Internet, wenn die Seite nach dem ersten Besuch mithilfe eines Service Workers auf dem Gerät gespeichert bleibt. Nicht jeder macht das. Ohne diese Funktion zeigt der Browser beim Neuladen einen Verbindungsfehler. Testen Sie das, bevor Sie sich darauf verlassen.\n\n### Dateien öffnen und speichern\n\nEin Online-Editor speichert auf zwei Arten:\n\n- In der geöffneten Datei speichern: Dafür nutzt er die File System Access API. Laut der [Chrome-Dokumentation zur File System Access API](https://developer.chrome.com/docs/capabilities/web-apis/file-system-access) funktioniert sie in Chrome und Edge ab Version 86 und in den meisten Chromium-Browsern. Der Browser bittet um Erlaubnis, bevor die Datei geändert wird, und zeigt diese Abfrage erst nach einer Aktion von Ihnen, etwa einem Klick auf „Speichern“.\n- Eine Kopie herunterladen: Ohne diese API kann der Editor nur einen Download auslösen, der die Originaldatei nicht überschreibt. So sammeln sich mehrere Versionen im Download-Ordner an.\n\nDerselbe Editor kann sich in Chrome anders verhalten als in Firefox oder Safari. Wenn Sie dieselbe Datei öfter bearbeiten, testen Sie das vorher.\n\n## Optionen je nach Aufgabe\n\n| Aufgabe | Worauf es ankommt | Art des Editors |\n|---|---|---|\n| Schnell Text notieren oder einfügen | Ohne Konto öffnen, Text nicht versenden | Einfacher Texteditor im Browser |\n| Dateien wie `.txt`, `.log`, `.csv` oder `.json` vom eigenen Computer bearbeiten | In derselben Datei speichern, Suchen und Ersetzen | Einfacher Editor in einem Chromium-Browser (Chrome, Edge) |\n| Eine Markdown-Datei lesen | Formatierte Vorschau mit Tabellen und Listen | Markdown-Viewer |\n| In mehreren Dateien programmieren | Ordner, Erweiterungen, Versionsverwaltung | Visual Studio Code für das Web oder installierter Editor |\n| Formatierter Text, PDF, Word oder gemeinsames Bearbeiten | Formatvorlagen, Export, Zusammenarbeit | Textverarbeitungsprogramm |\n| Ganz ohne Netz arbeiten | System-App, unabhängig von einer Webseite | Editor (Windows), TextEdit (Mac) |\n\nZum Programmieren: Laut der [Dokumentation zu Visual Studio Code für das Web](https://code.visualstudio.com/docs/setup/vscode-web) läuft es in aktuellen Versionen von Chrome, Edge, Firefox und Safari. Auf derselben Seite steht, dass im Browser nur ein Teil der Erweiterungen funktioniert und dass Terminal und Debugger nicht verfügbar sind. Um einen lokalen Ordner zu öffnen, muss der Browser die Datei-API bereitstellen. Ohne sie lassen sich nur einzelne Dateien öffnen.\n\n## Reiner Text, Markdown und Code\n\nReiner Text ist eine Datei, die nur aus Zeichen besteht, ohne Fettdruck, Schriftart oder Farbe. Das ist das richtige Format für Notizen, Protokolle und Konfigurationsdateien. Auf dem Mac heißt die App TextEdit. Sie erstellt neue Dokumente standardmäßig im Format RTF, das Stile und Formatierungen speichert. Damit neue Dokumente als reiner Text angelegt werden, wählen Sie „TextEdit“ > „Einstellungen“, klicken auf „Neues Dokument“ und wählen unter „Format“ die Option „Reiner Text“, wie es die [Apple-Hilfeseite zu den TextEdit-Einstellungen](https://support.apple.com/pt-br/guide/textedit/txted1063/mac) beschreibt. Bei einem bereits geöffneten Dokument wählen Sie „Format“ > „In reinen Text umwandeln“: Dabei gehen alle Textstile und Formatierungen verloren, und das Dokument wird als `.txt`-Datei gespeichert, wie die Seite [Dokumente in TextEdit erstellen, öffnen und konvertieren](https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac) erklärt.\n\nAuch Markdown ist reiner Text. Die Zeichen `#`, `**` und `-` kennzeichnen Überschriften, Fettdruck und Listen, und eine `.md`-Datei lässt sich in jedem Editor öffnen. Was sich von Editor zu Editor unterscheidet, ist die formatierte Vorschau: Manche zeigen das Ergebnis, andere nur die Zeichen.\n\nCode lässt sich erst mit Syntaxhervorhebung bequem lesen: Schlüsselwörter, Zeichenketten und Kommentare erscheinen in unterschiedlichen Farben. Um einen Ausschnitt oder eine einzelne Datei zu lesen, genügt die Hervorhebung. Um ein Projekt zu bearbeiten, brauchen Sie die Navigation zwischen Dateien, eine Suche über Ordner hinweg und Erweiterungen, also einen Code-Editor.\n\n## Wofür sich Quick Web Notepad eignet\n\n[Quick Web Notepad](/pt/) ist ein kostenloser Open-Source-Notizblock (MIT) für reinen Text, der im Browser läuft. Er kommt ohne Konto und ohne Registrierung aus. Der Text wird im Browser verarbeitet und nicht hochgeladen. Nach dem ersten Besuch funktioniert der Notizblock offline, und Sie können ihn als App installieren: in Chrome und Edge (Option in der Adressleiste oder im Menü) oder auf iPhone und iPad („Teilen“, dann „Zu Home-Bildschirm hinzufügen“).\n\nDas kann er:\n\n- Dateien: Öffnen Sie eine Datei mit Strg+O (⌘O auf dem Mac) oder ziehen Sie sie auf die Seite. Speichern Sie mit Strg+S (⌘S). In Chrome, Edge und anderen Chromium-Browsern für den Desktop schreibt „Speichern“ in die geöffnete Datei, nachdem der Browser um Erlaubnis gebeten hat. In Firefox und Safari lädt „Speichern“ eine Kopie herunter. Ist die App über einen Chromium-Browser auf dem Desktop installiert, erscheint sie im Menü „Öffnen mit“ für Dateien mit den Endungen `.txt`, `.log`, `.md`, `.markdown`, `.csv` und `.json`.\n- Suche: Strg+F (⌘F) öffnet Suchen und Ersetzen, wahlweise mit Beachtung der Groß-/Kleinschreibung und mit regulären Ausdrücken.\n- Markdown und Code: Alt+M (⌥M) zeigt eine formatierte Vorschau in GitHub Flavored Markdown mit Tabellen, Aufgabenlisten und Codeblöcken mit Syntaxhervorhebung. Die [Seite mit dem Markdown-Viewer](/markdown-viewer/) zeigt Text sofort formatiert an, wenn Sie ihn in einer leeren Notiz öffnen, dort ablegen oder einfügen. Strg+Umschalt+H (⌘⇧H) aktiviert die Syntaxhervorhebung für JavaScript, Python, HTML, CSS, JSON, SQL, Shell, C und Markdown. Beide Ansichten dienen nur zum Lesen. Zum Bearbeiten kehren Sie zum Text zurück.\n- Letzte Notizen: Der Text jedes Tabs bleibt beim Neuladen der Seite erhalten. Notizen aus geschlossenen Tabs werden in diesem Browser aufbewahrt (bis zu 30) und lassen sich über das Menü „Zuletzt“ wieder öffnen oder löschen. Diese Speicherung können Sie deaktivieren.\n\nDas kann er nicht: Er synchronisiert nicht zwischen Geräten, legt keine Cloud-Sicherung an, teilt nichts per Link, exportiert nicht als PDF oder Word, hat keine eigene Rechtschreibprüfung (die des Browsers funktioniert unter Umständen) und erlaubt kein gemeinsames Bearbeiten. Jeder Tab enthält nur ein Dokument. Die Website zeigt Anzeigen von Google AdSense, einschließlich eines schmalen Streifens unter dem Editor. Mehr dazu finden Sie unter [Über](/pt/sobre.html) und in der [Datenschutzerklärung](/privacy.html).\n\n## Jeden Editor in sechs Schritten testen\n\n1. Auf Anmeldezwang prüfen. Öffnen Sie die Seite und achten Sie darauf, ob sie eine E-Mail-Adresse oder eine Registrierung verlangt, bevor Sie tippen können.\n2. Prüfen, was gesendet wird. Drücken Sie in Chrome Strg+Umschalt+J (⌘⌥J auf dem Mac), um die DevTools zu öffnen, und klicken Sie auf den Tab „Netzwerk“ (Network). Aktivitäten werden nur aufgezeichnet, solange die DevTools geöffnet sind, wie die [Chrome-DevTools-Dokumentation zur Netzwerkanalyse](https://developer.chrome.com/docs/devtools/network) erklärt. Öffnen Sie die DevTools also, bevor Sie tippen. Fügen Sie einen Text ein und beobachten Sie, was passiert. Anzeigen und andere Ressourcen der Seite erzeugen eigene Anfragen, daher ist nicht jede neue Zeile Ihr Text. Taucht bei jedem Tastendruck eine Anfrage auf, öffnen Sie sie und sehen Sie nach, was sie sendet.\n3. Offline testen. Öffnen Sie die Seite einmal, schalten Sie das WLAN aus und laden Sie die Seite neu. Öffnet sie sich nicht, ist der Editor auf das Netz angewiesen.\n4. Mit einer Datei testen. Öffnen Sie eine `.txt`-Datei mit der Tastenkombination des Editors zum Öffnen, ändern Sie eine Zeile und speichern Sie. Prüfen Sie, ob sich die Originaldatei geändert hat oder ob eine Kopie im Download-Ordner liegt. Wiederholen Sie den Test in dem Browser, den Sie tatsächlich verwenden.\n5. Prüfen, was erhalten bleibt. Schließen Sie den Tab und öffnen Sie die Seite erneut. Sehen Sie nach, ob der Text noch da ist, wo er gespeichert wurde und wie Sie ihn löschen.\n6. Mit eigenen Inhalten testen. Öffnen Sie eine `.md`-Datei mit einer Tabelle und eine große `.json`-Datei und prüfen Sie, ob das Lesen flüssig bleibt.",
+  "faq": [
+    {
+      "q": "Was ist der beste kostenlose Online-Texteditor?",
+      "a": "Das hängt von der Aufgabe ab. Um Notizen zu machen und Textdateien ohne Registrierung zu bearbeiten, genügt ein einfacher Editor im Browser. Zum Programmieren mit mehreren Ordnern und Erweiterungen nehmen Sie einen Code-Editor wie Visual Studio Code für das Web oder die installierte Version."
+    },
+    {
+      "q": "Kann man einen Online-Texteditor ohne Internet nutzen?",
+      "a": "Ja, wenn der Editor seine Seite nach dem ersten Besuch auf dem Gerät speichert. Editoren, die auf den Server angewiesen sind, öffnen sich ohne Netz nicht mehr, und auch die offlinefähigen synchronisieren nichts, bis Sie wieder verbunden sind."
+    },
+    {
+      "q": "Speichert ein Online-Texteditor die Datei auf meinem Computer?",
+      "a": "Ja, das Ergebnis hängt aber vom Browser und vom Editor ab. Schreibt er direkt in die Datei, ändert sich das Original, nachdem Sie dies im Browser erlaubt haben. Lädt er nur eine Kopie herunter, landet diese im Download-Ordner des Browsers, und das Original bleibt unverändert."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen einem Online-Notizblock und einem einfachen Texteditor?",
+      "a": "In der Praxis arbeiten beide mit unformatiertem Text. Der Unterschied liegt in dem, was darüber hinausgeht: Dateien öffnen und speichern, Suchen und Ersetzen, Markdown-Vorschau und Syntaxhervorhebung."
+    },
+    {
+      "q": "Ist es sicher, sensible Daten in einen Online-Editor einzufügen?",
+      "a": "Nur, wenn der Text Ihr Gerät nicht verlässt. Ein Editor ohne Konto, der alles im Browser verarbeitet, gibt weniger preis. Trotzdem sollten Sie den Inhalt löschen, wenn Sie fertig sind. Für Passwörter und Kundendaten verwenden Sie nur ein Werkzeug, dessen Verhalten Sie überprüfen können."
+    }
+  ],
+  "cta": {
+    "lead": "Sie möchten jetzt eine Datei öffnen oder Text einfügen, ohne Konto und ohne Registrierung? Nutzen Sie den Editor direkt im Browser.",
+    "text": "Editor öffnen",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "Visual Studio Code für das Web (offizielle Dokumentation)",
+      "url": "https://code.visualstudio.com/docs/setup/vscode-web"
+    },
+    {
+      "title": "File System Access API: vereinfachter Zugriff auf lokale Dateien (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/capabilities/web-apis/file-system-access"
+    },
+    {
+      "title": "Einstellungen von TextEdit auf dem Mac ändern (Apple Support)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txted1063/mac"
+    },
+    {
+      "title": "Dokumente in TextEdit erstellen, öffnen und konvertieren (Apple Support)",
+      "url": "https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac"
+    },
+    {
+      "title": "Netzwerkbereich der Chrome DevTools (Chrome for Developers)",
+      "url": "https://developer.chrome.com/docs/devtools/network"
+    }
+  ]
+}
