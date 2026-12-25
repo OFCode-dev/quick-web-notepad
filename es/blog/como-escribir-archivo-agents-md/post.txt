@@ -92,7 +92,7 @@ Si una regla se incumple una y otra vez, sácala del archivo. En [un hilo del fo
 
 El agente y tú veis el mismo archivo de forma distinta: el agente recibe el texto en bruto y tus compañeros suelen verlo con formato. Revisa las dos versiones antes de hacer commit. Arrastra AGENTS.md al [visor de Markdown](https://quickwebnotepad.com/markdown-viewer/) y pulsa **Alt+M** (**⌥M** en Mac) para cambiar de una a otra. Un bloque de código sin cerrar o una lista mal formada saltan a la vista enseguida. El archivo no se sube a ningún servidor.
 
-Si el formato se ve mal, la [chuleta de Markdown](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) repasa los errores habituales. Los compañeros que no usen un editor de código pueden seguir la guía para [abrir un archivo MD](https://quickwebnotepad.com/blog/open-md-file/).
+Si el formato se ve mal, la [chuleta de Markdown](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) repasa los errores habituales. Los compañeros que no usen un editor de código pueden seguir la guía para [abrir un archivo MD](https://quickwebnotepad.com/es/blog/como-abrir-archivo-md/).
 
 ## Preguntas frecuentes
 

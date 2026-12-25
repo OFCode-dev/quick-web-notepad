@@ -92,7 +92,7 @@ Bir kural sürekli çiğneniyorsa onu dosyadan çıkarıp başka bir yere taşı
 
 Aynı dosyayı siz ve ajan farklı görürsünüz: Ajan ham metni alır, ekip arkadaşlarınız ise genellikle biçimlendirilmiş halini görür. Commit etmeden önce ikisine de bakın. AGENTS.md dosyasını [Markdown görüntüleyicisine](https://quickwebnotepad.com/markdown-viewer/) sürükleyip bırakın ve iki görünüm arasında geçiş yapmak için **Alt+M** tuşlarına (Mac'te **⌥M**) basın. Kapatılmamış bir kod bloğu veya dağılmış bir liste hemen göze çarpar. Dosya hiçbir sunucuya yüklenmez.
 
-Biçimlendirme yanlış görünüyorsa [Markdown hızlı başvuru rehberi](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) sık yapılan hataları ele alıyor. Kod düzenleyici kullanmayan ekip arkadaşlarınız [MD dosyası açma](https://quickwebnotepad.com/blog/open-md-file/) rehberini izleyebilir.
+Biçimlendirme yanlış görünüyorsa [Markdown hızlı başvuru rehberi](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) sık yapılan hataları ele alıyor. Kod düzenleyici kullanmayan ekip arkadaşlarınız [MD dosyası açma](https://quickwebnotepad.com/tr/blog/md-dosyasi-nasil-acilir/) rehberini izleyebilir.
 
 ## Sık sorulan sorular
 

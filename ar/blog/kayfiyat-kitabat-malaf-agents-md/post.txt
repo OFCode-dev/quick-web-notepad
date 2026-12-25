@@ -92,7 +92,7 @@
 
 لا ترى أنت والوكيل الملف نفسه بالصورة ذاتها: فالوكيل يتلقى النص الخام، أما زملاؤك في الفريق فيرونه عادةً منسقًا. اطّلع على الشكلين قبل الإيداع. اسحب ملف AGENTS.md وأفلته في [عارض Markdown](https://quickwebnotepad.com/markdown-viewer/) واضغط **Alt+M** (أو **‎⌥M** على Mac) للتبديل بينهما. فستظهر فورًا أي كتلة تعليمات برمجية لم تُغلق أو قائمة تفككت. ولا يُرفع الملف إلى أي خادم.
 
-إذا بدا التنسيق غير صحيح، فإن [ورقة Markdown المرجعية](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) تتناول الأخطاء المعتادة. أما الزملاء الذين لا يستخدمون محرر شيفرة، فيمكنهم اتباع دليل [فتح ملف MD](https://quickwebnotepad.com/blog/open-md-file/).
+إذا بدا التنسيق غير صحيح، فإن [ورقة Markdown المرجعية](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) تتناول الأخطاء المعتادة. أما الزملاء الذين لا يستخدمون محرر شيفرة، فيمكنهم اتباع دليل [فتح ملف MD](https://quickwebnotepad.com/ar/blog/kayfiyat-fath-malaf-md/).
 
 ## الأسئلة الشائعة
 

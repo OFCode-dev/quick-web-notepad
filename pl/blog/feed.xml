@@ -7,6 +7,13 @@
   <language>pl</language>
   <atom:link href="https://quickwebnotepad.com/pl/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Jak otworzyć plik MD i przeczytać go z formatowaniem</title>
+    <link>https://quickwebnotepad.com/pl/blog/jak-otworzyc-plik-md/</link>
+    <guid>https://quickwebnotepad.com/pl/blog/jak-otworzyc-plik-md/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Jak otworzyć plik .md w Windows, na Macu, w Linuksie, na telefonie i w przeglądarce, przełączać widok tekstu i formatowania oraz dlaczego Notatnik pokazuje # i *.</description>
+  </item>
+  <item>
     <title>Jak napisać plik AGENTS.md, do którego agent się stosuje</title>
     <link>https://quickwebnotepad.com/pl/blog/jak-napisac-plik-agents-md/</link>
     <guid>https://quickwebnotepad.com/pl/blog/jak-napisac-plik-agents-md/</guid>

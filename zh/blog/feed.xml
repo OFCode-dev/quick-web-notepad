@@ -7,6 +7,13 @@
   <language>zh-Hans</language>
   <atom:link href="https://quickwebnotepad.com/zh/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>md 文件怎么打开？阅读排版后的 Markdown</title>
+    <link>https://quickwebnotepad.com/zh/blog/md-wenjian-zenme-dakai/</link>
+    <guid>https://quickwebnotepad.com/zh/blog/md-wenjian-zenme-dakai/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+    <description>md 文件怎么打开？介绍如何在 Windows、Mac、Linux、手机和浏览器中打开 .md 文件、切换纯文本与排版视图，以及记事本为什么显示 # 和 *。</description>
+  </item>
+  <item>
     <title>AGENTS.md 怎么写：让编程智能体照着做</title>
     <link>https://quickwebnotepad.com/zh/blog/agents-md-zenme-xie/</link>
     <guid>https://quickwebnotepad.com/zh/blog/agents-md-zenme-xie/</guid>

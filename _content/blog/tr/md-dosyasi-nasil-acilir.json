@@ -1,0 +1,72 @@
+{
+  "slug": "md-dosyasi-nasil-acilir",
+  "lang": "tr",
+  "group": "open-md-file",
+  "title": "MD Dosyası Nasıl Açılır ve Biçimlendirilmiş Hâliyle Okunur?",
+  "description": "MD dosyası nasıl açılır? Windows, Mac, Linux, telefon ve tarayıcıda açmayı, düz metin/biçimli görünüm geçişini ve Not Defteri'nde neden # ve * göründüğünü öğrenin.",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "keywords": [
+    "md dosyası nasıl açılır",
+    "md dosyası açma",
+    "md dosya görüntüleyici",
+    "markdown görüntüleyici",
+    "markdown dosyası nasıl açılır"
+  ],
+  "image": {
+    "file": "open-md-file.jpg",
+    "alt": "Düz tasarım illüstrasyon: biçimlendirilmiş bir belge gösteren dizüstü bilgisayar ve yanında, üzerinde kısa gri çizgiler ile noktalar olan bir kâğıt.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Bir .md dosyası, Markdown ile yazılmış düz metindir; bu nedenle herhangi bir metin düzenleyiciyle açılabilir. Başlıkları, kalın yazıları, listeleri ve tabloları biçimlendirilmiş hâliyle görmek için dosyayı güncel Windows 11 Not Defteri'nde, VS Code'da veya tarayıcı tabanlı bir Markdown görüntüleyicide açın. `#`, `*` ve `-` karakterlerini görüyorsanız uygulama ham kaynağı gösteriyordur; dosyada bir sorun yoktur.\n\n## .md dosyası Not Defteri'nde neden sembollerle görünür?\n\nMarkdown, biçimlendirmeyi sıradan klavye karakterleriyle belirtir. Satır başındaki bir ila altı `#` işareti başlık oluşturur. `**` arasına alınan metin kalın olur. `>` bir alıntı başlatır, üç ters tırnak (backtick) ise kod bloğunu çevreler.\n\nMarkdown işleyici bu işaretleri biçimlendirmeye dönüştürür. Düz metin düzenleyici ise onları tam olarak yazıldığı gibi gösterir. Aynı satırlar iki görünümde şöyle görünür:\n\n| Metin düzenleyicinin gösterdiği | Markdown görüntüleyicinin gösterdiği |\n|---|---|\n| `# Setup` | Büyük bir başlık: Setup |\n| `**important**` | Kalın yazılmış **important** |\n| `- first item` | Madde imli bir liste öğesi |\n| `[docs](https://example.com)` | \"docs\" yazan tıklanabilir bir bağlantı |\n| `- [ ] buy milk` | Onay kutulu bir öğe (GitHub Flavored Markdown'da) |\n\nKarakterleri birebir görmek veya düzenlemek için düz metin görünümünü, okumak için biçimlendirilmiş görünümü kullanın.\n\n## Windows'ta MD dosyası açma\n\nMicrosoft, 2025'te Windows 11 Not Defteri'ne Markdown desteği ekledi. [Not Defteri'nde metin biçimlendirmeyi tanıtan Windows Insider duyurusunda](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/) Not Defteri'nin \"Markdown tarzı girişi ve dosyaları desteklediği\" belirtiliyor. İki görünüm vardır: biçimlendirilmiş Markdown ve Markdown söz dizimi. Bu görünümler arasında **Görünüm** menüsünden veya pencerenin altındaki durum çubuğunda bulunan geçiş düğmesiyle geçiş yapabilirsiniz. Biçimlendirme, Not Defteri'nin ayarlarından kapatılabilir de. Bu yüzden güncel bir Not Defteri ham sembolleri gösteriyorsa önce geçiş düğmesini ve bu ayarı kontrol edin.\n\nBir .md dosyasını Not Defteri'nde açmak için:\n\n1. Dosya Gezgini'nde .md dosyasına sağ tıklayın.\n2. **Birlikte aç**'ı seçin, ardından listeden **Not Defteri**'ni veya başka bir uygulamayı seçin.\n3. Dosya ham metin olarak görünüyorsa **Görünüm** menüsünü veya durum çubuğundaki geçiş düğmesini kullanarak biçimlendirilmiş görünüme geçin.\n\nTüm .md dosyalarının aynı uygulamayla açılmasını istiyorsanız Microsoft'un [Windows'ta varsayılan uygulamaları değiştirme](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows) adımlarını izleyin:\n\n1. **Ayarlar**'ı açın ve **Uygulamalar** > **Varsayılan uygulamalar**'ı seçin.\n2. Arama çubuğuna `.md` yazın.\n3. Çıkan sonucu seçin, istediğiniz uygulamayı belirleyin ve ardından **Varsayılan yap**'ı seçin.\n\nİlk başta Not Defteri'nin biçimlendirme desteği başlıkları, kalın ve italik yazıyı, bağlantıları ve basit listeleri kapsıyordu. Kasım 2025 tarihli bir Not Defteri güncellemesi (11.2510.6.0 sürümü) tabloları ekledi. Yeni Not Defteri özellikleri önce Windows Insider kullanıcılarına ulaşır; bu nedenle sizdeki sürümde henüz hepsi bulunmayabilir.\n\nNot Defteri güncellemeleri geldiğinde bunları yükleyin. Microsoft, Şubat 2026'da CVE-2026-20841 güvenlik açığını kapattı. Bu açık, Not Defteri'nin Markdown dosyalarındaki bağlantıları işleme biçimiyle ilgiliydi: Biçimlendirilmiş görünümde bir .md dosyasındaki özel hazırlanmış bir bağlantıya tıklamak, bilgisayarınızda dosya çalıştırabiliyordu. Hangi uygulamayı kullanırsanız kullanın, güvenmediğiniz .md dosyalarındaki bağlantılara tıklamayın.\n\n## Mac veya Linux'ta MD dosyası açma\n\nHer Mac ile birlikte gelen TextEdit, dosyayı düz metin olarak gösterir. Biçimlendirilmiş görünüm için VS Code veya tarayıcı tabanlı bir görüntüleyici kullanın. [Apple'ın Mac Kullanma Kılavuzu](https://support.apple.com/tr-tr/guide/mac-help/mh35597/mac), bir dosyayı belirli bir uygulamayla açmanın şu yollarını sıralıyor:\n\n- Kontrol tuşuna basarak .md dosyasını tıklayın, **Şununla Aç**'ı seçin, ardından bir uygulama seçin.\n- Finder'da dosyayı seçin ve **Dosya** > **Şununla Aç**'ı seçin.\n- Dosyayı Finder'daki veya Dock'taki uygulama simgesine sürükleyin.\n- Uygulamayı açın, **Dosya** > **Aç**'ı seçin ve dosyayı belirleyin.\n\nTüm .md dosyalarında aynı uygulamayı kullanmak için bu dosyalardan birini seçin ve **Dosya** > **Bilgi Ver**'i seçin. **Şununla Aç**'ın yanındaki oku tıklayın, bir uygulama seçin ve ardından **Tümünü Değiştir**'i tıklayın.\n\nGNOME Dosyalar kullanan bir Linux sisteminde dosyaya sağ tıklayın ve menünün üst kısmından bir uygulama seçin. İstediğiniz uygulama listede yoksa **Birlikte Aç…** seçeneğini, ardından **Tüm Uygulamaları Görüntüle** (View All Apps) seçeneğini tıklayın. Ne göreceğiniz, seçtiğiniz uygulamaya bağlıdır; GNOME'un Metin Düzenleyici uygulaması düz metni gösterir. Terminalde `less README.md` komutu da düz metni gösterir. Çıkmak için `q` tuşuna basın.\n\n## Android veya iPhone'da MD dosyası açma\n\niPhone'da, [Apple'ın Dosyalar uygulaması kılavuzunda](https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios) anlatıldığı gibi:\n\n1. **Dosyalar** uygulamasını açın ve **Göz At**'a veya **Son Kullanılanlar**'a dokunun.\n2. .md dosyasına dokunun. Dosyayı oluşturan uygulama sizde yoksa Dosyalar, Göz At (Quick Look) ile bir önizleme açar.\n3. Uygulamayı kendiniz seçmek için dosyayı basılı tutun, ardından **Şununla Aç**'ı seçin.\n\nAndroid'de:\n\n1. **Files by Google** uygulamasını açın.\n2. .md dosyasını **Son kullanılanlar** altında bulun veya **Kategoriler** altındaki bir kategoriye dokunarak o kategorideki dosyaları liste hâlinde görün.\n3. Açmak için dosyaya dokunun. Dosyayı hangi uygulamanın açacağı, telefonunuzda yüklü uygulamalara bağlıdır.\n\nDosyada `#` ve `*` işaretleri görünüyorsa ham kaynağa bakıyorsunuz demektir. Markdown elinizde zaten metin olarak varsa (örneğin bir sohbet mesajında veya web sayfasında), metni kopyalayıp aşağıda anlatılan tarayıcı görüntüleyicisindeki boş bir nota yapıştırarak biçimlendirilmiş hâliyle okuyabilirsiniz.\n\n## VS Code'da Markdown önizleme\n\nVisual Studio Code; Windows, macOS ve Linux'ta çalışır. [Markdown belgelerinde](https://code.visualstudio.com/docs/languages/markdown) VS Code'un Markdown dosyalarını doğrudan desteklediği yazıyor; yani bir uzantıya ihtiyacınız yok.\n\n1. .md dosyasını VS Code'da açın.\n2. Düzenleyiciyi önizlemeye geçirmek için **Ctrl+Shift+V** (Mac'te **⇧⌘V**) tuşlarına basın.\n3. Düzenleme ve önizlemeyi yan yana görmek için **Ctrl+K**, ardından **V** tuşuna basın (Mac'te **⌘K**, ardından **V**).\n\nREADME dosyalarıyla sık çalışıyorsanız VS Code'u yüklemeye değer. Tek bir dosyayı okumak içinse daha hafif bir seçenek daha hızlıdır.\n\n## Herhangi bir tarayıcıda MD dosyası açma\n\nQuick Web Notepad'in [Markdown görüntüleyici sayfası](/markdown-viewer/) tarayıcıda çalışır; bu nedenle yazılım yükleyemediğiniz bir bilgisayarda da kullanabilirsiniz. Orada açtığınız, sayfaya bıraktığınız veya boş bir nota yapıştırdığınız metin hemen biçimlendirilmiş olarak görünür.\n\n1. Markdown görüntüleyiciyi tarayıcınızda açın.\n2. Bilgisayarda .md dosyasını sayfanın herhangi bir yerine sürükleyin ya da **Ctrl+O** (Mac'te **⌘O**) tuşlarına basıp dosyayı seçin.\n3. Markdown metni kopyaladıysanız boş nota yapıştırın.\n4. Biçimlendirilmiş görünüm ile düz metin arasında geçiş yapmak için **Alt+M** (Mac'te **⌥M**) tuşlarına basın.\n\nGörüntüleyici; tablolar, görev listeleri ve söz dizimi vurgulamalı kod blokları dahil olmak üzere GitHub Flavored Markdown'ı işler. İşlemeyi cihazınızda yapar, metninizi karşıya yüklemez ve HTML'yi göstermeden önce güvenlik için temizler. Bunun istisnası, başka web sitelerinden gömülen görsellerdir: Tarayıcınız bu görselleri, onları barındıran sitelerden ister. İlk ziyaretinizden sonra sayfa çevrimdışı da çalışır.\n\nBiçimlendirilmiş görünüm salt okunurdur. Değişiklik yapmak için **Alt+M** (Mac'te **⌥M**) ile metin görünümüne geçin, orada düzenleyin ve **Ctrl+S** (Mac'te **⌘S**) ile kaydedin. Chrome, Edge ve diğer Chromium tabanlı masaüstü tarayıcılarda Kaydet, tarayıcı izin isteyip aldıktan sonra değişiklikleri açtığınız dosyaya yazar. Firefox ve Safari'de ise Kaydet bir kopya indirir. [Ana not defteri](/), farklı bir adresteki aynı uygulamadır.\n\nGörüntüleyici PDF veya Word olarak dışa aktaramaz. Sekme başına tek bir belge tutar ve cihazlar arasında eşitleme yapmaz. Masaüstünde Chrome veya Edge kullanıyorsanız onu uygulama olarak yükleyebilirsiniz; böylece .md ve .markdown dosyaları için sistemin **Birlikte aç** (macOS'te **Şununla Aç**) menüsünde görünür. iPhone veya iPad'de **Paylaş**'a, ardından **Ana Ekrana Ekle**'ye dokunun.\n\n## Hangi seçeneği kullanmalısınız?\n\n| Seçenek | Platformlar | Biçimlendirilmiş görünüm | Dosyayı düzenleme | Yükleme gerekir mi? |\n|---|---|---|---|---|\n| Windows 11 Not Defteri | Windows 11 | Evet, yeni sürümlerde tablolar da | Evet | Hayır (yerleşik) |\n| TextEdit veya başka bir düz metin düzenleyici | Tüm masaüstü sistemleri | Hayır, yalnızca kaynak | Evet | Genellikle yerleşik |\n| VS Code | Windows, macOS, Linux | Evet, yan yana önizleme | Evet | Evet |\n| Tarayıcıda Markdown görüntüleyici | Tarayıcısı olan her cihaz | Evet, GitHub Flavored Markdown | Metin görünümünde | Hayır |\n\nTelefonda, bu tablodaki seçenekler arasında Markdown'ı biçimlendiren tek seçenek tarayıcı görüntüleyicisidir. Windows 11'de ise başka bir şey yüklemeden önce Not Defteri'nizde hangi özelliklerin zaten bulunduğunu kontrol edin.",
+  "faq": [
+    {
+      "q": "MD dosyası hangi programla açılır?",
+      "a": "Herhangi bir metin düzenleyiciyle açılabilir: Windows'ta Not Defteri, Mac'te TextEdit veya Linux'ta bir metin düzenleyici. Güncel Windows 11 Not Defteri, Markdown'ı biçimlendirilmiş olarak da gösterebilir; VS Code veya tarayıcı tabanlı bir Markdown görüntüleyici de aynı işi her masaüstü sisteminde yapabilir."
+    },
+    {
+      "q": "MD dosyasını açmak güvenli mi?",
+      "a": "Bir .md dosyası yalnızca metin içerir ve düz metin düzenleyici bu metni hiçbir şey çalıştırmadan gösterir. Risk bağlantılardadır. Microsoft, Şubat 2026'da, özel hazırlanmış bir bağlantıya tıklandığında dosya çalıştırılmasına yol açabilen bir Not Defteri açığını (CVE-2026-20841) kapattı. Bu yüzden uygulamalarınızı güncel tutun ve güvenmediğiniz dosyalardaki bağlantılara tıklamayın."
+    },
+    {
+      "q": "MD dosyasını okunabilir metne nasıl dönüştürebilirim?",
+      "a": "Dosyayı bir Markdown görüntüleyicide açın; görüntüleyici sembolleri başlıklara, kalın yazıya, listelere ve bağlantılara dönüştürür. Görüntüleyici dosyayı yalnızca gösterir. PDF veya Word dosyası elde etmek için dışa aktarma yapabilen bir araca ihtiyacınız vardır."
+    },
+    {
+      "q": "MD dosyam neden # ve * işaretleri gösteriyor?",
+      "a": "Bu karakterler Markdown biçimlendirme işaretleridir ve uygulamanız kaynağı gösteriyordur. Biçimlendirilmiş görünüme veya önizlemeye geçin ya da dosyayı bir Markdown görüntüleyicide açın."
+    },
+    {
+      "q": "Telefonda MD dosyası nasıl açılır?",
+      "a": "iPhone'da dosyayı Dosyalar uygulamasında Göz At altında bulup üzerine dokunun veya dosyayı basılı tutup Şununla Aç'ı seçin. Android'de Files by Google'ı açın, dosyayı Son kullanılanlar veya Kategoriler altında bulup üzerine dokunun. Markdown elinizde metin olarak varsa (örneğin bir sohbet mesajında), biçimlendirilmiş hâliyle okumak için metni tarayıcı tabanlı bir Markdown görüntüleyiciye yapıştırın."
+    }
+  ],
+  "cta": {
+    "lead": "Markdown'ınızı tarayıcıda biçimlendirilmiş olarak okumak için dosyayı görüntüleyiciye bırakın veya metnini yapıştırın.",
+    "text": "Markdown görüntüleyiciyi açın",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "Not Defteri'nde metin biçimlendirme Windows Insider kullanıcılarına sunulmaya başlıyor (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Windows'ta varsayılan uygulamaları değiştirme (Microsoft Destek)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    },
+    {
+      "title": "Markdown ve Visual Studio Code (VS Code belgeleri)",
+      "url": "https://code.visualstudio.com/docs/languages/markdown"
+    },
+    {
+      "title": "Mac'te dosya açmak için uygulama seçme (Apple Destek)",
+      "url": "https://support.apple.com/tr-tr/guide/mac-help/mh35597/mac"
+    },
+    {
+      "title": "iPhone'daki Dosyalar'da dosya ve klasörleri bulma ve görüntüleme (Apple Destek)",
+      "url": "https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios"
+    }
+  ]
+}

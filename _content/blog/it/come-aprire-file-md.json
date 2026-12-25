@@ -1,0 +1,72 @@
+{
+  "slug": "come-aprire-file-md",
+  "lang": "it",
+  "group": "open-md-file",
+  "title": "Come aprire un file MD e leggerlo formattato",
+  "description": "Come aprire un file .md su Windows, Mac, Linux, telefono o nel browser, passare tra testo semplice e vista formattata e perché il Blocco note mostra # e *.",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "keywords": [
+    "aprire file md",
+    "come aprire un file md",
+    "visualizzatore file md",
+    "visualizzatore markdown",
+    "md viewer"
+  ],
+  "image": {
+    "file": "open-md-file.jpg",
+    "alt": "Illustrazione in stile flat di un computer portatile che mostra un documento formattato, accanto a un foglio con brevi righe grigie e puntini.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Un file .md è testo semplice scritto in Markdown, quindi puoi aprirlo con qualsiasi editor di testo. Per vederlo formattato, con titoli, grassetto, elenchi e tabelle, aprilo con la versione attuale del Blocco note di Windows 11, con VS Code o con un visualizzatore Markdown nel browser. Se vedi i caratteri `#`, `*` e `-`, l'app ti sta mostrando il sorgente e il file non ha nulla che non va.\n\n## Perché un file .md nel Blocco note appare pieno di simboli\n\nMarkdown indica la formattazione con normali caratteri della tastiera. Da uno a sei segni `#` all'inizio di una riga creano un titolo. Il testo racchiuso tra `**` diventa grassetto. Un `>` apre una citazione e tre apici inversi (backtick) delimitano un blocco di codice.\n\nUn renderer Markdown trasforma questi segni in formattazione. Un editor di testo semplice li mostra esattamente come sono stati digitati. Ecco le stesse righe nelle due viste:\n\n| Cosa mostra un editor di testo | Cosa mostra un visualizzatore Markdown |\n|---|---|\n| `# Setup` | Un titolo grande: Setup |\n| `**important**` | **important** in grassetto |\n| `- first item` | Una voce di elenco puntato |\n| `[docs](https://example.com)` | Un link cliccabile con il testo \"docs\" |\n| `- [ ] buy milk` | Una voce con casella di controllo (in GitHub Flavored Markdown) |\n\nUsa la vista in testo semplice per vedere o modificare i caratteri esatti e la vista formattata per leggere.\n\n## Come aprire un file MD su Windows\n\nMicrosoft ha aggiunto il supporto a Markdown al Blocco note di Windows 11 nel 2025. Secondo l'[annuncio per i Windows Insider sulla formattazione del testo nel Blocco note](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/), il Blocco note supporta la scrittura in stile Markdown e i file Markdown. Offre due viste: Markdown formattato e sintassi Markdown. Passi dall'una all'altra dal menu **Visualizza** o con il selettore nella barra di stato, in fondo alla finestra. La formattazione si può anche disattivare nelle impostazioni del Blocco note: se una versione aggiornata mostra i simboli grezzi, controlla prima il selettore e quell'impostazione.\n\nPer aprire un file .md nel Blocco note:\n\n1. In Esplora file, fai clic con il pulsante destro del mouse sul file .md.\n2. Scegli **Apri con**, poi seleziona **Blocco note** o un'altra app dall'elenco.\n3. Se il file appare come testo grezzo, passa alla vista formattata dal menu **Visualizza** o con il selettore nella barra di stato.\n\nPer aprire tutti i file .md con la stessa app, segui i passaggi di Microsoft per [cambiare le app predefinite in Windows](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows):\n\n1. Apri **Impostazioni** e seleziona **App** > **App predefinite**.\n2. Nella barra di ricerca, digita `.md`.\n3. Seleziona il risultato, scegli l'app che vuoi e poi seleziona **Imposta predefinito**.\n\nAll'inizio la formattazione del Blocco note copriva titoli, grassetto, corsivo, link ed elenchi semplici. Un aggiornamento di novembre 2025 (versione 11.2510.6.0) ha aggiunto le tabelle. Le novità del Blocco note arrivano prima ai Windows Insider, quindi la tua copia potrebbe non averle ancora tutte.\n\nInstalla gli aggiornamenti del Blocco note quando arrivano. A febbraio 2026 Microsoft ha corretto CVE-2026-20841, una falla nel modo in cui il Blocco note gestiva i link nei file Markdown: un clic su un link creato ad arte in un file .md, nella vista formattata, poteva eseguire file sul tuo PC. Qualunque app tu usi, non fare clic sui link nei file .md di cui non ti fidi.\n\n## Come aprire un file MD su Mac o Linux\n\nTextEdit è incluso in ogni Mac e mostra il file come testo semplice. Per la vista formattata usa VS Code o un visualizzatore nel browser. Il [Manuale utente di macOS di Apple](https://support.apple.com/en-us/guide/mac-help/mh35597/mac) elenca questi modi per aprire un file con un'app specifica:\n\n- Tieni premuto il tasto Ctrl e fai clic sul file .md, scegli **Apri con**, poi un'app.\n- Seleziona il file nel Finder e scegli **File** > **Apri con**.\n- Trascina il file sull'icona dell'app nel Finder o nel Dock.\n- Apri l'app, scegli **File** > **Apri** e seleziona il file.\n\nPer usare la stessa app con tutti i file .md, selezionane uno e scegli **File** > **Ottieni informazioni**. Fai clic sulla freccia accanto a **Apri con**, scegli un'app, poi fai clic su **Modifica tutti**.\n\nSu Linux con File di GNOME, fai clic con il pulsante destro del mouse sul file e scegli un'app nella parte alta del menu. Se quella che vuoi non è nell'elenco, scegli **Apri con…**, poi fai clic su **Visualizza tutte le app**. Quello che vedi dipende dall'app scelta: l'Editor di testo di GNOME mostra il testo semplice. Anche nel terminale `less README.md` mostra il testo semplice. Premi `q` per uscire.\n\n## Come aprire un file MD su Android o iPhone\n\nSu iPhone, come descrive la [guida di Apple all'app File](https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios):\n\n1. Apri l'app **File** e tocca **Sfoglia**, oppure tocca **Recenti**.\n2. Tocca il file .md. Se non hai l'app che lo ha creato, File apre un'anteprima con Visualizzazione rapida.\n3. Per scegliere tu l'app, tieni premuto il file, poi scegli **Apri con**.\n\nSu Android:\n\n1. Apri l'app **Files by Google**.\n2. Trova il file .md in **Recenti**, oppure tocca una categoria in **Categorie** per vederne i file in un elenco.\n3. Tocca il file per aprirlo. L'app che lo apre dipende da quelle installate sul telefono.\n\nSe nel file vedi i segni `#` e `*`, stai guardando il sorgente. Se hai già il Markdown sotto forma di testo, per esempio in un messaggio di chat o in una pagina web, copialo e incollalo in una nota vuota del visualizzatore nel browser descritto più avanti, così lo leggi formattato.\n\n## Anteprima Markdown in VS Code\n\nVisual Studio Code funziona su Windows, macOS e Linux. La sua [documentazione su Markdown](https://code.visualstudio.com/docs/languages/markdown) dice che VS Code supporta i file Markdown di serie, quindi non ti serve un'estensione.\n\n1. Apri il file .md in VS Code.\n2. Premi **Ctrl+Shift+V** (**⇧⌘V** su Mac) per passare dall'editor all'anteprima.\n3. Per modificare con l'anteprima affiancata, premi **Ctrl+K**, poi **V** (su Mac, **⌘K**, poi **V**).\n\nVale la pena installare VS Code se lavori spesso con i file README. Per leggere un singolo file, si fa prima con un'opzione più leggera.\n\n## Come aprire un file MD in qualsiasi browser\n\nLa [pagina del visualizzatore Markdown](/markdown-viewer/) di Quick Web Notepad funziona nel browser, quindi puoi usarla anche su un computer dove non puoi installare programmi. Il testo che apri, trascini o incolli in una nota vuota di quella pagina compare subito formattato.\n\n1. Apri il visualizzatore Markdown nel browser.\n2. Al computer, trascina il file .md in un punto qualsiasi della pagina, oppure premi **Ctrl+O** (**⌘O** su Mac) e scegli il file.\n3. Se hai copiato del testo Markdown, incollalo nella nota vuota.\n4. Premi **Alt+M** (**⌥M** su Mac) per passare dalla vista formattata al testo semplice e viceversa.\n\nIl visualizzatore supporta GitHub Flavored Markdown, comprese tabelle, elenchi di attività e blocchi di codice delimitati con evidenziazione della sintassi. Elabora il contenuto sul tuo dispositivo, non carica online il tuo testo e sanifica l'HTML prima di mostrarlo. Fanno eccezione le immagini incorporate da altri siti web: il browser le richiede ai siti che le ospitano. Dopo la prima visita, la pagina funziona offline.\n\nLa vista formattata è di sola lettura. Per fare modifiche, passa alla vista testo con **Alt+M** (**⌥M** su Mac), modifica lì e salva con **Ctrl+S** (**⌘S** su Mac). In Chrome, Edge e negli altri browser desktop basati su Chromium, il salvataggio scrive direttamente nel file che hai aperto, dopo che il browser ha chiesto e ottenuto l'autorizzazione. In Firefox e Safari, il salvataggio scarica una copia. Il [blocco note principale](/) è la stessa app a un altro indirizzo.\n\nIl visualizzatore non esporta in PDF o Word. Gestisce un documento per scheda e non sincronizza tra dispositivi. In Chrome o Edge su computer puoi installarlo come app: a quel punto compare nel menu **Apri con** del sistema per i file .md e .markdown. Su iPhone o iPad, tocca **Condividi**, poi **Aggiungi alla schermata Home**.\n\n## Quale opzione scegliere\n\n| Opzione | Piattaforme | Vista formattata | Modifica del file | Installazione necessaria |\n|---|---|---|---|---|\n| Blocco note di Windows 11 | Windows 11 | Sì, tabelle nelle versioni recenti | Sì | No (integrato) |\n| TextEdit o un altro editor di testo semplice | Tutti i sistemi desktop | No, solo sorgente | Sì | Di solito è integrato |\n| VS Code | Windows, macOS, Linux | Sì, anteprima affiancata | Sì | Sì |\n| Visualizzatore Markdown nel browser | Qualsiasi dispositivo con un browser | Sì, GitHub Flavored Markdown | Nella vista testo | No |\n\nSu un telefono, il visualizzatore nel browser è l'unica opzione di questa tabella che formatta il Markdown. Su Windows 11, prima di installare altro, controlla quali funzioni del Blocco note hai già.",
+  "faq": [
+    {
+      "q": "Con quale programma si apre un file MD?",
+      "a": "Con qualsiasi editor di testo: Blocco note su Windows, TextEdit su Mac o un editor di testo su Linux. La versione attuale del Blocco note di Windows 11 può anche mostrare il Markdown formattato, e VS Code o un visualizzatore Markdown nel browser fanno lo stesso su qualsiasi sistema desktop."
+    },
+    {
+      "q": "È sicuro aprire un file MD?",
+      "a": "Un file .md contiene solo testo e un editor di testo semplice lo mostra senza eseguire nulla. Il rischio sta nei link. A febbraio 2026 Microsoft ha corretto una falla del Blocco note (CVE-2026-20841) che permetteva a un link creato ad arte di eseguire file con un clic: tieni aggiornate le app e non fare clic sui link nei file di cui non ti fidi."
+    },
+    {
+      "q": "Come si trasforma un file MD in testo leggibile?",
+      "a": "Aprilo con un visualizzatore Markdown, che trasforma i simboli in titoli, grassetto, elenchi e link. Un visualizzatore si limita a mostrare il file: per ottenere un file PDF o Word ti serve uno strumento che esporti."
+    },
+    {
+      "q": "Perché nel mio file MD vedo i segni # e *?",
+      "a": "Quei caratteri sono la formattazione Markdown e la tua app sta mostrando il sorgente. Passa a una vista formattata o all'anteprima, oppure apri il file con un visualizzatore Markdown."
+    },
+    {
+      "q": "Come si apre un file MD sul telefono?",
+      "a": "Su iPhone, trova il file nell'app File in Sfoglia e toccalo, oppure tienilo premuto e scegli Apri con. Su Android, apri Files by Google, trova il file in Recenti o in Categorie e toccalo. Se hai il Markdown sotto forma di testo, per esempio in un messaggio di chat, incollalo in un visualizzatore Markdown nel browser per leggerlo formattato."
+    }
+  ],
+  "cta": {
+    "lead": "Trascina il file o incolla il suo testo nel visualizzatore per leggere il tuo Markdown formattato nel browser.",
+    "text": "Apri il visualizzatore Markdown",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "La formattazione del testo nel Blocco note arriva ai Windows Insider (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Cambiare le app predefinite in Windows (supporto Microsoft)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    },
+    {
+      "title": "Markdown e Visual Studio Code (documentazione di VS Code)",
+      "url": "https://code.visualstudio.com/docs/languages/markdown"
+    },
+    {
+      "title": "Scegliere un'app per aprire un file sul Mac (supporto Apple)",
+      "url": "https://support.apple.com/en-us/guide/mac-help/mh35597/mac"
+    },
+    {
+      "title": "Trovare e visualizzare file e cartelle nell'app File su iPhone (supporto Apple)",
+      "url": "https://support.apple.com/guide/iphone/find-and-view-files-and-folders-iphe4bff8827/ios"
+    }
+  ]
+}
