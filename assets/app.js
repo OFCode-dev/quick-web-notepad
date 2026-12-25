@@ -1,6 +1,6 @@
-import { LANGS, detectLang } from './i18n.js';
+import { LANGS, browserLangs, detectLang } from './i18n.js';
 
-const VERSION = 'v3.2';
+const VERSION = 'v3.3';
 const APP = 'Quick Web Notepad';
 const DEFAULT_BASE = 'Untitled';
 const IS_MAC = /Mac|iPhone|iPad/.test(navigator.platform);
@@ -44,8 +44,10 @@ const state = {
 let T = { ...LANGS.en, ...LANGS[state.lang] };
 let fileHandle = null;
 
-function savePrefs() {
-  store('localStorage', 'qwn:prefs', { theme: prefs.theme, lang: prefs.lang, zoom: state.zoom, wrap: state.wrap, keepNotes: prefs.keepNotes });
+/* Only what changed here is written over the stored preferences, so a choice made in another tab is kept. */
+function savePrefs(changed = {}) {
+  Object.assign(prefs, changed);
+  store('localStorage', 'qwn:prefs', { ...load('localStorage', 'qwn:prefs'), zoom: state.zoom, wrap: state.wrap, ...changed });
 }
 let saveTimer;
 function saveDocNow() {
@@ -929,15 +931,33 @@ $('bLock').onclick = async () => {
 $('bZoomOut').onclick = () => setZoom(state.zoom - 10);
 $('bZoomReset').onclick = () => setZoom(100);
 $('bZoomIn').onclick = () => setZoom(state.zoom + 10);
-$('bTheme').onclick = () => { prefs.theme = state.theme === 'dark' ? 'light' : 'dark'; setTheme(prefs.theme); savePrefs(); };
+$('bTheme').onclick = () => { savePrefs({ theme: state.theme === 'dark' ? 'light' : 'dark' }); setTheme(prefs.theme); };
 langSelect.onchange = (e) => chooseLang(e.target.value);
 function chooseLang(code) {
   if (langOpen()) langMenu.hidePopover();
-  prefs.lang = code;
+  $('langOffer').hidden = true;
+  savePrefs({ lang: code });
   applyLang(prefs.lang);
-  savePrefs();
   // Keep the address on the matching localized page without reloading, so the text and open file survive.
   if (/^\/(?:[a-z]{2}\/)?$/.test(location.pathname)) history.replaceState(null, '', prefs.lang === 'en' ? '/' : `/${prefs.lang}/`);
+}
+
+/* A /xx/ page keeps its own language, whoever opens it: nobody is redirected. A visitor whose browser does
+   not list that language is offered their own in one line; closing the line turns the offer off for good. */
+function offerLang() {
+  const known = browserLangs(), code = LANGS[prefs.lang] ? prefs.lang : known[0];
+  if (!PAGE_LANG || !code || code === PAGE_LANG || known.includes(PAGE_LANG) || prefs.noLangOffer) return;
+  const O = { ...LANGS.en, ...LANGS[code] }, bar = $('langOffer');
+  bar.lang = langSelect.querySelector(`[value="${code}"]`).lang;
+  bar.dir = O.rtl ? 'rtl' : 'ltr';
+  bar.setAttribute('aria-label', O.language);
+  $('langOfferText').textContent = O.langOffer;
+  $('bLangSwitch').textContent = O.langSwitch;
+  $('bLangSwitch').onclick = () => { chooseLang(code); if (state.view === 'edit') editor.focus(); };
+  $('bLangStay').setAttribute('aria-label', O.close);
+  $('bLangStay').title = O.close;
+  $('bLangStay').onclick = () => { bar.hidden = true; savePrefs({ noLangOffer: true }); if (state.view === 'edit') editor.focus(); };
+  bar.hidden = false;
 }
 
 $('bFindClose').onclick = closeFind;
@@ -1064,8 +1084,7 @@ $('chkKeep').onchange = async () => {
     if ((noteIndex().length || editor.value.trim()) && !(await askDelete())) { $('chkKeep').checked = true; $('chkKeep').focus(); return; }
     deleteAllNotes();
   }
-  prefs.keepNotes = $('chkKeep').checked;
-  savePrefs();
+  savePrefs({ keepNotes: $('chkKeep').checked });
   if (keeping()) keepNote();
   renderRecent();
 };
@@ -1083,6 +1102,7 @@ if (typeof saved.text === 'string') editor.value = saved.text;
 if ('ext' in saved) { fileName.value = saved.name || DEFAULT_BASE; fileExt.value = saved.ext || ''; bareName = !!saved.bare; }
 refreshName();
 applyLang(state.lang);
+offerLang();
 setZoom(state.zoom);
 setWrap(state.wrap);
 setLock(!!saved.locked);

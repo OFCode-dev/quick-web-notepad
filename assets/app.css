@@ -156,6 +156,15 @@ button.icon-only { padding: 4px 7px; }
 .copy-code { position: absolute; top: 6px; inset-inline-end: 6px; min-height: 0; padding: 4px 6px; background: var(--surface); border-color: var(--border); opacity: .75; }
 .copy-code:hover, .copy-code:focus-visible { opacity: 1; }
 
+/* ── Language offer ── */
+#langOffer {
+  display: flex; align-items: center; gap: 4px 10px;
+  padding-block: 5px; padding-inline: 14px 10px; background: var(--accent-soft); border-bottom: 1px solid var(--border); flex-shrink: 0;
+}
+#langOfferText { min-width: 0; }
+#bLangSwitch, #bLangSwitch:hover { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+#bLangStay { margin-inline-start: auto; }
+
 /* ── Find bar ── */
 #findBar {
   display: flex; align-items: center; gap: 4px; flex-wrap: wrap;
@@ -281,7 +290,8 @@ body:has(#adStrip ins[data-ad-status="filled"]) #toast { bottom: 140px; }
   .brand { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* still announced to screen readers */
   a.brand { display: none; } /* a link must not be focusable while invisible */
   #stZoom, #stVersion { display: none; }
-  #langMenu button { min-height: 44px; } /* finger-sized rows */
+  #langMenu button, #langOffer button { min-height: 44px; } /* finger-sized */
+  #bLangStay { min-width: 44px; justify-content: center; }
 }
 @media (max-width: 360px) {
   #langName { display: none; } /* the flag alone in the title bar; the menu still names every language */

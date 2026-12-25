@@ -148,6 +148,13 @@ document.documentElement.dataset.theme=t})();
   </div>
 </div>
 
+<!-- On a language page: offers the visitor's own language, filled in by app.js. -->
+<div id="langOffer" role="region" aria-label="语言" data-ka="language" translate="no" data-nosnippet hidden>
+  <span id="langOfferText"></span>
+  <button id="bLangSwitch" class="txt"></button>
+  <button id="bLangStay" class="icon-only" aria-label="关闭" data-ka="close"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+</div>
+
 <div id="findBar" hidden>
   <input id="findInput" type="text" spellcheck="false" autocomplete="off" aria-label="查找" data-ka="find">
   <button id="bFindPrev" class="icon-only" aria-label="上一个" data-ka="prev"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></button>
@@ -181,7 +188,7 @@ document.documentElement.dataset.theme=t})();
     <span id="stLock" hidden></span>
     <span id="stMode"></span>
     <a id="aboutLink" href="/about.html" data-k="about">关于</a>
-    <span id="stVersion">v3.2</span>
+    <span id="stVersion">v3.3</span>
   </div>
 </footer>
 

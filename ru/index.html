@@ -148,6 +148,13 @@ document.documentElement.dataset.theme=t})();
   </div>
 </div>
 
+<!-- On a language page: offers the visitor's own language, filled in by app.js. -->
+<div id="langOffer" role="region" aria-label="Язык" data-ka="language" translate="no" data-nosnippet hidden>
+  <span id="langOfferText"></span>
+  <button id="bLangSwitch" class="txt"></button>
+  <button id="bLangStay" class="icon-only" aria-label="Закрыть" data-ka="close"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+</div>
+
 <div id="findBar" hidden>
   <input id="findInput" type="text" spellcheck="false" autocomplete="off" aria-label="Найти" data-ka="find">
   <button id="bFindPrev" class="icon-only" aria-label="Предыдущее" data-ka="prev"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></button>
@@ -181,7 +188,7 @@ document.documentElement.dataset.theme=t})();
     <span id="stLock" hidden></span>
     <span id="stMode"></span>
     <a id="aboutLink" href="/about.html" data-k="about">О программе</a>
-    <span id="stVersion">v3.2</span>
+    <span id="stVersion">v3.3</span>
   </div>
 </footer>
 
