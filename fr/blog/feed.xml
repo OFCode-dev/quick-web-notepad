@@ -7,6 +7,13 @@
   <language>fr</language>
   <atom:link href="https://quickwebnotepad.com/fr/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Aide-mémoire Markdown : syntaxe, tableaux GFM et blocs de code</title>
+    <link>https://quickwebnotepad.com/fr/blog/aide-memoire-syntaxe-markdown/</link>
+    <guid>https://quickwebnotepad.com/fr/blog/aide-memoire-syntaxe-markdown/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>La syntaxe Markdown du quotidien, les tableaux GFM, listes de tâches et blocs de code, les erreurs qui les cassent et comment prévisualiser.</description>
+  </item>
+  <item>
     <title>Comment ouvrir un fichier MD et le lire mis en forme</title>
     <link>https://quickwebnotepad.com/fr/blog/comment-ouvrir-un-fichier-md/</link>
     <guid>https://quickwebnotepad.com/fr/blog/comment-ouvrir-un-fichier-md/</guid>

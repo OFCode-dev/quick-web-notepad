@@ -92,7 +92,7 @@ Jeśli któraś reguła jest ciągle łamana, przenieś ją poza plik. W [wątku
 
 Ty i agent widzicie ten sam plik inaczej: agent dostaje surowy tekst, a osoby z zespołu zwykle oglądają go w sformatowanej postaci. Przed commitem obejrzyj obie wersje. Upuść AGENTS.md na [przeglądarkę plików Markdown](https://quickwebnotepad.com/markdown-viewer/) i naciśnij **Alt+M** (**⌥M** na Macu), aby przełączać się między nimi. Niezamknięty blok kodu albo rozsypana lista od razu rzucają się w oczy. Plik nie jest nigdzie wysyłany.
 
-Jeśli formatowanie wygląda źle, [ściąga z Markdowna](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) omawia typowe błędy. Osobom z zespołu, które nie używają edytora kodu, pomoże poradnik, jak [otworzyć plik MD](https://quickwebnotepad.com/pl/blog/jak-otworzyc-plik-md/).
+Jeśli formatowanie wygląda źle, [ściąga z Markdowna](https://quickwebnotepad.com/pl/blog/markdown-sciaga-skladnia/) omawia typowe błędy. Osobom z zespołu, które nie używają edytora kodu, pomoże poradnik, jak [otworzyć plik MD](https://quickwebnotepad.com/pl/blog/jak-otworzyc-plik-md/).
 
 ## Najczęściej zadawane pytania
 

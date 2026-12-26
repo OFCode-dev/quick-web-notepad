@@ -92,7 +92,7 @@ Nếu một quy tắc cứ bị vi phạm mãi, hãy chuyển nó ra khỏi tệ
 
 Bạn và agent nhìn cùng một tệp theo hai cách khác nhau: agent nhận văn bản thô, còn đồng đội của bạn thường thấy bản đã định dạng. Hãy xem cả hai trước khi commit. Thả tệp AGENTS.md vào [trình xem Markdown](https://quickwebnotepad.com/markdown-viewer/) rồi nhấn **Alt+M** (**⌥M** trên máy Mac) để chuyển qua lại giữa hai chế độ. Khối mã chưa được đóng hay danh sách bị vỡ sẽ lộ ra ngay. Tệp không bị tải lên.
 
-Nếu phần định dạng trông không đúng, [bảng tra cứu nhanh Markdown](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) có nêu các lỗi thường gặp. Đồng đội không dùng trình soạn thảo mã có thể làm theo hướng dẫn [mở tệp MD](https://quickwebnotepad.com/vi/blog/cach-mo-file-md/).
+Nếu phần định dạng trông không đúng, [bảng tra cứu nhanh Markdown](https://quickwebnotepad.com/vi/blog/cu-phap-markdown/) có nêu các lỗi thường gặp. Đồng đội không dùng trình soạn thảo mã có thể làm theo hướng dẫn [mở tệp MD](https://quickwebnotepad.com/vi/blog/cach-mo-file-md/).
 
 ## Câu hỏi thường gặp
 

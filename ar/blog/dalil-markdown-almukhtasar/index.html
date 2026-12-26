@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>دليل Markdown المختصر: الصيغة وجداول GFM وكتل التعليمات البرمجية | Quick Web Notepad</title>
+  <meta name="description" content="صيغة Markdown التي تستخدمها يوميًا، مع جداول GitHub Flavored Markdown وقوائم المهام وكتل التعليمات البرمجية المحددة بعلامات، والأخطاء التي تفسدها، وطريقة المعاينة.">
+  <link rel="canonical" href="https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/cheat-sheet-markdown/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/markdown-spickzettel/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/chuleta-markdown/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/aide-memoire-syntaxe-markdown/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/markdown-sciaga-skladnia/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/cu-phap-markdown/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/markdown-kullanimi/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/shpargalka-po-markdown-sintaksis/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/markdown-kihou-ichiran/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/markdown-munbeop-jeongni/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/post.txt">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:url" content="https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/">
+  <meta property="og:title" content="دليل Markdown المختصر: الصيغة وجداول GFM وكتل التعليمات البرمجية | Quick Web Notepad">
+  <meta property="og:description" content="صيغة Markdown التي تستخدمها يوميًا، مع جداول GitHub Flavored Markdown وقوائم المهام وكتل التعليمات البرمجية المحددة بعلامات، والأخطاء التي تفسدها، وطريقة المعاينة.">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/ar/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/#post","headline":"دليل Markdown المختصر: الصيغة وجداول GFM وكتل التعليمات البرمجية","description":"صيغة Markdown التي تستخدمها يوميًا، مع جداول GitHub Flavored Markdown وقوائم المهام وكتل التعليمات البرمجية المحددة بعلامات، والأخطاء التي تفسدها، وطريقة المعاينة.","image":["https://quickwebnotepad.com/blog/img/markdown-cheat-sheet.jpg","https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"ar","url":"https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/","mainEntityOfPage":"https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/#post"},"keywords":"دليل Markdown المختصر, صيغة Markdown, معاينة Markdown, جدول GitHub Flavored Markdown, قائمة مهام Markdown, كتلة التعليمات البرمجية في Markdown","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/ar/blog/#blog","url":"https://quickwebnotepad.com/ar/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://quickwebnotepad.com/ar/blog/"},{"@type":"ListItem","position":3,"name":"دليل Markdown المختصر: الصيغة وجداول GFM وكتل التعليمات البرمجية","item":"https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/#faq","mainEntity":[{"@type":"Question","name":"كيف أنشئ جدولًا في Markdown؟","acceptedAnswer":{"@type":"Answer","text":"اكتب صف رؤوس تفصل بين خلاياه خطوط عمودية، ثم صفًا من الشرطات بعدد الخلايا نفسه، ثم صفوف البيانات. وأضف نقطتين رأسيتين إلى صف الشرطات لمحاذاة الأعمدة إلى اليسار أو الوسط أو اليمين."}},{"@type":"Question","name":"ما الفرق بين Markdown وGitHub Flavored Markdown؟","acceptedAnswer":{"@type":"Answer","text":"تعتمد GitHub Flavored Markdown على CommonMark وتضيف إليها الجداول وقوائم المهام والنص المشطوب والروابط التلقائية ومرشّحًا لبعض وسوم HTML الخام، لذا قد يظهر النص نفسه بشكل مختلف في كل منهما. ويدعم GitHub أيضًا إضافات في موقعه، مثل الحواشي السفلية والتنبيهات، ليست جزءًا من مواصفة GFM."}},{"@type":"Question","name":"كيف أضيف فاصل أسطر في Markdown دون بدء فقرة جديدة؟","acceptedAnswer":{"@type":"Answer","text":"أنهِ السطر بشرطة مائلة عكسية أو بمسافتين. أما ترك سطر فارغ بين سطرين فيبدأ فقرة جديدة."}},{"@type":"Question","name":"لماذا لا يظهر جدول Markdown الذي كتبته؟","acceptedAnswer":{"@type":"Answer","text":"السبب في الغالب اختلاف عدد الخلايا بين صف الرؤوس وصف الشرطات، أو عدم وجود سطر فارغ قبل الجدول. وقد يؤدي أيضًا خط عمودي داخل خلية دون شرطة مائلة عكسية قبله إلى تقسيم الأعمدة."}},{"@type":"Question","name":"كيف أعاين ملف Markdown دون تثبيت أي شيء؟","acceptedAnswer":{"@type":"Answer","text":"افتح عارض Markdown يعمل في المتصفح، ثم الصق النص أو أفلت ملف ‎.md، واقرأ النتيجة المنسّقة. في Quick Web Notepad، يبدّل الاختصار Alt+M (‎⌥M على Mac) بين النص والمعاينة."}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/ar/blog/">→ المدونة</a>
+    <article>
+      <h1>دليل Markdown المختصر: الصيغة وجداول GFM وكتل التعليمات البرمجية</h1>
+      <p class="meta">نُشر في <time datetime="2026-12-26">26 ديسمبر 2026</time> · مدة القراءة بالدقائق: 7<br>فريق Quick Web Notepad · المقال الأصلي: <a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>لغات أخرى</summary>
+        <ul class="langs">
+          <li><a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/cheat-sheet-markdown/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/markdown-spickzettel/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/chuleta-markdown/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/aide-memoire-syntaxe-markdown/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/sintassi-markdown-guida-rapida/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/markdown-sciaga-skladnia/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/sintaxe-markdown-guia-rapido/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/cu-phap-markdown/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/tr/blog/markdown-kullanimi/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/shpargalka-po-markdown-sintaksis/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/hi/blog/markdown-cheat-sheet-hindi/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/withi-khian-markdown-cheat-sheet/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/zh/blog/markdown-yufa-suchabiao/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ja/blog/markdown-kihou-ichiran/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/markdown-munbeop-jeongni/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/markdown-cheat-sheet.jpg" width="1376" height="768" alt="رسم توضيحي مسطح لدفتر وبطاقة شبكية وخانات اختيار وقلم رصاص على مكتب." decoding="async" fetchpriority="high">
+<p>يقوم معظم Markdown على نحو اثنتي عشرة علامة: <code>#</code> للعناوين، و<code>**</code> للخط العريض، و<code>-</code> للقوائم، و<code>[text](https://example.com)</code> للروابط، وثلاث علامات backtick (الفاصلة العليا المعكوسة) للتعليمات البرمجية. وتضيف صيغة GitHub Flavored Markdown (واختصارها GFM) الجداول وقوائم المهام والنص المشطوب والروابط التلقائية. اترك سطرًا فارغًا بين الكتل، وعاين النتيجة قبل النشر.</p>
+<h2 id="أساسيات-صيغة-markdown">أساسيات صيغة Markdown</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">ما تريده</th>
+<th align="left">اكتب هذا</th>
+<th align="left">ملاحظة</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">عنوان</td>
+<td align="left">من <code># Title</code> إلى <code>###### Title</code></td>
+<td align="left">ضع مسافة بعد علامات <code>#</code></td>
+</tr>
+<tr>
+<td align="left">خط عريض</td>
+<td align="left"><code>**bold**</code> أو <code>__bold__</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">خط مائل</td>
+<td align="left"><code>*italic*</code> أو <code>_italic_</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">خط عريض ومائل</td>
+<td align="left"><code>***both***</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">نص مشطوب</td>
+<td align="left"><code>~~deleted~~</code></td>
+<td align="left">في GFM فقط</td>
+</tr>
+<tr>
+<td align="left">تعليمات برمجية مضمّنة</td>
+<td align="left"><code>`code`</code></td>
+<td align="left">علامة backtick مفردة على كل جانب</td>
+</tr>
+<tr>
+<td align="left">رابط</td>
+<td align="left"><code>[link text](https://example.com)</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">صورة</td>
+<td align="left"><code>![alt text](https://example.com/image.png)</code></td>
+<td align="left">يوضع النص البديل بين القوسين المربعين</td>
+</tr>
+<tr>
+<td align="left">قائمة نقطية</td>
+<td align="left"><code>- item</code></td>
+<td align="left">تصلح <code>*</code> و<code>+</code> أيضًا</td>
+</tr>
+<tr>
+<td align="left">قائمة مرقمة</td>
+<td align="left"><code>1. item</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">اقتباس</td>
+<td align="left"><code>&gt; quoted text</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">خط أفقي</td>
+<td align="left"><code>---</code> في سطر مستقل</td>
+<td align="left">اترك سطرًا فارغًا فوقه</td>
+</tr>
+<tr>
+<td align="left">فاصل أسطر</td>
+<td align="left">أنهِ السطر بـ <code>\</code> أو بمسافتين</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">حرف يظهر كما هو</td>
+<td align="left"><code>\*</code></td>
+<td align="left">الشرطة المائلة العكسية تُبطل المعنى الخاص للعلامة</td>
+</tr>
+<tr>
+<td align="left">تعليق مخفي</td>
+<td align="left"><code>&lt;!-- note --&gt;</code></td>
+<td align="left">لا يظهر عند العرض</td>
+</tr>
+</tbody></table>
+</div><p>يبدأ السطر الفارغ فقرة جديدة. ولإنشاء رابط إلى عنوان في الصفحة نفسها، استخدم <code>[text](#heading-name)</code>. في GitHub يكون معرّف هذا الرابط (anchor) هو نص العنوان بأحرف صغيرة، مع تحويل المسافات إلى واصلات وحذف علامات الترقيم.</p>
+<h2 id="جداول-github-flavored-markdown">جداول GitHub Flavored Markdown</h2>
+<p>يتكون جدول GFM من صف رؤوس، وصف فاصل من الشرطات، وأي عدد من صفوف البيانات. وتفصل الخطوط العمودية بين الخلايا.</p>
+<pre><code class="language-markdown">| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+</code></pre>
+<p>تحدد النقطتان الرأسيتان في الصف الفاصل محاذاة الأعمدة:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">الفاصل</th>
+<th align="left">المحاذاة</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>:---</code></td>
+<td align="left">يسار</td>
+</tr>
+<tr>
+<td align="left"><code>:---:</code></td>
+<td align="left">وسط</td>
+</tr>
+<tr>
+<td align="left"><code>---:</code></td>
+<td align="left">يمين</td>
+</tr>
+<tr>
+<td align="left"><code>---</code></td>
+<td align="left">الافتراضية (يسار عادةً)</td>
+</tr>
+</tbody></table>
+</div><p>تحدد القواعد التالية ما إذا كان الجدول سيظهر:</p>
+<ul>
+<li>يجب أن يتساوى عدد الخلايا في صف الرؤوس والصف الفاصل، وإلا ظهر لك نص عادي بدلًا من الجدول.</li>
+<li>يشترط GitHub ثلاث شرطات على الأقل في كل خلية من الصف الفاصل.</li>
+<li>يمكن أن تقل خلايا صفوف البيانات عن خلايا صف الرؤوس، فتظهر الخلايا الناقصة فارغة. أما الخلايا الزائدة فتُحذف.</li>
+<li>الخطوط العمودية في بداية كل صف ونهايته اختيارية، لكنها تسهّل قراءة المصدر، فأبقِها.</li>
+<li>لا يلزم أن تصطف الأعمدة في المصدر.</li>
+<li>في GitHub، ضع سطرًا فارغًا قبل الجدول، وإلا فلن يظهر.</li>
+<li>ينتهي الجدول عند أول سطر فارغ.</li>
+<li>لإظهار خط عمودي كما هو داخل خلية، اكتب <code>\|</code>. وينطبق هذا أيضًا داخل التعليمات البرمجية المضمّنة في الخلية.</li>
+<li>يمكن أن تحتوي الخلايا على روابط وتعليمات برمجية مضمّنة وخط عريض ومائل.</li>
+</ul>
+<h2 id="قوائم-المهام-والنص-المشطوب-والروابط-التلقائية">قوائم المهام والنص المشطوب والروابط التلقائية</h2>
+<p>عنصر قائمة المهام هو عنصر قائمة عادي يبدأ بعلامة خانة اختيار:</p>
+<pre><code class="language-markdown">- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+</code></pre>
+<p>تعطيك المسافة بين القوسين المربعين خانة فارغة، ويعطيك الحرف <code>x</code> خانة محددة. وينبّه GitHub إلى أن عنصر المهمة الذي يبدأ بقوس هلالي يحتاج إلى شرطة مائلة عكسية قبل القوس.</p>
+<p>لشطب نص، أحطه بعلامة تلدة (tilde) واحدة أو اثنتين: <code>~~old price~~</code>. أما ثلاث علامات أو أكثر فلا تشطب شيئًا.</p>
+<p>يحوّل GFM كذلك عناوين الويب المجردة إلى روابط. فالنص الذي يبدأ بـ <code>www.</code> أو <code>http://</code> أو <code>https://</code> ويتبعه نطاق صالح يصبح قابلًا للنقر، وتبقى علامات الترقيم في آخره، مثل النقطة أو الفاصلة، خارج الرابط.</p>
+<p>بعض الصيغ امتدادات خاصة بـ GitHub خارج مواصفة GFM، ويختلف دعمها من أداة عرض إلى أخرى. من أمثلتها الحواشي السفلية (<code>text[^1]</code> مع <code>[^1]: the note</code> في موضع لاحق)، والتنبيهات (اقتباس سطره الأول <code>&gt; [!NOTE]</code> أو <code>&gt; [!TIP]</code> أو <code>&gt; [!IMPORTANT]</code> أو <code>&gt; [!WARNING]</code> أو <code>&gt; [!CAUTION]</code>)، والإشارة إلى المستخدمين بصيغة <code>@username</code>. تحقق من هذه الصيغ في المكان الذي ستنشر فيه نصك.</p>
+<h2 id="كتل-التعليمات-البرمجية-المحدَّدة-بعلامات">كتل التعليمات البرمجية المحدَّدة بعلامات</h2>
+<p>ضع سطرًا من ثلاث علامات backtick قبل التعليمات البرمجية وآخر بعدها، وأضف اسم اللغة بعد محدِّد الفتح (opening fence) لتفعيل تمييز بناء الجملة:</p>
+<pre><code class="language-markdown">```python
+def greet(name):
+    return f&quot;Hello, {name}&quot;
+```
+</code></pre>
+<ul>
+<li>محدِّد الكتلة ثلاث علامات backtick أو أكثر، أو ثلاث علامات تلدة (<code>~~~</code>) أو أكثر. ولا يمكنك الخلط بين النوعين في محدِّد واحد.</li>
+<li>يجب أن يستخدم محدِّد الإغلاق الحرف نفسه، وألا يقل طوله عن طول محدِّد الفتح.</li>
+<li>لعرض كتلة تحتوي على ثلاث علامات backtick متتالية، أحطها بأربع علامات، كما في المثال أعلاه.</li>
+<li>يختار GitHub تمييز بناء الجملة بحسب اسم اللغة (مثل <code>python</code> أو <code>javascript</code> أو <code>json</code> أو <code>bash</code>)، ويستخدم مكتبة Linguist لمطابقة الاسم مع لغة.</li>
+<li>اترك سطرًا فارغًا قبل الكتلة وبعدها، فهذا يسهّل قراءة المصدر ويجنّبك المفاجآت.</li>
+<li>الأسطر المزاحة بأربع مسافات تشكّل أيضًا كتلة تعليمات برمجية، لكنها تحتاج إلى سطر فارغ قبلها. أما المحدِّدات فأسهل ملاحظةً وتدعم تمييز بناء الجملة.</li>
+</ul>
+<h2 id="أخطاء-markdown-الشائعة">أخطاء Markdown الشائعة</h2>
+<ul>
+<li>عدم ترك مسافة بعد <code>#</code>: يبقى <code>#Title</code> نصًا عاديًا. اكتب <code># Title</code>.</li>
+<li>توقّع أن يكسر مفتاح Enter السطر: في ملفات <code>.md</code>، يؤدي فاصل الأسطر المفرد إلى دمج السطرين في فقرة واحدة. استخدم سطرًا فارغًا لبدء فقرة جديدة. ولكسر السطر داخل الفقرة، أنهِ السطر بـ <code>\</code> أو بمسافتين. الشرطة المائلة العكسية أكثر أمانًا، لأن المسافات في آخر السطر غير مرئية ويسهل حذفها سهوًا. (تُستثنى من ذلك المشكلات (issues) وطلبات السحب (pull requests) والمناقشات (discussions) في GitHub، ففيها يظهر فاصل الأسطر المفرد سطرًا جديدًا.)</li>
+<li>كتابة <code>---</code> تحت سطر نصي مباشرةً: يؤدي ذلك إلى تحويل السطر الذي فوقها إلى عنوان. اترك سطرًا فارغًا فوق <code>---</code> إذا أردت خطًا أفقيًا.</li>
+<li>جدول بلا سطر فارغ قبله، أو بأعداد خلايا غير متطابقة: في الحالتين يبقى الجدول مجرد نص تظهر فيه الخطوط العمودية كما هي.</li>
+<li>خط عمودي داخل خلية دون شرطة مائلة عكسية قبله: يقسم الخلية إلى اثنتين. اكتب <code>\|</code>.</li>
+<li>كتلة تعليمات برمجية غير مغلقة: إذا غاب محدِّد الإغلاق، صار كل ما بعد محدِّد الفتح تعليمات برمجية حتى نهاية المستند.</li>
+<li>الشرطات السفلية وعلامات النجمة داخل الكلمات: يبقى <code>snake_case_name</code> كما هو، لأن <code>_</code> لا ينشئ توكيدًا داخل الكلمة. أما <code>*</code> فينشئه، ولذلك تظهر <code>file*name*</code> وكلمة «name» فيها بخط مائل. اكتب <code>\*</code> إذا أردت ظهور النجمة.</li>
+<li>الترقيم اليدوي: لا يُعتدّ في القائمة المرقمة إلا برقم العنصر الأول. فالكتابة <code>1.</code>، <code>1.</code>، <code>1.</code> تظهر على هيئة 1، 2، 3. والقائمة التي تبدأ بأي رقم غير 1 لا يمكنها أن تقطع فقرة، فضع سطرًا فارغًا قبلها.</li>
+<li>قوائم متداخلة لا تتداخل: أزِح العنصر الفرعي بحيث تقع علامته تحت الحرف الأول من نص العنصر الأصلي، أي مسافتين تحت <code>- </code> وثلاث مسافات تحت <code>1. </code>.</li>
+</ul>
+<h2 id="كيف-تعاين-markdown-أثناء-الكتابة">كيف تعاين Markdown أثناء الكتابة</h2>
+<p>تكشف المعاينة معظم هذه الأخطاء قبل أن يراها غيرك. في Quick Web Notepad تكتب النص العادي وتنتقل إلى العرض المنسّق باختصار واحد:</p>
+<ol>
+<li>افتح <a href="/markdown-viewer/">صفحة عارض Markdown</a>. الصق نصًا في ملاحظة فارغة، أو اضغط Ctrl+O (‎⌘O على Mac) لفتح ملف <code>.md</code>، أو أفلت ملفًا على الصفحة. يظهر النص منسّقًا على الفور.</li>
+<li>اضغط Alt+M (‎⌥M على Mac) للعودة إلى النص وتحريره.</li>
+<li>اضغط Alt+M (‎⌥M على Mac) مجددًا للتحقق من النتيجة. كرر ذلك كلما احتجت.</li>
+<li>احفظ بالضغط على Ctrl+S (‎⌘S على Mac). في Chrome وEdge ومتصفحات سطح المكتب الأخرى المبنية على Chromium، يكتب أمر «حفظ» التغييرات في الملف الذي فتحته، بعد أن يطلب المتصفح الإذن. أما في Firefox وسفاري فينزّل نسخة.</li>
+</ol>
+<p>يُظهر عرض Markdown صيغة GitHub Flavored Markdown، بما فيها الجداول وقوائم المهام وكتل التعليمات البرمجية المحدَّدة بعلامات مع تمييز بناء الجملة. وتجري المعالجة على جهازك: لا يُرفع النص، ويُنقّى HTML قبل عرضه. أما الصور المضمّنة من مواقع أخرى فيظل متصفحك يحمّلها من تلك المواقع.</p>
+<p>العرض المنسّق للقراءة فقط، لذا يكون التحرير في عرض النص. لا يوجد تصدير إلى PDF أو Word، ولا تجري مزامنة أي شيء بين الأجهزة. أما امتدادات GitHub مثل التنبيهات أو الحواشي السفلية، فتحقق من نتيجتها النهائية في GitHub نفسه. وتسرد <a href="/about.html">صفحة «حول»</a> بقية الاختصارات، مثل Ctrl+F (‎⌘F على Mac) للبحث والاستبدال، وهو مفيد عندما تحتاج إلى إصلاح الخطأ نفسه في مواضع كثيرة.</p>
+      <aside class="try">
+        <p>الصق مسودتك أو أفلت ملف ‎.md للتحقق من الجداول وقوائم المهام وكتل التعليمات البرمجية قبل النشر.</p>
+        <p><a class="cta" href="/markdown-viewer/">عاين نص Markdown</a></p>
+      </aside>
+      <h2 id="faq">الأسئلة الشائعة</h2>
+      <h3>كيف أنشئ جدولًا في Markdown؟</h3>
+      <p>اكتب صف رؤوس تفصل بين خلاياه خطوط عمودية، ثم صفًا من الشرطات بعدد الخلايا نفسه، ثم صفوف البيانات. وأضف نقطتين رأسيتين إلى صف الشرطات لمحاذاة الأعمدة إلى اليسار أو الوسط أو اليمين.</p>
+      <h3>ما الفرق بين Markdown وGitHub Flavored Markdown؟</h3>
+      <p>تعتمد GitHub Flavored Markdown على CommonMark وتضيف إليها الجداول وقوائم المهام والنص المشطوب والروابط التلقائية ومرشّحًا لبعض وسوم HTML الخام، لذا قد يظهر النص نفسه بشكل مختلف في كل منهما. ويدعم GitHub أيضًا إضافات في موقعه، مثل الحواشي السفلية والتنبيهات، ليست جزءًا من مواصفة GFM.</p>
+      <h3>كيف أضيف فاصل أسطر في Markdown دون بدء فقرة جديدة؟</h3>
+      <p>أنهِ السطر بشرطة مائلة عكسية أو بمسافتين. أما ترك سطر فارغ بين سطرين فيبدأ فقرة جديدة.</p>
+      <h3>لماذا لا يظهر جدول Markdown الذي كتبته؟</h3>
+      <p>السبب في الغالب اختلاف عدد الخلايا بين صف الرؤوس وصف الشرطات، أو عدم وجود سطر فارغ قبل الجدول. وقد يؤدي أيضًا خط عمودي داخل خلية دون شرطة مائلة عكسية قبله إلى تقسيم الأعمدة.</p>
+      <h3>كيف أعاين ملف Markdown دون تثبيت أي شيء؟</h3>
+      <p>افتح عارض Markdown يعمل في المتصفح، ثم الصق النص أو أفلت ملف ‎.md، واقرأ النتيجة المنسّقة. في Quick Web Notepad، يبدّل الاختصار Alt+M (‎⌥M على Mac) بين النص والمعاينة.</p>
+      <h2 id="sources">المصادر</h2>
+      <ul class="sources">
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax" rel="noopener">GitHub Docs: الصيغة الأساسية للكتابة والتنسيق</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables" rel="noopener">GitHub Docs: تنظيم المعلومات باستخدام الجداول</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks" rel="noopener">GitHub Docs: إنشاء كتل التعليمات البرمجية وتمييزها</a></li>
+        <li><a href="https://github.github.com/gfm/" rel="noopener">مواصفة GitHub Flavored Markdown</a></li>
+        <li><a href="https://spec.commonmark.org/0.31.2/" rel="noopener">مواصفة CommonMark 0.31.2</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/ar/">المفكرة</a>
+      <a href="/markdown-viewer/">عارض Markdown</a>
+      <a href="/ar/blog/">المدونة</a>
+      <a href="/about.html">حول</a>
+      <a href="/privacy.html">الخصوصية</a>
+    </nav>
+  </main>
+</body>
+</html>

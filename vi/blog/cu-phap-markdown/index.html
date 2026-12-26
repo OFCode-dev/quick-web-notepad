@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tra cứu nhanh cú pháp Markdown, bảng GFM và khối mã | Quick Web Notepad</title>
+  <meta name="description" content="Tra cứu cú pháp Markdown dùng hằng ngày, bảng, danh sách công việc và khối mã theo GitHub Flavored Markdown, các lỗi thường gặp và cách xem trước.">
+  <link rel="canonical" href="https://quickwebnotepad.com/vi/blog/cu-phap-markdown/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/cheat-sheet-markdown/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/markdown-spickzettel/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/chuleta-markdown/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/aide-memoire-syntaxe-markdown/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/markdown-sciaga-skladnia/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/cu-phap-markdown/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/markdown-kullanimi/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/shpargalka-po-markdown-sintaksis/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/markdown-kihou-ichiran/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/markdown-munbeop-jeongni/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/vi/blog/cu-phap-markdown/post.txt">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:url" content="https://quickwebnotepad.com/vi/blog/cu-phap-markdown/">
+  <meta property="og:title" content="Tra cứu nhanh cú pháp Markdown, bảng GFM và khối mã | Quick Web Notepad">
+  <meta property="og:description" content="Tra cứu cú pháp Markdown dùng hằng ngày, bảng, danh sách công việc và khối mã theo GitHub Flavored Markdown, các lỗi thường gặp và cách xem trước.">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/vi/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/vi/blog/cu-phap-markdown/#post","headline":"Tra cứu nhanh cú pháp Markdown, bảng GFM và khối mã","description":"Tra cứu cú pháp Markdown dùng hằng ngày, bảng, danh sách công việc và khối mã theo GitHub Flavored Markdown, các lỗi thường gặp và cách xem trước.","image":["https://quickwebnotepad.com/blog/img/markdown-cheat-sheet.jpg","https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"vi","url":"https://quickwebnotepad.com/vi/blog/cu-phap-markdown/","mainEntityOfPage":"https://quickwebnotepad.com/vi/blog/cu-phap-markdown/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/#post"},"keywords":"cú pháp markdown, markdown cheat sheet, xem trước markdown, bảng github flavored markdown, danh sách công việc markdown, khối mã markdown","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/vi/blog/#blog","url":"https://quickwebnotepad.com/vi/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/vi/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://quickwebnotepad.com/vi/blog/"},{"@type":"ListItem","position":3,"name":"Tra cứu nhanh cú pháp Markdown, bảng GFM và khối mã","item":"https://quickwebnotepad.com/vi/blog/cu-phap-markdown/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/vi/blog/cu-phap-markdown/#faq","mainEntity":[{"@type":"Question","name":"Làm thế nào để tạo bảng trong Markdown?","acceptedAnswer":{"@type":"Answer","text":"Viết một hàng tiêu đề với các ô ngăn cách bằng dấu gạch đứng, tiếp theo là một hàng dấu gạch nối có cùng số ô, rồi đến các hàng dữ liệu. Thêm dấu hai chấm vào hàng gạch nối để căn lề cột trái, giữa hoặc phải."}},{"@type":"Question","name":"Markdown và GitHub Flavored Markdown khác nhau thế nào?","acceptedAnswer":{"@type":"Answer","text":"GitHub Flavored Markdown được xây dựng trên CommonMark và bổ sung bảng, danh sách công việc, gạch ngang chữ, liên kết tự động và bộ lọc đối với một số thẻ HTML thô, nên cùng một văn bản có thể hiển thị khác nhau giữa hai loại. Trên trang web của mình, GitHub còn hỗ trợ thêm một số tính năng như chú thích cuối trang và hộp cảnh báo, vốn không thuộc đặc tả GFM."}},{"@type":"Question","name":"Làm sao xuống dòng trong Markdown mà không tạo đoạn văn mới?","acceptedAnswer":{"@type":"Answer","text":"Kết thúc dòng bằng dấu gạch chéo ngược hoặc hai khoảng trắng. Còn nếu để một dòng trống giữa các dòng thì sẽ bắt đầu đoạn văn mới."}},{"@type":"Question","name":"Vì sao bảng Markdown của tôi không hiển thị?","acceptedAnswer":{"@type":"Answer","text":"Thường là do hàng tiêu đề và hàng gạch nối có số ô khác nhau, hoặc không có dòng trống trước bảng. Dấu gạch đứng chưa được escape bên trong ô cũng có thể làm tách cột."}},{"@type":"Question","name":"Làm sao xem trước tệp Markdown mà không cần cài đặt gì?","acceptedAnswer":{"@type":"Answer","text":"Mở một công cụ xem Markdown chạy trên trình duyệt, dán văn bản hoặc thả tệp .md vào rồi đọc kết quả đã định dạng. Trong Quick Web Notepad, Alt+M (⌥M trên Mac) chuyển qua lại giữa văn bản và bản xem trước."}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/vi/blog/">← Blog</a>
+    <article>
+      <h1>Tra cứu nhanh cú pháp Markdown, bảng GFM và khối mã</h1>
+      <p class="meta">Đăng ngày <time datetime="2026-12-26">26 tháng 12, 2026</time> · 9 phút đọc<br>Đội ngũ Quick Web Notepad · Bài gốc: <a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>Ngôn ngữ khác</summary>
+        <ul class="langs">
+          <li><a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/cheat-sheet-markdown/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/markdown-spickzettel/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/chuleta-markdown/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/aide-memoire-syntaxe-markdown/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/sintassi-markdown-guida-rapida/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/markdown-sciaga-skladnia/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/sintaxe-markdown-guia-rapido/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/tr/blog/markdown-kullanimi/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/shpargalka-po-markdown-sintaksis/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/dalil-markdown-almukhtasar/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/markdown-cheat-sheet-hindi/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/withi-khian-markdown-cheat-sheet/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/zh/blog/markdown-yufa-suchabiao/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ja/blog/markdown-kihou-ichiran/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/markdown-munbeop-jeongni/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/markdown-cheat-sheet.jpg" width="1376" height="768" alt="Hình minh họa phẳng gồm một cuốn sổ, một tấm thẻ kẻ ô, các ô đánh dấu và một cây bút chì trên bàn." decoding="async" fetchpriority="high">
+<p>Phần lớn Markdown chỉ xoay quanh khoảng một chục ký hiệu: <code>#</code> cho tiêu đề, <code>**</code> cho chữ đậm, <code>-</code> cho danh sách, <code>[text](https://example.com)</code> cho liên kết và ba dấu backtick cho mã. GitHub Flavored Markdown (GFM) bổ sung bảng, danh sách công việc, gạch ngang chữ và liên kết tự động. Hãy chừa một dòng trống giữa các khối và xem trước kết quả trước khi xuất bản.</p>
+<h2 id="cu-phap-markdown-co-ban">Cú pháp Markdown cơ bản</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">Bạn muốn</th>
+<th align="left">Gõ</th>
+<th align="left">Ghi chú</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Tiêu đề</td>
+<td align="left"><code># Title</code> đến <code>###### Title</code></td>
+<td align="left">Chừa một khoảng trắng sau các dấu <code>#</code></td>
+</tr>
+<tr>
+<td align="left">Chữ đậm</td>
+<td align="left"><code>**bold**</code> hoặc <code>__bold__</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Chữ nghiêng</td>
+<td align="left"><code>*italic*</code> hoặc <code>_italic_</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Vừa đậm vừa nghiêng</td>
+<td align="left"><code>***both***</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Gạch ngang chữ</td>
+<td align="left"><code>~~deleted~~</code></td>
+<td align="left">Chỉ có trong GFM</td>
+</tr>
+<tr>
+<td align="left">Mã trong dòng</td>
+<td align="left"><code>`code`</code></td>
+<td align="left">Dấu backtick đơn</td>
+</tr>
+<tr>
+<td align="left">Liên kết</td>
+<td align="left"><code>[link text](https://example.com)</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Hình ảnh</td>
+<td align="left"><code>![alt text](https://example.com/image.png)</code></td>
+<td align="left">Văn bản thay thế đặt trong ngoặc vuông</td>
+</tr>
+<tr>
+<td align="left">Danh sách dấu đầu dòng</td>
+<td align="left"><code>- item</code></td>
+<td align="left"><code>*</code> và <code>+</code> cũng dùng được</td>
+</tr>
+<tr>
+<td align="left">Danh sách đánh số</td>
+<td align="left"><code>1. item</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Trích dẫn</td>
+<td align="left"><code>&gt; quoted text</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Đường kẻ ngang</td>
+<td align="left"><code>---</code> trên một dòng riêng</td>
+<td align="left">Chừa một dòng trống phía trên</td>
+</tr>
+<tr>
+<td align="left">Ngắt dòng</td>
+<td align="left">Kết thúc dòng bằng <code>\</code> hoặc hai khoảng trắng</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Ký tự nguyên văn</td>
+<td align="left"><code>\*</code></td>
+<td align="left">Dấu gạch chéo ngược dùng để escape ký hiệu</td>
+</tr>
+<tr>
+<td align="left">Chú thích ẩn</td>
+<td align="left"><code>&lt;!-- note --&gt;</code></td>
+<td align="left">Không xuất hiện trong bản hiển thị</td>
+</tr>
+</tbody></table>
+</div><p>Một dòng trống sẽ bắt đầu đoạn văn mới. Để liên kết đến một tiêu đề trong cùng trang, dùng <code>[text](#heading-name)</code>. Trên GitHub, neo liên kết (anchor) là tiêu đề viết thường, khoảng trắng đổi thành dấu gạch nối và dấu câu bị bỏ đi.</p>
+<h2 id="bang-trong-github-flavored-markdown">Bảng trong GitHub Flavored Markdown</h2>
+<p>Một bảng GFM gồm một hàng tiêu đề, một hàng phân cách bằng dấu gạch nối và số hàng nội dung tùy ý. Các ô được ngăn cách bằng dấu gạch đứng (pipe).</p>
+<pre><code class="language-markdown">| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+</code></pre>
+<p>Dấu hai chấm trong hàng phân cách quyết định cách căn lề:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">Ký hiệu phân cách</th>
+<th align="left">Căn lề</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>:---</code></td>
+<td align="left">Trái</td>
+</tr>
+<tr>
+<td align="left"><code>:---:</code></td>
+<td align="left">Giữa</td>
+</tr>
+<tr>
+<td align="left"><code>---:</code></td>
+<td align="left">Phải</td>
+</tr>
+<tr>
+<td align="left"><code>---</code></td>
+<td align="left">Mặc định (thường là trái)</td>
+</tr>
+</tbody></table>
+</div><p>Các quy tắc sau quyết định bảng có hiển thị được hay không:</p>
+<ul>
+<li>Hàng tiêu đề và hàng phân cách phải có cùng số ô. Nếu không, bạn sẽ chỉ thấy văn bản thuần túy thay vì bảng.</li>
+<li>GitHub yêu cầu mỗi ô phân cách có ít nhất ba dấu gạch nối.</li>
+<li>Hàng nội dung có thể có ít ô hơn hàng tiêu đề, khi đó các ô thiếu sẽ để trống. Các ô thừa bị bỏ đi.</li>
+<li>Dấu gạch đứng ở đầu và cuối mỗi hàng là không bắt buộc. Chúng giúp mã nguồn dễ đọc hơn, nên hãy giữ lại.</li>
+<li>Các cột không cần thẳng hàng trong mã nguồn.</li>
+<li>Trên GitHub, hãy chừa một dòng trống trước bảng, nếu không bảng sẽ không hiển thị.</li>
+<li>Bảng kết thúc ở dòng trống đầu tiên.</li>
+<li>Để hiển thị ký tự gạch đứng trong ô, viết <code>\|</code>. Quy tắc này áp dụng cả cho mã trong dòng nằm trong ô.</li>
+<li>Ô có thể chứa liên kết, mã trong dòng, chữ đậm và chữ nghiêng.</li>
+</ul>
+<h2 id="danh-sach-cong-viec-gach-ngang-chu-va-lien-ket-tu-đong">Danh sách công việc, gạch ngang chữ và liên kết tự động</h2>
+<p>Danh sách công việc (task list) là danh sách thông thường, trong đó mỗi mục công việc bắt đầu bằng ký hiệu ô đánh dấu:</p>
+<pre><code class="language-markdown">- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+</code></pre>
+<p>Một khoảng trắng giữa hai ngoặc vuông tạo ô trống, còn <code>x</code> tạo ô đã đánh dấu. GitHub lưu ý rằng nếu mục công việc bắt đầu bằng dấu ngoặc đơn thì cần thêm dấu gạch chéo ngược trước dấu ngoặc đó.</p>
+<p>Để gạch ngang chữ, hãy bao văn bản trong một hoặc hai dấu ngã: <code>~~old price~~</code>. Từ ba dấu ngã trở lên sẽ không gạch ngang gì cả.</p>
+<p>GFM cũng biến các địa chỉ web viết trực tiếp thành liên kết. Văn bản bắt đầu bằng <code>www.</code>, <code>http://</code> hoặc <code>https://</code>, theo sau là một tên miền hợp lệ, sẽ trở thành liên kết có thể nhấp vào; dấu câu ở cuối như dấu chấm hoặc dấu phẩy nằm ngoài liên kết.</p>
+<p>Một số cú pháp là phần mở rộng của GitHub, nằm ngoài đặc tả GFM, và mức hỗ trợ khác nhau tùy trình kết xuất. Ví dụ: chú thích cuối trang (<code>text[^1]</code> cùng với <code>[^1]: the note</code> ở phía dưới), hộp cảnh báo (alert, là khối trích dẫn có dòng đầu tiên là <code>&gt; [!NOTE]</code>, <code>&gt; [!TIP]</code>, <code>&gt; [!IMPORTANT]</code>, <code>&gt; [!WARNING]</code> hoặc <code>&gt; [!CAUTION]</code>) và nhắc tên bằng <code>@username</code>. Hãy kiểm tra các cú pháp này ở nơi bạn sẽ đăng văn bản.</p>
+<h2 id="khoi-ma-co-dau-rao-fenced-code-block">Khối mã có dấu rào (fenced code block)</h2>
+<p>Đặt một dòng gồm ba dấu backtick trước và sau đoạn mã, rồi thêm tên ngôn ngữ sau dấu rào mở để bật tô sáng cú pháp:</p>
+<pre><code class="language-markdown">```python
+def greet(name):
+    return f&quot;Hello, {name}&quot;
+```
+</code></pre>
+<ul>
+<li>Dấu rào (fence) gồm từ ba dấu backtick trở lên hoặc từ ba dấu ngã (<code>~~~</code>) trở lên. Không được trộn hai loại trong cùng một dấu rào.</li>
+<li>Dấu rào đóng phải dùng cùng ký tự và dài ít nhất bằng dấu rào mở.</li>
+<li>Để hiển thị một khối có chứa ba dấu backtick, hãy bao nó trong bốn dấu backtick, như ví dụ ở trên.</li>
+<li>GitHub chọn kiểu tô sáng theo tên ngôn ngữ (chẳng hạn <code>python</code>, <code>javascript</code>, <code>json</code> hoặc <code>bash</code>). GitHub dùng thư viện Linguist để khớp tên đó với một ngôn ngữ.</li>
+<li>Chừa một dòng trống trước và sau khối. Việc này giúp mã nguồn dễ đọc hơn và tránh những kết quả bất ngờ.</li>
+<li>Các dòng thụt vào bốn khoảng trắng cũng tạo thành khối mã, nhưng cần có một dòng trống phía trước. Khối dùng dấu rào dễ nhận ra hơn và hỗ trợ tô sáng.</li>
+</ul>
+<h2 id="cac-loi-markdown-thuong-gap">Các lỗi Markdown thường gặp</h2>
+<ul>
+<li>Thiếu khoảng trắng sau <code>#</code>: <code>#Title</code> vẫn là văn bản thuần túy. Hãy viết <code># Title</code>.</li>
+<li>Tưởng rằng nhấn Enter là ngắt được dòng: trong tệp <code>.md</code>, một lần xuống dòng đơn sẽ nối hai dòng thành một đoạn văn. Dùng một dòng trống để tạo đoạn mới. Để ngắt dòng trong cùng đoạn, kết thúc dòng bằng <code>\</code> hoặc hai khoảng trắng. Dấu gạch chéo ngược an toàn hơn, vì khoảng trắng ở cuối dòng không nhìn thấy được và dễ bị xóa nhầm. (Issue, pull request và discussion trên GitHub là ngoại lệ: ở đó, một lần xuống dòng đơn hiển thị thành ngắt dòng.)</li>
+<li><code>---</code> nằm ngay dưới một dòng chữ: dòng phía trên sẽ biến thành tiêu đề. Chừa một dòng trống phía trên <code>---</code> nếu bạn muốn có đường kẻ ngang.</li>
+<li>Bảng không có dòng trống phía trước, hoặc số ô không khớp: cả hai đều khiến bảng chỉ hiện ra dưới dạng các dấu gạch đứng thô.</li>
+<li>Dấu gạch đứng trong ô mà chưa được escape: ô bị tách làm đôi. Hãy viết <code>\|</code>.</li>
+<li>Khối mã không được đóng: nếu thiếu dấu rào đóng, mọi thứ sau dấu rào mở đều trở thành mã, kéo dài đến hết tài liệu.</li>
+<li>Dấu gạch dưới và dấu sao bên trong từ: <code>snake_case_name</code> được giữ nguyên, vì <code>_</code> không tạo nhấn mạnh ở giữa từ. <code>*</code> thì có, nên <code>file*name*</code> hiển thị với &quot;name&quot; in nghiêng. Viết <code>\*</code> nếu bạn muốn giữ dấu sao.</li>
+<li>Tự đánh số bằng tay: trong danh sách có thứ tự, chỉ có số đầu tiên mới được tính. <code>1.</code>, <code>1.</code>, <code>1.</code> hiển thị thành 1, 2, 3. Danh sách bắt đầu bằng số khác 1 không thể ngắt ngang một đoạn văn, nên hãy chừa một dòng trống phía trước.</li>
+<li>Danh sách lồng nhau nhưng không lồng được: thụt mục con sao cho ký hiệu của nó nằm dưới chữ cái đầu tiên trong nội dung của mục cha, tức hai khoảng trắng dưới <code>- </code> và ba khoảng trắng dưới <code>1. </code>.</li>
+</ul>
+<h2 id="cach-xem-truoc-markdown-trong-khi-viet">Cách xem trước Markdown trong khi viết</h2>
+<p>Xem trước giúp bạn phát hiện hầu hết các lỗi này trước khi người khác nhìn thấy. Trong Quick Web Notepad, bạn viết văn bản thuần túy rồi chuyển sang chế độ xem đã định dạng bằng một phím tắt:</p>
+<ol>
+<li>Hãy mở <a href="/markdown-viewer/">trang xem Markdown</a>. Dán văn bản vào một ghi chú trống, nhấn Ctrl+O (⌘O trên Mac) để mở tệp <code>.md</code>, hoặc thả tệp vào trang. Nội dung hiện ra ngay ở dạng đã định dạng.</li>
+<li>Nhấn Alt+M (⌥M trên Mac) để quay lại văn bản và chỉnh sửa.</li>
+<li>Nhấn Alt+M (⌥M trên Mac) lần nữa để kiểm tra kết quả. Lặp lại bao nhiêu lần tùy bạn cần.</li>
+<li>Lưu bằng Ctrl+S (⌘S trên Mac). Trong Chrome, Edge và các trình duyệt Chromium khác trên máy tính, thao tác lưu sẽ ghi thẳng vào tệp bạn đã mở, sau khi trình duyệt xin phép. Trong Firefox và Safari, thao tác này tải xuống một bản sao.</li>
+</ol>
+<p>Chế độ xem Markdown hiển thị GitHub Flavored Markdown, gồm bảng, danh sách công việc và khối mã có tô sáng. Việc hiển thị diễn ra ngay trên thiết bị của bạn: văn bản không bị tải lên, và HTML được làm sạch (sanitize) trước khi hiển thị. Hình ảnh nhúng từ trang web khác vẫn được trình duyệt của bạn tải từ các trang đó.</p>
+<p>Chế độ xem đã định dạng chỉ để đọc, nên bạn chỉnh sửa trong chế độ văn bản. Không có chức năng xuất ra PDF hay Word, và không có gì được đồng bộ giữa các thiết bị. Với các phần mở rộng của GitHub như hộp cảnh báo hay chú thích cuối trang, hãy kiểm tra kết quả cuối cùng ngay trên GitHub. <a href="/about.html">Trang Giới thiệu</a> liệt kê các phím tắt khác, chẳng hạn Ctrl+F (⌘F trên Mac) để tìm và thay thế, rất hữu ích khi bạn cần sửa cùng một lỗi ở nhiều chỗ.</p>
+      <aside class="try">
+        <p>Dán bản nháp hoặc thả một tệp .md để kiểm tra bảng, danh sách công việc và khối mã trước khi xuất bản.</p>
+        <p><a class="cta" href="/markdown-viewer/">Xem trước Markdown của bạn</a></p>
+      </aside>
+      <h2 id="faq">Câu hỏi thường gặp</h2>
+      <h3>Làm thế nào để tạo bảng trong Markdown?</h3>
+      <p>Viết một hàng tiêu đề với các ô ngăn cách bằng dấu gạch đứng, tiếp theo là một hàng dấu gạch nối có cùng số ô, rồi đến các hàng dữ liệu. Thêm dấu hai chấm vào hàng gạch nối để căn lề cột trái, giữa hoặc phải.</p>
+      <h3>Markdown và GitHub Flavored Markdown khác nhau thế nào?</h3>
+      <p>GitHub Flavored Markdown được xây dựng trên CommonMark và bổ sung bảng, danh sách công việc, gạch ngang chữ, liên kết tự động và bộ lọc đối với một số thẻ HTML thô, nên cùng một văn bản có thể hiển thị khác nhau giữa hai loại. Trên trang web của mình, GitHub còn hỗ trợ thêm một số tính năng như chú thích cuối trang và hộp cảnh báo, vốn không thuộc đặc tả GFM.</p>
+      <h3>Làm sao xuống dòng trong Markdown mà không tạo đoạn văn mới?</h3>
+      <p>Kết thúc dòng bằng dấu gạch chéo ngược hoặc hai khoảng trắng. Còn nếu để một dòng trống giữa các dòng thì sẽ bắt đầu đoạn văn mới.</p>
+      <h3>Vì sao bảng Markdown của tôi không hiển thị?</h3>
+      <p>Thường là do hàng tiêu đề và hàng gạch nối có số ô khác nhau, hoặc không có dòng trống trước bảng. Dấu gạch đứng chưa được escape bên trong ô cũng có thể làm tách cột.</p>
+      <h3>Làm sao xem trước tệp Markdown mà không cần cài đặt gì?</h3>
+      <p>Mở một công cụ xem Markdown chạy trên trình duyệt, dán văn bản hoặc thả tệp .md vào rồi đọc kết quả đã định dạng. Trong Quick Web Notepad, Alt+M (⌥M trên Mac) chuyển qua lại giữa văn bản và bản xem trước.</p>
+      <h2 id="sources">Nguồn</h2>
+      <ul class="sources">
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax" rel="noopener">GitHub Docs: Basic writing and formatting syntax</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables" rel="noopener">GitHub Docs: Organizing information with tables</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks" rel="noopener">GitHub Docs: Creating and highlighting code blocks</a></li>
+        <li><a href="https://github.github.com/gfm/" rel="noopener">GitHub Flavored Markdown Spec</a></li>
+        <li><a href="https://spec.commonmark.org/0.31.2/" rel="noopener">CommonMark Spec 0.31.2</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/vi/">Notepad</a>
+      <a href="/markdown-viewer/">Trình xem Markdown</a>
+      <a href="/vi/blog/">Blog</a>
+      <a href="/about.html">Giới thiệu</a>
+      <a href="/privacy.html">Quyền riêng tư</a>
+    </nav>
+  </main>
+</body>
+</html>

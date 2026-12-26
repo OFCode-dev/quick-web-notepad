@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Markdown Kullanımı: Söz Dizimi, GFM Tabloları ve Kod Blokları | Quick Web Notepad</title>
+  <meta name="description" content="Markdown kullanımı için kopya kâğıdı: temel söz dizimi, GFM tabloları, görev listeleri ve kod blokları, sık yapılan hatalar ve önizleme yöntemi.">
+  <link rel="canonical" href="https://quickwebnotepad.com/tr/blog/markdown-kullanimi/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/cheat-sheet-markdown/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/markdown-spickzettel/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/chuleta-markdown/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/aide-memoire-syntaxe-markdown/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/markdown-sciaga-skladnia/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/cu-phap-markdown/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/markdown-kullanimi/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/shpargalka-po-markdown-sintaksis/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/markdown-kihou-ichiran/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/markdown-munbeop-jeongni/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/tr/blog/markdown-kullanimi/post.txt">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://quickwebnotepad.com/tr/blog/markdown-kullanimi/">
+  <meta property="og:title" content="Markdown Kullanımı: Söz Dizimi, GFM Tabloları ve Kod Blokları | Quick Web Notepad">
+  <meta property="og:description" content="Markdown kullanımı için kopya kâğıdı: temel söz dizimi, GFM tabloları, görev listeleri ve kod blokları, sık yapılan hatalar ve önizleme yöntemi.">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/tr/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/tr/blog/markdown-kullanimi/#post","headline":"Markdown Kullanımı: Söz Dizimi, GFM Tabloları ve Kod Blokları","description":"Markdown kullanımı için kopya kâğıdı: temel söz dizimi, GFM tabloları, görev listeleri ve kod blokları, sık yapılan hatalar ve önizleme yöntemi.","image":["https://quickwebnotepad.com/blog/img/markdown-cheat-sheet.jpg","https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"tr","url":"https://quickwebnotepad.com/tr/blog/markdown-kullanimi/","mainEntityOfPage":"https://quickwebnotepad.com/tr/blog/markdown-kullanimi/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/#post"},"keywords":"markdown kullanımı, markdown söz dizimi, markdown kopya kâğıdı, markdown önizleme, markdown tablo oluşturma, markdown görev listesi, markdown kod bloğu","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/tr/blog/#blog","url":"https://quickwebnotepad.com/tr/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/tr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://quickwebnotepad.com/tr/blog/"},{"@type":"ListItem","position":3,"name":"Markdown Kullanımı: Söz Dizimi, GFM Tabloları ve Kod Blokları","item":"https://quickwebnotepad.com/tr/blog/markdown-kullanimi/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/tr/blog/markdown-kullanimi/#faq","mainEntity":[{"@type":"Question","name":"Markdown'da tablo nasıl oluşturulur?","acceptedAnswer":{"@type":"Answer","text":"Önce hücreleri dikey çizgilerle ayrılmış bir başlık satırı, ardından aynı sayıda hücreye sahip bir kısa çizgi satırı, sonra da veri satırlarınızı yazın. Sütunları sola, ortaya veya sağa hizalamak için kısa çizgi satırına iki nokta ekleyin."}},{"@type":"Question","name":"Markdown ile GitHub Flavored Markdown arasındaki fark nedir?","acceptedAnswer":{"@type":"Answer","text":"GitHub Flavored Markdown, CommonMark'ı temel alır; tabloları, görev listelerini, üstü çizili metni ve otomatik bağlantıları ekler, ayrıca bazı ham HTML etiketleri için bir filtre getirir. Bu nedenle aynı metin ikisinde farklı görüntülenebilir. GitHub, kendi sitesinde dipnotlar ve uyarı kutuları gibi GFM belirtiminde yer almayan ek özellikleri de destekler."}},{"@type":"Question","name":"Markdown'da yeni paragraf başlatmadan satır sonu nasıl eklenir?","acceptedAnswer":{"@type":"Answer","text":"Satırı ters eğik çizgiyle veya iki boşlukla bitirin. Satırların arasında boş bir satır bırakmak ise yeni bir paragraf başlatır."}},{"@type":"Question","name":"Markdown tablom neden görüntülenmiyor?","acceptedAnswer":{"@type":"Answer","text":"Genellikle başlık satırı ile kısa çizgi satırındaki hücre sayıları farklıdır veya tablodan önce boş satır yoktur. Hücre içinde ters eğik çizgisiz yazılan bir dikey çizgi de sütunları bölebilir."}},{"@type":"Question","name":"Hiçbir uygulama yüklemeden bir Markdown dosyası nasıl önizlenir?","acceptedAnswer":{"@type":"Answer","text":"Tarayıcıda çalışan bir Markdown görüntüleyici açın, metni yapıştırın veya .md dosyasını sürükleyip bırakın ve biçimlendirilmiş sonucu okuyun. Quick Web Notepad'de Alt+M (Mac'te ⌥M) metin ile önizleme arasında geçiş yapar."}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/tr/blog/">← Blog</a>
+    <article>
+      <h1>Markdown Kullanımı: Söz Dizimi, GFM Tabloları ve Kod Blokları</h1>
+      <p class="meta">Yayın tarihi: <time datetime="2026-12-26">26 Aralık 2026</time> · 7 dk okuma<br>Quick Web Notepad ekibi · Özgün metin: <a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>Diğer diller</summary>
+        <ul class="langs">
+          <li><a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/cheat-sheet-markdown/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/markdown-spickzettel/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/chuleta-markdown/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/aide-memoire-syntaxe-markdown/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/sintassi-markdown-guida-rapida/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/markdown-sciaga-skladnia/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/sintaxe-markdown-guia-rapido/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/cu-phap-markdown/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/ru/blog/shpargalka-po-markdown-sintaksis/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/dalil-markdown-almukhtasar/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/markdown-cheat-sheet-hindi/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/withi-khian-markdown-cheat-sheet/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/zh/blog/markdown-yufa-suchabiao/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ja/blog/markdown-kihou-ichiran/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/markdown-munbeop-jeongni/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/markdown-cheat-sheet.jpg" width="1376" height="768" alt="Bir masanın üzerinde defter, ızgara desenli bir kart, onay kutuları ve bir kalem gösteren düz tarzda illüstrasyon." decoding="async" fetchpriority="high">
+<p>Markdown&#39;ın büyük bölümü bir düzine kadar işaretten ibarettir: başlıklar için <code>#</code>, kalın yazı için <code>**</code>, listeler için <code>-</code>, bağlantılar için <code>[text](https://example.com)</code> ve kod için üç ters tırnak (backtick). GitHub Flavored Markdown (GFM) bunlara tabloları, görev listelerini, üstü çizili metni ve otomatik bağlantıları ekler. Bloklar arasında boş bir satır bırakın ve yayımlamadan önce sonucu önizleyin.</p>
+<h2 id="temel-markdown-soz-dizimi">Temel Markdown söz dizimi</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">Ne istiyorsunuz?</th>
+<th align="left">Ne yazacaksınız?</th>
+<th align="left">Not</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Başlık</td>
+<td align="left"><code># Title</code> ile <code>###### Title</code> arası</td>
+<td align="left"><code>#</code> işaretlerinden sonra boşluk bırakın</td>
+</tr>
+<tr>
+<td align="left">Kalın</td>
+<td align="left"><code>**bold**</code> veya <code>__bold__</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">İtalik</td>
+<td align="left"><code>*italic*</code> veya <code>_italic_</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Kalın ve italik</td>
+<td align="left"><code>***both***</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Üstü çizili</td>
+<td align="left"><code>~~deleted~~</code></td>
+<td align="left">Yalnızca GFM</td>
+</tr>
+<tr>
+<td align="left">Satır içi kod</td>
+<td align="left"><code>`code`</code></td>
+<td align="left">Tek ters tırnak</td>
+</tr>
+<tr>
+<td align="left">Bağlantı</td>
+<td align="left"><code>[link text](https://example.com)</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Görsel</td>
+<td align="left"><code>![alt text](https://example.com/image.png)</code></td>
+<td align="left">Alternatif metin köşeli parantezin içine yazılır</td>
+</tr>
+<tr>
+<td align="left">Madde işaretli liste</td>
+<td align="left"><code>- item</code></td>
+<td align="left"><code>*</code> ve <code>+</code> da kullanılabilir</td>
+</tr>
+<tr>
+<td align="left">Numaralı liste</td>
+<td align="left"><code>1. item</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Alıntı bloğu</td>
+<td align="left"><code>&gt; quoted text</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Yatay çizgi</td>
+<td align="left">Tek başına bir satırda <code>---</code></td>
+<td align="left">Üstünde boş bir satır bırakın</td>
+</tr>
+<tr>
+<td align="left">Satır sonu</td>
+<td align="left">Satırı <code>\</code> veya iki boşlukla bitirin</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">İşareti olduğu gibi gösterme</td>
+<td align="left"><code>\*</code></td>
+<td align="left">Ters eğik çizgi, işaretin özel anlamını kaldırır</td>
+</tr>
+<tr>
+<td align="left">Gizli yorum</td>
+<td align="left"><code>&lt;!-- note --&gt;</code></td>
+<td align="left">İşlenmiş görünümde gösterilmez</td>
+</tr>
+</tbody></table>
+</div><p>Boş bir satır yeni bir paragraf başlatır. Aynı sayfadaki bir başlığa bağlantı vermek için <code>[text](#heading-name)</code> biçimini kullanın. GitHub&#39;da bağlantının hedefi (çapa), başlığın küçük harfe çevrilmiş, boşlukları kısa çizgiye dönüştürülmüş ve noktalama işaretleri kaldırılmış hâlidir.</p>
+<h2 id="github-flavored-markdown-tabloları">GitHub Flavored Markdown tabloları</h2>
+<p>Bir GFM tablosu; bir başlık satırı, kısa çizgilerden oluşan bir ayırıcı satır ve istediğiniz sayıda veri satırından oluşur. Hücreler dikey çizgi (pipe) karakteriyle ayrılır.</p>
+<pre><code class="language-markdown">| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+</code></pre>
+<p>Ayırıcı satırdaki iki nokta işaretleri hizalamayı belirler:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">Ayırıcı</th>
+<th align="left">Hizalama</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>:---</code></td>
+<td align="left">Sola</td>
+</tr>
+<tr>
+<td align="left"><code>:---:</code></td>
+<td align="left">Ortaya</td>
+</tr>
+<tr>
+<td align="left"><code>---:</code></td>
+<td align="left">Sağa</td>
+</tr>
+<tr>
+<td align="left"><code>---</code></td>
+<td align="left">Varsayılan (genellikle sola)</td>
+</tr>
+</tbody></table>
+</div><p>Bir tablonun görüntülenip görüntülenmeyeceğini şu kurallar belirler:</p>
+<ul>
+<li>Başlık satırı ile ayırıcı satırdaki hücre sayısı aynı olmalıdır. Aksi takdirde tablo yerine düz metin görürsünüz.</li>
+<li>GitHub, ayırıcı satırdaki her hücrede en az üç kısa çizgi ister.</li>
+<li>Veri satırlarında başlıktakinden daha az hücre olabilir; eksik hücreler boş kalır. Fazla hücreler ise atılır.</li>
+<li>Her satırın başındaki ve sonundaki dikey çizgiler isteğe bağlıdır. Kaynak metni daha okunaklı hâle getirdikleri için bunları kullanın.</li>
+<li>Sütunların kaynak metinde hizalı olması gerekmez.</li>
+<li>GitHub&#39;da tablodan önce boş bir satır bırakın, yoksa tablo görüntülenmez.</li>
+<li>Tablo ilk boş satırda biter.</li>
+<li>Bir hücrede dikey çizgi karakterini göstermek için <code>\|</code> yazın. Bu, hücre içindeki satır içi kod için de geçerlidir.</li>
+<li>Hücreler bağlantı, satır içi kod, kalın ve italik metin içerebilir.</li>
+</ul>
+<h2 id="gorev-listeleri-ustu-cizili-metin-ve-otomatik-baglantılar">Görev listeleri, üstü çizili metin ve otomatik bağlantılar</h2>
+<p>Görev listesi öğesi, onay kutusu işaretiyle başlayan normal bir liste öğesidir:</p>
+<pre><code class="language-markdown">- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+</code></pre>
+<p>Köşeli parantezlerin arasına boşluk koyarsanız boş, <code>x</code> koyarsanız işaretli bir kutu elde edersiniz. GitHub, parantezle başlayan bir görev öğesinde parantezden önce ters eğik çizgi gerektiğini belirtir.</p>
+<p>Metnin üstünü çizmek için onu bir veya iki tilde işareti arasına alın: <code>~~old price~~</code>. Üç veya daha fazla tilde kullanırsanız metnin üstü çizilmez.</p>
+<p>GFM, yalın web adreslerini de bağlantıya dönüştürür. <code>www.</code>, <code>http://</code> veya <code>https://</code> ile başlayıp geçerli bir alan adıyla devam eden metin tıklanabilir hâle gelir; sondaki nokta veya virgül gibi noktalama işaretleri bağlantının dışında kalır.</p>
+<p>Bazı söz dizimleri, GFM belirtiminde yer almayan GitHub genişletmeleridir ve Markdown işleyicilerinin bunlara desteği değişir. Dipnotlar (<code>text[^1]</code> ve daha aşağıda <code>[^1]: the note</code>), uyarı kutuları (ilk satırı <code>&gt; [!NOTE]</code>, <code>&gt; [!TIP]</code>, <code>&gt; [!IMPORTANT]</code>, <code>&gt; [!WARNING]</code> veya <code>&gt; [!CAUTION]</code> olan bir alıntı bloğu) ve <code>@username</code> biçiminde kullanıcı etiketleme bunlara örnektir. Bunları metninizin yayımlanacağı yerde kontrol edin.</p>
+<h2 id="sınırlandırılmıs-kod-blokları-fenced-code">Sınırlandırılmış kod blokları (fenced code)</h2>
+<p>Kodun öncesine ve sonrasına üç ters tırnaktan oluşan birer satır (sınırlandırıcı) koyun. Söz dizimi vurgulamayı açmak için açılış sınırlandırıcısının ardına dilin adını ekleyin:</p>
+<pre><code class="language-markdown">```python
+def greet(name):
+    return f&quot;Hello, {name}&quot;
+```
+</code></pre>
+<ul>
+<li>Sınırlandırıcı, üç veya daha fazla ters tırnaktan ya da üç veya daha fazla tilde (<code>~~~</code>) işaretinden oluşur. Aynı sınırlandırıcıda ikisini karıştıramazsınız.</li>
+<li>Kapanış sınırlandırıcısında aynı karakter kullanılmalı ve bu sınırlandırıcı en az açılış sınırlandırıcısı kadar uzun olmalıdır.</li>
+<li>İçinde üç ters tırnak bulunan bir bloğu göstermek için, yukarıdaki örnekte olduğu gibi onu dört ters tırnak arasına alın.</li>
+<li>GitHub, vurgulamayı dil adına göre seçer (örneğin <code>python</code>, <code>javascript</code>, <code>json</code> veya <code>bash</code>). Bu adı bir dille eşleştirmek için kendi Linguist kitaplığını kullanır.</li>
+<li>Bloktan önce ve sonra boş bir satır bırakın. Böylece kaynak metin daha kolay okunur ve sürprizlerle karşılaşmazsınız.</li>
+<li>Dört boşlukla girintilenen satırlar da kod bloğu oluşturur, ancak öncesinde boş bir satır gerekir. Sınırlandırıcılar ise daha kolay fark edilir ve söz dizimi vurgulamayı destekler.</li>
+</ul>
+<h2 id="sık-yapılan-markdown-hataları">Sık yapılan Markdown hataları</h2>
+<ul>
+<li><code>#</code> işaretinden sonra boşluk bırakmamak: <code>#Title</code> düz metin olarak kalır. <code># Title</code> yazın.</li>
+<li>Enter tuşunun satırı böleceğini sanmak: <code>.md</code> dosyalarında tek bir satır sonu, iki satırı aynı paragrafta birleştirir. Yeni paragraf için boş bir satır bırakın. Paragraf içinde alt satıra geçmek için satırı <code>\</code> veya iki boşlukla bitirin. Ters eğik çizgi daha güvenlidir, çünkü satır sonundaki boşluklar görünmez ve yanlışlıkla kolayca silinebilir. (GitHub&#39;daki issue, pull request ve discussions bölümleri bir istisnadır: Buralarda tek bir satır sonu da alt satıra geçiş olarak görünür.)</li>
+<li>Bir metin satırının hemen altına <code>---</code> yazmak: Üstteki satır başlığa dönüşür. Yatay çizgi istiyorsanız <code>---</code> işaretinin üstünde boş bir satır bırakın.</li>
+<li>Tablodan önce boş satır bırakmamak veya hücre sayılarını tutturamamak: Her iki durumda da tablo, ham dikey çizgiler olarak kalır.</li>
+<li>Hücre içindeki dikey çizgiyi ters eğik çizgisiz yazmak: Çizgi hücreyi ikiye böler. <code>\|</code> yazın.</li>
+<li>Kod bloğunu kapatmamak: Kapanış sınırlandırıcısı eksikse açılış sınırlandırıcısından sonraki her şey, belgenin sonuna kadar koda dönüşür.</li>
+<li>Sözcük içindeki alt çizgiler ve yıldızlar: <code>snake_case_name</code> olduğu gibi kalır, çünkü <code>_</code> sözcük içinde vurgu oluşturmaz. <code>*</code> ise oluşturur; bu yüzden <code>file*name*</code> yazdığınızda &quot;name&quot; italik görünür. Yıldızın görünmesini istiyorsanız <code>\*</code> yazın.</li>
+<li>Numaraları elle vermek: Sıralı listede yalnızca ilk numara dikkate alınır. <code>1.</code>, <code>1.</code>, <code>1.</code> yazımı 1, 2, 3 olarak görüntülenir. 1&#39;den farklı bir sayıyla başlayan liste bir paragrafı bölemez; bu yüzden önüne boş bir satır koyun.</li>
+<li>İç içe geçmeyen alt listeler: Alt öğeyi, işareti üst öğe metninin ilk harfinin altına gelecek şekilde girintileyin: <code>- </code> altında iki, <code>1. </code> altında üç boşluk.</li>
+</ul>
+<h2 id="yazarken-markdown-nasıl-onizlenir">Yazarken Markdown nasıl önizlenir?</h2>
+<p>Önizleme, bu hataların çoğunu başkaları görmeden yakalamanızı sağlar. Quick Web Notepad&#39;de düz metni yazar, tek bir kısayolla biçimlendirilmiş görünüme geçersiniz:</p>
+<ol>
+<li><a href="/markdown-viewer/">Markdown görüntüleyici sayfasını</a> açın. Boş bir nota metin yapıştırın, bir <code>.md</code> dosyası açmak için Ctrl+O (Mac&#39;te ⌘O) tuşlarına basın veya dosyayı sayfaya sürükleyip bırakın. İçerik hemen biçimlendirilmiş olarak görünür.</li>
+<li>Metne dönüp düzenlemek için Alt+M (Mac&#39;te ⌥M) tuşlarına basın.</li>
+<li>Sonucu kontrol etmek için Alt+M (Mac&#39;te ⌥M) tuşlarına yeniden basın. Bunu istediğiniz kadar tekrarlayabilirsiniz.</li>
+<li>Ctrl+S (Mac&#39;te ⌘S) ile kaydedin. Chrome, Edge ve diğer Chromium tabanlı masaüstü tarayıcılarında kaydetme işlemi, tarayıcı izin istedikten sonra açtığınız dosyanın üzerine yazar. Firefox ve Safari&#39;de ise bir kopya indirilir.</li>
+</ol>
+<p>Markdown görünümü; tablolar, görev listeleri ve söz dizimi vurgulamalı kod blokları dâhil GitHub Flavored Markdown&#39;ı işler. İşlem cihazınızda yapılır: Metin karşıya yüklenmez ve HTML, görüntülenmeden önce zararlı içerikten arındırılır. Başka sitelerden gömülen görseller ise yine tarayıcınız tarafından o sitelerden yüklenir.</p>
+<p>Biçimlendirilmiş görünüm salt okunurdur; düzenlemeyi metin görünümünde yaparsınız. PDF veya Word&#39;e dışa aktarma yoktur ve cihazlar arasında hiçbir şey eşitlenmez. Uyarı kutuları veya dipnotlar gibi GitHub genişletmelerinde son hâli doğrudan GitHub&#39;da kontrol edin. <a href="/about.html">Hakkında sayfası</a>, bul ve değiştir için Ctrl+F (Mac&#39;te ⌘F) gibi diğer kısayolları listeler; bu kısayol, aynı hatayı birçok yerde düzeltmeniz gerektiğinde işinize yarar.</p>
+      <aside class="try">
+        <p>Yayımlamadan önce tablolarınızı, görev listelerinizi ve kod bloklarınızı kontrol etmek için taslağınızı yapıştırın veya bir .md dosyasını sürükleyip bırakın.</p>
+        <p><a class="cta" href="/markdown-viewer/">Markdown metninizi önizleyin</a></p>
+      </aside>
+      <h2 id="faq">Sık sorulan sorular</h2>
+      <h3>Markdown'da tablo nasıl oluşturulur?</h3>
+      <p>Önce hücreleri dikey çizgilerle ayrılmış bir başlık satırı, ardından aynı sayıda hücreye sahip bir kısa çizgi satırı, sonra da veri satırlarınızı yazın. Sütunları sola, ortaya veya sağa hizalamak için kısa çizgi satırına iki nokta ekleyin.</p>
+      <h3>Markdown ile GitHub Flavored Markdown arasındaki fark nedir?</h3>
+      <p>GitHub Flavored Markdown, CommonMark'ı temel alır; tabloları, görev listelerini, üstü çizili metni ve otomatik bağlantıları ekler, ayrıca bazı ham HTML etiketleri için bir filtre getirir. Bu nedenle aynı metin ikisinde farklı görüntülenebilir. GitHub, kendi sitesinde dipnotlar ve uyarı kutuları gibi GFM belirtiminde yer almayan ek özellikleri de destekler.</p>
+      <h3>Markdown'da yeni paragraf başlatmadan satır sonu nasıl eklenir?</h3>
+      <p>Satırı ters eğik çizgiyle veya iki boşlukla bitirin. Satırların arasında boş bir satır bırakmak ise yeni bir paragraf başlatır.</p>
+      <h3>Markdown tablom neden görüntülenmiyor?</h3>
+      <p>Genellikle başlık satırı ile kısa çizgi satırındaki hücre sayıları farklıdır veya tablodan önce boş satır yoktur. Hücre içinde ters eğik çizgisiz yazılan bir dikey çizgi de sütunları bölebilir.</p>
+      <h3>Hiçbir uygulama yüklemeden bir Markdown dosyası nasıl önizlenir?</h3>
+      <p>Tarayıcıda çalışan bir Markdown görüntüleyici açın, metni yapıştırın veya .md dosyasını sürükleyip bırakın ve biçimlendirilmiş sonucu okuyun. Quick Web Notepad'de Alt+M (Mac'te ⌥M) metin ile önizleme arasında geçiş yapar.</p>
+      <h2 id="sources">Kaynaklar</h2>
+      <ul class="sources">
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax" rel="noopener">GitHub Docs: Basic writing and formatting syntax</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables" rel="noopener">GitHub Docs: Organizing information with tables</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks" rel="noopener">GitHub Docs: Creating and highlighting code blocks</a></li>
+        <li><a href="https://github.github.com/gfm/" rel="noopener">GitHub Flavored Markdown Spec</a></li>
+        <li><a href="https://spec.commonmark.org/0.31.2/" rel="noopener">CommonMark Spec 0.31.2</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/tr/">Not defteri</a>
+      <a href="/markdown-viewer/">Markdown görüntüleyici</a>
+      <a href="/tr/blog/">Blog</a>
+      <a href="/about.html">Hakkında</a>
+      <a href="/privacy.html">Gizlilik</a>
+    </nav>
+  </main>
+</body>
+</html>

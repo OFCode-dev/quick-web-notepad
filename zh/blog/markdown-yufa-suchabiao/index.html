@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Markdown 语法速查表：GFM 表格与代码块 | Quick Web Notepad</title>
+  <meta name="description" content="Markdown 语法速查表：日常会用到的写法，加上 GFM 表格、任务列表和围栏代码块，以及常见的出错原因和预览方法。">
+  <link rel="canonical" href="https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/cheat-sheet-markdown/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/markdown-spickzettel/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/chuleta-markdown/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/aide-memoire-syntaxe-markdown/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/markdown-sciaga-skladnia/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/cu-phap-markdown/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/markdown-kullanimi/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/shpargalka-po-markdown-sintaksis/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/markdown-kihou-ichiran/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/markdown-munbeop-jeongni/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/post.txt">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/">
+  <meta property="og:title" content="Markdown 语法速查表：GFM 表格与代码块 | Quick Web Notepad">
+  <meta property="og:description" content="Markdown 语法速查表：日常会用到的写法，加上 GFM 表格、任务列表和围栏代码块，以及常见的出错原因和预览方法。">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/zh/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/#post","headline":"Markdown 语法速查表：GFM 表格与代码块","description":"Markdown 语法速查表：日常会用到的写法，加上 GFM 表格、任务列表和围栏代码块，以及常见的出错原因和预览方法。","image":["https://quickwebnotepad.com/blog/img/markdown-cheat-sheet.jpg","https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-Hans","url":"https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/","mainEntityOfPage":"https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/#post"},"keywords":"markdown 语法速查表, markdown 语法大全, markdown 预览, markdown 表格语法, markdown 任务列表, markdown 代码块","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/zh/blog/#blog","url":"https://quickwebnotepad.com/zh/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://quickwebnotepad.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"Markdown 语法速查表：GFM 表格与代码块","item":"https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/#faq","mainEntity":[{"@type":"Question","name":"如何在 Markdown 中制作表格？","acceptedAnswer":{"@type":"Answer","text":"先写表头行，单元格之间用竖线分隔；接着写一行连字符，单元格数量与表头相同；然后写数据行。在连字符行中加冒号，可以让列左对齐、居中或右对齐。"}},{"@type":"Question","name":"Markdown 和 GitHub Flavored Markdown 有什么区别？","acceptedAnswer":{"@type":"Answer","text":"GitHub Flavored Markdown 以 CommonMark 为基础，增加了表格、任务列表、删除线、自动链接，以及针对部分原始 HTML 标签的过滤器，因此同一段文本在两者中的渲染结果可能不同。GitHub 网站还支持脚注、警报等额外功能，它们不属于 GFM 规范。"}},{"@type":"Question","name":"如何在 Markdown 中换行而不另起一段？","acceptedAnswer":{"@type":"Answer","text":"在行尾加一个反斜杠或两个空格。如果在两行之间空一行，则会开始新段落。"}},{"@type":"Question","name":"为什么我的 Markdown 表格无法正常显示？","acceptedAnswer":{"@type":"Answer","text":"通常是因为表头行和连字符行的单元格数量不同，或者表格前没有空行。单元格里未转义的竖线也会把列拆开。"}},{"@type":"Question","name":"不安装任何软件，如何预览 Markdown 文件？","acceptedAnswer":{"@type":"Answer","text":"打开一个基于浏览器的 Markdown 查看器，粘贴文本或拖入 .md 文件，即可阅读排版后的结果。在 Quick Web Notepad 中，按 Alt+M（Mac 上为 ⌥M）可在文本和预览之间切换。"}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/zh/blog/">← 博客</a>
+    <article>
+      <h1>Markdown 语法速查表：GFM 表格与代码块</h1>
+      <p class="meta">发布于 <time datetime="2026-12-26">2026年12月26日</time> · 阅读约 7 分钟<br>Quick Web Notepad 团队 · 原文: <a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>其他语言</summary>
+        <ul class="langs">
+          <li><a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/cheat-sheet-markdown/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/markdown-spickzettel/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/chuleta-markdown/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/aide-memoire-syntaxe-markdown/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/sintassi-markdown-guida-rapida/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/markdown-sciaga-skladnia/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/sintaxe-markdown-guia-rapido/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/cu-phap-markdown/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/tr/blog/markdown-kullanimi/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/shpargalka-po-markdown-sintaksis/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/dalil-markdown-almukhtasar/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/markdown-cheat-sheet-hindi/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/withi-khian-markdown-cheat-sheet/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/ja/blog/markdown-kihou-ichiran/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/markdown-munbeop-jeongni/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/markdown-cheat-sheet.jpg" width="1376" height="768" alt="扁平风格插画：桌面上有一本笔记本、一张网格卡片、几个复选框和一支铅笔。" decoding="async" fetchpriority="high">
+<p>Markdown 的常用语法归结起来就是十来个标记：<code>#</code> 表示标题，<code>**</code> 表示粗体，<code>-</code> 表示列表，<code>[text](https://example.com)</code> 表示链接，三个反引号表示代码。GitHub Flavored Markdown（GFM）在此基础上增加了表格、任务列表、删除线和自动链接。区块之间记得空一行，发布前先预览一下效果。</p>
+<h2 id="markdown-基本语法">Markdown 基本语法</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">想要的效果</th>
+<th align="left">输入内容</th>
+<th align="left">说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">标题</td>
+<td align="left"><code># Title</code> 到 <code>###### Title</code></td>
+<td align="left"><code>#</code> 后面要加空格</td>
+</tr>
+<tr>
+<td align="left">粗体</td>
+<td align="left"><code>**bold**</code> 或 <code>__bold__</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">斜体</td>
+<td align="left"><code>*italic*</code> 或 <code>_italic_</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">粗斜体</td>
+<td align="left"><code>***both***</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">删除线</td>
+<td align="left"><code>~~deleted~~</code></td>
+<td align="left">仅限 GFM</td>
+</tr>
+<tr>
+<td align="left">行内代码</td>
+<td align="left"><code>`code`</code></td>
+<td align="left">单个反引号</td>
+</tr>
+<tr>
+<td align="left">链接</td>
+<td align="left"><code>[link text](https://example.com)</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">图片</td>
+<td align="left"><code>![alt text](https://example.com/image.png)</code></td>
+<td align="left">替代文字写在方括号里</td>
+</tr>
+<tr>
+<td align="left">无序列表</td>
+<td align="left"><code>- item</code></td>
+<td align="left">也可以用 <code>*</code> 和 <code>+</code></td>
+</tr>
+<tr>
+<td align="left">有序列表</td>
+<td align="left"><code>1. item</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">引用</td>
+<td align="left"><code>&gt; quoted text</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">分隔线</td>
+<td align="left">单独一行写 <code>---</code></td>
+<td align="left">上方要空一行</td>
+</tr>
+<tr>
+<td align="left">换行</td>
+<td align="left">行尾加 <code>\</code> 或两个空格</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">显示符号本身</td>
+<td align="left"><code>\*</code></td>
+<td align="left">用反斜杠转义标记</td>
+</tr>
+<tr>
+<td align="left">隐藏注释</td>
+<td align="left"><code>&lt;!-- note --&gt;</code></td>
+<td align="left">渲染后不显示</td>
+</tr>
+</tbody></table>
+</div><p>空一行即开始新段落。要链接到同一页面内的标题，用 <code>[text](#heading-name)</code>。在 GitHub 上，锚点就是标题文字转为小写、空格换成连字符、去掉标点后的结果。</p>
+<h2 id="github-flavored-markdown-表格">GitHub Flavored Markdown 表格</h2>
+<p>GFM 表格由一个表头行、一个由连字符组成的分隔行和任意数量的数据行构成。单元格之间用竖线分隔。</p>
+<pre><code class="language-markdown">| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+</code></pre>
+<p>分隔行里的冒号决定对齐方式：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">分隔符</th>
+<th align="left">对齐方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>:---</code></td>
+<td align="left">左对齐</td>
+</tr>
+<tr>
+<td align="left"><code>:---:</code></td>
+<td align="left">居中</td>
+</tr>
+<tr>
+<td align="left"><code>---:</code></td>
+<td align="left">右对齐</td>
+</tr>
+<tr>
+<td align="left"><code>---</code></td>
+<td align="left">默认（通常为左对齐）</td>
+</tr>
+</tbody></table>
+</div><p>表格能否正常渲染，取决于以下规则：</p>
+<ul>
+<li>表头行和分隔行的单元格数量必须相同，否则显示出来的是纯文本，而不是表格。</li>
+<li>GitHub 要求分隔行的每个单元格里至少有三个连字符。</li>
+<li>数据行的单元格可以比表头少，缺少的部分显示为空；多出的单元格会被丢弃。</li>
+<li>每行首尾的竖线可以省略。不过保留它们能让源文本更易读，建议写上。</li>
+<li>源文本中的各列不需要对齐。</li>
+<li>在 GitHub 上，表格前要空一行，否则无法渲染。</li>
+<li>表格到第一个空行处结束。</li>
+<li>要在单元格里显示竖线本身，写成 <code>\|</code>。单元格内的行内代码也是如此。</li>
+<li>单元格里可以放链接、行内代码、粗体和斜体。</li>
+</ul>
+<h2 id="任务列表-删除线和自动链接">任务列表、删除线和自动链接</h2>
+<p>任务列表项就是以复选框标记开头的普通列表项：</p>
+<pre><code class="language-markdown">- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+</code></pre>
+<p>方括号里是空格时显示空复选框，是 <code>x</code> 时显示为已勾选。GitHub 还提到：如果任务项的内容以圆括号开头，需要在括号前加反斜杠。</p>
+<p>删除线的写法是用一个或两个波浪号把文字包起来，例如 <code>~~old price~~</code>。三个及以上的波浪号不会产生删除线效果。</p>
+<p>GFM 还会把直接写出的网址变成链接。以 <code>www.</code>、<code>http://</code> 或 <code>https://</code> 开头并跟着有效域名的文字会变成可点击的链接，末尾的英文句号、逗号等标点不会算进链接里。</p>
+<p>有些语法是 GFM 规范之外的 GitHub 扩展，各渲染器的支持情况不一。比如脚注（正文写 <code>text[^1]</code>，后文写 <code>[^1]: the note</code>）、警报（alert，即首行为 <code>&gt; [!NOTE]</code>、<code>&gt; [!TIP]</code>、<code>&gt; [!IMPORTANT]</code>、<code>&gt; [!WARNING]</code> 或 <code>&gt; [!CAUTION]</code> 的引用块）以及 <code>@username</code> 提及。请在文字实际发布的平台上确认这些语法的效果。</p>
+<h2 id="围栏代码块">围栏代码块</h2>
+<p>在代码的前一行和后一行各写三个反引号；在起始围栏后写上语言名称，即可启用语法高亮：</p>
+<pre><code class="language-markdown">```python
+def greet(name):
+    return f&quot;Hello, {name}&quot;
+```
+</code></pre>
+<ul>
+<li>围栏可以是三个及以上的反引号，也可以是三个及以上的波浪号（<code>~~~</code>），但同一个围栏内不能混用这两种符号。</li>
+<li>结束围栏必须使用相同的字符，且长度不短于起始围栏。</li>
+<li>要展示本身含有三个反引号的代码块，用四个反引号把它包起来，就像上面的示例那样。</li>
+<li>GitHub 根据语言名称（如 <code>python</code>、<code>javascript</code>、<code>json</code> 或 <code>bash</code>）决定高亮方式，并借助 Linguist 库把名称匹配到具体语言。</li>
+<li>代码块前后各空一行。这样源文本更易读，也能避免意外情况。</li>
+<li>缩进四个空格的行同样会形成代码块，但前面需要空一行。围栏写法更醒目，还支持语法高亮。</li>
+</ul>
+<h2 id="markdown-常见错误">Markdown 常见错误</h2>
+<ul>
+<li><code>#</code> 后面没加空格：<code>#Title</code> 只会显示为纯文本，应写成 <code># Title</code>。</li>
+<li>以为按一下 Enter 就能换行：在 <code>.md</code> 文件里，单个换行会把两行并成同一段落。要分段就空一行；要在段落内换行，就在行尾加 <code>\</code> 或两个空格。用反斜杠更稳妥，因为行尾空格看不见，很容易被误删。（GitHub 的 Issue、Pull Request 和 Discussion 是例外：在这些地方，单个换行就会显示为换行。）</li>
+<li><code>---</code> 紧贴在一行文字下面：上面那行会变成标题。想要分隔线，就在 <code>---</code> 上方空一行。</li>
+<li>表格前没有空行，或单元格数量对不上：两种情况都会让表格原样显示成一堆竖线。</li>
+<li>单元格里的竖线没有转义：单元格会被一分为二。应写成 <code>\|</code>。</li>
+<li>代码围栏没有闭合：如果缺少结束围栏，起始围栏之后直到文档末尾的内容都会变成代码。</li>
+<li>单词内部的下划线和星号：<code>snake_case_name</code> 会原样显示，因为 <code>_</code> 在单词内部不产生强调效果；<code>*</code> 则会，所以 <code>file*name*</code> 里的“name”会变成斜体。想保留星号，就写成 <code>\*</code> 进行转义。</li>
+<li>手动编号：有序列表只有第一个数字起作用。<code>1.</code>、<code>1.</code>、<code>1.</code> 会渲染为 1、2、3。起始数字不是 1 的列表不能直接接在段落后面开始，所以要在它前面空一行。</li>
+<li>嵌套列表没有正确嵌套：子项的缩进要使其标记与父项文字的第一个字符对齐，<code>- </code> 下缩进两个空格，<code>1. </code> 下缩进三个空格。</li>
+</ul>
+<h2 id="如何边写边预览-markdown">如何边写边预览 Markdown</h2>
+<p>上述错误大多一预览就能发现，赶在别人看到之前改掉。在 Quick Web Notepad 里，你编写纯文本，用一个快捷键即可切换到排版后的视图：</p>
+<ol>
+<li>打开 <a href="/markdown-viewer/">Markdown 查看器页面</a>。把文本粘贴到空白笔记中，按 Ctrl+O（Mac 上为 ⌘O）打开 <code>.md</code> 文件，或者把文件拖到页面上，内容会立即以排版后的效果显示。</li>
+<li>按 Alt+M（Mac 上为 ⌥M）切换回文本进行编辑。</li>
+<li>再按一次 Alt+M（Mac 上为 ⌥M）查看结果。按需重复即可。</li>
+<li>按 Ctrl+S（Mac 上为 ⌘S）保存。在 Chrome、Edge 和其他基于 Chromium 的桌面浏览器中，经浏览器请求并获得你的授权后，“保存”会把内容写回你打开的文件；在 Firefox 和 Safari 中，则会下载一份副本。</li>
+</ol>
+<p>Markdown 视图可以渲染 GitHub Flavored Markdown，包括表格、任务列表和带语法高亮的围栏代码块。渲染在你的设备上完成：文本不会上传，HTML 在显示前会经过安全过滤。嵌入的其他网站图片仍然由浏览器从相应网站加载。</p>
+<p>排版视图是只读的，编辑要在文本视图中进行。不支持导出为 PDF 或 Word，也不会在设备之间同步任何内容。警报、脚注这类 GitHub 扩展语法，请直接在 GitHub 上确认最终效果。<a href="/about.html">关于页面</a>列出了其他快捷键，例如用于查找和替换的 Ctrl+F（Mac 上为 ⌘F），需要在多处修正同一个错误时很方便。</p>
+      <aside class="try">
+        <p>发布前，粘贴草稿或拖入 .md 文件，检查表格、任务列表和代码块是否正常。</p>
+        <p><a class="cta" href="/markdown-viewer/">预览你的 Markdown</a></p>
+      </aside>
+      <h2 id="faq">常见问题</h2>
+      <h3>如何在 Markdown 中制作表格？</h3>
+      <p>先写表头行，单元格之间用竖线分隔；接着写一行连字符，单元格数量与表头相同；然后写数据行。在连字符行中加冒号，可以让列左对齐、居中或右对齐。</p>
+      <h3>Markdown 和 GitHub Flavored Markdown 有什么区别？</h3>
+      <p>GitHub Flavored Markdown 以 CommonMark 为基础，增加了表格、任务列表、删除线、自动链接，以及针对部分原始 HTML 标签的过滤器，因此同一段文本在两者中的渲染结果可能不同。GitHub 网站还支持脚注、警报等额外功能，它们不属于 GFM 规范。</p>
+      <h3>如何在 Markdown 中换行而不另起一段？</h3>
+      <p>在行尾加一个反斜杠或两个空格。如果在两行之间空一行，则会开始新段落。</p>
+      <h3>为什么我的 Markdown 表格无法正常显示？</h3>
+      <p>通常是因为表头行和连字符行的单元格数量不同，或者表格前没有空行。单元格里未转义的竖线也会把列拆开。</p>
+      <h3>不安装任何软件，如何预览 Markdown 文件？</h3>
+      <p>打开一个基于浏览器的 Markdown 查看器，粘贴文本或拖入 .md 文件，即可阅读排版后的结果。在 Quick Web Notepad 中，按 Alt+M（Mac 上为 ⌥M）可在文本和预览之间切换。</p>
+      <h2 id="sources">参考来源</h2>
+      <ul class="sources">
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax" rel="noopener">GitHub 文档：基本撰写和格式语法</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables" rel="noopener">GitHub 文档：使用表格组织信息</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks" rel="noopener">GitHub 文档：创建和突出显示代码块</a></li>
+        <li><a href="https://github.github.com/gfm/" rel="noopener">GitHub Flavored Markdown 规范</a></li>
+        <li><a href="https://spec.commonmark.org/0.31.2/" rel="noopener">CommonMark 规范 0.31.2</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/zh/">记事本</a>
+      <a href="/markdown-viewer/">Markdown 查看器</a>
+      <a href="/zh/blog/">博客</a>
+      <a href="/about.html">关于</a>
+      <a href="/privacy.html">隐私</a>
+    </nav>
+  </main>
+</body>
+</html>

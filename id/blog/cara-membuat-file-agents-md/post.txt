@@ -92,7 +92,7 @@ Jika satu aturan terus dilanggar, keluarkan aturan itu dari file. Dalam [sebuah 
 
 Anda dan agen melihat file yang sama secara berbeda: agen menerima teks mentah, sedangkan rekan tim Anda biasanya melihat versi terformat. Periksa keduanya sebelum commit. Seret dan lepas AGENTS.md ke [penampil Markdown](https://quickwebnotepad.com/markdown-viewer/), lalu tekan **Alt+M** (**⌥M** di Mac) untuk beralih di antara keduanya. Blok kode yang tidak ditutup atau daftar yang berantakan akan langsung terlihat. File tidak diunggah.
 
-Jika formatnya tampak salah, [cheat sheet Markdown](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) membahas kesalahan yang umum terjadi. Rekan tim yang tidak memakai editor kode bisa mengikuti panduan [cara membuka file MD](https://quickwebnotepad.com/id/blog/cara-membuka-file-md/).
+Jika formatnya tampak salah, [cheat sheet Markdown](https://quickwebnotepad.com/id/blog/cheat-sheet-markdown/) membahas kesalahan yang umum terjadi. Rekan tim yang tidak memakai editor kode bisa mengikuti panduan [cara membuka file MD](https://quickwebnotepad.com/id/blog/cara-membuka-file-md/).
 
 ## Pertanyaan yang sering diajukan
 

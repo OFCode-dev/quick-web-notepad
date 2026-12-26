@@ -7,6 +7,13 @@
   <language>it</language>
   <atom:link href="https://quickwebnotepad.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Sintassi Markdown: guida rapida, tabelle GFM e blocchi di codice</title>
+    <link>https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/</link>
+    <guid>https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>La sintassi Markdown di tutti i giorni, le tabelle GFM, gli elenchi di attività e i blocchi di codice, gli errori che li compromettono e come vedere l'anteprima.</description>
+  </item>
+  <item>
     <title>Come aprire un file MD e leggerlo formattato</title>
     <link>https://quickwebnotepad.com/it/blog/come-aprire-file-md/</link>
     <guid>https://quickwebnotepad.com/it/blog/come-aprire-file-md/</guid>

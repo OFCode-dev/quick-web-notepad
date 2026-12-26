@@ -7,6 +7,13 @@
   <language>zh-Hans</language>
   <atom:link href="https://quickwebnotepad.com/zh/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Markdown 语法速查表：GFM 表格与代码块</title>
+    <link>https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/</link>
+    <guid>https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Markdown 语法速查表：日常会用到的写法，加上 GFM 表格、任务列表和围栏代码块，以及常见的出错原因和预览方法。</description>
+  </item>
+  <item>
     <title>md 文件怎么打开？阅读排版后的 Markdown</title>
     <link>https://quickwebnotepad.com/zh/blog/md-wenjian-zenme-dakai/</link>
     <guid>https://quickwebnotepad.com/zh/blog/md-wenjian-zenme-dakai/</guid>

@@ -7,6 +7,13 @@
   <language>ru</language>
   <atom:link href="https://quickwebnotepad.com/ru/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Шпаргалка по Markdown: синтаксис, таблицы GFM и блоки кода</title>
+    <link>https://quickwebnotepad.com/ru/blog/shpargalka-po-markdown-sintaksis/</link>
+    <guid>https://quickwebnotepad.com/ru/blog/shpargalka-po-markdown-sintaksis/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Шпаргалка по Markdown: синтаксис на каждый день, таблицы, списки задач и блоки кода GFM, ошибки, из-за которых они ломаются, и предварительный просмотр.</description>
+  </item>
+  <item>
     <title>Как открыть MD-файл и читать его с форматированием</title>
     <link>https://quickwebnotepad.com/ru/blog/kak-otkryt-md-fayl/</link>
     <guid>https://quickwebnotepad.com/ru/blog/kak-otkryt-md-fayl/</guid>

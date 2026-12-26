@@ -7,6 +7,13 @@
   <language>vi</language>
   <atom:link href="https://quickwebnotepad.com/vi/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Tra cứu nhanh cú pháp Markdown, bảng GFM và khối mã</title>
+    <link>https://quickwebnotepad.com/vi/blog/cu-phap-markdown/</link>
+    <guid>https://quickwebnotepad.com/vi/blog/cu-phap-markdown/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Tra cứu cú pháp Markdown dùng hằng ngày, bảng, danh sách công việc và khối mã theo GitHub Flavored Markdown, các lỗi thường gặp và cách xem trước.</description>
+  </item>
+  <item>
     <title>Cách mở file MD và đọc bản đã định dạng</title>
     <link>https://quickwebnotepad.com/vi/blog/cach-mo-file-md/</link>
     <guid>https://quickwebnotepad.com/vi/blog/cach-mo-file-md/</guid>

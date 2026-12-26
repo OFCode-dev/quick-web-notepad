@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Markdown Cheat Sheet हिंदी में: सिंटैक्स, GFM टेबल और कोड ब्लॉक | Quick Web Notepad</title>
+  <meta name="description" content="रोज़ काम आने वाला Markdown सिंटैक्स, GitHub Flavored Markdown टेबल, टास्क सूची और फ़ेंस्ड कोड ब्लॉक, इन्हें बिगाड़ने वाली गलतियाँ और प्रीव्यू करने का तरीका।">
+  <link rel="canonical" href="https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/cheat-sheet-markdown/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/markdown-spickzettel/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/chuleta-markdown/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/aide-memoire-syntaxe-markdown/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/markdown-sciaga-skladnia/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/cu-phap-markdown/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/markdown-kullanimi/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/shpargalka-po-markdown-sintaksis/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/markdown-kihou-ichiran/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/markdown-munbeop-jeongni/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/post.txt">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="hi_IN">
+  <meta property="og:url" content="https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/">
+  <meta property="og:title" content="Markdown Cheat Sheet हिंदी में: सिंटैक्स, GFM टेबल और कोड ब्लॉक | Quick Web Notepad">
+  <meta property="og:description" content="रोज़ काम आने वाला Markdown सिंटैक्स, GitHub Flavored Markdown टेबल, टास्क सूची और फ़ेंस्ड कोड ब्लॉक, इन्हें बिगाड़ने वाली गलतियाँ और प्रीव्यू करने का तरीका।">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/hi/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/#post","headline":"Markdown Cheat Sheet हिंदी में: सिंटैक्स, GFM टेबल और कोड ब्लॉक","description":"रोज़ काम आने वाला Markdown सिंटैक्स, GitHub Flavored Markdown टेबल, टास्क सूची और फ़ेंस्ड कोड ब्लॉक, इन्हें बिगाड़ने वाली गलतियाँ और प्रीव्यू करने का तरीका।","image":["https://quickwebnotepad.com/blog/img/markdown-cheat-sheet.jpg","https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"hi","url":"https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/","mainEntityOfPage":"https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/#post"},"keywords":"markdown cheat sheet हिंदी में, markdown syntax in hindi, markdown प्रीव्यू, github flavored markdown टेबल, markdown टास्क सूची, markdown कोड ब्लॉक","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/hi/blog/#blog","url":"https://quickwebnotepad.com/hi/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/hi/"},{"@type":"ListItem","position":2,"name":"ब्लॉग","item":"https://quickwebnotepad.com/hi/blog/"},{"@type":"ListItem","position":3,"name":"Markdown Cheat Sheet हिंदी में: सिंटैक्स, GFM टेबल और कोड ब्लॉक","item":"https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/#faq","mainEntity":[{"@type":"Question","name":"Markdown में टेबल कैसे बनाएँ?","acceptedAnswer":{"@type":"Answer","text":"पहले हेडर पंक्ति लिखें, जिसमें सेल पाइप से अलग हों। फिर उतने ही सेल वाली हाइफ़न की पंक्ति लिखें, और उसके बाद डेटा पंक्तियाँ। कॉलम को बाएँ, बीच में या दाएँ अलाइन करने के लिए हाइफ़न वाली पंक्ति में कोलन लगाएँ।"}},{"@type":"Question","name":"Markdown और GitHub Flavored Markdown में क्या अंतर है?","acceptedAnswer":{"@type":"Answer","text":"GitHub Flavored Markdown, CommonMark पर आधारित है। इसमें टेबल, टास्क सूची, स्ट्राइकथ्रू, ऑटोलिंक और कुछ रॉ HTML टैग के लिए एक फ़िल्टर जोड़ा गया है, इसलिए एक ही टेक्स्ट दोनों में अलग तरह से रेंडर हो सकता है। GitHub अपनी साइट पर फ़ुटनोट और अलर्ट जैसी अतिरिक्त सुविधाएँ भी सपोर्ट करता है, जो GFM स्पेक का हिस्सा नहीं हैं।"}},{"@type":"Question","name":"नया पैराग्राफ़ शुरू किए बिना Markdown में लाइन ब्रेक कैसे डालें?","acceptedAnswer":{"@type":"Answer","text":"लाइन के अंत में बैकस्लैश या दो स्पेस लगाएँ। वहीं, लाइनों के बीच खाली लाइन छोड़ने पर नया पैराग्राफ़ शुरू होता है।"}},{"@type":"Question","name":"मेरी Markdown टेबल रेंडर क्यों नहीं हो रही?","acceptedAnswer":{"@type":"Answer","text":"आम तौर पर हेडर पंक्ति और हाइफ़न वाली पंक्ति में सेल की संख्या अलग होती है, या टेबल से पहले खाली लाइन नहीं होती। सेल के अंदर बिना एस्केप किया हुआ पाइप भी कॉलम को बाँट सकता है।"}},{"@type":"Question","name":"कुछ भी इंस्टॉल किए बिना Markdown फ़ाइल का प्रीव्यू कैसे देखें?","acceptedAnswer":{"@type":"Answer","text":"ब्राउज़र में चलने वाला कोई Markdown व्यूअर खोलें, टेक्स्ट पेस्ट करें या .md फ़ाइल ड्रॉप करें, और फ़ॉर्मेट किया हुआ नतीजा पढ़ें। Quick Web Notepad में Alt+M (Mac पर ⌥M) से टेक्स्ट और प्रीव्यू के बीच स्विच होता है।"}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/hi/blog/">← ब्लॉग</a>
+    <article>
+      <h1>Markdown Cheat Sheet हिंदी में: सिंटैक्स, GFM टेबल और कोड ब्लॉक</h1>
+      <p class="meta">प्रकाशित: <time datetime="2026-12-26">26 दिसंबर 2026</time> · 9 मिनट में पढ़ें<br>Quick Web Notepad टीम · मूल लेख: <a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>दूसरी भाषाएँ</summary>
+        <ul class="langs">
+          <li><a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/cheat-sheet-markdown/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/markdown-spickzettel/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/chuleta-markdown/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/aide-memoire-syntaxe-markdown/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/sintassi-markdown-guida-rapida/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/markdown-sciaga-skladnia/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/sintaxe-markdown-guia-rapido/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/cu-phap-markdown/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/tr/blog/markdown-kullanimi/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/shpargalka-po-markdown-sintaksis/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/dalil-markdown-almukhtasar/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/th/blog/withi-khian-markdown-cheat-sheet/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/zh/blog/markdown-yufa-suchabiao/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ja/blog/markdown-kihou-ichiran/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/markdown-munbeop-jeongni/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/markdown-cheat-sheet.jpg" width="1376" height="768" alt="डेस्क पर रखी नोटबुक, ग्रिड कार्ड, चेकबॉक्स और पेंसिल का फ़्लैट इलस्ट्रेशन।" decoding="async" fetchpriority="high">
+<p>ज़्यादातर Markdown लगभग एक दर्जन चिह्नों से बन जाता है: हेडिंग के लिए <code>#</code>, बोल्ड के लिए <code>**</code>, सूची के लिए <code>-</code>, लिंक के लिए <code>[text](https://example.com)</code> और कोड के लिए तीन बैकटिक। GitHub Flavored Markdown (GFM) इसमें टेबल, टास्क सूची, स्ट्राइकथ्रू और अपने-आप बनने वाले लिंक जोड़ता है। ब्लॉक के बीच एक खाली लाइन छोड़ें और पब्लिश करने से पहले प्रीव्यू देख लें।</p>
+<h2 id="markdown-का-बेसिक-सिंटैक्स">Markdown का बेसिक सिंटैक्स</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">आपको क्या चाहिए</th>
+<th align="left">यह टाइप करें</th>
+<th align="left">ध्यान दें</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">हेडिंग</td>
+<td align="left"><code># Title</code> से <code>###### Title</code> तक</td>
+<td align="left"><code>#</code> चिह्नों के बाद स्पेस दें</td>
+</tr>
+<tr>
+<td align="left">बोल्ड</td>
+<td align="left"><code>**bold**</code> या <code>__bold__</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">इटैलिक</td>
+<td align="left"><code>*italic*</code> या <code>_italic_</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">बोल्ड और इटैलिक</td>
+<td align="left"><code>***both***</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">स्ट्राइकथ्रू</td>
+<td align="left"><code>~~deleted~~</code></td>
+<td align="left">सिर्फ़ GFM में</td>
+</tr>
+<tr>
+<td align="left">इनलाइन कोड</td>
+<td align="left"><code>`code`</code></td>
+<td align="left">एक-एक बैकटिक</td>
+</tr>
+<tr>
+<td align="left">लिंक</td>
+<td align="left"><code>[link text](https://example.com)</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">इमेज</td>
+<td align="left"><code>![alt text](https://example.com/image.png)</code></td>
+<td align="left">Alt टेक्स्ट ब्रैकेट के अंदर लिखा जाता है</td>
+</tr>
+<tr>
+<td align="left">बुलेट वाली सूची</td>
+<td align="left"><code>- item</code></td>
+<td align="left"><code>*</code> और <code>+</code> भी चलते हैं</td>
+</tr>
+<tr>
+<td align="left">नंबर वाली सूची</td>
+<td align="left"><code>1. item</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">ब्लॉककोट</td>
+<td align="left"><code>&gt; quoted text</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">हॉरिज़ॉन्टल लाइन</td>
+<td align="left">अलग लाइन पर <code>---</code></td>
+<td align="left">इसके ऊपर एक खाली लाइन छोड़ें</td>
+</tr>
+<tr>
+<td align="left">लाइन ब्रेक</td>
+<td align="left">लाइन के अंत में <code>\</code> या दो स्पेस लगाएँ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">चिह्न को जस का तस दिखाना</td>
+<td align="left"><code>\*</code></td>
+<td align="left">बैकस्लैश उस चिह्न को एस्केप करता है</td>
+</tr>
+<tr>
+<td align="left">छिपा हुआ कमेंट</td>
+<td align="left"><code>&lt;!-- note --&gt;</code></td>
+<td align="left">रेंडर होने पर नहीं दिखता</td>
+</tr>
+</tbody></table>
+</div><p>खाली लाइन से नया पैराग्राफ़ शुरू होता है। उसी पेज की किसी हेडिंग का लिंक बनाने के लिए <code>[text](#heading-name)</code> लिखें। GitHub पर एंकर, हेडिंग का ही लोअरकेस रूप होता है, जिसमें स्पेस की जगह हाइफ़न आ जाते हैं और विराम चिह्न हटा दिए जाते हैं।</p>
+<h2 id="github-flavored-markdown-टेबल">GitHub Flavored Markdown टेबल</h2>
+<p>GFM टेबल में एक हेडर पंक्ति, हाइफ़न वाली एक डिलिमिटर पंक्ति और जितनी चाहें उतनी डेटा पंक्तियाँ होती हैं। सेल को पाइप चिह्न से अलग किया जाता है।</p>
+<pre><code class="language-markdown">| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+</code></pre>
+<p>डिलिमिटर पंक्ति में लगे कोलन से अलाइनमेंट तय होता है:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">डिलिमिटर</th>
+<th align="left">अलाइनमेंट</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>:---</code></td>
+<td align="left">बाएँ</td>
+</tr>
+<tr>
+<td align="left"><code>:---:</code></td>
+<td align="left">बीच में</td>
+</tr>
+<tr>
+<td align="left"><code>---:</code></td>
+<td align="left">दाएँ</td>
+</tr>
+<tr>
+<td align="left"><code>---</code></td>
+<td align="left">डिफ़ॉल्ट (आम तौर पर बाएँ)</td>
+</tr>
+</tbody></table>
+</div><p>टेबल रेंडर होगी या नहीं, यह इन नियमों से तय होता है:</p>
+<ul>
+<li>हेडर पंक्ति और डिलिमिटर पंक्ति में सेल की संख्या बराबर होनी चाहिए। ऐसा न होने पर टेबल की जगह प्लेन टेक्स्ट दिखता है।</li>
+<li>GitHub पर हर डिलिमिटर सेल में कम से कम तीन हाइफ़न होना ज़रूरी है।</li>
+<li>डेटा पंक्तियों में हेडर से कम सेल हो सकते हैं, और छूटे हुए सेल खाली रहते हैं। अतिरिक्त सेल हटा दिए जाते हैं।</li>
+<li>हर पंक्ति के शुरू और अंत वाले पाइप वैकल्पिक हैं। इनसे सोर्स पढ़ना आसान होता है, इसलिए इन्हें रहने दें।</li>
+<li>सोर्स में कॉलम का एक सीध में होना ज़रूरी नहीं है।</li>
+<li>GitHub पर टेबल से पहले एक खाली लाइन छोड़ें, वरना वह रेंडर नहीं होगी।</li>
+<li>पहली खाली लाइन पर टेबल खत्म हो जाती है।</li>
+<li>सेल में पाइप चिह्न को जस का तस दिखाने के लिए <code>\|</code> लिखें। सेल के अंदर इनलाइन कोड में भी यही नियम लागू होता है।</li>
+<li>सेल में लिंक, इनलाइन कोड, बोल्ड और इटैलिक इस्तेमाल हो सकते हैं।</li>
+</ul>
+<h2 id="टास्क-सूची-स्ट्राइकथ्रू-और-ऑटोलिंक">टास्क सूची, स्ट्राइकथ्रू और ऑटोलिंक</h2>
+<p>टास्क सूची का आइटम एक सामान्य सूची आइटम ही होता है, जो चेकबॉक्स मार्कर से शुरू होता है:</p>
+<pre><code class="language-markdown">- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+</code></pre>
+<p>ब्रैकेट के बीच स्पेस हो तो खाली बॉक्स बनता है, और <code>x</code> हो तो टिक लगा हुआ बॉक्स। GitHub के अनुसार, अगर टास्क आइटम गोल कोष्ठक से शुरू होता है, तो उस कोष्ठक से पहले बैकस्लैश लगाना ज़रूरी है।</p>
+<p>स्ट्राइकथ्रू के लिए टेक्स्ट को एक या दो टिल्ड के बीच लिखें: <code>~~old price~~</code>। तीन या उससे ज़्यादा टिल्ड से टेक्स्ट नहीं कटता।</p>
+<p>GFM सादे वेब पतों को भी लिंक बना देता है। अगर टेक्स्ट <code>www.</code>, <code>http://</code> या <code>https://</code> से शुरू हो और उसके बाद कोई वैध डोमेन हो, तो उस पर क्लिक किया जा सकता है। आखिर में आने वाला विराम चिह्न, जैसे फ़ुल स्टॉप (.) या कॉमा, लिंक से बाहर रहता है।</p>
+<p>कुछ सिंटैक्स GitHub के अपने एक्सटेंशन हैं, जो GFM स्पेक में शामिल नहीं हैं, और अलग-अलग रेंडरर में इनका सपोर्ट अलग होता है। इनके उदाहरण हैं फ़ुटनोट (<code>text[^1]</code> और नीचे कहीं <code>[^1]: the note</code>), अलर्ट (ऐसा ब्लॉककोट जिसकी पहली लाइन <code>&gt; [!NOTE]</code>, <code>&gt; [!TIP]</code>, <code>&gt; [!IMPORTANT]</code>, <code>&gt; [!WARNING]</code> या <code>&gt; [!CAUTION]</code> हो) और <code>@username</code> मेंशन। जहाँ आपका टेक्स्ट पब्लिश होगा, वहाँ इन्हें जाँच लें।</p>
+<h2 id="फ़ेंस्ड-कोड-ब्लॉक">फ़ेंस्ड कोड ब्लॉक</h2>
+<p>कोड से पहले और बाद में तीन बैकटिक वाली एक-एक लाइन लगाएँ। हाइलाइटिंग चालू करने के लिए शुरुआती फ़ेंस के बाद भाषा का नाम लिखें:</p>
+<pre><code class="language-markdown">```python
+def greet(name):
+    return f&quot;Hello, {name}&quot;
+```
+</code></pre>
+<ul>
+<li>फ़ेंस तीन या उससे ज़्यादा बैकटिक, या तीन या उससे ज़्यादा टिल्ड (<code>~~~</code>) से बनता है। एक ही फ़ेंस में दोनों को मिलाया नहीं जा सकता।</li>
+<li>बंद करने वाले फ़ेंस में वही चिह्न होना चाहिए और उसकी लंबाई कम से कम शुरुआती फ़ेंस जितनी होनी चाहिए।</li>
+<li>तीन बैकटिक वाला कोई ब्लॉक दिखाना हो, तो उसे चार बैकटिक के अंदर रखें, जैसा ऊपर के उदाहरण में है।</li>
+<li>GitHub भाषा के नाम (जैसे <code>python</code>, <code>javascript</code>, <code>json</code> या <code>bash</code>) से हाइलाइटिंग चुनता है। नाम को भाषा से मिलाने के लिए वह अपनी Linguist लाइब्रेरी इस्तेमाल करता है।</li>
+<li>ब्लॉक से पहले और बाद में एक खाली लाइन छोड़ें। इससे सोर्स पढ़ना आसान होता है और अनचाहे नतीजों से बचाव होता है।</li>
+<li>चार स्पेस से इंडेंट की गई लाइनें भी कोड ब्लॉक बनाती हैं, लेकिन उनसे पहले एक खाली लाइन चाहिए। फ़ेंस को पहचानना आसान होता है और उनमें हाइलाइटिंग भी मिलती है।</li>
+</ul>
+<h2 id="markdown-की-आम-गलतियाँ">Markdown की आम गलतियाँ</h2>
+<ul>
+<li><code>#</code> के बाद स्पेस न देना: <code>#Title</code> प्लेन टेक्स्ट ही रहता है। <code># Title</code> लिखें।</li>
+<li>यह मान लेना कि Enter दबाने से नई लाइन शुरू हो जाएगी: <code>.md</code> फ़ाइलों में एक अकेला लाइन ब्रेक दोनों लाइनों को एक ही पैराग्राफ़ में जोड़ देता है। नए पैराग्राफ़ के लिए खाली लाइन छोड़ें। पैराग्राफ़ के अंदर लाइन ब्रेक के लिए लाइन के अंत में <code>\</code> या दो स्पेस लगाएँ। बैकस्लैश ज़्यादा सुरक्षित है, क्योंकि लाइन के अंत वाले स्पेस दिखते नहीं और गलती से आसानी से मिट जाते हैं। (GitHub के issues, pull requests और discussions अपवाद हैं: वहाँ एक अकेला लाइन ब्रेक भी ब्रेक के रूप में दिखता है।)</li>
+<li>टेक्स्ट की लाइन के ठीक नीचे <code>---</code> लिखना: इससे ऊपर वाली लाइन हेडिंग बन जाती है। हॉरिज़ॉन्टल लाइन चाहिए, तो <code>---</code> के ऊपर एक खाली लाइन छोड़ें।</li>
+<li>टेबल से पहले खाली लाइन न होना, या सेल की संख्या मेल न खाना: दोनों ही मामलों में टेबल की जगह पाइप चिह्नों वाला रॉ टेक्स्ट दिखता है।</li>
+<li>सेल के अंदर बिना एस्केप किया हुआ पाइप: इससे सेल दो हिस्सों में बँट जाता है। <code>\|</code> लिखें।</li>
+<li>कोड फ़ेंस बंद न करना: अगर बंद करने वाला फ़ेंस छूट जाए, तो शुरुआती फ़ेंस के बाद का सब कुछ, दस्तावेज़ के अंत तक, कोड बन जाता है।</li>
+<li>शब्दों के अंदर अंडरस्कोर और एस्टरिस्क: <code>snake_case_name</code> जैसा है वैसा ही रहता है, क्योंकि <code>_</code> शब्द के अंदर इटैलिक या बोल्ड नहीं बनाता। <code>*</code> बनाता है, इसलिए <code>file*name*</code> में &quot;name&quot; इटैलिक हो जाता है। अगर एस्टरिस्क ही दिखाना है, तो उसे <code>\*</code> लिखकर एस्केप करें।</li>
+<li>हाथ से नंबर डालना: नंबर वाली सूची में सिर्फ़ पहला नंबर मायने रखता है। <code>1.</code>, <code>1.</code>, <code>1.</code> रेंडर होकर 1, 2, 3 दिखते हैं। 1 के अलावा किसी और नंबर से शुरू होने वाली सूची पैराग्राफ़ को बीच में नहीं तोड़ सकती, इसलिए उससे पहले एक खाली लाइन छोड़ें।</li>
+<li>नेस्टेड सूची का नेस्ट न होना: चाइल्ड आइटम को इतना इंडेंट करें कि उसका मार्कर पैरेंट आइटम के टेक्स्ट के पहले अक्षर के नीचे आए, यानी <code>- </code> के नीचे दो स्पेस और <code>1. </code> के नीचे तीन।</li>
+</ul>
+<h2 id="लिखते-समय-markdown-का-प्रीव्यू-कैसे-देखें">लिखते समय Markdown का प्रीव्यू कैसे देखें</h2>
+<p>प्रीव्यू देखने से इनमें से ज़्यादातर गलतियाँ किसी और की नज़र में आने से पहले ही पकड़ी जाती हैं। Quick Web Notepad में आप प्लेन टेक्स्ट लिखते हैं और एक शॉर्टकट से फ़ॉर्मेट किए हुए व्यू पर चले जाते हैं:</p>
+<ol>
+<li><a href="/markdown-viewer/">Markdown व्यूअर पेज</a> खोलें। किसी खाली नोट में टेक्स्ट पेस्ट करें, <code>.md</code> फ़ाइल खोलने के लिए Ctrl+O (Mac पर ⌘O) दबाएँ, या फ़ाइल को पेज पर ड्रॉप करें। कॉन्टेंट तुरंत फ़ॉर्मेट होकर दिखता है।</li>
+<li>टेक्स्ट पर वापस जाकर उसे एडिट करने के लिए Alt+M (Mac पर ⌥M) दबाएँ।</li>
+<li>नतीजा जाँचने के लिए Alt+M (Mac पर ⌥M) फिर से दबाएँ। जितनी बार ज़रूरत हो, दोहराएँ।</li>
+<li>Ctrl+S (Mac पर ⌘S) से सेव करें। Chrome, Edge और दूसरे Chromium डेस्कटॉप ब्राउज़र में, ब्राउज़र के अनुमति माँगने के बाद, सेव करने पर बदलाव उसी फ़ाइल में लिखे जाते हैं जिसे आपने खोला था। Firefox और Safari में एक कॉपी डाउनलोड होती है।</li>
+</ol>
+<p>Markdown व्यू में GitHub Flavored Markdown रेंडर होता है, जिसमें टेबल, टास्क सूची और हाइलाइटिंग वाले फ़ेंस्ड कोड ब्लॉक शामिल हैं। यह आपके डिवाइस पर ही चलता है: टेक्स्ट अपलोड नहीं होता, और दिखाने से पहले HTML को सैनिटाइज़ किया जाता है। दूसरी साइटों से एम्बेड की गई इमेज को आपका ब्राउज़र फिर भी उन्हीं साइटों से लोड करता है।</p>
+<p>फ़ॉर्मेट किया हुआ व्यू सिर्फ़ पढ़ने के लिए है, इसलिए एडिटिंग टेक्स्ट व्यू में करें। PDF या Word में एक्सपोर्ट करने की सुविधा नहीं है, और डिवाइस के बीच कुछ भी सिंक नहीं होता। अलर्ट या फ़ुटनोट जैसे GitHub एक्सटेंशन के लिए अंतिम नतीजा GitHub पर ही जाँचें। <a href="/about.html">About पेज</a> पर बाकी शॉर्टकट दिए गए हैं, जैसे ढूँढने और बदलने के लिए Ctrl+F (Mac पर ⌘F)। एक ही गलती कई जगह ठीक करनी हो, तो यह काम आता है।</p>
+      <aside class="try">
+        <p>पब्लिश करने से पहले अपनी टेबल, टास्क सूची और कोड ब्लॉक जाँचने के लिए ड्राफ़्ट पेस्ट करें या .md फ़ाइल ड्रॉप करें।</p>
+        <p><a class="cta" href="/markdown-viewer/">अपने Markdown का प्रीव्यू देखें</a></p>
+      </aside>
+      <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
+      <h3>Markdown में टेबल कैसे बनाएँ?</h3>
+      <p>पहले हेडर पंक्ति लिखें, जिसमें सेल पाइप से अलग हों। फिर उतने ही सेल वाली हाइफ़न की पंक्ति लिखें, और उसके बाद डेटा पंक्तियाँ। कॉलम को बाएँ, बीच में या दाएँ अलाइन करने के लिए हाइफ़न वाली पंक्ति में कोलन लगाएँ।</p>
+      <h3>Markdown और GitHub Flavored Markdown में क्या अंतर है?</h3>
+      <p>GitHub Flavored Markdown, CommonMark पर आधारित है। इसमें टेबल, टास्क सूची, स्ट्राइकथ्रू, ऑटोलिंक और कुछ रॉ HTML टैग के लिए एक फ़िल्टर जोड़ा गया है, इसलिए एक ही टेक्स्ट दोनों में अलग तरह से रेंडर हो सकता है। GitHub अपनी साइट पर फ़ुटनोट और अलर्ट जैसी अतिरिक्त सुविधाएँ भी सपोर्ट करता है, जो GFM स्पेक का हिस्सा नहीं हैं।</p>
+      <h3>नया पैराग्राफ़ शुरू किए बिना Markdown में लाइन ब्रेक कैसे डालें?</h3>
+      <p>लाइन के अंत में बैकस्लैश या दो स्पेस लगाएँ। वहीं, लाइनों के बीच खाली लाइन छोड़ने पर नया पैराग्राफ़ शुरू होता है।</p>
+      <h3>मेरी Markdown टेबल रेंडर क्यों नहीं हो रही?</h3>
+      <p>आम तौर पर हेडर पंक्ति और हाइफ़न वाली पंक्ति में सेल की संख्या अलग होती है, या टेबल से पहले खाली लाइन नहीं होती। सेल के अंदर बिना एस्केप किया हुआ पाइप भी कॉलम को बाँट सकता है।</p>
+      <h3>कुछ भी इंस्टॉल किए बिना Markdown फ़ाइल का प्रीव्यू कैसे देखें?</h3>
+      <p>ब्राउज़र में चलने वाला कोई Markdown व्यूअर खोलें, टेक्स्ट पेस्ट करें या .md फ़ाइल ड्रॉप करें, और फ़ॉर्मेट किया हुआ नतीजा पढ़ें। Quick Web Notepad में Alt+M (Mac पर ⌥M) से टेक्स्ट और प्रीव्यू के बीच स्विच होता है।</p>
+      <h2 id="sources">स्रोत</h2>
+      <ul class="sources">
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax" rel="noopener">GitHub Docs: Basic writing and formatting syntax</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables" rel="noopener">GitHub Docs: Organizing information with tables</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks" rel="noopener">GitHub Docs: Creating and highlighting code blocks</a></li>
+        <li><a href="https://github.github.com/gfm/" rel="noopener">GitHub Flavored Markdown Spec</a></li>
+        <li><a href="https://spec.commonmark.org/0.31.2/" rel="noopener">CommonMark Spec 0.31.2</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/hi/">नोटपैड</a>
+      <a href="/markdown-viewer/">Markdown व्यूअर</a>
+      <a href="/hi/blog/">ब्लॉग</a>
+      <a href="/about.html">परिचय</a>
+      <a href="/privacy.html">गोपनीयता</a>
+    </nav>
+  </main>
+</body>
+</html>

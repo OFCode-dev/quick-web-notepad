@@ -92,7 +92,7 @@ Claude Codeは、バージョン2.1.277からAGENTS.mdを自動で読み込み�
 
 同じファイルでも、自分とエージェントとでは見え方が違います。エージェントが受け取るのは生のテキストですが、チームメンバーは通常、整形された状態で読みます。コミットする前に、両方を確認しましょう。AGENTS.mdを[Markdownビューアー](https://quickwebnotepad.com/markdown-viewer/)にドロップし、**Alt+M**キー（Macの場合は、**⌥M**）を押すと、2つの表示を切り替えられます。閉じ忘れたコードブロックや崩れた箇条書きは、すぐに分かります。ファイルはアップロードされません。
 
-整形表示がおかしい場合は、[Markdownチートシート](https://quickwebnotepad.com/blog/markdown-cheat-sheet/)でよくある間違いを確認できます。コードエディターを使わないチームメンバーには、[MDファイルの開き方ガイド](https://quickwebnotepad.com/ja/blog/md-file-hirakikata/)が役立ちます。
+整形表示がおかしい場合は、[Markdownチートシート](https://quickwebnotepad.com/ja/blog/markdown-kihou-ichiran/)でよくある間違いを確認できます。コードエディターを使わないチームメンバーには、[MDファイルの開き方ガイド](https://quickwebnotepad.com/ja/blog/md-file-hirakikata/)が役立ちます。
 
 ## よくある質問
 

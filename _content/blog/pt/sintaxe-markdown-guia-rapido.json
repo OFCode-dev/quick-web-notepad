@@ -1,0 +1,73 @@
+{
+  "slug": "sintaxe-markdown-guia-rapido",
+  "lang": "pt",
+  "group": "markdown-cheat-sheet",
+  "title": "Sintaxe Markdown: guia rápido, tabelas GFM e blocos de código",
+  "description": "Guia rápido da sintaxe Markdown do dia a dia, com tabelas, listas de tarefas e blocos de código do GFM, os erros que quebram a formatação e como pré-visualizar.",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "keywords": [
+    "sintaxe markdown",
+    "guia rápido de markdown",
+    "pré-visualizar markdown",
+    "tabela markdown github",
+    "lista de tarefas markdown",
+    "bloco de código markdown"
+  ],
+  "image": {
+    "file": "markdown-cheat-sheet.jpg",
+    "alt": "Ilustração em estilo flat de um caderno, um cartão quadriculado, caixas de seleção e um lápis sobre uma mesa.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Quase tudo em Markdown se resume a uma dúzia de marcações: `#` para títulos, `**` para negrito, `-` para listas, `[text](https://example.com)` para links e três crases para código. O GitHub Flavored Markdown (GFM) acrescenta tabelas, listas de tarefas, texto tachado e links automáticos. Deixe uma linha em branco entre os blocos e pré-visualize o resultado antes de publicar.\n\n## Sintaxe básica do Markdown\n\n| O que você quer | Digite isto | Observação |\n| :--- | :--- | :--- |\n| Título | `# Title` até `###### Title` | Coloque um espaço depois dos sinais `#` |\n| Negrito | `**bold**` ou `__bold__` | |\n| Itálico | `*italic*` ou `_italic_` | |\n| Negrito e itálico | `***both***` | |\n| Tachado | `~~deleted~~` | Só no GFM |\n| Código inline | `` `code` `` | Uma crase de cada lado |\n| Link | `[link text](https://example.com)` | |\n| Imagem | `![alt text](https://example.com/image.png)` | O texto alternativo vai entre os colchetes |\n| Lista com marcadores | `- item` | `*` e `+` também funcionam |\n| Lista numerada | `1. item` | |\n| Citação | `> quoted text` | |\n| Linha horizontal | `---` sozinho em uma linha | Deixe uma linha em branco acima |\n| Quebra de linha | Termine a linha com `\\` ou dois espaços | |\n| Caractere literal | `\\*` | A barra invertida escapa a marcação |\n| Comentário oculto | `<!-- note -->` | Não aparece no resultado renderizado |\n\nUma linha em branco começa um novo parágrafo. Para criar um link para um título da mesma página, use `[text](#heading-name)`. No GitHub, a âncora é o texto do título em letras minúsculas, com os espaços trocados por hifens e sem a pontuação.\n\n## Tabelas no GitHub Flavored Markdown\n\nUma tabela GFM tem uma linha de cabeçalho, uma linha delimitadora feita de hifens e quantas linhas de dados você quiser. Barras verticais (pipes) separam as células.\n\n```markdown\n| Item     | Qty | Price  |\n| :------- | :-: | -----: |\n| Notebook |  2  |  $4.50 |\n| Pen      | 10  |  $0.80 |\n```\n\nOs dois-pontos na linha delimitadora definem o alinhamento:\n\n| Delimitador | Alinhamento |\n| :--- | :--- |\n| `:---` | Esquerda |\n| `:---:` | Centro |\n| `---:` | Direita |\n| `---` | Padrão (geralmente à esquerda) |\n\nEstas regras decidem se a tabela será renderizada:\n\n- A linha de cabeçalho e a linha delimitadora precisam ter o mesmo número de células. Caso contrário, aparece texto simples em vez de uma tabela.\n- O GitHub pede pelo menos três hifens em cada célula delimitadora.\n- As linhas de dados podem ter menos células que o cabeçalho, e as que faltam ficam vazias. Células a mais são descartadas.\n- As barras verticais no início e no fim de cada linha são opcionais. Elas facilitam a leitura do código-fonte, então vale a pena mantê-las.\n- As colunas não precisam estar alinhadas no código-fonte.\n- No GitHub, coloque uma linha em branco antes da tabela, senão ela não é renderizada.\n- A tabela termina na primeira linha em branco.\n- Para mostrar uma barra vertical literal em uma célula, escreva `\\|`. Isso vale também para o código inline dentro de uma célula.\n- As células aceitam links, código inline, negrito e itálico.\n\n## Listas de tarefas, texto tachado e links automáticos\n\nUma lista de tarefas é feita de itens de lista comuns que começam com um marcador de caixa de seleção:\n\n```markdown\n- [x] Write the README\n- [ ] Add screenshots\n- [ ] Publish the release\n```\n\nUm espaço entre os colchetes cria uma caixa vazia, e um `x` cria uma caixa marcada. O GitHub avisa que, se um item de tarefa começar com parêntese, é preciso colocar uma barra invertida antes do parêntese.\n\nPara tachar um texto, envolva-o com um ou dois sinais de til: `~~old price~~`. Com três ou mais, nada é tachado.\n\nO GFM também transforma em links os endereços da Web digitados soltos no texto. Um trecho que começa com `www.`, `http://` ou `https://` seguido de um domínio válido fica clicável, e a pontuação no final, como ponto ou vírgula, fica fora do link.\n\nAlguns recursos de sintaxe são extensões do GitHub que não estão na especificação GFM, e o suporte varia de um renderizador para outro. É o caso das notas de rodapé (`text[^1]`, com `[^1]: the note` mais abaixo), dos alertas (uma citação cuja primeira linha é `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]` ou `> [!CAUTION]`) e das menções `@username`. Confira esses recursos no lugar onde o texto será publicado.\n\n## Blocos de código delimitados\n\nColoque uma linha com três crases antes e outra depois do código. Para ativar o realce de sintaxe, acrescente o nome da linguagem depois do delimitador de abertura:\n\n````markdown\n```python\ndef greet(name):\n    return f\"Hello, {name}\"\n```\n````\n\n- Um delimitador é formado por três ou mais crases ou por três ou mais sinais de til (`~~~`). Não dá para misturar os dois no mesmo delimitador.\n- O delimitador de fechamento precisa usar o mesmo caractere e ser pelo menos tão longo quanto o de abertura.\n- Para mostrar um bloco que contém três crases, envolva-o em quatro crases, como no exemplo acima.\n- O GitHub escolhe o realce pelo nome da linguagem (por exemplo, `python`, `javascript`, `json` ou `bash`). Ele usa a biblioteca Linguist para associar o nome a uma linguagem.\n- Deixe uma linha em branco antes e depois do bloco. Isso facilita a leitura do código-fonte e evita surpresas.\n- Linhas recuadas com quatro espaços também formam um bloco de código, mas precisam de uma linha em branco antes. Os delimitadores são mais fáceis de identificar e permitem o realce de sintaxe.\n\n## Erros comuns em Markdown\n\n- Falta de espaço depois de `#`: `#Title` continua sendo texto simples. Escreva `# Title`.\n- Esperar que o Enter quebre a linha: em arquivos `.md`, uma quebra de linha simples junta as duas linhas em um só parágrafo. Use uma linha em branco para começar um novo parágrafo. Para quebrar a linha dentro de um parágrafo, termine-a com `\\` ou dois espaços. A barra invertida é mais segura, porque espaços no fim da linha são invisíveis e fáceis de apagar sem querer. (Issues, pull requests e discussões do GitHub são uma exceção: neles, uma quebra de linha simples já aparece como quebra.)\n- `---` logo abaixo de uma linha de texto: isso transforma a linha de cima em título. Se você quer uma linha horizontal, deixe uma linha em branco acima de `---`.\n- Tabela sem linha em branco antes ou com número de células diferente: nos dois casos, a tabela fica como um monte de barras verticais soltas.\n- Barra vertical sem escape dentro de uma célula: ela divide a célula em duas. Escreva `\\|`.\n- Bloco de código sem fechamento: se faltar o delimitador de fechamento, tudo o que vem depois do de abertura vira código, até o fim do documento.\n- Underlines e asteriscos no meio de palavras: `snake_case_name` fica como está, porque `_` não cria ênfase dentro de uma palavra. Já `*` cria, então `file*name*` sai com \"name\" em itálico. Escape com `\\*` se quiser mostrar o asterisco.\n- Numeração feita à mão: só o primeiro número de uma lista ordenada conta. `1.`, `1.`, `1.` é renderizado como 1, 2, 3. Uma lista que começa com qualquer número diferente de 1 não pode interromper um parágrafo, então coloque uma linha em branco antes dela.\n- Listas aninhadas que não se aninham: recue o subitem de modo que o marcador dele fique embaixo da primeira letra do texto do item pai, ou seja, dois espaços sob `- ` e três sob `1. `.\n\n## Como pré-visualizar Markdown enquanto escreve\n\nA pré-visualização pega a maioria desses erros antes que outra pessoa os veja. No Quick Web Notepad, você escreve em texto simples e passa para a visualização formatada com um atalho de teclado:\n\n1. Abra a [página do visualizador de Markdown](/markdown-viewer/). Cole um texto em uma nota vazia, pressione Ctrl+O (⌘O no Mac) para abrir um arquivo `.md` ou arraste um e solte na página. Ele já aparece formatado.\n2. Pressione Alt+M (⌥M no Mac) para voltar ao texto e editá-lo.\n3. Pressione Alt+M (⌥M no Mac) de novo para conferir o resultado. Repita quantas vezes precisar.\n4. Salve com Ctrl+S (⌘S no Mac). No Chrome, no Edge e em outros navegadores de computador baseados em Chromium, **Salvar** grava no próprio arquivo que você abriu, depois que o navegador pede permissão. No Firefox e no Safari, é baixada uma cópia.\n\nA visualização Markdown renderiza GitHub Flavored Markdown, incluindo tabelas, listas de tarefas e blocos de código delimitados com realce de sintaxe. Tudo é processado no seu dispositivo: o texto não é enviado a nenhum servidor, e o HTML é sanitizado antes de ser exibido. Já as imagens incorporadas de outros sites continuam sendo carregadas pelo navegador a partir desses sites.\n\nA visualização formatada é somente leitura, então a edição é feita na visualização de texto. Não há exportação para PDF ou Word, e nada é sincronizado entre dispositivos. Para extensões do GitHub, como alertas e notas de rodapé, confira o resultado final no próprio GitHub. A [página Sobre](/about.html) lista os outros atalhos, como Ctrl+F (⌘F no Mac) para localizar e substituir, que ajuda quando é preciso corrigir o mesmo erro em vários lugares.",
+  "faq": [
+    {
+      "q": "Como fazer uma tabela em Markdown?",
+      "a": "Escreva uma linha de cabeçalho com as células separadas por barras verticais, depois uma linha de hifens com o mesmo número de células e, em seguida, as linhas de dados. Adicione dois-pontos à linha de hifens para alinhar as colunas à esquerda, ao centro ou à direita."
+    },
+    {
+      "q": "Qual é a diferença entre Markdown e GitHub Flavored Markdown?",
+      "a": "O GitHub Flavored Markdown parte do CommonMark e acrescenta tabelas, listas de tarefas, texto tachado, links automáticos e um filtro para algumas tags HTML brutas, por isso o mesmo texto pode ser renderizado de formas diferentes em cada um. O GitHub também oferece em seu site recursos extras, como notas de rodapé e alertas, que não fazem parte da especificação GFM."
+    },
+    {
+      "q": "Como quebrar linha no Markdown sem começar um novo parágrafo?",
+      "a": "Termine a linha com uma barra invertida ou com dois espaços. Já uma linha em branco entre duas linhas começa um novo parágrafo."
+    },
+    {
+      "q": "Por que minha tabela em Markdown não aparece formatada?",
+      "a": "Em geral, a linha de cabeçalho e a linha de hifens têm números diferentes de células, ou falta uma linha em branco antes da tabela. Uma barra vertical sem escape dentro de uma célula também pode dividir as colunas."
+    },
+    {
+      "q": "Como visualizar um arquivo Markdown sem instalar nada?",
+      "a": "Abra um visualizador de Markdown no navegador, cole o texto ou arraste e solte o arquivo .md e leia o resultado formatado. No Quick Web Notepad, Alt+M (⌥M no Mac) alterna entre o texto e a pré-visualização."
+    }
+  ],
+  "cta": {
+    "lead": "Cole seu rascunho ou arraste e solte um arquivo .md para conferir tabelas, listas de tarefas e blocos de código antes de publicar.",
+    "text": "Pré-visualize seu Markdown",
+    "href": "/markdown-viewer/"
+  },
+  "sources": [
+    {
+      "title": "GitHub Docs: sintaxe básica de escrita e formatação (em inglês)",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+    },
+    {
+      "title": "GitHub Docs: como organizar informações em tabelas (em inglês)",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables"
+    },
+    {
+      "title": "GitHub Docs: como criar e realçar blocos de código (em inglês)",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks"
+    },
+    {
+      "title": "Especificação do GitHub Flavored Markdown (em inglês)",
+      "url": "https://github.github.com/gfm/"
+    },
+    {
+      "title": "Especificação CommonMark 0.31.2 (em inglês)",
+      "url": "https://spec.commonmark.org/0.31.2/"
+    }
+  ]
+}

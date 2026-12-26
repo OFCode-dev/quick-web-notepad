@@ -7,6 +7,13 @@
   <language>th</language>
   <atom:link href="https://quickwebnotepad.com/th/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Markdown Cheat Sheet: สรุปวิธีเขียน ตาราง GFM และบล็อกโค้ด</title>
+    <link>https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/</link>
+    <guid>https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>สรุปวิธีเขียน Markdown ที่ใช้ทุกวัน ตาราง task list และบล็อกโค้ดแบบ GitHub Flavored Markdown พร้อมข้อผิดพลาดที่ทำให้แสดงผลเพี้ยน และวิธีดูพรีวิว</description>
+  </item>
+  <item>
     <title>วิธีเปิดไฟล์ MD และอ่านแบบจัดรูปแบบ</title>
     <link>https://quickwebnotepad.com/th/blog/withi-poet-fai-md/</link>
     <guid>https://quickwebnotepad.com/th/blog/withi-poet-fai-md/</guid>

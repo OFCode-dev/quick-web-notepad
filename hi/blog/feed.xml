@@ -7,6 +7,13 @@
   <language>hi</language>
   <atom:link href="https://quickwebnotepad.com/hi/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Markdown Cheat Sheet हिंदी में: सिंटैक्स, GFM टेबल और कोड ब्लॉक</title>
+    <link>https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/</link>
+    <guid>https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>रोज़ काम आने वाला Markdown सिंटैक्स, GitHub Flavored Markdown टेबल, टास्क सूची और फ़ेंस्ड कोड ब्लॉक, इन्हें बिगाड़ने वाली गलतियाँ और प्रीव्यू करने का तरीका।</description>
+  </item>
+  <item>
     <title>MD फ़ाइल कैसे खोलें और फ़ॉर्मेट के साथ पढ़ें</title>
     <link>https://quickwebnotepad.com/hi/blog/md-file-kaise-khole/</link>
     <guid>https://quickwebnotepad.com/hi/blog/md-file-kaise-khole/</guid>

@@ -1,0 +1,152 @@
+# Cheat Sheet Markdown: Sintaks, Tabel GFM, dan Blok Kode
+
+> Cheat sheet Markdown: sintaks umum, tabel GitHub Flavored Markdown, daftar tugas, blok kode berpembatas, kesalahan yang merusaknya, dan cara melihat pratinjau.
+
+Oleh tim Quick Web Notepad · 2026-12-26 · https://quickwebnotepad.com/id/blog/cheat-sheet-markdown/
+
+Sebagian besar penulisan Markdown cukup memakai sekitar selusin tanda: `#` untuk heading (judul bagian), `**` untuk teks tebal, `-` untuk daftar, `[text](https://example.com)` untuk tautan, dan tiga backtick untuk kode. GitHub Flavored Markdown (GFM) menambahkan tabel, daftar tugas, teks coret, dan tautan otomatis. Beri baris kosong di antara blok, dan lihat pratinjaunya sebelum Anda menerbitkannya.
+
+## Sintaks dasar Markdown
+
+| Yang Anda inginkan | Ketik ini | Catatan |
+| :--- | :--- | :--- |
+| Heading | `# Title` sampai `###### Title` | Beri spasi setelah tanda `#` |
+| Tebal | `**bold**` atau `__bold__` | |
+| Miring | `*italic*` atau `_italic_` | |
+| Tebal dan miring | `***both***` | |
+| Teks coret | `~~deleted~~` | Hanya GFM |
+| Kode inline | `` `code` `` | Satu backtick di tiap sisi |
+| Tautan | `[link text](https://example.com)` | |
+| Gambar | `![alt text](https://example.com/image.png)` | Teks alternatif ditulis di dalam kurung siku |
+| Daftar berbutir | `- item` | `*` dan `+` juga bisa |
+| Daftar bernomor | `1. item` | |
+| Kutipan (blockquote) | `> quoted text` | |
+| Garis horizontal | `---` di baris tersendiri | Beri baris kosong di atasnya |
+| Ganti baris | Akhiri baris dengan `\` atau dua spasi | |
+| Karakter literal | `\*` | Garis miring terbalik meng-escape tanda tersebut |
+| Komentar tersembunyi | `<!-- note -->` | Tidak tampil saat dirender |
+
+Baris kosong memulai paragraf baru. Untuk menautkan ke heading di halaman yang sama, gunakan `[text](#heading-name)`. Di GitHub, anchor-nya adalah teks heading dalam huruf kecil, dengan spasi diubah menjadi tanda hubung dan tanda baca dihapus.
+
+## Tabel GitHub Flavored Markdown
+
+Tabel GFM terdiri atas satu baris header, satu baris pemisah berisi tanda hubung, dan baris isi sebanyak yang diperlukan. Tanda pipa memisahkan sel.
+
+```markdown
+| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+```
+
+Titik dua di baris pemisah mengatur perataan:
+
+| Pemisah | Perataan |
+| :--- | :--- |
+| `:---` | Kiri |
+| `:---:` | Tengah |
+| `---:` | Kanan |
+| `---` | Default (biasanya kiri) |
+
+Aturan berikut menentukan apakah tabel dirender atau tidak:
+
+- Baris header dan baris pemisah harus memiliki jumlah sel yang sama. Jika tidak, yang muncul adalah teks biasa, bukan tabel.
+- GitHub meminta minimal tiga tanda hubung di setiap sel pemisah.
+- Baris isi boleh memiliki sel lebih sedikit daripada header, dan sel yang kurang akan tampil kosong. Sel yang berlebih dibuang.
+- Pipa di awal dan akhir setiap baris bersifat opsional. Keduanya membuat teks sumber lebih mudah dibaca, jadi sebaiknya tetap ditulis.
+- Kolom tidak harus sejajar di teks sumber.
+- Di GitHub, beri baris kosong sebelum tabel. Jika tidak, tabel tidak akan dirender.
+- Tabel berakhir pada baris kosong pertama.
+- Untuk menampilkan karakter pipa apa adanya di dalam sel, tulis `\|`. Ini juga berlaku untuk kode inline di dalam sel.
+- Sel bisa berisi tautan, kode inline, teks tebal, dan teks miring.
+
+## Daftar tugas, teks coret, dan tautan otomatis
+
+Daftar tugas (task list) terdiri atas butir daftar biasa yang diawali penanda kotak centang:
+
+```markdown
+- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+```
+
+Spasi di antara kurung siku menghasilkan kotak kosong, dan `x` menghasilkan kotak tercentang. GitHub menyebutkan bahwa butir tugas yang diawali tanda kurung memerlukan garis miring terbalik sebelum tanda kurung tersebut.
+
+Teks coret dibuat dengan mengapit teks memakai satu atau dua tilde: `~~old price~~`. Tiga tilde atau lebih tidak mencoret apa pun.
+
+GFM juga mengubah alamat web polos menjadi tautan. Teks yang diawali `www.`, `http://`, atau `https://` dan diikuti domain yang valid akan menjadi tautan yang bisa diklik, sedangkan tanda baca di akhir seperti titik atau koma tetap berada di luar tautan.
+
+Sebagian sintaks merupakan ekstensi GitHub di luar spesifikasi GFM, dan dukungannya berbeda-beda antar-renderer. Contohnya catatan kaki (`text[^1]` dengan `[^1]: the note` di bagian bawah), alert (blockquote yang baris pertamanya `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]`, atau `> [!CAUTION]`), dan mention `@username`. Periksa sintaks ini di tempat teks Anda akan diterbitkan.
+
+## Blok kode berpembatas (fenced code block)
+
+Letakkan satu baris berisi tiga backtick sebelum dan sesudah kode, lalu tambahkan nama bahasa setelah pembatas (fence) pembuka untuk mengaktifkan penyorotan sintaks:
+
+````markdown
+```python
+def greet(name):
+    return f"Hello, {name}"
+```
+````
+
+- Pembatas terdiri atas tiga backtick atau lebih, atau tiga tilde (`~~~`) atau lebih. Keduanya tidak boleh dicampur dalam satu pembatas.
+- Pembatas penutup harus memakai karakter yang sama dan panjangnya minimal sama dengan pembatas pembuka.
+- Untuk menampilkan blok yang berisi tiga backtick, apit dengan empat backtick, seperti pada contoh di atas.
+- GitHub menentukan penyorotan dari nama bahasa (misalnya `python`, `javascript`, `json`, atau `bash`). GitHub memakai library Linguist miliknya untuk mencocokkan nama tersebut dengan bahasa.
+- Beri baris kosong sebelum dan sesudah blok. Teks sumber jadi lebih mudah dibaca dan Anda terhindar dari hasil yang tak terduga.
+- Baris yang diindentasi empat spasi juga menjadi blok kode, tetapi harus didahului baris kosong. Pembatas lebih mudah dikenali dan mendukung penyorotan sintaks.
+
+## Kesalahan Markdown yang sering terjadi
+
+- Tidak ada spasi setelah `#`: `#Title` tetap menjadi teks biasa. Tulis `# Title`.
+- Mengira Enter akan membuat baris baru: di file `.md`, satu kali ganti baris menggabungkan kedua baris menjadi satu paragraf. Gunakan baris kosong untuk paragraf baru. Untuk ganti baris di dalam paragraf, akhiri baris dengan `\` atau dua spasi. Garis miring terbalik lebih aman karena spasi di akhir baris tidak terlihat dan mudah terhapus tanpa sengaja. (Issue, pull request, dan diskusi GitHub adalah pengecualian: di sana, satu kali ganti baris tampil sebagai baris baru.)
+- `---` tepat di bawah baris teks: baris di atasnya berubah menjadi heading. Beri baris kosong di atas `---` jika Anda ingin membuat garis horizontal.
+- Tabel tanpa baris kosong sebelumnya, atau dengan jumlah sel yang tidak cocok: keduanya membuat tabel tetap tampil sebagai teks biasa dengan tanda pipa.
+- Tanda pipa yang tidak di-escape di dalam sel: sel terbelah menjadi dua. Tulis `\|`.
+- Pembatas kode yang tidak ditutup: jika pembatas penutup tidak ada, semua yang berada setelah pembatas pembuka menjadi kode, sampai akhir dokumen.
+- Garis bawah dan tanda bintang di dalam kata: `snake_case_name` tetap seperti aslinya karena `_` tidak menimbulkan penekanan di dalam kata. Lain halnya dengan `*`, sehingga `file*name*` tampil dengan "name" tercetak miring. Tulis `\*` jika Anda ingin tanda bintangnya yang tampil.
+- Menomori secara manual: dalam daftar bernomor, hanya angka pertama yang diperhitungkan. `1.`, `1.`, `1.` dirender sebagai 1, 2, 3. Daftar yang diawali angka selain 1 tidak bisa memotong paragraf, jadi beri baris kosong sebelumnya.
+- Daftar bertingkat yang tidak menjadi bertingkat: beri indentasi pada butir anak sehingga penandanya berada di bawah huruf pertama teks butir induk, yaitu dua spasi di bawah `- ` dan tiga spasi di bawah `1. `.
+
+## Cara melihat pratinjau Markdown sambil menulis
+
+Pratinjau membantu menemukan sebagian besar kesalahan ini sebelum dilihat orang lain. Di Quick Web Notepad, Anda menulis teks biasa lalu beralih ke tampilan terformat dengan satu pintasan:
+
+1. Buka [halaman Markdown viewer](https://quickwebnotepad.com/markdown-viewer/). Tempel teks ke catatan kosong, tekan Ctrl+O (⌘O di Mac) untuk membuka file `.md`, atau seret dan lepas file tersebut ke halaman. Isinya langsung tampil terformat.
+2. Tekan Alt+M (⌥M di Mac) untuk kembali ke teks dan menyuntingnya.
+3. Tekan Alt+M (⌥M di Mac) sekali lagi untuk memeriksa hasilnya. Ulangi sesering yang Anda perlukan.
+4. Simpan dengan Ctrl+S (⌘S di Mac). Di Chrome, Edge, dan browser desktop berbasis Chromium lainnya, perintah Simpan menulis kembali ke file yang Anda buka, setelah browser meminta izin. Di Firefox dan Safari, perintah ini mengunduh salinan.
+
+Tampilan Markdown merender GitHub Flavored Markdown, termasuk tabel, daftar tugas, dan blok kode berpembatas dengan penyorotan sintaks. Prosesnya berjalan di perangkat Anda: teks tidak diunggah, dan HTML disanitasi sebelum ditampilkan. Gambar yang disematkan dari situs lain tetap dimuat oleh browser Anda dari situs tersebut.
+
+Tampilan terformat hanya untuk dibaca, jadi penyuntingan dilakukan di tampilan teks. Tidak ada ekspor ke PDF atau Word, dan tidak ada sinkronisasi antarperangkat. Untuk ekstensi GitHub seperti alert atau catatan kaki, periksa hasil akhirnya langsung di GitHub. [Halaman Tentang](https://quickwebnotepad.com/about.html) memuat pintasan lainnya, misalnya Ctrl+F (⌘F di Mac) untuk mencari dan mengganti, yang berguna saat Anda perlu memperbaiki kesalahan yang sama di banyak tempat.
+
+## Pertanyaan yang sering diajukan
+
+### Bagaimana cara membuat tabel di Markdown?
+
+Tulis baris header dengan sel yang dipisahkan tanda pipa, lalu baris tanda hubung dengan jumlah sel yang sama, kemudian baris data Anda. Tambahkan titik dua pada baris tanda hubung untuk meratakan kolom ke kiri, tengah, atau kanan.
+
+### Apa perbedaan antara Markdown dan GitHub Flavored Markdown?
+
+GitHub Flavored Markdown dibangun di atas CommonMark dan menambahkan tabel, daftar tugas, teks coret, tautan otomatis, serta filter untuk beberapa tag HTML mentah, sehingga teks yang sama bisa dirender berbeda di keduanya. GitHub juga mendukung fitur tambahan di situsnya, seperti catatan kaki dan alert, yang bukan bagian dari spesifikasi GFM.
+
+### Bagaimana cara ganti baris di Markdown tanpa membuat paragraf baru?
+
+Akhiri baris dengan garis miring terbalik atau dua spasi. Sebaliknya, baris kosong di antara dua baris akan memulai paragraf baru.
+
+### Mengapa tabel Markdown saya tidak muncul?
+
+Biasanya baris header dan baris tanda hubung memiliki jumlah sel yang berbeda, atau tidak ada baris kosong sebelum tabel. Tanda pipa yang tidak di-escape di dalam sel juga bisa memecah kolom.
+
+### Bagaimana cara melihat pratinjau file Markdown tanpa menginstal apa pun?
+
+Buka Markdown viewer berbasis browser, tempel teksnya atau seret dan lepas file .md, lalu baca hasil yang sudah terformat. Di Quick Web Notepad, Alt+M (⌥M di Mac) digunakan untuk beralih antara teks dan pratinjau.
+
+## Sumber
+
+- [GitHub Docs: Sintaks dasar penulisan dan pemformatan](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [GitHub Docs: Menata informasi dengan tabel](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
+- [GitHub Docs: Membuat dan menyorot blok kode](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks)
+- [Spesifikasi GitHub Flavored Markdown](https://github.github.com/gfm/)
+- [Spesifikasi CommonMark 0.31.2](https://spec.commonmark.org/0.31.2/)

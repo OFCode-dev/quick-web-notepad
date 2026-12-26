@@ -1,0 +1,152 @@
+# Tra cứu nhanh cú pháp Markdown, bảng GFM và khối mã
+
+> Tra cứu cú pháp Markdown dùng hằng ngày, bảng, danh sách công việc và khối mã theo GitHub Flavored Markdown, các lỗi thường gặp và cách xem trước.
+
+Đội ngũ Quick Web Notepad · 2026-12-26 · https://quickwebnotepad.com/vi/blog/cu-phap-markdown/
+
+Phần lớn Markdown chỉ xoay quanh khoảng một chục ký hiệu: `#` cho tiêu đề, `**` cho chữ đậm, `-` cho danh sách, `[text](https://example.com)` cho liên kết và ba dấu backtick cho mã. GitHub Flavored Markdown (GFM) bổ sung bảng, danh sách công việc, gạch ngang chữ và liên kết tự động. Hãy chừa một dòng trống giữa các khối và xem trước kết quả trước khi xuất bản.
+
+## Cú pháp Markdown cơ bản
+
+| Bạn muốn | Gõ | Ghi chú |
+| :--- | :--- | :--- |
+| Tiêu đề | `# Title` đến `###### Title` | Chừa một khoảng trắng sau các dấu `#` |
+| Chữ đậm | `**bold**` hoặc `__bold__` | |
+| Chữ nghiêng | `*italic*` hoặc `_italic_` | |
+| Vừa đậm vừa nghiêng | `***both***` | |
+| Gạch ngang chữ | `~~deleted~~` | Chỉ có trong GFM |
+| Mã trong dòng | `` `code` `` | Dấu backtick đơn |
+| Liên kết | `[link text](https://example.com)` | |
+| Hình ảnh | `![alt text](https://example.com/image.png)` | Văn bản thay thế đặt trong ngoặc vuông |
+| Danh sách dấu đầu dòng | `- item` | `*` và `+` cũng dùng được |
+| Danh sách đánh số | `1. item` | |
+| Trích dẫn | `> quoted text` | |
+| Đường kẻ ngang | `---` trên một dòng riêng | Chừa một dòng trống phía trên |
+| Ngắt dòng | Kết thúc dòng bằng `\` hoặc hai khoảng trắng | |
+| Ký tự nguyên văn | `\*` | Dấu gạch chéo ngược dùng để escape ký hiệu |
+| Chú thích ẩn | `<!-- note -->` | Không xuất hiện trong bản hiển thị |
+
+Một dòng trống sẽ bắt đầu đoạn văn mới. Để liên kết đến một tiêu đề trong cùng trang, dùng `[text](#heading-name)`. Trên GitHub, neo liên kết (anchor) là tiêu đề viết thường, khoảng trắng đổi thành dấu gạch nối và dấu câu bị bỏ đi.
+
+## Bảng trong GitHub Flavored Markdown
+
+Một bảng GFM gồm một hàng tiêu đề, một hàng phân cách bằng dấu gạch nối và số hàng nội dung tùy ý. Các ô được ngăn cách bằng dấu gạch đứng (pipe).
+
+```markdown
+| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+```
+
+Dấu hai chấm trong hàng phân cách quyết định cách căn lề:
+
+| Ký hiệu phân cách | Căn lề |
+| :--- | :--- |
+| `:---` | Trái |
+| `:---:` | Giữa |
+| `---:` | Phải |
+| `---` | Mặc định (thường là trái) |
+
+Các quy tắc sau quyết định bảng có hiển thị được hay không:
+
+- Hàng tiêu đề và hàng phân cách phải có cùng số ô. Nếu không, bạn sẽ chỉ thấy văn bản thuần túy thay vì bảng.
+- GitHub yêu cầu mỗi ô phân cách có ít nhất ba dấu gạch nối.
+- Hàng nội dung có thể có ít ô hơn hàng tiêu đề, khi đó các ô thiếu sẽ để trống. Các ô thừa bị bỏ đi.
+- Dấu gạch đứng ở đầu và cuối mỗi hàng là không bắt buộc. Chúng giúp mã nguồn dễ đọc hơn, nên hãy giữ lại.
+- Các cột không cần thẳng hàng trong mã nguồn.
+- Trên GitHub, hãy chừa một dòng trống trước bảng, nếu không bảng sẽ không hiển thị.
+- Bảng kết thúc ở dòng trống đầu tiên.
+- Để hiển thị ký tự gạch đứng trong ô, viết `\|`. Quy tắc này áp dụng cả cho mã trong dòng nằm trong ô.
+- Ô có thể chứa liên kết, mã trong dòng, chữ đậm và chữ nghiêng.
+
+## Danh sách công việc, gạch ngang chữ và liên kết tự động
+
+Danh sách công việc (task list) là danh sách thông thường, trong đó mỗi mục công việc bắt đầu bằng ký hiệu ô đánh dấu:
+
+```markdown
+- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+```
+
+Một khoảng trắng giữa hai ngoặc vuông tạo ô trống, còn `x` tạo ô đã đánh dấu. GitHub lưu ý rằng nếu mục công việc bắt đầu bằng dấu ngoặc đơn thì cần thêm dấu gạch chéo ngược trước dấu ngoặc đó.
+
+Để gạch ngang chữ, hãy bao văn bản trong một hoặc hai dấu ngã: `~~old price~~`. Từ ba dấu ngã trở lên sẽ không gạch ngang gì cả.
+
+GFM cũng biến các địa chỉ web viết trực tiếp thành liên kết. Văn bản bắt đầu bằng `www.`, `http://` hoặc `https://`, theo sau là một tên miền hợp lệ, sẽ trở thành liên kết có thể nhấp vào; dấu câu ở cuối như dấu chấm hoặc dấu phẩy nằm ngoài liên kết.
+
+Một số cú pháp là phần mở rộng của GitHub, nằm ngoài đặc tả GFM, và mức hỗ trợ khác nhau tùy trình kết xuất. Ví dụ: chú thích cuối trang (`text[^1]` cùng với `[^1]: the note` ở phía dưới), hộp cảnh báo (alert, là khối trích dẫn có dòng đầu tiên là `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]` hoặc `> [!CAUTION]`) và nhắc tên bằng `@username`. Hãy kiểm tra các cú pháp này ở nơi bạn sẽ đăng văn bản.
+
+## Khối mã có dấu rào (fenced code block)
+
+Đặt một dòng gồm ba dấu backtick trước và sau đoạn mã, rồi thêm tên ngôn ngữ sau dấu rào mở để bật tô sáng cú pháp:
+
+````markdown
+```python
+def greet(name):
+    return f"Hello, {name}"
+```
+````
+
+- Dấu rào (fence) gồm từ ba dấu backtick trở lên hoặc từ ba dấu ngã (`~~~`) trở lên. Không được trộn hai loại trong cùng một dấu rào.
+- Dấu rào đóng phải dùng cùng ký tự và dài ít nhất bằng dấu rào mở.
+- Để hiển thị một khối có chứa ba dấu backtick, hãy bao nó trong bốn dấu backtick, như ví dụ ở trên.
+- GitHub chọn kiểu tô sáng theo tên ngôn ngữ (chẳng hạn `python`, `javascript`, `json` hoặc `bash`). GitHub dùng thư viện Linguist để khớp tên đó với một ngôn ngữ.
+- Chừa một dòng trống trước và sau khối. Việc này giúp mã nguồn dễ đọc hơn và tránh những kết quả bất ngờ.
+- Các dòng thụt vào bốn khoảng trắng cũng tạo thành khối mã, nhưng cần có một dòng trống phía trước. Khối dùng dấu rào dễ nhận ra hơn và hỗ trợ tô sáng.
+
+## Các lỗi Markdown thường gặp
+
+- Thiếu khoảng trắng sau `#`: `#Title` vẫn là văn bản thuần túy. Hãy viết `# Title`.
+- Tưởng rằng nhấn Enter là ngắt được dòng: trong tệp `.md`, một lần xuống dòng đơn sẽ nối hai dòng thành một đoạn văn. Dùng một dòng trống để tạo đoạn mới. Để ngắt dòng trong cùng đoạn, kết thúc dòng bằng `\` hoặc hai khoảng trắng. Dấu gạch chéo ngược an toàn hơn, vì khoảng trắng ở cuối dòng không nhìn thấy được và dễ bị xóa nhầm. (Issue, pull request và discussion trên GitHub là ngoại lệ: ở đó, một lần xuống dòng đơn hiển thị thành ngắt dòng.)
+- `---` nằm ngay dưới một dòng chữ: dòng phía trên sẽ biến thành tiêu đề. Chừa một dòng trống phía trên `---` nếu bạn muốn có đường kẻ ngang.
+- Bảng không có dòng trống phía trước, hoặc số ô không khớp: cả hai đều khiến bảng chỉ hiện ra dưới dạng các dấu gạch đứng thô.
+- Dấu gạch đứng trong ô mà chưa được escape: ô bị tách làm đôi. Hãy viết `\|`.
+- Khối mã không được đóng: nếu thiếu dấu rào đóng, mọi thứ sau dấu rào mở đều trở thành mã, kéo dài đến hết tài liệu.
+- Dấu gạch dưới và dấu sao bên trong từ: `snake_case_name` được giữ nguyên, vì `_` không tạo nhấn mạnh ở giữa từ. `*` thì có, nên `file*name*` hiển thị với "name" in nghiêng. Viết `\*` nếu bạn muốn giữ dấu sao.
+- Tự đánh số bằng tay: trong danh sách có thứ tự, chỉ có số đầu tiên mới được tính. `1.`, `1.`, `1.` hiển thị thành 1, 2, 3. Danh sách bắt đầu bằng số khác 1 không thể ngắt ngang một đoạn văn, nên hãy chừa một dòng trống phía trước.
+- Danh sách lồng nhau nhưng không lồng được: thụt mục con sao cho ký hiệu của nó nằm dưới chữ cái đầu tiên trong nội dung của mục cha, tức hai khoảng trắng dưới `- ` và ba khoảng trắng dưới `1. `.
+
+## Cách xem trước Markdown trong khi viết
+
+Xem trước giúp bạn phát hiện hầu hết các lỗi này trước khi người khác nhìn thấy. Trong Quick Web Notepad, bạn viết văn bản thuần túy rồi chuyển sang chế độ xem đã định dạng bằng một phím tắt:
+
+1. Hãy mở [trang xem Markdown](https://quickwebnotepad.com/markdown-viewer/). Dán văn bản vào một ghi chú trống, nhấn Ctrl+O (⌘O trên Mac) để mở tệp `.md`, hoặc thả tệp vào trang. Nội dung hiện ra ngay ở dạng đã định dạng.
+2. Nhấn Alt+M (⌥M trên Mac) để quay lại văn bản và chỉnh sửa.
+3. Nhấn Alt+M (⌥M trên Mac) lần nữa để kiểm tra kết quả. Lặp lại bao nhiêu lần tùy bạn cần.
+4. Lưu bằng Ctrl+S (⌘S trên Mac). Trong Chrome, Edge và các trình duyệt Chromium khác trên máy tính, thao tác lưu sẽ ghi thẳng vào tệp bạn đã mở, sau khi trình duyệt xin phép. Trong Firefox và Safari, thao tác này tải xuống một bản sao.
+
+Chế độ xem Markdown hiển thị GitHub Flavored Markdown, gồm bảng, danh sách công việc và khối mã có tô sáng. Việc hiển thị diễn ra ngay trên thiết bị của bạn: văn bản không bị tải lên, và HTML được làm sạch (sanitize) trước khi hiển thị. Hình ảnh nhúng từ trang web khác vẫn được trình duyệt của bạn tải từ các trang đó.
+
+Chế độ xem đã định dạng chỉ để đọc, nên bạn chỉnh sửa trong chế độ văn bản. Không có chức năng xuất ra PDF hay Word, và không có gì được đồng bộ giữa các thiết bị. Với các phần mở rộng của GitHub như hộp cảnh báo hay chú thích cuối trang, hãy kiểm tra kết quả cuối cùng ngay trên GitHub. [Trang Giới thiệu](https://quickwebnotepad.com/about.html) liệt kê các phím tắt khác, chẳng hạn Ctrl+F (⌘F trên Mac) để tìm và thay thế, rất hữu ích khi bạn cần sửa cùng một lỗi ở nhiều chỗ.
+
+## Câu hỏi thường gặp
+
+### Làm thế nào để tạo bảng trong Markdown?
+
+Viết một hàng tiêu đề với các ô ngăn cách bằng dấu gạch đứng, tiếp theo là một hàng dấu gạch nối có cùng số ô, rồi đến các hàng dữ liệu. Thêm dấu hai chấm vào hàng gạch nối để căn lề cột trái, giữa hoặc phải.
+
+### Markdown và GitHub Flavored Markdown khác nhau thế nào?
+
+GitHub Flavored Markdown được xây dựng trên CommonMark và bổ sung bảng, danh sách công việc, gạch ngang chữ, liên kết tự động và bộ lọc đối với một số thẻ HTML thô, nên cùng một văn bản có thể hiển thị khác nhau giữa hai loại. Trên trang web của mình, GitHub còn hỗ trợ thêm một số tính năng như chú thích cuối trang và hộp cảnh báo, vốn không thuộc đặc tả GFM.
+
+### Làm sao xuống dòng trong Markdown mà không tạo đoạn văn mới?
+
+Kết thúc dòng bằng dấu gạch chéo ngược hoặc hai khoảng trắng. Còn nếu để một dòng trống giữa các dòng thì sẽ bắt đầu đoạn văn mới.
+
+### Vì sao bảng Markdown của tôi không hiển thị?
+
+Thường là do hàng tiêu đề và hàng gạch nối có số ô khác nhau, hoặc không có dòng trống trước bảng. Dấu gạch đứng chưa được escape bên trong ô cũng có thể làm tách cột.
+
+### Làm sao xem trước tệp Markdown mà không cần cài đặt gì?
+
+Mở một công cụ xem Markdown chạy trên trình duyệt, dán văn bản hoặc thả tệp .md vào rồi đọc kết quả đã định dạng. Trong Quick Web Notepad, Alt+M (⌥M trên Mac) chuyển qua lại giữa văn bản và bản xem trước.
+
+## Nguồn
+
+- [GitHub Docs: Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [GitHub Docs: Organizing information with tables](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
+- [GitHub Docs: Creating and highlighting code blocks](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks)
+- [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
+- [CommonMark Spec 0.31.2](https://spec.commonmark.org/0.31.2/)

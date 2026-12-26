@@ -7,6 +7,13 @@
   <language>pt-BR</language>
   <atom:link href="https://quickwebnotepad.com/pt/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Sintaxe Markdown: guia rápido, tabelas GFM e blocos de código</title>
+    <link>https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/</link>
+    <guid>https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Guia rápido da sintaxe Markdown do dia a dia, com tabelas, listas de tarefas e blocos de código do GFM, os erros que quebram a formatação e como pré-visualizar.</description>
+  </item>
+  <item>
     <title>Como escrever um arquivo AGENTS.md que os agentes seguem</title>
     <link>https://quickwebnotepad.com/pt/blog/como-escrever-arquivo-agents-md/</link>
     <guid>https://quickwebnotepad.com/pt/blog/como-escrever-arquivo-agents-md/</guid>

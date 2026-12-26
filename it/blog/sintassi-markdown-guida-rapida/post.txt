@@ -1,0 +1,152 @@
+# Sintassi Markdown: guida rapida, tabelle GFM e blocchi di codice
+
+> La sintassi Markdown di tutti i giorni, le tabelle GFM, gli elenchi di attività e i blocchi di codice, gli errori che li compromettono e come vedere l'anteprima.
+
+A cura del team di Quick Web Notepad · 2026-12-26 · https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/
+
+Gran parte di Markdown si riduce a circa una dozzina di segni: `#` per i titoli, `**` per il grassetto, `-` per gli elenchi, `[text](https://example.com)` per i link e tre backtick per il codice. GitHub Flavored Markdown (GFM) aggiunge tabelle, elenchi di attività, testo barrato e link automatici. Lascia una riga vuota tra un blocco e l'altro e controlla l'anteprima prima di pubblicare.
+
+## Sintassi Markdown di base
+
+| Cosa vuoi ottenere | Scrivi così | Nota |
+| :--- | :--- | :--- |
+| Titolo | da `# Title` fino a `###### Title` | Metti uno spazio dopo i segni `#` |
+| Grassetto | `**bold**` o `__bold__` | |
+| Corsivo | `*italic*` o `_italic_` | |
+| Grassetto e corsivo | `***both***` | |
+| Testo barrato | `~~deleted~~` | Solo GFM |
+| Codice in linea | `` `code` `` | Backtick singoli |
+| Link | `[link text](https://example.com)` | |
+| Immagine | `![alt text](https://example.com/image.png)` | Il testo alternativo va tra le parentesi quadre |
+| Elenco puntato | `- item` | Vanno bene anche `*` e `+` |
+| Elenco numerato | `1. item` | |
+| Citazione | `> quoted text` | |
+| Linea orizzontale | `---` da solo su una riga | Lascia una riga vuota sopra |
+| Interruzione di riga (a capo) | Termina la riga con `\` o con due spazi | |
+| Carattere letterale | `\*` | La barra rovesciata (backslash) annulla l'effetto del segno |
+| Commento nascosto | `<!-- note -->` | Non compare nel testo formattato |
+
+Una riga vuota inizia un nuovo paragrafo. Per creare un link a un titolo della stessa pagina, usa `[text](#heading-name)`. Su GitHub l'ancora è il testo del titolo in minuscolo, con gli spazi trasformati in trattini e senza punteggiatura.
+
+## Tabelle in GitHub Flavored Markdown
+
+Una tabella GFM ha una riga di intestazione, una riga di separazione fatta di trattini e un numero qualsiasi di righe di dati. Le barre verticali separano le celle.
+
+```markdown
+| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+```
+
+I due punti nella riga di separazione impostano l'allineamento:
+
+| Separatore | Allineamento |
+| :--- | :--- |
+| `:---` | A sinistra |
+| `:---:` | Al centro |
+| `---:` | A destra |
+| `---` | Predefinito (di solito a sinistra) |
+
+Da queste regole dipende se la tabella viene visualizzata correttamente:
+
+- La riga di intestazione e quella di separazione devono avere lo stesso numero di celle. In caso contrario, ottieni testo semplice invece di una tabella.
+- GitHub richiede almeno tre trattini in ogni cella della riga di separazione.
+- Le righe di dati possono avere meno celle dell'intestazione: quelle mancanti restano vuote. Le celle in più vengono scartate.
+- Le barre verticali all'inizio e alla fine di ogni riga sono facoltative. Rendono però il sorgente più leggibile, quindi lasciale.
+- Nel sorgente non serve che le colonne siano allineate.
+- Su GitHub, metti una riga vuota prima della tabella, altrimenti non viene visualizzata.
+- La tabella finisce alla prima riga vuota.
+- Per mostrare una barra verticale in una cella, scrivi `\|`. Vale anche per il codice in linea all'interno di una cella.
+- Le celle possono contenere link, codice in linea, grassetto e corsivo.
+
+## Elenchi di attività, testo barrato e link automatici
+
+Un elemento di un elenco di attività (task list) è una normale voce di elenco che inizia con il marcatore di una casella di controllo:
+
+```markdown
+- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+```
+
+Uno spazio tra le parentesi quadre produce una casella vuota, mentre una `x` ne produce una spuntata. GitHub precisa che, se il testo di un'attività inizia con una parentesi, devi mettere una barra rovesciata prima della parentesi.
+
+Per barrare il testo, racchiudilo tra una o due tilde: `~~old price~~`. Con tre o più tilde non viene barrato nulla.
+
+GFM trasforma in link anche gli indirizzi web scritti così come sono. Un testo che inizia con `www.`, `http://` o `https://`, seguito da un dominio valido, diventa cliccabile, e la punteggiatura finale, come un punto o una virgola, resta fuori dal link.
+
+Alcune sintassi sono estensioni di GitHub che non fanno parte della specifica GFM, e il supporto varia da un renderer all'altro. Ne sono esempi le note a piè di pagina (`text[^1]` con `[^1]: the note` più in basso), gli avvisi (una citazione la cui prima riga è `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]` o `> [!CAUTION]`) e le menzioni `@username`. Verificali dove pubblicherai il testo.
+
+## Blocchi di codice delimitati
+
+Metti una riga con tre backtick prima e dopo il codice e, per attivare l'evidenziazione della sintassi, aggiungi il nome del linguaggio dopo il delimitatore di apertura:
+
+````markdown
+```python
+def greet(name):
+    return f"Hello, {name}"
+```
+````
+
+- Un delimitatore è formato da tre o più backtick oppure da tre o più tilde (`~~~`). Non puoi mescolare i due caratteri nello stesso delimitatore.
+- Il delimitatore di chiusura deve usare lo stesso carattere ed essere lungo almeno quanto quello di apertura.
+- Per mostrare un blocco che contiene tre backtick, racchiudilo tra quattro backtick, come nell'esempio qui sopra.
+- GitHub sceglie l'evidenziazione in base al nome del linguaggio (per esempio `python`, `javascript`, `json` o `bash`). Usa la libreria Linguist per associare il nome a un linguaggio.
+- Lascia una riga vuota prima e dopo il blocco. Il sorgente si legge meglio ed eviti sorprese.
+- Anche le righe rientrate di quattro spazi creano un blocco di codice, ma richiedono una riga vuota prima. I delimitatori si notano di più e supportano l'evidenziazione.
+
+## Errori comuni in Markdown
+
+- Nessuno spazio dopo `#`: `#Title` resta testo semplice. Scrivi `# Title`.
+- Aspettarsi che Invio mandi a capo: nei file `.md`, un singolo a capo unisce le due righe in un unico paragrafo. Per iniziare un nuovo paragrafo, usa una riga vuota. Per andare a capo all'interno di un paragrafo, termina la riga con `\` o con due spazi. La barra rovesciata è più sicura, perché gli spazi a fine riga sono invisibili ed è facile cancellarli per sbaglio. (Fanno eccezione issue, pull request e discussioni di GitHub: lì un singolo a capo compare come interruzione di riga.)
+- `---` subito sotto una riga di testo: trasforma la riga precedente in un titolo. Se vuoi una linea orizzontale, lascia una riga vuota sopra `---`.
+- Una tabella senza riga vuota prima, o con un numero di celle che non corrisponde: in entrambi i casi restano in vista le barre verticali, senza alcuna tabella.
+- Una barra verticale senza backslash dentro una cella: divide la cella in due. Scrivi `\|`.
+- Un blocco di codice non chiuso: se manca il delimitatore di chiusura, tutto ciò che segue quello di apertura diventa codice, fino alla fine del documento.
+- Trattini bassi e asterischi dentro le parole: `snake_case_name` resta com'è, perché `_` non crea enfasi all'interno di una parola. `*` invece sì, quindi in `file*name*` la parte «name» esce in corsivo. Se vuoi l'asterisco, scrivi `\*`.
+- Numerare a mano: in un elenco numerato conta solo il primo numero. `1.`, `1.`, `1.` diventa 1, 2, 3. Un elenco che inizia con un numero diverso da 1 non può interrompere un paragrafo, quindi metti una riga vuota prima.
+- Elenchi annidati che non si annidano: fai rientrare la voce figlia in modo che il suo marcatore si trovi sotto la prima lettera del testo della voce padre, quindi di due spazi sotto `- ` e di tre sotto `1. `.
+
+## Come vedere l'anteprima del Markdown mentre scrivi
+
+Con un'anteprima intercetti la maggior parte di questi errori prima che li vedano gli altri. In Quick Web Notepad scrivi in testo semplice e passi alla vista formattata con una sola scorciatoia da tastiera:
+
+1. Apri la [pagina del visualizzatore Markdown](https://quickwebnotepad.com/markdown-viewer/). Incolla il testo in una nota vuota, premi Ctrl+O (⌘O su Mac) per aprire un file `.md` oppure trascinane uno sulla pagina. Compare subito formattato.
+2. Premi Alt+M (⌥M su Mac) per tornare al testo e modificarlo.
+3. Premi di nuovo Alt+M (⌥M su Mac) per controllare il risultato. Ripeti tutte le volte che serve.
+4. Salva con Ctrl+S (⌘S su Mac). In Chrome, Edge e negli altri browser desktop basati su Chromium, quando salvi, le modifiche vengono scritte direttamente nel file che hai aperto, dopo che il browser ti ha chiesto l'autorizzazione. In Firefox e Safari viene scaricata una copia.
+
+La vista Markdown visualizza GitHub Flavored Markdown, compresi tabelle, elenchi di attività e blocchi di codice delimitati con evidenziazione. L'elaborazione avviene sul tuo dispositivo: il testo non viene caricato online e l'HTML viene sanificato prima di essere mostrato. Le immagini incorporate da altri siti vengono comunque caricate dal browser da quei siti.
+
+La vista formattata è di sola lettura, quindi le modifiche si fanno nella vista di testo. Non c'è l'esportazione in PDF o Word e nulla si sincronizza tra dispositivi. Per le estensioni di GitHub, come avvisi o note a piè di pagina, controlla il risultato finale direttamente su GitHub. La [pagina About](https://quickwebnotepad.com/about.html) elenca le altre scorciatoie, come Ctrl+F (⌘F su Mac) per trovare e sostituire, utile quando devi correggere lo stesso errore in molti punti.
+
+## Domande frequenti
+
+### Come si fa una tabella in Markdown?
+
+Scrivi una riga di intestazione con le celle separate da barre verticali, poi una riga di trattini con lo stesso numero di celle e infine le righe di dati. Aggiungi i due punti alla riga di trattini per allineare le colonne a sinistra, al centro o a destra.
+
+### Che differenza c'è tra Markdown e GitHub Flavored Markdown?
+
+GitHub Flavored Markdown si basa su CommonMark e aggiunge tabelle, elenchi di attività, testo barrato, link automatici e un filtro per alcuni tag HTML grezzi, quindi lo stesso testo può essere visualizzato in modo diverso nei due casi. Sul suo sito GitHub supporta anche funzioni extra, come note a piè di pagina e avvisi, che non fanno parte della specifica GFM.
+
+### Come si va a capo in Markdown senza iniziare un nuovo paragrafo?
+
+Termina la riga con una barra rovesciata (backslash) o con due spazi. Una riga vuota tra due righe, invece, inizia un nuovo paragrafo.
+
+### Perché la mia tabella Markdown non viene visualizzata?
+
+Di solito la riga di intestazione e quella dei trattini hanno un numero di celle diverso, oppure manca una riga vuota prima della tabella. Anche una barra verticale senza backslash dentro una cella può spezzare le colonne.
+
+### Come posso vedere l'anteprima di un file Markdown senza installare nulla?
+
+Apri un visualizzatore Markdown nel browser, incolla il testo o trascina il file .md e leggi il risultato formattato. In Quick Web Notepad, Alt+M (⌥M su Mac) ti fa passare dal testo all'anteprima e viceversa.
+
+## Fonti
+
+- [GitHub Docs: Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [GitHub Docs: Organizing information with tables](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
+- [GitHub Docs: Creating and highlighting code blocks](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks)
+- [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
+- [CommonMark Spec 0.31.2](https://spec.commonmark.org/0.31.2/)

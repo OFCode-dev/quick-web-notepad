@@ -92,7 +92,7 @@ Se una regola continua a essere violata, spostala fuori dal file. In [una discus
 
 Tu e l'agente vedete lo stesso file in modo diverso: l'agente riceve il testo grezzo, mentre i tuoi colleghi di solito lo vedono formattato. Guarda entrambe le versioni prima di fare il commit. Trascina AGENTS.md nel [visualizzatore Markdown](https://quickwebnotepad.com/markdown-viewer/) e premi **Alt+M** (**⌥M** su Mac) per passare dall'una all'altra. Un blocco di codice mai chiuso o un elenco che si è scomposto saltano subito all'occhio. Il file non viene inviato a nessun server.
 
-Se la formattazione non è quella che ti aspetti, il [cheat sheet di Markdown](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) illustra gli errori più comuni. I colleghi che non usano un editor di codice possono seguire la guida su [come aprire un file MD](https://quickwebnotepad.com/it/blog/come-aprire-file-md/).
+Se la formattazione non è quella che ti aspetti, il [cheat sheet di Markdown](https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/) illustra gli errori più comuni. I colleghi che non usano un editor di codice possono seguire la guida su [come aprire un file MD](https://quickwebnotepad.com/it/blog/come-aprire-file-md/).
 
 ## Domande frequenti
 

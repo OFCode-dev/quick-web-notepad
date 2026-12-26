@@ -92,7 +92,7 @@ Si une règle est sans cesse enfreinte, sortez-la du fichier. Dans [un fil de di
 
 L'agent et vous voyez le même fichier différemment : l'agent reçoit le texte brut, tandis que vos collègues le voient généralement mis en forme. Consultez les deux versions avant de faire un commit. Déposez AGENTS.md sur la [visionneuse Markdown](https://quickwebnotepad.com/markdown-viewer/) et appuyez sur **Alt+M** (**⌥M** sur Mac) pour passer de l'une à l'autre. Un bloc de code jamais fermé ou une liste disloquée saute immédiatement aux yeux. Le fichier n'est pas téléversé.
 
-Si la mise en forme semble incorrecte, l'[aide-mémoire Markdown](https://quickwebnotepad.com/blog/markdown-cheat-sheet/) passe en revue les erreurs courantes. Les collègues qui n'utilisent pas d'éditeur de code peuvent suivre le guide pour [ouvrir un fichier MD](https://quickwebnotepad.com/fr/blog/comment-ouvrir-un-fichier-md/).
+Si la mise en forme semble incorrecte, l'[aide-mémoire Markdown](https://quickwebnotepad.com/fr/blog/aide-memoire-syntaxe-markdown/) passe en revue les erreurs courantes. Les collègues qui n'utilisent pas d'éditeur de code peuvent suivre le guide pour [ouvrir un fichier MD](https://quickwebnotepad.com/fr/blog/comment-ouvrir-un-fichier-md/).
 
 ## Questions fréquentes
 

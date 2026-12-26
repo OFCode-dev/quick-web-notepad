@@ -1,0 +1,152 @@
+# Markdown Kullanımı: Söz Dizimi, GFM Tabloları ve Kod Blokları
+
+> Markdown kullanımı için kopya kâğıdı: temel söz dizimi, GFM tabloları, görev listeleri ve kod blokları, sık yapılan hatalar ve önizleme yöntemi.
+
+Quick Web Notepad ekibi · 2026-12-26 · https://quickwebnotepad.com/tr/blog/markdown-kullanimi/
+
+Markdown'ın büyük bölümü bir düzine kadar işaretten ibarettir: başlıklar için `#`, kalın yazı için `**`, listeler için `-`, bağlantılar için `[text](https://example.com)` ve kod için üç ters tırnak (backtick). GitHub Flavored Markdown (GFM) bunlara tabloları, görev listelerini, üstü çizili metni ve otomatik bağlantıları ekler. Bloklar arasında boş bir satır bırakın ve yayımlamadan önce sonucu önizleyin.
+
+## Temel Markdown söz dizimi
+
+| Ne istiyorsunuz? | Ne yazacaksınız? | Not |
+| :--- | :--- | :--- |
+| Başlık | `# Title` ile `###### Title` arası | `#` işaretlerinden sonra boşluk bırakın |
+| Kalın | `**bold**` veya `__bold__` | |
+| İtalik | `*italic*` veya `_italic_` | |
+| Kalın ve italik | `***both***` | |
+| Üstü çizili | `~~deleted~~` | Yalnızca GFM |
+| Satır içi kod | `` `code` `` | Tek ters tırnak |
+| Bağlantı | `[link text](https://example.com)` | |
+| Görsel | `![alt text](https://example.com/image.png)` | Alternatif metin köşeli parantezin içine yazılır |
+| Madde işaretli liste | `- item` | `*` ve `+` da kullanılabilir |
+| Numaralı liste | `1. item` | |
+| Alıntı bloğu | `> quoted text` | |
+| Yatay çizgi | Tek başına bir satırda `---` | Üstünde boş bir satır bırakın |
+| Satır sonu | Satırı `\` veya iki boşlukla bitirin | |
+| İşareti olduğu gibi gösterme | `\*` | Ters eğik çizgi, işaretin özel anlamını kaldırır |
+| Gizli yorum | `<!-- note -->` | İşlenmiş görünümde gösterilmez |
+
+Boş bir satır yeni bir paragraf başlatır. Aynı sayfadaki bir başlığa bağlantı vermek için `[text](#heading-name)` biçimini kullanın. GitHub'da bağlantının hedefi (çapa), başlığın küçük harfe çevrilmiş, boşlukları kısa çizgiye dönüştürülmüş ve noktalama işaretleri kaldırılmış hâlidir.
+
+## GitHub Flavored Markdown tabloları
+
+Bir GFM tablosu; bir başlık satırı, kısa çizgilerden oluşan bir ayırıcı satır ve istediğiniz sayıda veri satırından oluşur. Hücreler dikey çizgi (pipe) karakteriyle ayrılır.
+
+```markdown
+| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+```
+
+Ayırıcı satırdaki iki nokta işaretleri hizalamayı belirler:
+
+| Ayırıcı | Hizalama |
+| :--- | :--- |
+| `:---` | Sola |
+| `:---:` | Ortaya |
+| `---:` | Sağa |
+| `---` | Varsayılan (genellikle sola) |
+
+Bir tablonun görüntülenip görüntülenmeyeceğini şu kurallar belirler:
+
+- Başlık satırı ile ayırıcı satırdaki hücre sayısı aynı olmalıdır. Aksi takdirde tablo yerine düz metin görürsünüz.
+- GitHub, ayırıcı satırdaki her hücrede en az üç kısa çizgi ister.
+- Veri satırlarında başlıktakinden daha az hücre olabilir; eksik hücreler boş kalır. Fazla hücreler ise atılır.
+- Her satırın başındaki ve sonundaki dikey çizgiler isteğe bağlıdır. Kaynak metni daha okunaklı hâle getirdikleri için bunları kullanın.
+- Sütunların kaynak metinde hizalı olması gerekmez.
+- GitHub'da tablodan önce boş bir satır bırakın, yoksa tablo görüntülenmez.
+- Tablo ilk boş satırda biter.
+- Bir hücrede dikey çizgi karakterini göstermek için `\|` yazın. Bu, hücre içindeki satır içi kod için de geçerlidir.
+- Hücreler bağlantı, satır içi kod, kalın ve italik metin içerebilir.
+
+## Görev listeleri, üstü çizili metin ve otomatik bağlantılar
+
+Görev listesi öğesi, onay kutusu işaretiyle başlayan normal bir liste öğesidir:
+
+```markdown
+- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+```
+
+Köşeli parantezlerin arasına boşluk koyarsanız boş, `x` koyarsanız işaretli bir kutu elde edersiniz. GitHub, parantezle başlayan bir görev öğesinde parantezden önce ters eğik çizgi gerektiğini belirtir.
+
+Metnin üstünü çizmek için onu bir veya iki tilde işareti arasına alın: `~~old price~~`. Üç veya daha fazla tilde kullanırsanız metnin üstü çizilmez.
+
+GFM, yalın web adreslerini de bağlantıya dönüştürür. `www.`, `http://` veya `https://` ile başlayıp geçerli bir alan adıyla devam eden metin tıklanabilir hâle gelir; sondaki nokta veya virgül gibi noktalama işaretleri bağlantının dışında kalır.
+
+Bazı söz dizimleri, GFM belirtiminde yer almayan GitHub genişletmeleridir ve Markdown işleyicilerinin bunlara desteği değişir. Dipnotlar (`text[^1]` ve daha aşağıda `[^1]: the note`), uyarı kutuları (ilk satırı `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]` veya `> [!CAUTION]` olan bir alıntı bloğu) ve `@username` biçiminde kullanıcı etiketleme bunlara örnektir. Bunları metninizin yayımlanacağı yerde kontrol edin.
+
+## Sınırlandırılmış kod blokları (fenced code)
+
+Kodun öncesine ve sonrasına üç ters tırnaktan oluşan birer satır (sınırlandırıcı) koyun. Söz dizimi vurgulamayı açmak için açılış sınırlandırıcısının ardına dilin adını ekleyin:
+
+````markdown
+```python
+def greet(name):
+    return f"Hello, {name}"
+```
+````
+
+- Sınırlandırıcı, üç veya daha fazla ters tırnaktan ya da üç veya daha fazla tilde (`~~~`) işaretinden oluşur. Aynı sınırlandırıcıda ikisini karıştıramazsınız.
+- Kapanış sınırlandırıcısında aynı karakter kullanılmalı ve bu sınırlandırıcı en az açılış sınırlandırıcısı kadar uzun olmalıdır.
+- İçinde üç ters tırnak bulunan bir bloğu göstermek için, yukarıdaki örnekte olduğu gibi onu dört ters tırnak arasına alın.
+- GitHub, vurgulamayı dil adına göre seçer (örneğin `python`, `javascript`, `json` veya `bash`). Bu adı bir dille eşleştirmek için kendi Linguist kitaplığını kullanır.
+- Bloktan önce ve sonra boş bir satır bırakın. Böylece kaynak metin daha kolay okunur ve sürprizlerle karşılaşmazsınız.
+- Dört boşlukla girintilenen satırlar da kod bloğu oluşturur, ancak öncesinde boş bir satır gerekir. Sınırlandırıcılar ise daha kolay fark edilir ve söz dizimi vurgulamayı destekler.
+
+## Sık yapılan Markdown hataları
+
+- `#` işaretinden sonra boşluk bırakmamak: `#Title` düz metin olarak kalır. `# Title` yazın.
+- Enter tuşunun satırı böleceğini sanmak: `.md` dosyalarında tek bir satır sonu, iki satırı aynı paragrafta birleştirir. Yeni paragraf için boş bir satır bırakın. Paragraf içinde alt satıra geçmek için satırı `\` veya iki boşlukla bitirin. Ters eğik çizgi daha güvenlidir, çünkü satır sonundaki boşluklar görünmez ve yanlışlıkla kolayca silinebilir. (GitHub'daki issue, pull request ve discussions bölümleri bir istisnadır: Buralarda tek bir satır sonu da alt satıra geçiş olarak görünür.)
+- Bir metin satırının hemen altına `---` yazmak: Üstteki satır başlığa dönüşür. Yatay çizgi istiyorsanız `---` işaretinin üstünde boş bir satır bırakın.
+- Tablodan önce boş satır bırakmamak veya hücre sayılarını tutturamamak: Her iki durumda da tablo, ham dikey çizgiler olarak kalır.
+- Hücre içindeki dikey çizgiyi ters eğik çizgisiz yazmak: Çizgi hücreyi ikiye böler. `\|` yazın.
+- Kod bloğunu kapatmamak: Kapanış sınırlandırıcısı eksikse açılış sınırlandırıcısından sonraki her şey, belgenin sonuna kadar koda dönüşür.
+- Sözcük içindeki alt çizgiler ve yıldızlar: `snake_case_name` olduğu gibi kalır, çünkü `_` sözcük içinde vurgu oluşturmaz. `*` ise oluşturur; bu yüzden `file*name*` yazdığınızda "name" italik görünür. Yıldızın görünmesini istiyorsanız `\*` yazın.
+- Numaraları elle vermek: Sıralı listede yalnızca ilk numara dikkate alınır. `1.`, `1.`, `1.` yazımı 1, 2, 3 olarak görüntülenir. 1'den farklı bir sayıyla başlayan liste bir paragrafı bölemez; bu yüzden önüne boş bir satır koyun.
+- İç içe geçmeyen alt listeler: Alt öğeyi, işareti üst öğe metninin ilk harfinin altına gelecek şekilde girintileyin: `- ` altında iki, `1. ` altında üç boşluk.
+
+## Yazarken Markdown nasıl önizlenir?
+
+Önizleme, bu hataların çoğunu başkaları görmeden yakalamanızı sağlar. Quick Web Notepad'de düz metni yazar, tek bir kısayolla biçimlendirilmiş görünüme geçersiniz:
+
+1. [Markdown görüntüleyici sayfasını](https://quickwebnotepad.com/markdown-viewer/) açın. Boş bir nota metin yapıştırın, bir `.md` dosyası açmak için Ctrl+O (Mac'te ⌘O) tuşlarına basın veya dosyayı sayfaya sürükleyip bırakın. İçerik hemen biçimlendirilmiş olarak görünür.
+2. Metne dönüp düzenlemek için Alt+M (Mac'te ⌥M) tuşlarına basın.
+3. Sonucu kontrol etmek için Alt+M (Mac'te ⌥M) tuşlarına yeniden basın. Bunu istediğiniz kadar tekrarlayabilirsiniz.
+4. Ctrl+S (Mac'te ⌘S) ile kaydedin. Chrome, Edge ve diğer Chromium tabanlı masaüstü tarayıcılarında kaydetme işlemi, tarayıcı izin istedikten sonra açtığınız dosyanın üzerine yazar. Firefox ve Safari'de ise bir kopya indirilir.
+
+Markdown görünümü; tablolar, görev listeleri ve söz dizimi vurgulamalı kod blokları dâhil GitHub Flavored Markdown'ı işler. İşlem cihazınızda yapılır: Metin karşıya yüklenmez ve HTML, görüntülenmeden önce zararlı içerikten arındırılır. Başka sitelerden gömülen görseller ise yine tarayıcınız tarafından o sitelerden yüklenir.
+
+Biçimlendirilmiş görünüm salt okunurdur; düzenlemeyi metin görünümünde yaparsınız. PDF veya Word'e dışa aktarma yoktur ve cihazlar arasında hiçbir şey eşitlenmez. Uyarı kutuları veya dipnotlar gibi GitHub genişletmelerinde son hâli doğrudan GitHub'da kontrol edin. [Hakkında sayfası](https://quickwebnotepad.com/about.html), bul ve değiştir için Ctrl+F (Mac'te ⌘F) gibi diğer kısayolları listeler; bu kısayol, aynı hatayı birçok yerde düzeltmeniz gerektiğinde işinize yarar.
+
+## Sık sorulan sorular
+
+### Markdown'da tablo nasıl oluşturulur?
+
+Önce hücreleri dikey çizgilerle ayrılmış bir başlık satırı, ardından aynı sayıda hücreye sahip bir kısa çizgi satırı, sonra da veri satırlarınızı yazın. Sütunları sola, ortaya veya sağa hizalamak için kısa çizgi satırına iki nokta ekleyin.
+
+### Markdown ile GitHub Flavored Markdown arasındaki fark nedir?
+
+GitHub Flavored Markdown, CommonMark'ı temel alır; tabloları, görev listelerini, üstü çizili metni ve otomatik bağlantıları ekler, ayrıca bazı ham HTML etiketleri için bir filtre getirir. Bu nedenle aynı metin ikisinde farklı görüntülenebilir. GitHub, kendi sitesinde dipnotlar ve uyarı kutuları gibi GFM belirtiminde yer almayan ek özellikleri de destekler.
+
+### Markdown'da yeni paragraf başlatmadan satır sonu nasıl eklenir?
+
+Satırı ters eğik çizgiyle veya iki boşlukla bitirin. Satırların arasında boş bir satır bırakmak ise yeni bir paragraf başlatır.
+
+### Markdown tablom neden görüntülenmiyor?
+
+Genellikle başlık satırı ile kısa çizgi satırındaki hücre sayıları farklıdır veya tablodan önce boş satır yoktur. Hücre içinde ters eğik çizgisiz yazılan bir dikey çizgi de sütunları bölebilir.
+
+### Hiçbir uygulama yüklemeden bir Markdown dosyası nasıl önizlenir?
+
+Tarayıcıda çalışan bir Markdown görüntüleyici açın, metni yapıştırın veya .md dosyasını sürükleyip bırakın ve biçimlendirilmiş sonucu okuyun. Quick Web Notepad'de Alt+M (Mac'te ⌥M) metin ile önizleme arasında geçiş yapar.
+
+## Kaynaklar
+
+- [GitHub Docs: Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [GitHub Docs: Organizing information with tables](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
+- [GitHub Docs: Creating and highlighting code blocks](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks)
+- [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
+- [CommonMark Spec 0.31.2](https://spec.commonmark.org/0.31.2/)

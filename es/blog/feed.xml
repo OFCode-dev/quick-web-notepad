@@ -7,6 +7,13 @@
   <language>es</language>
   <atom:link href="https://quickwebnotepad.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Chuleta de Markdown: sintaxis, tablas GFM y bloques de código</title>
+    <link>https://quickwebnotepad.com/es/blog/chuleta-markdown/</link>
+    <guid>https://quickwebnotepad.com/es/blog/chuleta-markdown/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>La sintaxis Markdown de cada día, además de tablas, listas de tareas y bloques de código delimitados de GFM, los errores que los rompen y cómo ver la vista previa.</description>
+  </item>
+  <item>
     <title>Cómo abrir un archivo MD y leerlo con formato</title>
     <link>https://quickwebnotepad.com/es/blog/como-abrir-archivo-md/</link>
     <guid>https://quickwebnotepad.com/es/blog/como-abrir-archivo-md/</guid>

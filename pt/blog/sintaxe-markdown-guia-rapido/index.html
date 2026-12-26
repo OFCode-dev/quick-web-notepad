@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sintaxe Markdown: guia rápido, tabelas GFM e blocos de código | Quick Web Notepad</title>
+  <meta name="description" content="Guia rápido da sintaxe Markdown do dia a dia, com tabelas, listas de tarefas e blocos de código do GFM, os erros que quebram a formatação e como pré-visualizar.">
+  <link rel="canonical" href="https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/cheat-sheet-markdown/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/markdown-spickzettel/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/chuleta-markdown/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/aide-memoire-syntaxe-markdown/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/markdown-sciaga-skladnia/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/cu-phap-markdown/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/markdown-kullanimi/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/shpargalka-po-markdown-sintaksis/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/dalil-markdown-almukhtasar/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/markdown-cheat-sheet-hindi/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/markdown-kihou-ichiran/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/markdown-munbeop-jeongni/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/markdown-cheat-sheet/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/post.txt">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/">
+  <meta property="og:title" content="Sintaxe Markdown: guia rápido, tabelas GFM e blocos de código | Quick Web Notepad">
+  <meta property="og:description" content="Guia rápido da sintaxe Markdown do dia a dia, com tabelas, listas de tarefas e blocos de código do GFM, os erros que quebram a formatação e como pré-visualizar.">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/pt/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/#post","headline":"Sintaxe Markdown: guia rápido, tabelas GFM e blocos de código","description":"Guia rápido da sintaxe Markdown do dia a dia, com tabelas, listas de tarefas e blocos de código do GFM, os erros que quebram a formatação e como pré-visualizar.","image":["https://quickwebnotepad.com/blog/img/markdown-cheat-sheet.jpg","https://quickwebnotepad.com/blog/img/og/markdown-cheat-sheet.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"pt-BR","url":"https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/","mainEntityOfPage":"https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/markdown-cheat-sheet/#post"},"keywords":"sintaxe markdown, guia rápido de markdown, pré-visualizar markdown, tabela markdown github, lista de tarefas markdown, bloco de código markdown","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/pt/blog/#blog","url":"https://quickwebnotepad.com/pt/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/pt/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://quickwebnotepad.com/pt/blog/"},{"@type":"ListItem","position":3,"name":"Sintaxe Markdown: guia rápido, tabelas GFM e blocos de código","item":"https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/pt/blog/sintaxe-markdown-guia-rapido/#faq","mainEntity":[{"@type":"Question","name":"Como fazer uma tabela em Markdown?","acceptedAnswer":{"@type":"Answer","text":"Escreva uma linha de cabeçalho com as células separadas por barras verticais, depois uma linha de hifens com o mesmo número de células e, em seguida, as linhas de dados. Adicione dois-pontos à linha de hifens para alinhar as colunas à esquerda, ao centro ou à direita."}},{"@type":"Question","name":"Qual é a diferença entre Markdown e GitHub Flavored Markdown?","acceptedAnswer":{"@type":"Answer","text":"O GitHub Flavored Markdown parte do CommonMark e acrescenta tabelas, listas de tarefas, texto tachado, links automáticos e um filtro para algumas tags HTML brutas, por isso o mesmo texto pode ser renderizado de formas diferentes em cada um. O GitHub também oferece em seu site recursos extras, como notas de rodapé e alertas, que não fazem parte da especificação GFM."}},{"@type":"Question","name":"Como quebrar linha no Markdown sem começar um novo parágrafo?","acceptedAnswer":{"@type":"Answer","text":"Termine a linha com uma barra invertida ou com dois espaços. Já uma linha em branco entre duas linhas começa um novo parágrafo."}},{"@type":"Question","name":"Por que minha tabela em Markdown não aparece formatada?","acceptedAnswer":{"@type":"Answer","text":"Em geral, a linha de cabeçalho e a linha de hifens têm números diferentes de células, ou falta uma linha em branco antes da tabela. Uma barra vertical sem escape dentro de uma célula também pode dividir as colunas."}},{"@type":"Question","name":"Como visualizar um arquivo Markdown sem instalar nada?","acceptedAnswer":{"@type":"Answer","text":"Abra um visualizador de Markdown no navegador, cole o texto ou arraste e solte o arquivo .md e leia o resultado formatado. No Quick Web Notepad, Alt+M (⌥M no Mac) alterna entre o texto e a pré-visualização."}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/pt/blog/">← Blog</a>
+    <article>
+      <h1>Sintaxe Markdown: guia rápido, tabelas GFM e blocos de código</h1>
+      <p class="meta">Publicado em <time datetime="2026-12-26">26 de dezembro de 2026</time> · 8 min de leitura<br>Pela equipe do Quick Web Notepad · Original: <a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>Outros idiomas</summary>
+        <ul class="langs">
+          <li><a href="/blog/markdown-cheat-sheet/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/cheat-sheet-markdown/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/markdown-spickzettel/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/chuleta-markdown/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/aide-memoire-syntaxe-markdown/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/sintassi-markdown-guida-rapida/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/markdown-sciaga-skladnia/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/vi/blog/cu-phap-markdown/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/tr/blog/markdown-kullanimi/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/shpargalka-po-markdown-sintaksis/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/dalil-markdown-almukhtasar/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/markdown-cheat-sheet-hindi/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/withi-khian-markdown-cheat-sheet/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/zh/blog/markdown-yufa-suchabiao/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ja/blog/markdown-kihou-ichiran/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/markdown-munbeop-jeongni/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/markdown-cheat-sheet.jpg" width="1376" height="768" alt="Ilustração em estilo flat de um caderno, um cartão quadriculado, caixas de seleção e um lápis sobre uma mesa." decoding="async" fetchpriority="high">
+<p>Quase tudo em Markdown se resume a uma dúzia de marcações: <code>#</code> para títulos, <code>**</code> para negrito, <code>-</code> para listas, <code>[text](https://example.com)</code> para links e três crases para código. O GitHub Flavored Markdown (GFM) acrescenta tabelas, listas de tarefas, texto tachado e links automáticos. Deixe uma linha em branco entre os blocos e pré-visualize o resultado antes de publicar.</p>
+<h2 id="sintaxe-basica-do-markdown">Sintaxe básica do Markdown</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">O que você quer</th>
+<th align="left">Digite isto</th>
+<th align="left">Observação</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Título</td>
+<td align="left"><code># Title</code> até <code>###### Title</code></td>
+<td align="left">Coloque um espaço depois dos sinais <code>#</code></td>
+</tr>
+<tr>
+<td align="left">Negrito</td>
+<td align="left"><code>**bold**</code> ou <code>__bold__</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Itálico</td>
+<td align="left"><code>*italic*</code> ou <code>_italic_</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Negrito e itálico</td>
+<td align="left"><code>***both***</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Tachado</td>
+<td align="left"><code>~~deleted~~</code></td>
+<td align="left">Só no GFM</td>
+</tr>
+<tr>
+<td align="left">Código inline</td>
+<td align="left"><code>`code`</code></td>
+<td align="left">Uma crase de cada lado</td>
+</tr>
+<tr>
+<td align="left">Link</td>
+<td align="left"><code>[link text](https://example.com)</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Imagem</td>
+<td align="left"><code>![alt text](https://example.com/image.png)</code></td>
+<td align="left">O texto alternativo vai entre os colchetes</td>
+</tr>
+<tr>
+<td align="left">Lista com marcadores</td>
+<td align="left"><code>- item</code></td>
+<td align="left"><code>*</code> e <code>+</code> também funcionam</td>
+</tr>
+<tr>
+<td align="left">Lista numerada</td>
+<td align="left"><code>1. item</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Citação</td>
+<td align="left"><code>&gt; quoted text</code></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Linha horizontal</td>
+<td align="left"><code>---</code> sozinho em uma linha</td>
+<td align="left">Deixe uma linha em branco acima</td>
+</tr>
+<tr>
+<td align="left">Quebra de linha</td>
+<td align="left">Termine a linha com <code>\</code> ou dois espaços</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Caractere literal</td>
+<td align="left"><code>\*</code></td>
+<td align="left">A barra invertida escapa a marcação</td>
+</tr>
+<tr>
+<td align="left">Comentário oculto</td>
+<td align="left"><code>&lt;!-- note --&gt;</code></td>
+<td align="left">Não aparece no resultado renderizado</td>
+</tr>
+</tbody></table>
+</div><p>Uma linha em branco começa um novo parágrafo. Para criar um link para um título da mesma página, use <code>[text](#heading-name)</code>. No GitHub, a âncora é o texto do título em letras minúsculas, com os espaços trocados por hifens e sem a pontuação.</p>
+<h2 id="tabelas-no-github-flavored-markdown">Tabelas no GitHub Flavored Markdown</h2>
+<p>Uma tabela GFM tem uma linha de cabeçalho, uma linha delimitadora feita de hifens e quantas linhas de dados você quiser. Barras verticais (pipes) separam as células.</p>
+<pre><code class="language-markdown">| Item     | Qty | Price  |
+| :------- | :-: | -----: |
+| Notebook |  2  |  $4.50 |
+| Pen      | 10  |  $0.80 |
+</code></pre>
+<p>Os dois-pontos na linha delimitadora definem o alinhamento:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th align="left">Delimitador</th>
+<th align="left">Alinhamento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>:---</code></td>
+<td align="left">Esquerda</td>
+</tr>
+<tr>
+<td align="left"><code>:---:</code></td>
+<td align="left">Centro</td>
+</tr>
+<tr>
+<td align="left"><code>---:</code></td>
+<td align="left">Direita</td>
+</tr>
+<tr>
+<td align="left"><code>---</code></td>
+<td align="left">Padrão (geralmente à esquerda)</td>
+</tr>
+</tbody></table>
+</div><p>Estas regras decidem se a tabela será renderizada:</p>
+<ul>
+<li>A linha de cabeçalho e a linha delimitadora precisam ter o mesmo número de células. Caso contrário, aparece texto simples em vez de uma tabela.</li>
+<li>O GitHub pede pelo menos três hifens em cada célula delimitadora.</li>
+<li>As linhas de dados podem ter menos células que o cabeçalho, e as que faltam ficam vazias. Células a mais são descartadas.</li>
+<li>As barras verticais no início e no fim de cada linha são opcionais. Elas facilitam a leitura do código-fonte, então vale a pena mantê-las.</li>
+<li>As colunas não precisam estar alinhadas no código-fonte.</li>
+<li>No GitHub, coloque uma linha em branco antes da tabela, senão ela não é renderizada.</li>
+<li>A tabela termina na primeira linha em branco.</li>
+<li>Para mostrar uma barra vertical literal em uma célula, escreva <code>\|</code>. Isso vale também para o código inline dentro de uma célula.</li>
+<li>As células aceitam links, código inline, negrito e itálico.</li>
+</ul>
+<h2 id="listas-de-tarefas-texto-tachado-e-links-automaticos">Listas de tarefas, texto tachado e links automáticos</h2>
+<p>Uma lista de tarefas é feita de itens de lista comuns que começam com um marcador de caixa de seleção:</p>
+<pre><code class="language-markdown">- [x] Write the README
+- [ ] Add screenshots
+- [ ] Publish the release
+</code></pre>
+<p>Um espaço entre os colchetes cria uma caixa vazia, e um <code>x</code> cria uma caixa marcada. O GitHub avisa que, se um item de tarefa começar com parêntese, é preciso colocar uma barra invertida antes do parêntese.</p>
+<p>Para tachar um texto, envolva-o com um ou dois sinais de til: <code>~~old price~~</code>. Com três ou mais, nada é tachado.</p>
+<p>O GFM também transforma em links os endereços da Web digitados soltos no texto. Um trecho que começa com <code>www.</code>, <code>http://</code> ou <code>https://</code> seguido de um domínio válido fica clicável, e a pontuação no final, como ponto ou vírgula, fica fora do link.</p>
+<p>Alguns recursos de sintaxe são extensões do GitHub que não estão na especificação GFM, e o suporte varia de um renderizador para outro. É o caso das notas de rodapé (<code>text[^1]</code>, com <code>[^1]: the note</code> mais abaixo), dos alertas (uma citação cuja primeira linha é <code>&gt; [!NOTE]</code>, <code>&gt; [!TIP]</code>, <code>&gt; [!IMPORTANT]</code>, <code>&gt; [!WARNING]</code> ou <code>&gt; [!CAUTION]</code>) e das menções <code>@username</code>. Confira esses recursos no lugar onde o texto será publicado.</p>
+<h2 id="blocos-de-codigo-delimitados">Blocos de código delimitados</h2>
+<p>Coloque uma linha com três crases antes e outra depois do código. Para ativar o realce de sintaxe, acrescente o nome da linguagem depois do delimitador de abertura:</p>
+<pre><code class="language-markdown">```python
+def greet(name):
+    return f&quot;Hello, {name}&quot;
+```
+</code></pre>
+<ul>
+<li>Um delimitador é formado por três ou mais crases ou por três ou mais sinais de til (<code>~~~</code>). Não dá para misturar os dois no mesmo delimitador.</li>
+<li>O delimitador de fechamento precisa usar o mesmo caractere e ser pelo menos tão longo quanto o de abertura.</li>
+<li>Para mostrar um bloco que contém três crases, envolva-o em quatro crases, como no exemplo acima.</li>
+<li>O GitHub escolhe o realce pelo nome da linguagem (por exemplo, <code>python</code>, <code>javascript</code>, <code>json</code> ou <code>bash</code>). Ele usa a biblioteca Linguist para associar o nome a uma linguagem.</li>
+<li>Deixe uma linha em branco antes e depois do bloco. Isso facilita a leitura do código-fonte e evita surpresas.</li>
+<li>Linhas recuadas com quatro espaços também formam um bloco de código, mas precisam de uma linha em branco antes. Os delimitadores são mais fáceis de identificar e permitem o realce de sintaxe.</li>
+</ul>
+<h2 id="erros-comuns-em-markdown">Erros comuns em Markdown</h2>
+<ul>
+<li>Falta de espaço depois de <code>#</code>: <code>#Title</code> continua sendo texto simples. Escreva <code># Title</code>.</li>
+<li>Esperar que o Enter quebre a linha: em arquivos <code>.md</code>, uma quebra de linha simples junta as duas linhas em um só parágrafo. Use uma linha em branco para começar um novo parágrafo. Para quebrar a linha dentro de um parágrafo, termine-a com <code>\</code> ou dois espaços. A barra invertida é mais segura, porque espaços no fim da linha são invisíveis e fáceis de apagar sem querer. (Issues, pull requests e discussões do GitHub são uma exceção: neles, uma quebra de linha simples já aparece como quebra.)</li>
+<li><code>---</code> logo abaixo de uma linha de texto: isso transforma a linha de cima em título. Se você quer uma linha horizontal, deixe uma linha em branco acima de <code>---</code>.</li>
+<li>Tabela sem linha em branco antes ou com número de células diferente: nos dois casos, a tabela fica como um monte de barras verticais soltas.</li>
+<li>Barra vertical sem escape dentro de uma célula: ela divide a célula em duas. Escreva <code>\|</code>.</li>
+<li>Bloco de código sem fechamento: se faltar o delimitador de fechamento, tudo o que vem depois do de abertura vira código, até o fim do documento.</li>
+<li>Underlines e asteriscos no meio de palavras: <code>snake_case_name</code> fica como está, porque <code>_</code> não cria ênfase dentro de uma palavra. Já <code>*</code> cria, então <code>file*name*</code> sai com &quot;name&quot; em itálico. Escape com <code>\*</code> se quiser mostrar o asterisco.</li>
+<li>Numeração feita à mão: só o primeiro número de uma lista ordenada conta. <code>1.</code>, <code>1.</code>, <code>1.</code> é renderizado como 1, 2, 3. Uma lista que começa com qualquer número diferente de 1 não pode interromper um parágrafo, então coloque uma linha em branco antes dela.</li>
+<li>Listas aninhadas que não se aninham: recue o subitem de modo que o marcador dele fique embaixo da primeira letra do texto do item pai, ou seja, dois espaços sob <code>- </code> e três sob <code>1. </code>.</li>
+</ul>
+<h2 id="como-pre-visualizar-markdown-enquanto-escreve">Como pré-visualizar Markdown enquanto escreve</h2>
+<p>A pré-visualização pega a maioria desses erros antes que outra pessoa os veja. No Quick Web Notepad, você escreve em texto simples e passa para a visualização formatada com um atalho de teclado:</p>
+<ol>
+<li>Abra a <a href="/markdown-viewer/">página do visualizador de Markdown</a>. Cole um texto em uma nota vazia, pressione Ctrl+O (⌘O no Mac) para abrir um arquivo <code>.md</code> ou arraste um e solte na página. Ele já aparece formatado.</li>
+<li>Pressione Alt+M (⌥M no Mac) para voltar ao texto e editá-lo.</li>
+<li>Pressione Alt+M (⌥M no Mac) de novo para conferir o resultado. Repita quantas vezes precisar.</li>
+<li>Salve com Ctrl+S (⌘S no Mac). No Chrome, no Edge e em outros navegadores de computador baseados em Chromium, <strong>Salvar</strong> grava no próprio arquivo que você abriu, depois que o navegador pede permissão. No Firefox e no Safari, é baixada uma cópia.</li>
+</ol>
+<p>A visualização Markdown renderiza GitHub Flavored Markdown, incluindo tabelas, listas de tarefas e blocos de código delimitados com realce de sintaxe. Tudo é processado no seu dispositivo: o texto não é enviado a nenhum servidor, e o HTML é sanitizado antes de ser exibido. Já as imagens incorporadas de outros sites continuam sendo carregadas pelo navegador a partir desses sites.</p>
+<p>A visualização formatada é somente leitura, então a edição é feita na visualização de texto. Não há exportação para PDF ou Word, e nada é sincronizado entre dispositivos. Para extensões do GitHub, como alertas e notas de rodapé, confira o resultado final no próprio GitHub. A <a href="/pt/sobre.html">página Sobre</a> lista os outros atalhos, como Ctrl+F (⌘F no Mac) para localizar e substituir, que ajuda quando é preciso corrigir o mesmo erro em vários lugares.</p>
+      <aside class="try">
+        <p>Cole seu rascunho ou arraste e solte um arquivo .md para conferir tabelas, listas de tarefas e blocos de código antes de publicar.</p>
+        <p><a class="cta" href="/markdown-viewer/">Pré-visualize seu Markdown</a></p>
+      </aside>
+      <h2 id="faq">Perguntas frequentes</h2>
+      <h3>Como fazer uma tabela em Markdown?</h3>
+      <p>Escreva uma linha de cabeçalho com as células separadas por barras verticais, depois uma linha de hifens com o mesmo número de células e, em seguida, as linhas de dados. Adicione dois-pontos à linha de hifens para alinhar as colunas à esquerda, ao centro ou à direita.</p>
+      <h3>Qual é a diferença entre Markdown e GitHub Flavored Markdown?</h3>
+      <p>O GitHub Flavored Markdown parte do CommonMark e acrescenta tabelas, listas de tarefas, texto tachado, links automáticos e um filtro para algumas tags HTML brutas, por isso o mesmo texto pode ser renderizado de formas diferentes em cada um. O GitHub também oferece em seu site recursos extras, como notas de rodapé e alertas, que não fazem parte da especificação GFM.</p>
+      <h3>Como quebrar linha no Markdown sem começar um novo parágrafo?</h3>
+      <p>Termine a linha com uma barra invertida ou com dois espaços. Já uma linha em branco entre duas linhas começa um novo parágrafo.</p>
+      <h3>Por que minha tabela em Markdown não aparece formatada?</h3>
+      <p>Em geral, a linha de cabeçalho e a linha de hifens têm números diferentes de células, ou falta uma linha em branco antes da tabela. Uma barra vertical sem escape dentro de uma célula também pode dividir as colunas.</p>
+      <h3>Como visualizar um arquivo Markdown sem instalar nada?</h3>
+      <p>Abra um visualizador de Markdown no navegador, cole o texto ou arraste e solte o arquivo .md e leia o resultado formatado. No Quick Web Notepad, Alt+M (⌥M no Mac) alterna entre o texto e a pré-visualização.</p>
+      <h2 id="sources">Fontes</h2>
+      <ul class="sources">
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax" rel="noopener">GitHub Docs: sintaxe básica de escrita e formatação (em inglês)</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables" rel="noopener">GitHub Docs: como organizar informações em tabelas (em inglês)</a></li>
+        <li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks" rel="noopener">GitHub Docs: como criar e realçar blocos de código (em inglês)</a></li>
+        <li><a href="https://github.github.com/gfm/" rel="noopener">Especificação do GitHub Flavored Markdown (em inglês)</a></li>
+        <li><a href="https://spec.commonmark.org/0.31.2/" rel="noopener">Especificação CommonMark 0.31.2 (em inglês)</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/pt/">Bloco de notas</a>
+      <a href="/markdown-viewer/">Visualizador de Markdown</a>
+      <a href="/pt/blog/">Blog</a>
+      <a href="/pt/sobre.html">Sobre</a>
+      <a href="/privacy.html">Privacidade</a>
+    </nav>
+  </main>
+</body>
+</html>
