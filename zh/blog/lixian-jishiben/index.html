@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>离线记事本：没有网络也能写笔记 | Quick Web Notepad</title>
+  <meta name="description" content="用浏览器里的离线记事本，没网也能写笔记：联网加载一次即可，需要时可安装为应用，并了解刷新、关闭标签页或清除数据后哪些笔记还在。">
+  <link rel="canonical" href="https://quickwebnotepad.com/zh/blog/lixian-jishiben/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/offline-notepad/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/notepad-offline/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/offline-notizblock/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/bloc-de-notas-sin-conexion/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/bloc-notes-hors-ligne-sans-internet/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/blocco-note-offline/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/notatnik-offline/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/bloco-de-notas-offline/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/notepad-offline-ghi-chu-khong-can-mang/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/cevrimdisi-not-defteri/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/oflayn-bloknot-bez-interneta/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/mufakkira-bidun-internet/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/offline-notepad-bina-internet-ke-notes-kaise-likhen/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/notepad-offline/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/lixian-jishiben/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/ofurain-de-tsukaeru-memocho/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/offline-memojang/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/offline-notepad/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/zh/blog/lixian-jishiben/post.txt">
+  <meta property="article:published_time" content="2026-12-27">
+  <meta property="article:modified_time" content="2026-12-27">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://quickwebnotepad.com/zh/blog/lixian-jishiben/">
+  <meta property="og:title" content="离线记事本：没有网络也能写笔记 | Quick Web Notepad">
+  <meta property="og:description" content="用浏览器里的离线记事本，没网也能写笔记：联网加载一次即可，需要时可安装为应用，并了解刷新、关闭标签页或清除数据后哪些笔记还在。">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/offline-notepad.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/zh/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/zh/blog/lixian-jishiben/#post","headline":"离线记事本：没有网络也能写笔记","description":"用浏览器里的离线记事本，没网也能写笔记：联网加载一次即可，需要时可安装为应用，并了解刷新、关闭标签页或清除数据后哪些笔记还在。","image":["https://quickwebnotepad.com/blog/img/offline-notepad.jpg","https://quickwebnotepad.com/blog/img/og/offline-notepad.jpg"],"datePublished":"2026-12-27","dateModified":"2026-12-27","inLanguage":"zh-Hans","url":"https://quickwebnotepad.com/zh/blog/lixian-jishiben/","mainEntityOfPage":"https://quickwebnotepad.com/zh/blog/lixian-jishiben/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/offline-notepad/#post"},"keywords":"离线记事本, 可离线使用的记事本, 没有网络写笔记, PWA 记事本, 浏览器离线记事本","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/zh/blog/#blog","url":"https://quickwebnotepad.com/zh/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://quickwebnotepad.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"离线记事本：没有网络也能写笔记","item":"https://quickwebnotepad.com/zh/blog/lixian-jishiben/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/zh/blog/lixian-jishiben/#faq","mainEntity":[{"@type":"Question","name":"有能在浏览器里离线使用的记事本吗？","acceptedAnswer":{"@type":"Answer","text":"有。只要在某个浏览器里联网访问过 Quick Web Notepad，之后在这个浏览器中没有网络也能打开它。它免费，无需账号。"}},{"@type":"Question","name":"Web 应用必须安装后才能离线使用吗？","acceptedAnswer":{"@type":"Answer","text":"不必。访问网站时离线副本就已经存下来了，所以普通标签页也能用。安装后会多一个图标；在 iPhone 上，安装后的应用还不受 Safari 七天数据清理的限制。"}},{"@type":"Question","name":"重新联网后，离线写的笔记会同步吗？","acceptedAnswer":{"@type":"Answer","text":"Quick Web Notepad 不会同步。笔记留在你写它的浏览器里，需要自己保存成文件，再复制到其他设备。"}},{"@type":"Question","name":"可以在无痕模式下离线写笔记吗？","acceptedAnswer":{"@type":"Answer","text":"可以，但想保留的笔记不适合这么写。隐私会话结束时，存储的数据通常会被删除，所以关闭窗口前要先把文本保存成文件。"}},{"@type":"Question","name":"为什么我的离线记事本显示连接错误？","acceptedAnswer":{"@type":"Answer","text":"因为浏览器里没有这个网站的离线副本。可能是从未在该浏览器中联网打开过它，也可能是它的网站数据已被清除。重新联网，加载一次页面，然后再试。"}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/zh/blog/">← 博客</a>
+    <article>
+      <h1>离线记事本：没有网络也能写笔记</h1>
+      <p class="meta">发布于 <time datetime="2026-12-27">2026年12月27日</time> · 阅读约 8 分钟<br>Quick Web Notepad 团队 · 原文: <a href="/blog/offline-notepad/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>其他语言</summary>
+        <ul class="langs">
+          <li><a href="/blog/offline-notepad/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/notepad-offline/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/offline-notizblock/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/bloc-de-notas-sin-conexion/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/bloc-notes-hors-ligne-sans-internet/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/blocco-note-offline/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/notatnik-offline/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/bloco-de-notas-offline/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/notepad-offline-ghi-chu-khong-can-mang/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/tr/blog/cevrimdisi-not-defteri/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/oflayn-bloknot-bez-interneta/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/mufakkira-bidun-internet/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/offline-notepad-bina-internet-ke-notes-kaise-likhen/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/notepad-offline/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/ja/blog/ofurain-de-tsukaeru-memocho/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/offline-memojang/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/offline-notepad.jpg" width="1344" height="756" alt="飞机小桌板上放着记事本和铅笔，旁边是能看到云层的舷窗和一根拔下的网线" decoding="async" fetchpriority="high">
+<p>浏览器里的记事本只要在第一次打开时把自身所需的文件存到你的设备上，之后没有网络也能用。联网时加载一次页面，以后在飞机上、隧道里或断网期间，同一个网址照样打得开。笔记本身却没有这么稳妥：浏览器保存的文本可能随其他网站数据一起被删除，所以重要内容要保存成文件。</p>
+<h2 id="两分钟设置好离线记事本">两分钟设置好离线记事本</h2>
+<p>趁现在还有网络，先完成下面的设置。步骤以 <a href="/zh/">Quick Web Notepad</a> 为例，它免费、无需账号，首次访问后即可离线使用。</p>
+<ol>
+<li>在普通浏览器窗口中打开记事本，不要用无痕（隐私）窗口。</li>
+<li>等页面加载完成。</li>
+<li>打开飞行模式，或者断开 Wi-Fi 并拔掉网线。</li>
+<li>在新标签页中打开同一个网址，记事本应该能照常加载。</li>
+<li>输入一行文字，点击<strong>保存</strong>（或按 Ctrl+S，Mac 上为 ⌘S），确认可以保存文件。</li>
+<li>重新连接网络。</li>
+</ol>
+<p>打算用到的每个浏览器、每台设备，都要分别设置一遍。在笔记本电脑的 Chrome 里访问过，对手机上的 Safari 毫无作用。</p>
+<h2 id="为什么没有网络也能打开网页">为什么没有网络也能打开网页</h2>
+<p>记事本能离线打开，靠的是 Service Worker。这是浏览器为网站保留的一段脚本，运行在页面和网络之间。按照 MDN 的说法，它的<a href="https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers">工作方式类似代理服务器</a>：可以直接用自己缓存里的文件来响应请求。</p>
+<p>首次访问时，Service Worker 会把记事本需要的文件（如页面、样式和脚本）存下来。以后在没有网络的情况下打开这个网址，浏览器用的就是这些已存文件。</p>
+<p>实际使用时要注意：</p>
+<ul>
+<li>第一次访问必须联网，因为网站至少加载过一次后，才会存下内容。</li>
+<li>网站本身要支持离线。普通网页在离线时打开，只会显示连接错误。</li>
+<li>存下的副本可能被删除。清除该网站的数据后，需要再联网访问一次。</li>
+</ul>
+<p>离线记事本还必须能在你的设备上完成各项处理。Quick Web Notepad 没有后端，打字、查找和替换、Markdown 视图都在浏览器里运行。例外情况是嵌入了其他网站图片的 Markdown 笔记，因为浏览器必须向这些网站请求图片。</p>
+<h2 id="把记事本安装为应用">把记事本安装为应用</h2>
+<p>安装不是必需的。安装后记事本会有自己的图标，不用输入网址就能打开。这类 Web 应用通常称为渐进式 Web 应用（PWA）。</p>
+<p><strong>电脑版 Chrome</strong></p>
+<ol>
+<li>打开记事本。</li>
+<li>点击右上角的<strong>更多</strong>（三个点）。</li>
+<li>选择<strong>投放、保存和分享</strong>，再选择<strong>将网页安装为应用…</strong>。某些网站的地址栏中还会显示<strong>安装</strong>图标。</li>
+<li>按屏幕上的提示操作。</li>
+</ol>
+<p><strong>Android 版 Chrome</strong></p>
+<ol>
+<li>打开记事本，点按地址栏旁边的<strong>更多</strong>。</li>
+<li>点按<strong>安装并创建快捷方式</strong>，再点按<strong>安装</strong>。</li>
+<li>按屏幕上的提示操作。</li>
+</ol>
+<p>以上两套步骤都可以在 Google 关于<a href="https://support.google.com/chrome/answer/9658361?hl=en&amp;co=GENIE.Platform%3DDesktop">在 Chrome 中使用 Web 应用</a>的帮助页面上找到。</p>
+<p><strong>电脑版 Edge</strong></p>
+<ol>
+<li>打开记事本，点击<strong>设置及其他</strong>（三个点）。</li>
+<li>选择<strong>更多工具</strong>，再选择<strong>应用</strong>。</li>
+<li>选择<strong>将此站点安装为应用</strong>。</li>
+</ol>
+<p><strong>iPhone 上的 Safari</strong></p>
+<ol>
+<li>在 Safari 中打开记事本。</li>
+<li>轻点<strong>页面菜单</strong>按钮，再轻点<strong>共享</strong>。如果标签页布局设为“底部”或“顶部”，直接轻点<strong>共享</strong>按钮。</li>
+<li>轻点<strong>添加到主屏幕</strong>。</li>
+<li>开启<strong>作为网页 App 打开</strong>，然后轻点<strong>添加</strong>。</li>
+</ol>
+<p>Apple 的 iPhone 使用手册在<a href="https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios">将网站变成 App</a> 部分介绍了同样的步骤。</p>
+<p>在 iPhone 上，趁还连着网，先点开新图标一次。添加到主屏幕的网页 App，其网站数据与 Safari 分开存放，所以别指望在 Safari 里写的笔记会出现在其中。</p>
+<h2 id="哪些内容会保存-哪些不会">哪些内容会保存，哪些不会</h2>
+<p>“可离线使用”只表示记事本在没有网络时也能打开。笔记以后还在不在，取决于文本存在哪里。在 Quick Web Notepad 中，文本可能位于三个地方：</p>
+<ul>
+<li>打开的标签页。刷新页面后，当前文本仍会保留。新标签页是空白的。</li>
+<li><strong>最近</strong>菜单。已关闭标签页中的笔记保存在当前浏览器里，最多 30 条。超过一百万个字符的笔记不会保留，这项功能也可以关闭。</li>
+<li>设备上的文件。点击<strong>保存</strong>（或按 Ctrl+S，Mac 上为 ⌘S）时生成。</li>
+</ul>
+<div class="table"><table>
+<thead>
+<tr>
+<th>发生的情况</th>
+<th>浏览器保存的文本</th>
+<th>已保存的文件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>网络中断</td>
+<td>保留</td>
+<td>保留</td>
+</tr>
+<tr>
+<td>刷新标签页</td>
+<td>保留</td>
+<td>保留</td>
+</tr>
+<tr>
+<td>关闭标签页</td>
+<td>移入“最近”（除非你关闭了该功能）</td>
+<td>保留</td>
+</tr>
+<tr>
+<td>清除 Cookie 和网站数据</td>
+<td>删除</td>
+<td>保留</td>
+</tr>
+<tr>
+<td>关闭隐私窗口</td>
+<td>通常会删除</td>
+<td>保留</td>
+</tr>
+<tr>
+<td>换用另一台设备</td>
+<td>没有</td>
+<td>复制过去后可用</td>
+</tr>
+</tbody></table>
+</div><p>没有同步功能，也没有云端备份。重新联网不会把笔记发送到任何地方，所以在笔记本电脑上写的笔记不会出现在手机上。</p>
+<h2 id="浏览器什么时候会删除离线笔记">浏览器什么时候会删除离线笔记</h2>
+<p>有四种情况可能让笔记和记事本的离线副本一起被删除。</p>
+<p>第一种是清除网站数据。在 Chrome 中，<strong>删除浏览数据</strong>里的 <strong>Cookie 及其他网站数据</strong>选项包含 Web 应用使用的存储数据。想保留笔记，就不要勾选它。</p>
+<p>第二种是使用隐私窗口。在无痕模式或 InPrivate 模式下存储的数据，通常会在会话结束时删除。</p>
+<p>第三种是设备空间不足。默认情况下，浏览器存储采用“尽力而为”（best effort）模式。存储空间紧张时，浏览器可能从最久未使用的网站开始清除数据，而且会把该网站存储的内容全部删掉。具体规则见 MDN 的<a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria">存储配额和清理标准</a>指南。</p>
+<p>第四种是一段时间没有在 Safari 中使用该网站。开启阻止跨站跟踪后，如果你使用浏览器累计七天，期间一直没有与某个网站交互，Safari 就会删除由脚本创建的数据，其中包括本地存储（localStorage）和 Service Worker 的缓存。根据 WebKit 的<a href="https://webkit.org/tracking-prevention/">跟踪防护政策</a>，添加到主屏幕的网页 App 不受此限。如果你会在 iPhone 上离线记笔记，这是添加主屏幕图标的一个好理由。</p>
+<p>在 Windows、Mac 或 Linux 上卸载通过 Chrome 安装的应用时，其数据会保留，除非勾选了<strong>同时删除 Chrome 中的数据</strong>。</p>
+<h2 id="离线时如何保护好笔记">离线时如何保护好笔记</h2>
+<p>可以在浏览器里写，但重要的内容要保存到文件里。</p>
+<ol>
+<li>笔记一旦变得重要，就点击<strong>保存</strong>（或按 Ctrl+S，Mac 上为 ⌘S）。保存不需要网络。</li>
+<li>弄清你的浏览器如何保存。在 Chrome、Edge 和其他基于 Chromium 的桌面浏览器中，“保存”会在浏览器征得你同意后，直接写回你打开的文件。在 Firefox 和 Safari 中，每次保存都会下载一个副本，所以要到下载内容里找最新的那一份。如果用的是 iPhone 上的 Safari，请到“文件” App 的<strong>下载项</strong>文件夹里找。</li>
+<li>使用清晰的文件名。像 <code>2026-12-14-site-visit.txt</code> 这样的名称能按日期排序，以后也容易找到。</li>
+<li>不要把“最近”当作备份。误关标签页时它能帮上忙，但它同样存放在可能被清除的浏览器存储中。</li>
+<li>再留一份副本。重新联网后，把文件放进你平时用的备份里，或发送到另一台设备。</li>
+<li>出行前一天，在飞行模式下打开记事本试一试，这样发现问题还来得及解决。</li>
+</ol>
+<p>要接着写已保存的笔记，点击<strong>打开</strong>（或按 Ctrl+O，Mac 上为 ⌘O）并选择文件。在电脑上，也可以直接把文件拖放到页面上。两种方式都能离线使用。</p>
+<h2 id="什么情况下更适合用别的工具">什么情况下更适合用别的工具</h2>
+<p>浏览器记事本适合快速处理纯文本：会议记录、草稿、列表、代码片段，以及需要整理的文字。如果你需要在多台设备上使用同一份笔记、多人协同编辑，或者把带格式的文档导出为 PDF 或 Word，它就不合适了。这些功能 Quick Web Notepad 都没有。</p>
+<p>对于必须同步的笔记，请选用带账号的应用，并在出发前确认所需笔记可以离线访问。</p>
+      <aside class="try">
+        <p>趁联网时打开一次记事本，下次没网时就能直接用。</p>
+        <p><a class="cta" href="/">打开记事本</a></p>
+      </aside>
+      <h2 id="faq">常见问题</h2>
+      <h3>有能在浏览器里离线使用的记事本吗？</h3>
+      <p>有。只要在某个浏览器里联网访问过 Quick Web Notepad，之后在这个浏览器中没有网络也能打开它。它免费，无需账号。</p>
+      <h3>Web 应用必须安装后才能离线使用吗？</h3>
+      <p>不必。访问网站时离线副本就已经存下来了，所以普通标签页也能用。安装后会多一个图标；在 iPhone 上，安装后的应用还不受 Safari 七天数据清理的限制。</p>
+      <h3>重新联网后，离线写的笔记会同步吗？</h3>
+      <p>Quick Web Notepad 不会同步。笔记留在你写它的浏览器里，需要自己保存成文件，再复制到其他设备。</p>
+      <h3>可以在无痕模式下离线写笔记吗？</h3>
+      <p>可以，但想保留的笔记不适合这么写。隐私会话结束时，存储的数据通常会被删除，所以关闭窗口前要先把文本保存成文件。</p>
+      <h3>为什么我的离线记事本显示连接错误？</h3>
+      <p>因为浏览器里没有这个网站的离线副本。可能是从未在该浏览器中联网打开过它，也可能是它的网站数据已被清除。重新联网，加载一次页面，然后再试。</p>
+      <h2 id="sources">参考来源</h2>
+      <ul class="sources">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers" rel="noopener">使用 Service Worker（MDN Web Docs）</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria" rel="noopener">存储配额和清理标准（MDN Web Docs）</a></li>
+        <li><a href="https://support.google.com/chrome/answer/9658361?hl=en&amp;co=GENIE.Platform%3DDesktop" rel="noopener">使用 Web 应用（Google Chrome 帮助）</a></li>
+        <li><a href="https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios" rel="noopener">在 iPhone 的 Safari 浏览器中将网站变成 App（Apple 支持）</a></li>
+        <li><a href="https://webkit.org/tracking-prevention/" rel="noopener">WebKit 中的跟踪防护（WebKit）</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/zh/">记事本</a>
+      <a href="/markdown-viewer/">Markdown 查看器</a>
+      <a href="/zh/blog/">博客</a>
+      <a href="/about.html">关于</a>
+      <a href="/privacy.html">隐私</a>
+    </nav>
+  </main>
+</body>
+</html>

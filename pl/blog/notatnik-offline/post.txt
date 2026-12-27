@@ -1,0 +1,152 @@
+# Notatnik offline: jak pisać notatki bez internetu
+
+> Notatnik offline w przeglądarce: wczytaj go raz, ewentualnie zainstaluj i sprawdź, które notatki przetrwają odświeżenie, zamknięcie karty lub usunięcie danych.
+
+Autor: zespół Quick Web Notepad · 2026-12-27 · https://quickwebnotepad.com/pl/blog/notatnik-offline/
+
+Notatnik w przeglądarce może działać bez połączenia z internetem, jeśli przy pierwszym otwarciu zapisze swoje pliki na twoim urządzeniu. Wystarczy raz załadować stronę online, a potem ten sam adres otworzy się w samolocie, w tunelu albo w czasie awarii. Notatki nie są jednak aż tak bezpieczne: tekst przechowywany przez przeglądarkę może zniknąć razem z innymi danymi witryny, więc wszystko, co ważne, zapisuj jako plik.
+
+## Jak przygotować notatnik offline w dwie minuty
+
+Zrób to, póki masz jeszcze połączenie. Poniższe kroki dotyczą narzędzia [Quick Web Notepad](https://quickwebnotepad.com/pl/), które jest darmowe, nie wymaga konta i działa offline po pierwszej wizycie.
+
+1. Otwórz notatnik w zwykłym oknie przeglądarki, nie w prywatnym.
+2. Poczekaj, aż strona załaduje się do końca.
+3. Włącz tryb samolotowy albo rozłącz Wi-Fi i odłącz kabel sieciowy, jeśli jest podłączony.
+4. Otwórz ten sam adres w nowej karcie. Notatnik powinien załadować się jak zwykle.
+5. Wpisz linijkę tekstu i wybierz **Save** (lub naciśnij Ctrl+S, na Macu ⌘S), aby sprawdzić, czy da się zapisać plik.
+6. Połącz się ponownie.
+
+Powtórz te kroki w każdej przeglądarce i na każdym urządzeniu, z których chcesz korzystać. Wizyta w Chrome na laptopie nic nie daje przeglądarce Safari w telefonie.
+
+## Dlaczego strona internetowa może otworzyć się bez internetu
+
+Notatnik otwiera się offline dzięki mechanizmowi service worker. To skrypt, który przeglądarka przechowuje dla danej witryny i uruchamia pomiędzy stroną a siecią. Według MDN [działa on jak serwer proxy](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers): może odpowiedzieć na żądanie plikiem z własnej pamięci podręcznej.
+
+Przy pierwszej wizycie service worker zapisuje pliki potrzebne notatnikowi, takie jak strona, style i skrypty. Gdy później otworzysz ten adres bez połączenia, przeglądarka użyje zapisanych plików.
+
+W praktyce:
+
+- Pierwsza wizyta musi odbyć się online, bo dopóki witryna nie załaduje się choć raz, nic nie jest zapisane.
+- Każda witryna musi to sama obsługiwać. Zwykła strona internetowa otwierana offline pokazuje błąd połączenia.
+- Zapisaną kopię można usunąć. Po wyczyszczeniu danych witryny potrzebna jest kolejna wizyta online.
+
+Notatnik offline musi też wykonywać swoją pracę na twoim urządzeniu. Quick Web Notepad nie ma backendu, więc pisanie, wyszukiwanie i zamienianie oraz widok Markdowna działają w przeglądarce. Wyjątkiem jest notatka w Markdownie z obrazami osadzonymi z innych witryn, bo przeglądarka musi je z tych witryn pobrać.
+
+## Jak zainstalować notatnik jako aplikację
+
+Instalacja jest opcjonalna. Dzięki niej notatnik zyskuje własną ikonę, więc otworzysz go bez wpisywania adresu. Taką aplikację internetową często nazywa się PWA, od angielskiego progressive web app (progresywna aplikacja internetowa).
+
+**Chrome na komputerze**
+
+1. Otwórz notatnik.
+2. W prawym górnym rogu wybierz **Więcej** (trzy kropki).
+3. Wybierz **Przesyłaj, zapisuj i udostępniaj**, a potem polecenie **Zainstaluj stronę jako aplikację...** (niektóre witryny pokazują też na pasku adresu ikonę **Zainstaluj**).
+4. Postępuj zgodnie z instrukcjami na ekranie.
+
+**Chrome na Androidzie**
+
+1. Otwórz notatnik i stuknij **Więcej** obok paska adresu.
+2. Stuknij **Zainstaluj i utwórz skrót**, a potem **Zainstaluj**.
+3. Postępuj zgodnie z instrukcjami na ekranie.
+
+Google opisuje oba warianty na stronie o [korzystaniu z aplikacji internetowych w Chrome](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop).
+
+**Edge na komputerze**
+
+1. Otwórz notatnik i wybierz **Ustawienia i nie tylko** (trzy kropki).
+2. Wybierz **Więcej narzędzi**, a potem **Aplikacje**.
+3. Wybierz **Zainstaluj tę witrynę jako aplikację**.
+
+**Safari na iPhonie**
+
+1. Otwórz notatnik w Safari.
+2. Stuknij przycisk **Menu strony**, a potem **Udostępnij**. Jeśli układ kart jest ustawiony na **Na dole** lub **Na górze**, stuknij od razu przycisk **Udostępnij**.
+3. Stuknij **Do ekranu głównego**.
+4. Włącz **Otwórz jako aplikację www**, a potem stuknij **Dodaj**.
+
+Te same kroki znajdziesz w podręczniku Apple do iPhone'a, w części o [zamienianiu witryny w aplikację](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios).
+
+Na iPhonie uruchom notatnik z nowej ikony choć raz, gdy masz jeszcze internet. Aplikacja internetowa dodana do ekranu głównego przechowuje dane witryny osobno, niezależnie od Safari, więc nie spodziewaj się w niej notatek wpisanych w Safari.
+
+## Co się zapisuje, a co nie
+
+„Działa offline” oznacza tylko tyle, że notatnik otwiera się bez połączenia. To, czy notatka będzie później dostępna, zależy od tego, gdzie jest przechowywany jej tekst. W Quick Web Notepad tekst może znajdować się w trzech miejscach:
+
+- Otwarta karta. Bieżący tekst przetrwa odświeżenie. Nowa karta jest na początku pusta.
+- Menu **Recent** (ostatnie). Notatki z zamkniętych kart pozostają w tej przeglądarce, maksymalnie 30. Notatki dłuższe niż milion znaków nie są zachowywane, a samą funkcję można wyłączyć.
+- Plik na urządzeniu. Powstaje, gdy wybierzesz **Save** (lub naciśniesz Ctrl+S, na Macu ⌘S).
+
+| Co się dzieje | Tekst przechowywany przez przeglądarkę | Zapisany plik |
+| --- | --- | --- |
+| Połączenie zostaje przerwane | Zostaje | Zostaje |
+| Odświeżasz kartę | Zostaje | Zostaje |
+| Zamykasz kartę | Trafia do Recent, chyba że ta funkcja jest wyłączona | Zostaje |
+| Czyścisz pliki cookie i dane witryn | Usunięty | Zostaje |
+| Zamykasz okno prywatne | Zwykle usuwany | Zostaje |
+| Przesiadasz się na inne urządzenie | Nie ma go tam | Dostępny po skopiowaniu |
+
+Nie ma synchronizacji ani kopii zapasowej w chmurze. Po powrocie do sieci twoje notatki nie są nigdzie wysyłane, więc notatka napisana na laptopie nie pojawi się w telefonie.
+
+## Kiedy przeglądarka usuwa notatki offline
+
+Cztery sytuacje mogą spowodować usunięcie zarówno notatek, jak i zapisanej kopii notatnika.
+
+Pierwsza to czyszczenie danych witryn. W Chrome opcja **Pliki cookie i inne dane witryn** w oknie **Usuń dane przeglądania** obejmuje pamięć, z której korzystają aplikacje internetowe. Jeśli chcesz zachować notatki, zostaw to pole niezaznaczone.
+
+Druga to okno prywatne. Dane zapisane w trybie incognito lub InPrivate są zwykle usuwane po zakończeniu sesji.
+
+Trzecia to urządzenie, na którym kończy się miejsce. Domyślnie pamięć przeglądarki działa w trybie „best effort”, czyli bez gwarancji trwałości. Gdy brakuje miejsca, przeglądarka może usunąć dane witryn używanych najdawniej, a wtedy kasuje wszystko, co dana witryna zapisała. MDN wyjaśnia te zasady w przewodniku po [limitach pamięci i usuwaniu danych](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria).
+
+Czwarta to dłuższa przerwa w korzystaniu z witryny w Safari. Przy włączonym zapobieganiu śledzeniu między witrynami Safari usuwa dane utworzone przez skrypty po siedmiu dniach używania przeglądarki, w których nie było żadnej twojej interakcji z daną witryną. Dotyczy to pamięci local storage i pamięci podręcznej service workera. Aplikacji internetowych na ekranie głównym to nie dotyczy, jak wynika z [zasad zapobiegania śledzeniu](https://webkit.org/tracking-prevention/) w WebKit. Jeśli robisz notatki offline na iPhonie, to dobry powód, żeby dodać ikonę.
+
+W systemach Windows, macOS i Linux odinstalowanie aplikacji w Chrome nie usuwa jej danych, chyba że wybierzesz dodatkowo **Usuń też dane z Chrome**.
+
+## Jak chronić notatki, gdy jesteś offline
+
+Pisz w przeglądarce, ale wszystko, co ma znaczenie, trzymaj w pliku.
+
+1. Wybierz **Save** (lub naciśnij Ctrl+S, na Macu ⌘S), gdy tylko notatka stanie się ważna. Zapisywanie nie wymaga połączenia.
+2. Sprawdź, jak zapisuje twoja przeglądarka. W Chrome, Edge i innych przeglądarkach komputerowych opartych na Chromium polecenie Save zapisuje zmiany w otwartym pliku, gdy przeglądarka uzyska twoją zgodę. W Firefoksie i Safari każdy zapis pobiera kopię, więc najnowszej wersji szukaj wśród pobranych plików. W Safari na iPhonie zajrzyj do folderu **Pobrane rzeczy** w aplikacji Pliki.
+3. Nadawaj plikom czytelne nazwy. Pliki nazwane w stylu `2026-12-14-site-visit.txt` sortują się według daty i łatwo je później znaleźć.
+4. Nie traktuj Recent jako kopii zapasowej. Pomaga, gdy przypadkiem zamkniesz kartę, ale korzysta z tej samej pamięci przeglądarki, którą można wyczyścić.
+5. Zrób drugą kopię. Po powrocie do sieci dodaj plik do swojej zwykłej kopii zapasowej albo wyślij go na inne urządzenie.
+6. Przed podróżą otwórz notatnik w trybie samolotowym dzień wcześniej, póki masz jeszcze czas na rozwiązanie ewentualnego problemu.
+
+Aby wrócić do zapisanej notatki, wybierz **Open** (lub naciśnij Ctrl+O, na Macu ⌘O) i wskaż plik. Na komputerze możesz też przeciągnąć plik i upuścić go na stronę. Oba sposoby działają offline.
+
+## Kiedy lepiej wybrać inne narzędzie
+
+Notatnik w przeglądarce sprawdza się przy szybkiej pracy ze zwykłym tekstem: z notatkami ze spotkań, szkicami, listami, fragmentami kodu i tekstami, które trzeba uporządkować. Nie nada się, jeśli potrzebujesz tej samej notatki na kilku urządzeniach, wspólnej edycji albo sformatowanych dokumentów eksportowanych do formatu PDF lub Worda. Quick Web Notepad nie oferuje żadnej z tych rzeczy.
+
+Jeśli notatki muszą się synchronizować, wybierz aplikację z kontem i przed wyjściem sprawdź, czy potrzebne notatki są dostępne offline.
+
+## Najczęściej zadawane pytania
+
+### Czy istnieje notatnik w przeglądarce, który działa offline?
+
+Tak. Quick Web Notepad otwiera się bez połączenia, jeśli wcześniej był otwarty online w tej przeglądarce. Jest darmowy i nie wymaga konta.
+
+### Czy muszę instalować aplikację internetową, żeby używać jej offline?
+
+Nie. Kopia offline zapisuje się, gdy odwiedzasz witrynę, więc zwykła karta też wystarczy. Instalacja dodaje ikonę, a na iPhonie sprawia też, że aplikacji nie obejmuje siedmiodniowe czyszczenie danych w Safari.
+
+### Czy notatki offline zsynchronizują się po przywróceniu połączenia?
+
+W Quick Web Notepad – nie. Notatki zostają w przeglądarce, w której powstały, więc zapisz plik i samodzielnie skopiuj go na inne urządzenia.
+
+### Czy mogę pisać notatki offline w trybie incognito?
+
+Możesz, ale to zły wybór w przypadku notatek, które chcesz zachować. Zapisane dane są zwykle usuwane po zakończeniu sesji prywatnej, więc przed zamknięciem okna zapisz tekst jako plik.
+
+### Dlaczego mój notatnik offline pokazuje błąd połączenia?
+
+Przeglądarka nie ma zapisanej kopii witryny. Tak bywa, gdy witryna nie była w niej jeszcze otwierana online albo gdy jej dane zostały wyczyszczone. Połącz się z internetem, załaduj stronę raz i spróbuj ponownie.
+
+## Źródła
+
+- [Korzystanie z service workerów (MDN Web Docs)](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers)
+- [Limity pamięci i kryteria usuwania danych (MDN Web Docs)](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria)
+- [Korzystanie z aplikacji internetowych (Pomoc Google Chrome)](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop)
+- [Zamienianie witryny w aplikację w Safari na iPhonie (Pomoc techniczna Apple)](https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios)
+- [Zapobieganie śledzeniu w WebKit (WebKit)](https://webkit.org/tracking-prevention/)

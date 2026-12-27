@@ -7,6 +7,13 @@
   <language>it</language>
   <atom:link href="https://quickwebnotepad.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Blocco note offline: come scrivere appunti senza internet</title>
+    <link>https://quickwebnotepad.com/it/blog/blocco-note-offline/</link>
+    <guid>https://quickwebnotepad.com/it/blog/blocco-note-offline/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Usa un blocco note offline nel browser: caricalo una volta, installalo se vuoi e scopri quali note restano se ricarichi, chiudi la scheda o cancelli i dati.</description>
+  </item>
+  <item>
     <title>Sintassi Markdown: guida rapida, tabelle GFM e blocchi di codice</title>
     <link>https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/</link>
     <guid>https://quickwebnotepad.com/it/blog/sintassi-markdown-guida-rapida/</guid>

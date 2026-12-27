@@ -7,6 +7,13 @@
   <language>zh-Hans</language>
   <atom:link href="https://quickwebnotepad.com/zh/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>离线记事本：没有网络也能写笔记</title>
+    <link>https://quickwebnotepad.com/zh/blog/lixian-jishiben/</link>
+    <guid>https://quickwebnotepad.com/zh/blog/lixian-jishiben/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+    <description>用浏览器里的离线记事本，没网也能写笔记：联网加载一次即可，需要时可安装为应用，并了解刷新、关闭标签页或清除数据后哪些笔记还在。</description>
+  </item>
+  <item>
     <title>Markdown 语法速查表：GFM 表格与代码块</title>
     <link>https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/</link>
     <guid>https://quickwebnotepad.com/zh/blog/markdown-yufa-suchabiao/</guid>

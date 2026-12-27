@@ -7,6 +7,13 @@
   <language>ja</language>
   <atom:link href="https://quickwebnotepad.com/ja/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>オフラインで使えるメモ帳：ネットなしでメモを書く方法</title>
+    <link>https://quickwebnotepad.com/ja/blog/ofurain-de-tsukaeru-memocho/</link>
+    <guid>https://quickwebnotepad.com/ja/blog/ofurain-de-tsukaeru-memocho/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+    <description>オフラインで使えるメモ帳をブラウザーで始める方法。一度読み込めば準備完了で、インストールは任意。再読み込みやタブを閉じたとき、データ消去の後にどのメモが残るかも解説します。</description>
+  </item>
+  <item>
     <title>Markdown記法一覧：GFMの表・コードブロックの書き方</title>
     <link>https://quickwebnotepad.com/ja/blog/markdown-kihou-ichiran/</link>
     <guid>https://quickwebnotepad.com/ja/blog/markdown-kihou-ichiran/</guid>

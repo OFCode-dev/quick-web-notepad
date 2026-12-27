@@ -7,6 +7,13 @@
   <language>ko</language>
   <atom:link href="https://quickwebnotepad.com/ko/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>오프라인 메모장: 인터넷 없이 메모 작성하는 방법</title>
+    <link>https://quickwebnotepad.com/ko/blog/offline-memojang/</link>
+    <guid>https://quickwebnotepad.com/ko/blog/offline-memojang/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+    <description>브라우저에서 오프라인 메모장을 쓰는 방법입니다. 한 번 열어 두고 필요하면 설치하며, 새로고침·탭 닫기·데이터 삭제 후 어떤 메모가 남는지 알아봅니다.</description>
+  </item>
+  <item>
     <title>마크다운 문법 정리: GFM 표·코드 블록 치트시트</title>
     <link>https://quickwebnotepad.com/ko/blog/markdown-munbeop-jeongni/</link>
     <guid>https://quickwebnotepad.com/ko/blog/markdown-munbeop-jeongni/</guid>

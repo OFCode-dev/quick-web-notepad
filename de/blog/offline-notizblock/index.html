@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Offline-Notizblock: Notizen ohne Internet schreiben | Quick Web Notepad</title>
+  <meta name="description" content="Offline-Notizblock im Browser: einmal laden, auf Wunsch installieren und erfahren, welche Notizen Neuladen, Tab-Schließen und Datenlöschen überstehen.">
+  <link rel="canonical" href="https://quickwebnotepad.com/de/blog/offline-notizblock/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/offline-notepad/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/notepad-offline/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/offline-notizblock/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/bloc-de-notas-sin-conexion/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/bloc-notes-hors-ligne-sans-internet/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/blocco-note-offline/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/notatnik-offline/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/bloco-de-notas-offline/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/notepad-offline-ghi-chu-khong-can-mang/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/cevrimdisi-not-defteri/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/oflayn-bloknot-bez-interneta/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/mufakkira-bidun-internet/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/offline-notepad-bina-internet-ke-notes-kaise-likhen/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/notepad-offline/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/lixian-jishiben/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/ofurain-de-tsukaeru-memocho/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/offline-memojang/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/offline-notepad/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/de/blog/offline-notizblock/post.txt">
+  <meta property="article:published_time" content="2026-12-27">
+  <meta property="article:modified_time" content="2026-12-27">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://quickwebnotepad.com/de/blog/offline-notizblock/">
+  <meta property="og:title" content="Offline-Notizblock: Notizen ohne Internet schreiben | Quick Web Notepad">
+  <meta property="og:description" content="Offline-Notizblock im Browser: einmal laden, auf Wunsch installieren und erfahren, welche Notizen Neuladen, Tab-Schließen und Datenlöschen überstehen.">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/offline-notepad.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/de/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/de/blog/offline-notizblock/#post","headline":"Offline-Notizblock: Notizen ohne Internet schreiben","description":"Offline-Notizblock im Browser: einmal laden, auf Wunsch installieren und erfahren, welche Notizen Neuladen, Tab-Schließen und Datenlöschen überstehen.","image":["https://quickwebnotepad.com/blog/img/offline-notepad.jpg","https://quickwebnotepad.com/blog/img/og/offline-notepad.jpg"],"datePublished":"2026-12-27","dateModified":"2026-12-27","inLanguage":"de","url":"https://quickwebnotepad.com/de/blog/offline-notizblock/","mainEntityOfPage":"https://quickwebnotepad.com/de/blog/offline-notizblock/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/offline-notepad/#post"},"keywords":"offline notizblock, notizblock ohne internet, notizen ohne internet schreiben, pwa notizblock, browser notizblock offline","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/de/blog/#blog","url":"https://quickwebnotepad.com/de/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/de/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://quickwebnotepad.com/de/blog/"},{"@type":"ListItem","position":3,"name":"Offline-Notizblock: Notizen ohne Internet schreiben","item":"https://quickwebnotepad.com/de/blog/offline-notizblock/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/de/blog/offline-notizblock/#faq","mainEntity":[{"@type":"Question","name":"Gibt es einen Notizblock, der offline im Browser funktioniert?","acceptedAnswer":{"@type":"Answer","text":"Ja. Quick Web Notepad öffnet sich ohne Verbindung, sobald Sie es in diesem Browser einmal online besucht haben. Es ist kostenlos und braucht kein Konto."}},{"@type":"Question","name":"Muss ich eine Web-App installieren, um sie offline zu nutzen?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die Offline-Kopie wird beim Besuch der Website gespeichert, ein normaler Tab funktioniert also auch. Durch die Installation erhalten Sie ein Symbol, und auf dem iPhone ist die App damit außerdem von der Datenlöschung ausgenommen, die Safari nach sieben Tagen vornimmt."}},{"@type":"Question","name":"Werden meine Offline-Notizen synchronisiert, wenn ich wieder verbunden bin?","acceptedAnswer":{"@type":"Answer","text":"Nicht in Quick Web Notepad. Die Notizen bleiben in dem Browser, in dem Sie sie geschrieben haben. Speichern Sie also eine Datei und kopieren Sie sie selbst auf Ihre anderen Geräte."}},{"@type":"Question","name":"Kann ich im Inkognitomodus offline Notizen schreiben?","acceptedAnswer":{"@type":"Answer","text":"Ja, aber für Notizen, die Sie behalten möchten, ist das eine schlechte Wahl. Gespeicherte Daten werden meist gelöscht, sobald die private Sitzung endet. Speichern Sie den Text deshalb als Datei, bevor Sie das Fenster schließen."}},{"@type":"Question","name":"Warum zeigt mein Offline-Notizblock einen Verbindungsfehler?","acceptedAnswer":{"@type":"Answer","text":"Der Browser hat keine gespeicherte Kopie der Website. Das kann passieren, wenn Sie die Seite in diesem Browser nie online geöffnet haben oder wenn ihre Websitedaten gelöscht wurden. Stellen Sie die Verbindung wieder her, laden Sie die Seite einmal und versuchen Sie es erneut."}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/de/blog/">← Blog</a>
+    <article>
+      <h1>Offline-Notizblock: Notizen ohne Internet schreiben</h1>
+      <p class="meta">Veröffentlicht am <time datetime="2026-12-27">27. Dezember 2026</time> · 8 Min. Lesezeit<br>Vom Team von Quick Web Notepad · Original: <a href="/blog/offline-notepad/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>Weitere Sprachen</summary>
+        <ul class="langs">
+          <li><a href="/blog/offline-notepad/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/notepad-offline/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/es/blog/bloc-de-notas-sin-conexion/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/bloc-notes-hors-ligne-sans-internet/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/blocco-note-offline/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/notatnik-offline/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/bloco-de-notas-offline/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/notepad-offline-ghi-chu-khong-can-mang/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/tr/blog/cevrimdisi-not-defteri/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/oflayn-bloknot-bez-interneta/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/mufakkira-bidun-internet/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/offline-notepad-bina-internet-ke-notes-kaise-likhen/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/notepad-offline/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/zh/blog/lixian-jishiben/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ja/blog/ofurain-de-tsukaeru-memocho/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/offline-memojang/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/offline-notepad.jpg" width="1344" height="756" alt="Notizblock und Bleistift auf einem Klapptisch im Flugzeug neben einem Fenster mit Wolken und einem ausgesteckten Netzwerkkabel" decoding="async" fetchpriority="high">
+<p>Ein Notizblock im Browser kann ohne Internetverbindung funktionieren, wenn er beim ersten Öffnen seine eigenen Dateien auf Ihrem Gerät speichert. Laden Sie die Seite einmal, während Sie online sind. Danach öffnet sich dieselbe Adresse auch im Flugzeug, im Tunnel oder bei einem Netzausfall. Ihre Notizen sind allerdings weniger sicher: Text, den der Browser aufbewahrt, kann zusammen mit anderen Websitedaten gelöscht werden. Speichern Sie deshalb alles Wichtige als Datei.</p>
+<h2 id="offline-notizblock-in-zwei-minuten-einrichten">Offline-Notizblock in zwei Minuten einrichten</h2>
+<p>Erledigen Sie das, solange Sie noch eine Verbindung haben. Diese Anleitung nutzt <a href="/de/">Quick Web Notepad</a>, das kostenlos ist, kein Konto braucht und nach dem ersten Besuch offline funktioniert.</p>
+<ol>
+<li>Öffnen Sie den Notizblock in einem normalen Browserfenster, nicht in einem privaten.</li>
+<li>Warten Sie, bis die Seite fertig geladen ist.</li>
+<li>Schalten Sie den Flugmodus ein oder trennen Sie die WLAN-Verbindung und ziehen Sie gegebenenfalls das Netzwerkkabel ab.</li>
+<li>Öffnen Sie dieselbe Adresse in einem neuen Tab. Der Notizblock sollte wie gewohnt laden.</li>
+<li>Tippen Sie eine Zeile ein und wählen Sie <strong>Speichern</strong> (oder drücken Sie Strg+S, auf dem Mac ⌘S), um zu prüfen, ob Sie eine Datei speichern können.</li>
+<li>Stellen Sie die Verbindung wieder her.</li>
+</ol>
+<p>Wiederholen Sie die Einrichtung in jedem Browser und auf jedem Gerät, das Sie nutzen möchten. Ein Besuch in Chrome auf dem Laptop bringt Safari auf dem Smartphone nichts.</p>
+<h2 id="warum-sich-eine-webseite-ohne-internet-offnen-lasst">Warum sich eine Webseite ohne Internet öffnen lässt</h2>
+<p>Dass sich der Notizblock offline öffnet, liegt an einem Service Worker. Das ist ein Skript, das der Browser für eine Website bereithält und das zwischen Seite und Netzwerk läuft. Laut MDN <a href="https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers">arbeitet der Service Worker wie ein Proxyserver</a>: Er kann eine Anfrage mit einer Datei aus seinem eigenen Cache beantworten.</p>
+<p>Bei Ihrem ersten Besuch speichert der Service Worker die Dateien, die der Notizblock braucht, etwa die Seite, die Stylesheets und die Skripte. Wenn Sie die Adresse später ohne Verbindung öffnen, verwendet der Browser diese gespeicherten Dateien.</p>
+<p>In der Praxis heißt das:</p>
+<ul>
+<li>Der erste Besuch muss online stattfinden, denn gespeichert wird erst, wenn Sie die Website einmal geladen haben.</li>
+<li>Jede Website muss das selbst unterstützen. Eine gewöhnliche Webseite zeigt einen Verbindungsfehler, wenn Sie sie offline öffnen.</li>
+<li>Die gespeicherte Kopie kann entfernt werden. Wenn Sie die Daten der Website löschen, ist erneut ein Besuch mit Internetverbindung nötig.</li>
+</ul>
+<p>Ein Offline-Notizblock muss außerdem seine Arbeit auf Ihrem Gerät erledigen. Quick Web Notepad hat kein Backend, also laufen Tippen, Suchen und Ersetzen sowie die Markdown-Ansicht vollständig im Browser. Die Ausnahme ist eine Markdown-Notiz, die Bilder von anderen Websites einbettet, denn diese muss der Browser bei den jeweiligen Websites anfordern.</p>
+<h2 id="den-notizblock-als-app-installieren">Den Notizblock als App installieren</h2>
+<p>Die Installation ist optional. Der Notizblock bekommt dadurch ein eigenes Symbol, sodass Sie ihn öffnen können, ohne eine Adresse einzutippen. Eine solche Web-App wird oft PWA genannt, kurz für Progressive Web App.</p>
+<p><strong>Chrome am Computer</strong></p>
+<ol>
+<li>Öffnen Sie den Notizblock.</li>
+<li>Klicken Sie oben rechts auf <strong>Mehr</strong> (die drei Punkte).</li>
+<li>Wählen Sie <strong>Streamen, speichern und teilen</strong> und dann <strong>Seite als App installieren…</strong>. Manche Websites zeigen auch in der Adressleiste ein Symbol zum <strong>Installieren</strong>.</li>
+<li>Folgen Sie der Anleitung auf dem Bildschirm.</li>
+</ol>
+<p><strong>Chrome unter Android</strong></p>
+<ol>
+<li>Öffnen Sie den Notizblock und tippen Sie neben der Adressleiste auf <strong>Mehr</strong>.</li>
+<li>Tippen Sie auf <strong>Installieren und Verknüpfung erstellen</strong> und dann auf <strong>Installieren</strong>.</li>
+<li>Folgen Sie der Anleitung auf dem Bildschirm.</li>
+</ol>
+<p>Google beschreibt beide Abläufe auf seiner englischsprachigen Hilfeseite zur <a href="https://support.google.com/chrome/answer/9658361?hl=en&amp;co=GENIE.Platform%3DDesktop">Nutzung von Web-Apps in Chrome</a>.</p>
+<p><strong>Edge am Computer</strong></p>
+<ol>
+<li>Öffnen Sie den Notizblock und klicken Sie auf <strong>Einstellungen und mehr</strong> (die drei Punkte).</li>
+<li>Wählen Sie <strong>Weitere Tools</strong> und dann <strong>Apps</strong>.</li>
+<li>Wählen Sie <strong>Installieren Sie diese Website als App</strong>.</li>
+</ol>
+<p><strong>Safari auf dem iPhone</strong></p>
+<ol>
+<li>Öffnen Sie den Notizblock in Safari.</li>
+<li>Tippen Sie auf die Taste <strong>Seitenmenü</strong> und dann auf <strong>Teilen</strong>. Wenn Ihr Tab-Layout auf „Unten“ oder „Oben“ eingestellt ist, tippen Sie direkt auf die Taste <strong>Teilen</strong>.</li>
+<li>Tippen Sie auf <strong>Zum Home-Bildschirm</strong>.</li>
+<li>Aktivieren Sie <strong>Als Web-App öffnen</strong> und tippen Sie dann auf <strong>Hinzufügen</strong>.</li>
+</ol>
+<p>Apples iPhone-Handbuch beschreibt dieselben Schritte in der englischsprachigen Anleitung, wie Sie <a href="https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios">eine Website in eine App verwandeln</a>.</p>
+<p>Öffnen Sie die App auf dem iPhone einmal über das neue Symbol, solange Sie noch online sind. Eine Web-App auf dem Home-Bildschirm hält ihre Websitedaten getrennt von Safari. Erwarten Sie also nicht, dass Notizen, die Sie in Safari getippt haben, darin auftauchen.</p>
+<h2 id="was-gespeichert-wird-und-was-nicht">Was gespeichert wird und was nicht</h2>
+<p>„Funktioniert offline“ bedeutet nur, dass sich der Notizblock ohne Verbindung öffnen lässt. Ob eine Notiz später noch da ist, hängt davon ab, wo ihr Text gespeichert ist. In Quick Web Notepad kann Text an drei Stellen liegen:</p>
+<ul>
+<li>Im geöffneten Tab. Der aktuelle Text übersteht ein Neuladen. Ein neuer Tab ist zunächst leer.</li>
+<li>Im Menü <strong>Zuletzt</strong>. Notizen aus geschlossenen Tabs werden in diesem Browser aufbewahrt, bis zu 30 Stück. Notizen mit mehr als einer Million Zeichen werden nicht aufbewahrt, und Sie können diese Funktion abschalten.</li>
+<li>In einer Datei auf Ihrem Gerät. Sie entsteht, wenn Sie <strong>Speichern</strong> wählen (oder Strg+S drücken, auf dem Mac ⌘S).</li>
+</ul>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Was passiert</th>
+<th>Vom Browser aufbewahrter Text</th>
+<th>Gespeicherte Datei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Die Verbindung bricht ab</td>
+<td>Bleibt erhalten</td>
+<td>Bleibt erhalten</td>
+</tr>
+<tr>
+<td>Sie laden den Tab neu</td>
+<td>Bleibt erhalten</td>
+<td>Bleibt erhalten</td>
+</tr>
+<tr>
+<td>Sie schließen den Tab</td>
+<td>Wandert nach „Zuletzt“, sofern Sie das nicht abgeschaltet haben</td>
+<td>Bleibt erhalten</td>
+</tr>
+<tr>
+<td>Sie löschen Cookies und Websitedaten</td>
+<td>Wird gelöscht</td>
+<td>Bleibt erhalten</td>
+</tr>
+<tr>
+<td>Sie schließen ein privates Fenster</td>
+<td>Wird meist gelöscht</td>
+<td>Bleibt erhalten</td>
+</tr>
+<tr>
+<td>Sie wechseln auf ein anderes Gerät</td>
+<td>Nicht vorhanden</td>
+<td>Verfügbar, sobald Sie sie hinüberkopiert haben</td>
+</tr>
+</tbody></table>
+</div><p>Es gibt keine Synchronisierung und kein Cloud-Backup. Wenn Sie wieder online gehen, werden Ihre Notizen nirgendwohin gesendet. Eine auf dem Laptop geschriebene Notiz erscheint also nicht auf Ihrem Smartphone.</p>
+<h2 id="wann-ein-browser-offline-notizen-loscht">Wann ein Browser Offline-Notizen löscht</h2>
+<p>In vier Situationen können sowohl die Notizen als auch die gespeicherte Kopie des Notizblocks gelöscht werden.</p>
+<p>Die erste ist das Löschen von Websitedaten. In Chrome umfasst die Option <strong>Cookies und andere Websitedaten</strong> unter <strong>Browserdaten löschen</strong> auch den Speicher, den Web-Apps verwenden. Lassen Sie dieses Kästchen deaktiviert, wenn Sie Ihre Notizen behalten möchten.</p>
+<p>Die zweite ist ein privates Fenster. Daten, die im Inkognitomodus oder im InPrivate-Modus gespeichert werden, werden in der Regel gelöscht, sobald die Sitzung endet.</p>
+<p>Die dritte ist ein Gerät, auf dem der Speicherplatz knapp wird. Standardmäßig arbeitet der Browserspeicher nach dem Prinzip „best effort“, also ohne Garantie. Bei Speichermangel kann der Browser Daten der Websites entfernen, die Sie am längsten nicht genutzt haben, und löscht dann alles, was die betreffende Website gespeichert hat. MDN erklärt die Regeln im Leitfaden zu <a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria">Speicherkontingenten und Datenbereinigung</a>.</p>
+<p>Die vierte ist, dass Sie die Website in Safari eine Weile nicht nutzen. Ist der Schutz vor Cross-Site-Tracking aktiviert, löscht Safari per Skript angelegte Daten nach sieben Tagen Browsernutzung, in denen Sie nicht mit der Website interagiert haben. Das betrifft den Local Storage und den Cache des Service Workers. Web-Apps auf dem Home-Bildschirm sind laut der <a href="https://webkit.org/tracking-prevention/">Richtlinie zur Tracking-Verhinderung</a> von WebKit davon ausgenommen. Wenn Sie auf dem iPhone offline Notizen machen, ist das ein guter Grund, das Symbol hinzuzufügen.</p>
+<p>Unter Windows, macOS oder Linux bleiben beim Deinstallieren der App in Chrome ihre Daten erhalten, sofern Sie nicht zusätzlich <strong>Auch Daten aus Chrome löschen</strong> auswählen.</p>
+<h2 id="notizen-offline-sicher-aufbewahren">Notizen offline sicher aufbewahren</h2>
+<p>Schreiben Sie im Browser, aber bewahren Sie alles Wichtige in einer Datei auf.</p>
+<ol>
+<li>Wählen Sie <strong>Speichern</strong> (oder drücken Sie Strg+S, auf dem Mac ⌘S), sobald eine Notiz wichtig ist. Zum Speichern brauchen Sie keine Verbindung.</li>
+<li>Machen Sie sich damit vertraut, wie Ihr Browser speichert. In Chrome, Edge und anderen Chromium-Browsern am Desktop schreibt „Speichern“ in die geöffnete Datei zurück, nachdem der Browser Sie um Erlaubnis gefragt hat. In Firefox und Safari lädt jedes Speichern eine Kopie herunter, suchen Sie die neueste also in Ihren Downloads. Bei Safari auf dem iPhone schauen Sie in der App „Dateien“ in den Ordner <strong>Downloads</strong>.</li>
+<li>Verwenden Sie eindeutige Dateinamen. Ein Name wie <code>2026-12-14-site-visit.txt</code> lässt sich nach Datum sortieren und ist später leicht zu finden.</li>
+<li>Verlassen Sie sich nicht auf „Zuletzt“ als Backup. Das Menü hilft, wenn Sie einen Tab versehentlich schließen, liegt aber im selben Browserspeicher, der gelöscht werden kann.</li>
+<li>Legen Sie eine zweite Kopie an. Sobald Sie wieder online sind, nehmen Sie die Datei in Ihr gewohntes Backup auf oder senden Sie sie an ein anderes Gerät.</li>
+<li>Öffnen Sie den Notizblock vor einer Reise schon am Vortag im Flugmodus, solange noch Zeit ist, ein Problem zu beheben.</li>
+</ol>
+<p>Um mit einer gespeicherten Notiz weiterzuarbeiten, wählen Sie <strong>Öffnen</strong> (oder drücken Sie Strg+O, auf dem Mac ⌘O) und suchen die Datei aus. Am Computer können Sie die Datei auch auf die Seite ziehen. Beides funktioniert offline.</p>
+<h2 id="wann-ein-anderes-werkzeug-besser-passt">Wann ein anderes Werkzeug besser passt</h2>
+<p>Ein Notizblock im Browser eignet sich, wenn es schnell gehen soll und reiner Text genügt: Besprechungsnotizen, Entwürfe, Listen, Codeschnipsel und Text, den Sie bereinigen müssen. Er ist das falsche Werkzeug, wenn Sie dieselbe Notiz auf mehreren Geräten brauchen, gemeinsam mit anderen daran arbeiten oder formatierte Dokumente als PDF oder Word-Dokument exportieren möchten. Nichts davon kann Quick Web Notepad.</p>
+<p>Für Notizen, die synchronisiert werden müssen, wählen Sie eine App mit Benutzerkonto und prüfen Sie vor der Abreise, ob die benötigten Notizen offline verfügbar sind.</p>
+      <aside class="try">
+        <p>Öffnen Sie den Notizblock einmal, solange Sie online sind. Dann steht er bereit, wenn Sie das nächste Mal keine Verbindung haben.</p>
+        <p><a class="cta" href="/">Notizblock öffnen</a></p>
+      </aside>
+      <h2 id="faq">Häufige Fragen</h2>
+      <h3>Gibt es einen Notizblock, der offline im Browser funktioniert?</h3>
+      <p>Ja. Quick Web Notepad öffnet sich ohne Verbindung, sobald Sie es in diesem Browser einmal online besucht haben. Es ist kostenlos und braucht kein Konto.</p>
+      <h3>Muss ich eine Web-App installieren, um sie offline zu nutzen?</h3>
+      <p>Nein. Die Offline-Kopie wird beim Besuch der Website gespeichert, ein normaler Tab funktioniert also auch. Durch die Installation erhalten Sie ein Symbol, und auf dem iPhone ist die App damit außerdem von der Datenlöschung ausgenommen, die Safari nach sieben Tagen vornimmt.</p>
+      <h3>Werden meine Offline-Notizen synchronisiert, wenn ich wieder verbunden bin?</h3>
+      <p>Nicht in Quick Web Notepad. Die Notizen bleiben in dem Browser, in dem Sie sie geschrieben haben. Speichern Sie also eine Datei und kopieren Sie sie selbst auf Ihre anderen Geräte.</p>
+      <h3>Kann ich im Inkognitomodus offline Notizen schreiben?</h3>
+      <p>Ja, aber für Notizen, die Sie behalten möchten, ist das eine schlechte Wahl. Gespeicherte Daten werden meist gelöscht, sobald die private Sitzung endet. Speichern Sie den Text deshalb als Datei, bevor Sie das Fenster schließen.</p>
+      <h3>Warum zeigt mein Offline-Notizblock einen Verbindungsfehler?</h3>
+      <p>Der Browser hat keine gespeicherte Kopie der Website. Das kann passieren, wenn Sie die Seite in diesem Browser nie online geöffnet haben oder wenn ihre Websitedaten gelöscht wurden. Stellen Sie die Verbindung wieder her, laden Sie die Seite einmal und versuchen Sie es erneut.</p>
+      <h2 id="sources">Quellen</h2>
+      <ul class="sources">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers" rel="noopener">Service Worker verwenden (MDN Web Docs, englisch)</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria" rel="noopener">Speicherkontingente und Kriterien zur Datenbereinigung (MDN Web Docs, englisch)</a></li>
+        <li><a href="https://support.google.com/chrome/answer/9658361?hl=en&amp;co=GENIE.Platform%3DDesktop" rel="noopener">Web-Apps verwenden (Google Chrome-Hilfe, englisch)</a></li>
+        <li><a href="https://support.apple.com/en-us/guide/iphone/iphea86e5236/ios" rel="noopener">Website in Safari auf dem iPhone in eine App verwandeln (Apple Support, englisch)</a></li>
+        <li><a href="https://webkit.org/tracking-prevention/" rel="noopener">Tracking-Verhinderung in WebKit (WebKit, englisch)</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/de/">Notizblock</a>
+      <a href="/markdown-viewer/">Markdown-Viewer</a>
+      <a href="/de/blog/">Blog</a>
+      <a href="/about.html">Über</a>
+      <a href="/privacy.html">Datenschutz</a>
+    </nav>
+  </main>
+</body>
+</html>

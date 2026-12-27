@@ -7,6 +7,13 @@
   <language>th</language>
   <atom:link href="https://quickwebnotepad.com/th/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>โน้ตแพดออฟไลน์: วิธีจดโน้ตโดยไม่ใช้อินเทอร์เน็ต</title>
+    <link>https://quickwebnotepad.com/th/blog/notepad-offline/</link>
+    <guid>https://quickwebnotepad.com/th/blog/notepad-offline/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+    <description>ใช้โน้ตแพดออฟไลน์บนเบราว์เซอร์ โหลดครั้งเดียว จะติดตั้งเป็นแอปก็ได้ และดูว่าโน้ตแบบไหนยังอยู่หลังรีโหลดหน้า ปิดแท็บ หรือล้างข้อมูล</description>
+  </item>
+  <item>
     <title>Markdown Cheat Sheet: สรุปวิธีเขียน ตาราง GFM และบล็อกโค้ด</title>
     <link>https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/</link>
     <guid>https://quickwebnotepad.com/th/blog/withi-khian-markdown-cheat-sheet/</guid>

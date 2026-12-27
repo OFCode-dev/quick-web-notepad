@@ -7,6 +7,13 @@
   <language>vi</language>
   <atom:link href="https://quickwebnotepad.com/vi/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Notepad offline: cách ghi chú khi không có mạng</title>
+    <link>https://quickwebnotepad.com/vi/blog/notepad-offline-ghi-chu-khong-can-mang/</link>
+    <guid>https://quickwebnotepad.com/vi/blog/notepad-offline-ghi-chu-khong-can-mang/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Dùng notepad offline trên trình duyệt: mở trang một lần, cài đặt nếu muốn và biết ghi chú nào vẫn còn sau khi tải lại trang, đóng tab hay xóa dữ liệu.</description>
+  </item>
+  <item>
     <title>Tra cứu nhanh cú pháp Markdown, bảng GFM và khối mã</title>
     <link>https://quickwebnotepad.com/vi/blog/cu-phap-markdown/</link>
     <guid>https://quickwebnotepad.com/vi/blog/cu-phap-markdown/</guid>
