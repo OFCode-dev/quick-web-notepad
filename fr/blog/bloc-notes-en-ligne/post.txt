@@ -1,0 +1,138 @@
+# Bloc-notes en ligne : l'utiliser sans inscription et hors connexion
+
+> Comment utiliser un bloc-notes en ligne gratuit sans inscription : où le texte est conservé, gestion des fichiers .txt, usage hors connexion et sur mobile.
+
+Par l’équipe de Quick Web Notepad · 2026-12-28 · https://quickwebnotepad.com/fr/blog/bloc-notes-en-ligne/
+
+Un bloc-notes en ligne est un éditeur de texte simple qui s'ouvre dans le navigateur : vous saisissez du texte, ouvrez et enregistrez des fichiers .txt sans rien installer. Quick Web Notepad ne demande aucune inscription, et le texte reste dans votre navigateur, sans être envoyé à un serveur. Pour conserver durablement un contenu, enregistrez un fichier .txt sur votre appareil.
+
+## Commencer sans inscription
+
+1. Ouvrez [le bloc-notes en portugais](https://quickwebnotepad.com/fr/).
+2. Cliquez dans la zone de texte et commencez à taper.
+3. Suivez les statistiques de votre texte : l'éditeur affiche le nombre de mots, le nombre de caractères et la position du curseur.
+
+Personne ne vous demande d'adresse e-mail, de mot de passe ni de compte. Quick Web Notepad est gratuit et open source (licence MIT). Le site affiche des annonces Google AdSense, dont une fine bande juste sous l'éditeur.
+
+Chaque onglet contient un seul document. S'il vous faut deux notes en même temps, ouvrez deux onglets.
+
+## Où le texte est enregistré
+
+- **Dans l'onglet ouvert :** le texte reste en place si vous rechargez la page, car il est conservé dans le `sessionStorage` de l'onglet. Un nouvel onglet est vide au départ.
+- **Après la fermeture de l'onglet :** la note est placée dans le `localStorage` de ce navigateur. Il peut en garder jusqu'à 30. Les notes de plus d'un million de caractères ne sont pas conservées. Vous pouvez rouvrir ou supprimer ces notes depuis le menu « Récents », et désactiver leur conservation.
+- **Sur le serveur :** rien. Quick Web Notepad n'a pas de backend : le texte est traité dans le navigateur et n'en sort pas. Les détails figurent dans la [politique de confidentialité](https://quickwebnotepad.com/privacy.html).
+
+Les notes restent donc liées à ce navigateur, sur cet appareil. Elles n'apparaissent ni sur votre téléphone, ni dans un autre navigateur, ni sur un autre ordinateur. Il n'y a ni synchronisation ni sauvegarde dans le cloud.
+
+En navigation privée, les données durent moins longtemps. Selon la [documentation MDN sur localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage), les données d'une session privée sont effacées à la fermeture du dernier onglet privé. Si le texte est important, enregistrez un fichier.
+
+## Ouvrir et enregistrer des fichiers .txt
+
+1. Appuyez sur Ctrl+O (⌘O sur Mac) et choisissez le fichier. Vous pouvez aussi le faire glisser et le déposer n'importe où sur la page.
+2. Modifiez le texte.
+3. Appuyez sur Ctrl+S (⌘S sur Mac) pour enregistrer.
+
+Le résultat de l'enregistrement dépend du navigateur :
+
+| Navigateur | Ce que fait Ctrl+S (⌘S) |
+|---|---|
+| Chrome, Edge et les autres navigateurs Chromium sur ordinateur | Écrit dans le fichier que vous avez ouvert, après une demande d'autorisation du navigateur |
+| Firefox et Safari | Télécharge une copie du fichier |
+
+L'écriture directe repose sur l'API File System Access (accès au système de fichiers). La [page MDN sur showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) classe cette API parmi celles à disponibilité limitée, car certains des navigateurs les plus utilisés ne la prennent pas en charge. Dans Firefox et Safari, vérifiez la copie téléchargée et remplacez l'ancien fichier si nécessaire.
+
+Si vous installez l'application avec un navigateur Chromium sur ordinateur, vous pouvez ouvrir des fichiers .txt, .log, .md, .markdown, .csv et .json directement depuis le menu « Ouvrir avec » du système.
+
+## Utiliser hors connexion et installer l'application
+
+Après la première visite, le bloc-notes fonctionne sans Internet. Il suffit d'ouvrir la même adresse dans le même navigateur.
+
+Une fois installé comme application, il dispose de sa propre icône et s'ouvre dans une fenêtre distincte. Pour Chrome sur ordinateur, l'[aide Google Chrome sur les applications web](https://support.google.com/chrome/answer/9658361?hl=pt-BR) décrit deux méthodes :
+
+1. Ouvrez le site dans Chrome.
+2. Cliquez sur l'icône **Installer**, en haut à droite, dans la barre d'adresse. Autre méthode : ouvrez le menu **Plus** et choisissez **Caster, enregistrer et partager** > **Installer la page en tant qu'appli**.
+3. Suivez les instructions affichées à l'écran.
+
+Dans Edge, l'option d'installation se trouve également dans la barre d'adresse ou dans le menu.
+
+Sur Android, avec Chrome, les étapes sont détaillées dans l'[aide Chrome pour Android](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid) :
+
+1. Ouvrez le site dans Chrome.
+2. Appuyez sur **Plus** (les trois points ⋮ à droite de la barre d'adresse).
+3. Appuyez sur **Installer et créer un raccourci**, puis sur **Installer**.
+4. Suivez les instructions affichées à l'écran.
+
+Pour supprimer l'application, ouvrez **Paramètres** > **Applications** > **Voir toutes les applications**, appuyez sur son icône, puis sur **Désinstaller**.
+
+Sur iPhone, suivez les étapes du [guide Apple pour transformer un site web en app avec Safari](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios) :
+
+1. Ouvrez le site dans Safari.
+2. Touchez le bouton du menu de la page, puis **Partager**. Si vos onglets sont disposés en bas ou en haut, touchez directement **Partager**.
+3. Touchez **Sur l’écran d’accueil**. Si l'option n'apparaît pas, faites défiler la liste jusqu'en bas, touchez **Modifier les actions** et ajoutez-la.
+4. Activez **Ouvrir comme app web**, puis touchez **Ajouter**.
+
+Sur iPad, la marche à suivre est la même : Partager, puis Sur l’écran d’accueil.
+
+## Bloc-notes en ligne sur mobile
+
+Sur un téléphone, il sert aux notes rapides : une liste de courses, un numéro de dossier ou un texte que vous allez coller dans une autre app. La règle de conservation est la même : la note reste dans le navigateur du téléphone et n'apparaît pas sur l'ordinateur.
+
+Pour faire passer un texte du téléphone à l'ordinateur, copiez-le et envoyez-le avec l'application de messagerie ou d'e-mail que vous utilisez déjà. Si vous installez le site avec Chrome sur Android ou l'ajoutez à l'écran d'accueil sur iPhone, comme indiqué ci-dessus, le bloc-notes s'ouvre d'un seul geste.
+
+Quick Web Notepad n'a pas de correcteur orthographique propre. Celui du navigateur ou du clavier peut fonctionner.
+
+## Des fonctions utiles au-delà de la saisie
+
+- **Rechercher et remplacer :** Ctrl+F (⌘F sur Mac). Permet de respecter la casse et d'utiliser des expressions régulières. Vous remplacez une occurrence ou toutes. Les touches Enter (Entrée) et Shift+Enter (Maj+Entrée) font passer d'une occurrence à l'autre.
+- **Aperçu Markdown :** Alt+M (⌥M sur Mac). Affiche le texte mis en forme, avec les tableaux, les listes de tâches et les blocs de code, mais en lecture seule. La [page de la visionneuse Markdown](https://quickwebnotepad.com/markdown-viewer/) affiche d'emblée avec sa mise en forme le texte que vous ouvrez, déposez ou collez dans une note vide.
+- **Coloration syntaxique :** Ctrl+Shift+H (⌘⇧H sur Mac). Colore JavaScript, Python, HTML, CSS, JSON, SQL, shell, C et Markdown, également en lecture seule.
+- **Mode verrouillé :** Ctrl+Shift+L (⌘⇧L sur Mac). Bloque la saisie, le collage, le remplacement et l'effacement. Attention : appuyer trois fois sur Esc (Échap) quand ce mode est actif déverrouille et efface le texte.
+- **Tout effacer :** Esc deux fois. Enregistrez d'abord si le texte est important.
+- **Retour à la ligne automatique :** Alt+Z (⌥Z sur Mac).
+- **Zoom :** Ctrl+= (⌘= sur Mac) pour agrandir, Ctrl+− (⌘− sur Mac) pour réduire et Ctrl+0 (⌘0 sur Mac) pour revenir à la taille par défaut.
+- **Tout copier ou copier la sélection :** Ctrl+Shift+C (⌘⇧C sur Mac).
+- **Thèmes :** un thème clair et un thème sombre sont disponibles.
+
+La liste complète des raccourcis clavier figure sur la [page À propos de Quick Web Notepad](https://quickwebnotepad.com/about.html).
+
+## Quand utiliser un bloc-notes en ligne, et quand s'en passer
+
+| Situation | Adapté ? | Que faire |
+|---|---|---|
+| Brouillon rapide ou texte à coller pour retirer la mise en forme | Oui | Saisissez ou collez le texte, puis recopiez-le |
+| Modifier un fichier .txt, .log, .csv ou .json | Oui | Ouvrez avec Ctrl+O (⌘O) et enregistrez avec Ctrl+S (⌘S) |
+| Travailler sans Internet | Oui, après la première visite | Installez l'application pour l'ouvrir depuis son icône, même sans Internet |
+| Texte sensible sur un ordinateur partagé | Avec prudence | Désactivez la conservation des notes ou supprimez-les dans le menu « Récents » |
+| Consulter la même note sur plusieurs appareils | Non | Pas de synchronisation : enregistrez un fichier et transférez-le |
+| Partager par lien ou modifier à plusieurs | Non | Utilisez un outil collaboratif |
+| Document mis en forme, PDF ou Word | Non | Utilisez un logiciel de traitement de texte |
+
+## Questions fréquentes
+
+### Le bloc-notes en ligne enregistre-t-il le texte automatiquement ?
+
+Oui, dans le navigateur. Le texte de l'onglet reste en place quand vous rechargez la page, et les notes des onglets fermés sont conservées dans ce navigateur (jusqu'à 30). Cela ne remplace pas une sauvegarde : enregistrez un fichier .txt pour ce qui compte.
+
+### Faut-il créer un compte pour utiliser Quick Web Notepad ?
+
+Non. Il n'y a ni inscription, ni identifiant, ni adresse e-mail à fournir. Vous ouvrez la page et commencez à taper.
+
+### Puis-je voir mes notes sur mon téléphone et sur mon ordinateur ?
+
+Non. Les notes restent uniquement dans le navigateur où elles ont été écrites, sans synchronisation ni cloud. Pour faire passer un texte d'un appareil à l'autre, enregistrez un fichier ou copiez le texte et envoyez-le.
+
+### Le bloc-notes en ligne fonctionne-t-il sans Internet ?
+
+Oui, dès lors que vous avez ouvert le site au moins une fois avec une connexion. L'installer comme application sur ordinateur ou sur Android, ou l'ajouter à l'écran d'accueil sur iPhone, facilite son ouverture hors connexion.
+
+### Pourquoi Ctrl+S (⌘S sur Mac) télécharge-t-il un nouveau fichier au lieu d'enregistrer dans l'original ?
+
+Dans Firefox et Safari, Ctrl+S (⌘S sur Mac) télécharge une copie, car ces navigateurs ne permettent pas d'écrire directement dans les fichiers du système. Dans Chrome, Edge et les autres navigateurs Chromium sur ordinateur, l'enregistrement se fait dans le fichier ouvert, après votre autorisation.
+
+## Sources
+
+- [MDN : Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
+- [MDN : Window.showSaveFilePicker()](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker)
+- [Aide Google Chrome : utiliser des applications web (ordinateur)](https://support.google.com/chrome/answer/9658361?hl=pt-BR)
+- [Aide Google Chrome : utiliser des applications web (Android)](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid)
+- [Assistance Apple : transformer un site web en app avec Safari sur iPhone](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios)

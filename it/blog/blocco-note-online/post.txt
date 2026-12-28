@@ -1,0 +1,138 @@
+# Blocco note online: come usarlo senza registrazione e offline
+
+> Come usare un blocco note online gratis e senza registrazione: dove resta il testo, come aprire e salvare file .txt, uso offline e da telefono.
+
+A cura del team di Quick Web Notepad · 2026-12-28 · https://quickwebnotepad.com/it/blog/blocco-note-online/
+
+Un blocco note online è un semplice editor di testo che si apre nel browser: scrivi, apri e salvi file .txt senza installare nulla. In Quick Web Notepad non c'è nessuna registrazione e il testo resta nel tuo browser, senza finire su un server. Per conservare qualcosa in modo duraturo, salva un file .txt sul tuo dispositivo.
+
+## Come iniziare senza registrazione
+
+1. Apri [il blocco note in portoghese](https://quickwebnotepad.com/it/).
+2. Fai clic nell'area di testo e inizia a scrivere.
+3. Tieni d'occhio i numeri del testo: l'editor mostra il conteggio delle parole, quello dei caratteri e la posizione del cursore.
+
+Nessuno ti chiede e-mail, password o account. Quick Web Notepad è gratuito e open source (licenza MIT). Il sito mostra annunci Google AdSense, tra cui una striscia sottile subito sotto l'editor.
+
+Ogni scheda contiene un solo documento. Se ti servono due note contemporaneamente, apri due schede.
+
+## Dove viene salvato il testo
+
+- **Nella scheda aperta:** il testo resta lì anche se ricarichi la pagina, perché si trova nel `sessionStorage` della scheda. Una nuova scheda parte vuota.
+- **Dopo che chiudi la scheda:** la nota passa nel `localStorage` di questo browser. C'è posto per un massimo di 30 note. Le note con più di un milione di caratteri non vengono conservate. Puoi riaprire o eliminare queste note dal menu delle note recenti e puoi disattivare questa funzione.
+- **Sul server:** niente. Quick Web Notepad non ha un backend, quindi il testo viene elaborato nel browser e non ne esce. I dettagli sono nell'[informativa sulla privacy](https://quickwebnotepad.com/privacy.html).
+
+Per questo le note restano legate a questo browser, su questo dispositivo. Non compaiono sul telefono, in un altro browser o su un altro computer. Non ci sono né sincronizzazione né backup sul cloud.
+
+In una finestra di navigazione in incognito o privata i dati durano meno. Secondo la [documentazione di MDN su localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) (in inglese), i dati di una sessione privata vengono cancellati quando chiudi l'ultima scheda privata. Se il testo è importante, salva un file.
+
+## Come aprire e salvare file .txt
+
+1. Premi Ctrl+O (⌘O su Mac) e scegli il file. Se preferisci, trascina il file e rilascialo in un punto qualsiasi della pagina.
+2. Modifica il testo.
+3. Premi Ctrl+S (⌘S su Mac) per salvare.
+
+Quello che succede quando salvi dipende dal browser:
+
+| Browser | Cosa fa Ctrl+S (⌘S) |
+|---|---|
+| Chrome, Edge e altri browser Chromium su computer | Scrive direttamente nel file che hai aperto, dopo che il browser ti ha chiesto l'autorizzazione |
+| Firefox e Safari | Scarica una copia del file |
+
+La scrittura diretta usa l'API File System Access (accesso al file system). La [pagina di MDN su showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) (in inglese) classifica questa API come a disponibilità limitata, senza supporto in alcuni dei browser più usati. Con Firefox e Safari, controlla la copia scaricata e, se serve, sostituisci il vecchio file.
+
+Se installi l'app in un browser Chromium su computer, puoi aprire file .txt, .log, .md, .markdown, .csv e .json direttamente dal menu "Apri con" del sistema.
+
+## Uso offline e installazione come app
+
+Dopo la prima visita, il blocco note funziona senza Internet. Basta aprire lo stesso indirizzo nello stesso browser.
+
+Se lo installi come app, ha un'icona tutta sua e si apre in una finestra separata. Per Chrome su computer, la [guida di Google Chrome sulle app web](https://support.google.com/chrome/answer/9658361?hl=pt-BR) (in portoghese) descrive due strade:
+
+1. Apri il sito in Chrome.
+2. Fai clic sull'icona **Installa**, in alto a destra nella barra degli indirizzi. In alternativa, apri il menu **Altro** e scegli **Trasmetti, salva e condividi** > **Installa questa pagina come app…**.
+3. Segui le istruzioni sullo schermo.
+
+Anche in Edge l'opzione per installare si trova nella barra degli indirizzi o nel menu.
+
+Su Android, con Chrome, i passaggi sono nella [guida di Chrome per Android](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid) (in portoghese):
+
+1. Apri il sito in Chrome.
+2. Tocca **Altro** (i tre puntini ⋮ a destra della barra degli indirizzi).
+3. Tocca **Installa e crea scorciatoia** e poi **Installa**.
+4. Segui le istruzioni sullo schermo.
+
+Per rimuoverla, apri **Impostazioni** > **App** > **Visualizza tutte le app**, tocca l'icona dell'app e poi **Disinstalla**.
+
+Su iPhone, segui i passaggi della [guida Apple per trasformare un sito in un'app in Safari](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios) (in portoghese):
+
+1. Apri il sito in Safari.
+2. Tocca **Menu della pagina** e poi **Condividi**. Se il layout dei pannelli è **In basso** o **In alto**, tocca direttamente **Condividi**.
+3. Tocca **Aggiungi alla schermata Home**. Se l'opzione non compare, scorri fino in fondo all'elenco, tocca **Modifica azioni** e aggiungi l'opzione.
+4. Attiva **Apri come app web** e tocca **Aggiungi**.
+
+Su iPad il percorso è lo stesso: Condividi e poi Aggiungi alla schermata Home.
+
+## Blocco note online sul telefono
+
+Sul telefono è comodo per appunti veloci, come una lista della spesa, un numero di protocollo o un testo che vuoi incollare in un'altra app. La regola per il salvataggio è la stessa: la nota resta nel browser del telefono e non compare sul computer.
+
+Per passare un testo dal telefono al computer, copialo e invialo con l'app di messaggistica o di posta che usi già. Se installi il sito da Chrome su Android o lo aggiungi alla schermata Home su iPhone, come indicato sopra, il blocco note si apre con un tocco.
+
+Quick Web Notepad non ha un correttore ortografico proprio. Quello del browser o della tastiera può funzionare.
+
+## Funzioni utili oltre alla scrittura
+
+- **Trova e sostituisci:** Ctrl+F (⌘F su Mac). Puoi distinguere tra maiuscole e minuscole e usare le espressioni regolari. Sostituisci una sola occorrenza o tutte. Con Enter (Invio) e Shift+Enter (Maiusc+Invio) passi da un'occorrenza all'altra.
+- **Visualizzazione Markdown:** Alt+M (⌥M su Mac). Mostra il testo formattato, con tabelle, elenchi di attività e blocchi di codice, ma in sola lettura. La [pagina del visualizzatore Markdown](https://quickwebnotepad.com/markdown-viewer/) mostra subito formattato il testo che apri, trascini o incolli in una nota vuota.
+- **Evidenziazione della sintassi:** Ctrl+Shift+H (⌘⇧H su Mac). Colora JavaScript, Python, HTML, CSS, JSON, SQL, shell, C e Markdown, sempre in sola lettura.
+- **Modalità di blocco:** Ctrl+Shift+L (⌘⇧L su Mac). Impedisce di digitare, incollare, sostituire e cancellare. Attenzione: se premi Esc tre volte mentre la modalità è attiva, il blocco si disattiva e il testo viene cancellato.
+- **Cancellare tutto:** Esc due volte. Se il testo è importante, prima salvalo.
+- **A capo automatico:** Alt+Z (⌥Z su Mac).
+- **Zoom:** Ctrl+= (⌘= su Mac) per ingrandire, Ctrl+− (⌘− su Mac) per ridurre e Ctrl+0 (⌘0 su Mac) per tornare al valore predefinito.
+- **Copiare tutto o la selezione:** Ctrl+Shift+C (⌘⇧C su Mac).
+- **Temi:** ci sono un tema chiaro e uno scuro.
+
+L'elenco completo delle scorciatoie è nella [pagina Informazioni di Quick Web Notepad](https://quickwebnotepad.com/about.html) (in portoghese).
+
+## Quando usare un blocco note online e quando no
+
+| Situazione | Va bene? | Cosa fare |
+|---|---|---|
+| Bozza veloce o testo da incollare per togliere la formattazione | Sì | Scrivi o incolla e poi ricopia |
+| Modificare .txt, .log, .csv o .json | Sì | Apri con Ctrl+O (⌘O) e salva con Ctrl+S (⌘S) |
+| Lavorare senza Internet | Sì, dopo la prima visita | Installa l'app per aprirla dall'icona, anche senza Internet |
+| Testo sensibile su un computer condiviso | Con cautela | Disattiva la conservazione delle note o eliminale dal menu delle note recenti |
+| Vedere la stessa nota su più dispositivi | No | Non c'è sincronizzazione: salva un file e trasferiscilo |
+| Condividere con un link o scrivere insieme a qualcuno | No | Usa uno strumento di collaborazione |
+| Documento formattato, PDF o Word | No | Usa un programma di videoscrittura |
+
+## Domande frequenti
+
+### Il blocco note online salva il testo automaticamente?
+
+Sì, nel browser stesso. Il testo della scheda resta anche se ricarichi la pagina, e le note delle schede chiuse vengono conservate in questo browser (fino a 30). Questo non sostituisce un backup: salva un file .txt per ciò che è importante.
+
+### Devo creare un account per usare Quick Web Notepad?
+
+No. Non ci sono registrazione, login né e-mail. Apri la pagina e inizi a scrivere.
+
+### Posso vedere le mie note sia sul telefono sia sul computer?
+
+No. Le note restano solo nel browser in cui le hai scritte, senza sincronizzazione né cloud. Per portare un testo da un dispositivo all'altro, salva un file oppure copia il testo e invialo.
+
+### Il blocco note online funziona senza Internet?
+
+Sì, dopo che hai aperto il sito almeno una volta con la connessione. Installarlo come app su computer o Android, oppure aggiungerlo alla schermata Home su iPhone, rende più facile aprirlo offline.
+
+### Perché Ctrl+S (⌘S su Mac) scarica un nuovo file invece di salvare in quello originale?
+
+In Firefox e Safari, Ctrl+S (⌘S su Mac) scarica una copia, perché questi browser non offrono la scrittura diretta nei file del sistema. In Chrome, Edge e altri browser Chromium su computer, il salvataggio scrive nel file aperto dopo la tua autorizzazione.
+
+## Fonti
+
+- [MDN: Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
+- [MDN: Window.showSaveFilePicker()](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker)
+- [Guida di Google Chrome: usare le app web (computer, in portoghese)](https://support.google.com/chrome/answer/9658361?hl=pt-BR)
+- [Guida di Google Chrome: usare le app web (Android, in portoghese)](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid)
+- [Supporto Apple: trasformare un sito in un'app in Safari su iPhone (in portoghese)](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios)

@@ -1,0 +1,138 @@
+# Notatnik online bez logowania: jak z niego korzystać, także offline
+
+> Notatnik online za darmo i bez logowania: gdzie zapisuje się tekst, jak otwierać i zapisywać pliki .txt oraz jak pracować offline i na telefonie.
+
+Autor: zespół Quick Web Notepad · 2026-12-28 · https://quickwebnotepad.com/pl/blog/notatnik-online/
+
+Notatnik online to prosty edytor tekstu, który działa w przeglądarce: piszesz, otwierasz i zapisujesz pliki .txt bez instalowania czegokolwiek. W Quick Web Notepad nie ma rejestracji, a tekst zostaje w twojej przeglądarce i nie trafia na serwer. Żeby zachować coś na stałe, zapisz plik .txt na swoim urządzeniu.
+
+## Jak zacząć bez rejestracji
+
+1. Otwórz [notatnik w portugalskiej wersji językowej](https://quickwebnotepad.com/pl/).
+2. Kliknij pole tekstowe i zacznij pisać.
+3. Śledź statystyki tekstu: edytor pokazuje liczbę słów, liczbę znaków i pozycję kursora.
+
+Nikt nie prosi o e-mail, hasło ani konto. Quick Web Notepad jest darmowy i ma otwarty kod źródłowy (licencja MIT). Na stronie wyświetlają się reklamy Google AdSense, w tym wąski pasek tuż pod edytorem.
+
+Każda karta mieści jeden dokument. Jeśli potrzebujesz dwóch notatek naraz, otwórz dwie karty.
+
+## Gdzie zapisuje się tekst
+
+- **W otwartej karcie:** tekst zostaje po odświeżeniu strony, bo jest przechowywany w `sessionStorage` karty. Nowa karta jest pusta.
+- **Po zamknięciu karty:** notatka trafia do `localStorage` tej przeglądarki. Mieści się tam do 30 notatek. Notatki dłuższe niż milion znaków nie są zachowywane. Zapisane notatki możesz ponownie otworzyć lub usunąć w menu ostatnich notatek, a także wyłączyć tę funkcję.
+- **Na serwerze:** nic. Quick Web Notepad nie ma backendu, więc tekst jest przetwarzany w przeglądarce i jej nie opuszcza. Szczegóły znajdziesz w [polityce prywatności](https://quickwebnotepad.com/privacy.html).
+
+Dlatego notatki są przypisane do tej przeglądarki na tym urządzeniu. Nie pojawią się na telefonie, w innej przeglądarce ani na innym komputerze. Nie ma synchronizacji ani kopii zapasowej w chmurze.
+
+W oknie incognito (prywatnym) dane są przechowywane krócej. Według [dokumentacji localStorage w MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) dane z sesji prywatnej są usuwane po zamknięciu ostatniej karty prywatnej. Jeśli tekst jest ważny, zapisz plik.
+
+## Jak otwierać i zapisywać pliki .txt
+
+1. Naciśnij Ctrl+O (⌘O na Macu) i wybierz plik. Możesz też przeciągnąć plik i upuścić go w dowolnym miejscu strony.
+2. Edytuj tekst.
+3. Naciśnij Ctrl+S (⌘S na Macu), żeby zapisać.
+
+To, co dzieje się przy zapisie, zależy od przeglądarki:
+
+| Przeglądarka | Co robi Ctrl+S (⌘S) |
+|---|---|
+| Chrome, Edge i inne przeglądarki Chromium na komputerze | Zapisuje zmiany w otwartym pliku, gdy przeglądarka dostanie twoją zgodę |
+| Firefox i Safari | Pobiera kopię pliku |
+
+Bezpośredni zapis korzysta z File System Access API (interfejsu dostępu do systemu plików). [Strona MDN o showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) oznacza to API jako dostępne w ograniczonym zakresie, bez obsługi w niektórych z najpopularniejszych przeglądarek. W Firefoksie i Safari sprawdź pobraną kopię i w razie potrzeby zastąp nią stary plik.
+
+Po zainstalowaniu aplikacji w przeglądarce Chromium na komputerze możesz otwierać pliki .txt, .log, .md, .markdown, .csv i .json prosto z systemowego menu **Otwórz za pomocą** (na Macu: **Otwórz w aplikacji**).
+
+## Praca offline i instalacja jako aplikacja
+
+Po pierwszej wizycie notatnik działa bez internetu. Wystarczy otworzyć ten sam adres w tej samej przeglądarce.
+
+Zainstalowany jako aplikacja dostaje własną ikonę i otwiera się w osobnym oknie. Dla Chrome na komputerze [pomoc Google Chrome o aplikacjach internetowych (po portugalsku)](https://support.google.com/chrome/answer/9658361?hl=pt-BR) opisuje dwie drogi:
+
+1. Otwórz witrynę w Chrome.
+2. Kliknij ikonę **Zainstaluj** po prawej stronie paska adresu. Druga droga: otwórz menu **Więcej** i wybierz **Przesyłaj, zapisuj i udostępniaj** > **Zainstaluj stronę jako aplikację...**.
+3. Postępuj zgodnie z instrukcjami na ekranie.
+
+W Edge opcja instalacji też znajduje się na pasku adresu lub w menu.
+
+Na Androidzie z przeglądarką Chrome kroki opisuje [pomoc Chrome dla Androida (po portugalsku)](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid):
+
+1. Otwórz witrynę w Chrome.
+2. Stuknij **Więcej** (trzy kropki ⋮ po prawej stronie paska adresu).
+3. Stuknij **Zainstaluj i utwórz skrót**, a potem **Zainstaluj**.
+4. Postępuj zgodnie z instrukcjami na ekranie.
+
+Żeby usunąć aplikację, otwórz **Ustawienia** > **Aplikacje** > **Zobacz wszystkie aplikacje**, stuknij ikonę aplikacji, a potem **Odinstaluj**.
+
+Na iPhonie wykonaj kroki z [przewodnika Apple o używaniu witryny jako aplikacji w Safari (po portugalsku)](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios):
+
+1. Otwórz witrynę w Safari.
+2. Stuknij przycisk **Menu strony**, a potem **Udostępnij**. Przy układzie kart **Na dole** lub **Na górze** stuknij od razu **Udostępnij**.
+3. Stuknij **Do ekranu głównego**. Jeśli nie widzisz tej opcji, przewiń na dół listy, stuknij **Edytuj czynności** i ją dodaj.
+4. Włącz **Otwórz jako aplikację www** i stuknij **Dodaj**.
+
+Na iPadzie droga jest taka sama: **Udostępnij**, a potem **Do ekranu głównego**.
+
+## Notatnik online na telefonie
+
+Na telefonie przydaje się do szybkich zapisków, takich jak lista zakupów, numer zgłoszenia albo tekst, który zaraz wkleisz w innej aplikacji. Zasada przechowywania jest ta sama: notatka zostaje w przeglądarce telefonu i nie pojawi się na komputerze.
+
+Żeby przenieść tekst z telefonu na komputer, skopiuj go i wyślij przez komunikator lub pocztę, z których już korzystasz. Jeśli zainstalujesz witrynę przez Chrome na Androidzie lub dodasz ją do ekranu głównego na iPhonie, jak opisano wyżej, otworzysz notatnik jednym stuknięciem.
+
+Quick Web Notepad nie ma własnego sprawdzania pisowni. Może natomiast działać to wbudowane w przeglądarkę lub klawiaturę.
+
+## Przydatne funkcje poza samym pisaniem
+
+- **Znajdź i zamień:** Ctrl+F (⌘F na Macu). Obsługuje rozróżnianie wielkości liter i wyrażenia regularne. Możesz zamienić jedno wystąpienie albo wszystkie. Enter i Shift+Enter przechodzą między wystąpieniami.
+- **Widok Markdown:** Alt+M (⌥M na Macu). Pokazuje sformatowany tekst z tabelami, listami zadań i blokami kodu, ale tylko do odczytu. [Strona z podglądem Markdowna](https://quickwebnotepad.com/markdown-viewer/) od razu wyświetla w sformatowanej postaci tekst, który otworzysz, upuścisz lub wkleisz do pustej notatki.
+- **Podświetlanie składni:** Ctrl+Shift+H (⌘⇧H na Macu). Koloruje JavaScript, Python, HTML, CSS, JSON, SQL, shell, C i Markdown, również tylko do odczytu.
+- **Tryb blokady:** Ctrl+Shift+L (⌘⇧L na Macu). Blokuje pisanie, wklejanie, zamienianie i czyszczenie. Uwaga: trzykrotne naciśnięcie Esc przy włączonej blokadzie odblokowuje edytor i usuwa tekst.
+- **Czyszczenie całości:** dwa razy Esc. Jeśli tekst jest ważny, najpierw go zapisz.
+- **Zawijanie wierszy:** Alt+Z (⌥Z na Macu).
+- **Powiększenie:** Ctrl+= (⌘= na Macu) powiększa, Ctrl+− (⌘− na Macu) pomniejsza, a Ctrl+0 (⌘0 na Macu) przywraca domyślny rozmiar.
+- **Kopiowanie całości lub zaznaczenia:** Ctrl+Shift+C (⌘⇧C na Macu).
+- **Motywy:** do wyboru jasny i ciemny.
+
+Pełną listę skrótów klawiszowych znajdziesz na [stronie o Quick Web Notepad (po portugalsku)](https://quickwebnotepad.com/about.html).
+
+## Kiedy używać notatnika online, a kiedy nie
+
+| Sytuacja | Nadaje się? | Co zrobić |
+|---|---|---|
+| Szybki szkic lub wklejenie tekstu, żeby pozbyć się formatowania | Tak | Napisz lub wklej, a potem skopiuj z powrotem |
+| Edycja plików .txt, .log, .csv lub .json | Tak | Otwórz przez Ctrl+O (⌘O) i zapisz przez Ctrl+S (⌘S) |
+| Praca bez internetu | Tak, po pierwszej wizycie | Zainstaluj aplikację, żeby otwierać ją z ikony także bez internetu |
+| Poufny tekst na współdzielonym komputerze | Ostrożnie | Wyłącz zachowywanie notatek albo usuń je w menu ostatnich notatek |
+| Ta sama notatka na kilku urządzeniach | Nie | Nie ma synchronizacji: zapisz plik i go przenieś |
+| Udostępnianie linkiem lub wspólna edycja | Nie | Użyj narzędzia do współpracy |
+| Sformatowany dokument, PDF lub Word | Nie | Użyj procesora tekstu |
+
+## Najczęściej zadawane pytania
+
+### Czy notatnik online zapisuje tekst automatycznie?
+
+Tak, w samej przeglądarce. Tekst w karcie zostaje po odświeżeniu strony, a notatki z zamkniętych kart są przechowywane w tej przeglądarce (do 30). Nie zastępuje to kopii zapasowej: to, co ważne, zapisz w pliku .txt.
+
+### Czy muszę zakładać konto, żeby korzystać z Quick Web Notepad?
+
+Nie. Nie ma rejestracji, logowania ani podawania e-maila. Otwierasz stronę i zaczynasz pisać.
+
+### Czy zobaczę swoje notatki na telefonie i na komputerze?
+
+Nie. Notatki zostają tylko w przeglądarce, w której powstały, bez synchronizacji i chmury. Żeby przenieść tekst na inne urządzenie, zapisz plik albo skopiuj i wyślij tekst.
+
+### Czy notatnik online działa bez internetu?
+
+Tak, jeśli wcześniej przynajmniej raz otworzysz stronę z połączeniem z internetem. Zainstalowanie strony jako aplikacji na komputerze lub Androidzie albo dodanie jej do ekranu głównego na iPhonie ułatwia otwieranie offline.
+
+### Dlaczego Ctrl+S (⌘S na Macu) pobiera nowy plik, zamiast zapisać zmiany w oryginale?
+
+W Firefoksie i Safari Ctrl+S (⌘S na Macu) pobiera kopię, bo te przeglądarki nie oferują bezpośredniego zapisu do plików w systemie. W Chrome, Edge i innych przeglądarkach Chromium na komputerze zmiany trafiają do otwartego pliku, gdy wyrazisz na to zgodę.
+
+## Źródła
+
+- [MDN: Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
+- [MDN: Window.showSaveFilePicker()](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker)
+- [Pomoc Google Chrome: korzystanie z aplikacji internetowych (komputer, po portugalsku)](https://support.google.com/chrome/answer/9658361?hl=pt-BR)
+- [Pomoc Google Chrome: korzystanie z aplikacji internetowych (Android, po portugalsku)](https://support.google.com/chrome/answer/9658361?hl=pt-BR&co=GENIE.Platform%3DAndroid)
+- [Pomoc Apple: używanie witryny jako aplikacji w Safari na iPhonie (po portugalsku)](https://support.apple.com/pt-br/guide/iphone/iphea86e5236/ios)
