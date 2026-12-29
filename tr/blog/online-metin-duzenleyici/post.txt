@@ -1,0 +1,103 @@
+# Online metin düzenleyici: seçmeden önce neleri karşılaştırmalı?
+
+> Düz metin, Markdown ve kod için online metin düzenleyicileri karşılaştırın: hesap, gizlilik, çevrimdışı kullanım ve dosya açıp kaydetme.
+
+Quick Web Notepad ekibi · 2026-12-29 · https://quickwebnotepad.com/tr/blog/online-metin-duzenleyici/
+
+Online metin düzenleyici, kurulum gerektirmeden tarayıcıda çalışır: sayfayı açarsınız, yazarsınız ya da bir `.txt`, `.md` veya `.json` dosyası açarsınız ve sonucu kaydedersiniz. Düz metin, Markdown ve tek tek kod dosyaları için hesap istemeyen, metni cihazınızda tutan, çevrimdışı çalışan ve dosyanın kendisine kaydeden bir araç seçin. Birden çok klasörden oluşan bir proje için ise tam kapsamlı bir kod düzenleyicisi kullanın.
+
+## Seçmeden önce neleri karşılaştırmalı
+
+### Hesap ve eşitleme
+
+Üyelik isteyen bir düzenleyici metninizi bir hesapta saklar. Böylece başka bir cihazda devam edebilirsiniz, ancak içeriğiniz artık başkasının sunucusunda durur. Hesap istemeyen bir düzenleyici genellikle metni yalnızca cihazda tutar: gizlilik kazanır, eşitlemeyi kaybedersiniz. Bu bir kural değildir, çünkü üyelik istemeyen bir düzenleyici de metni bir sunucuya gönderebilir. Aynı metne hem telefonda hem bilgisayarda ihtiyacınız varsa hesap işinize yarar.
+
+### Gizlilik
+
+Metnin nerede işlendiğini öğrenin. Bazı düzenleyiciler her değişiklikte içeriği bir sunucuya gönderir. Bazıları ise her şeyi tarayıcıda tutar ve metin oradan yalnızca siz bir dosya kaydederseniz çıkar. Gizlilik politikası sitenin ne söylediğini gösterir. Gerçekte ne gönderildiğini ise tarayıcıdaki DevTools'un Network (Ağ) paneli gösterir. Parolalar, müşteri belgeleri ve kişisel veriler için davranışını kendiniz doğrulayabileceğiniz bir düzenleyici seçin.
+
+### Çevrimdışı kullanım
+
+Online bir düzenleyicinin internet olmadan çalışabilmesi için sayfanın ilk ziyaretten sonra bir service worker aracılığıyla cihazda saklanması gerekir. Her düzenleyici bunu yapmaz. Bu özellik yoksa sayfayı yeniden yüklediğinizde tarayıcı bağlantı hatası gösterir. Düzenleyiciye güvenmeden önce bunu deneyin.
+
+### Dosya açma ve kaydetme
+
+Online düzenleyiciler iki şekilde kaydeder:
+
+- Dosyanın kendisine yazma: File System Access API kullanılır. [Chrome'un File System Access API belgelerine](https://developer.chrome.com/docs/capabilities/web-apis/file-system-access) göre bu API, Chrome ve Edge'de 86. sürümden itibaren ve Chromium tabanlı tarayıcıların çoğunda çalışır. Tarayıcı dosyayı değiştirmeden önce izin ister ve bu isteği yalnızca Kaydet'e tıklamak gibi sizin yaptığınız bir işlemden sonra gösterir.
+- Kopya indirme: Bu API yoksa düzenleyici yalnızca bir indirme başlatabilir ve bu da özgün dosyanın üzerine yazmaz. Sonunda indirme klasöründe birçok sürüm birikir.
+
+Aynı düzenleyici Chrome'da bir türlü, Firefox veya Safari'de başka türlü davranabilir. Aynı dosyayı tekrar tekrar düzenliyorsanız bunu önceden deneyin.
+
+## Yapılacak işe göre seçenekler
+
+| İş | Önemli olan | Düzenleyici türü |
+|---|---|---|
+| Hızlıca not almak veya metin yapıştırmak | Hesapsız açılması, metni göndermemesi | Tarayıcıda çalışan düz metin düzenleyici |
+| Bilgisayarınızdaki `.txt`, `.log`, `.csv` veya `.json` dosyalarını düzenlemek | Aynı dosyaya kaydetme, bul ve değiştir | Chromium tabanlı tarayıcıda (Chrome, Edge) basit düzenleyici |
+| Markdown dosyası okumak | Tabloları ve listeleri gösteren biçimli önizleme | Markdown görüntüleyici |
+| Birden çok dosyayla programlama | Klasörler, uzantılar, sürüm denetimi | Web için Visual Studio Code veya yüklü bir düzenleyici |
+| Biçimli metin, PDF, Word veya ortak düzenleme | Stiller, dışa aktarma, iş birliği | Kelime işlemci |
+| Hiç ağ olmadan çalışmak | Bir web sayfasına bağlı olmayan sistem uygulaması | Not Defteri (Windows), TextEdit (Mac) |
+
+Kod tarafında, [Web için Visual Studio Code belgeleri](https://code.visualstudio.com/docs/setup/vscode-web) bu sürümün Chrome, Edge, Firefox ve Safari'nin güncel sürümlerinde çalıştığını belirtiyor. Aynı sayfaya göre tarayıcıda uzantıların yalnızca bir bölümü çalışır; terminal ve hata ayıklayıcı ise kullanılamaz. Yerel bir klasör açabilmek için tarayıcının dosya API'sini sunması gerekir. Bu API yoksa yalnızca tek tek dosya açabilirsiniz.
+
+## Düz metin, Markdown ve kod
+
+Düz metin dosyası yalnızca karakterlerden oluşur; kalın yazı, yazı tipi veya renk içermez. Notlar, günlük (log) kayıtları ve yapılandırma dosyaları için doğru biçim budur. Mac'te bu işin uygulaması TextEdit'tir ve yeni belgeleri varsayılan olarak RTF biçiminde oluşturur; bu biçim stilleri ve biçimlendirmeyi saklar. Yeni belgelerin düz metin olarak oluşturulması için [Apple'ın TextEdit ayarlarıyla ilgili yardım sayfasında](https://support.apple.com/pt-br/guide/textedit/txted1063/mac) anlatıldığı gibi TextEdit > Ayarlar'ı açın, Yeni Belge'ye tıklayın ve Biçim bölümünde Düz metin'i seçin. Açık olan bir belge için Biçim > Düz Metin Yap komutunu kullanın: [TextEdit'te belge oluşturma, açma ve dönüştürme](https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac) sayfasına göre belge tüm metin stillerini ve biçimlendirmesini kaybeder ve `.txt` dosyası olarak kaydedilir.
+
+Markdown da düz metindir. `#`, `**` ve `-` simgeleri başlıkları, kalın yazıyı ve listeleri işaretler; bir `.md` dosyası her metin düzenleyicide açılır. Düzenleyiciden düzenleyiciye değişen şey biçimli önizlemedir: bazıları sonucu gösterir, bazıları yalnızca simgeleri.
+
+Kodu rahat okumak için söz dizimi vurgulama gerekir: anahtar sözcükler, metin dizeleri ve yorumlar farklı renklerde görünür. Bir kod parçasını veya tek bir dosyayı okumak için vurgulama yeterlidir. Bir projeyi düzenlemek için ise dosyalar arasında gezinme, klasörlerde arama ve uzantılar gerekir; bunun için de bir kod düzenleyicisi şarttır.
+
+## Quick Web Notepad hangi işe uygun
+
+[Quick Web Notepad](https://quickwebnotepad.com/tr/), tarayıcıda çalışan, ücretsiz ve açık kaynaklı (MIT) bir düz metin not defteridir. Hesap veya üyelik yoktur. Metin tarayıcıda işlenir ve gönderilmez. İlk ziyaretten sonra çevrimdışı çalışır. Chrome ve Edge'de (adres çubuğundaki veya menüdeki seçenekle) ya da iPhone ve iPad'de (Paylaş, ardından Ana Ekrana Ekle) uygulama olarak yükleyebilirsiniz.
+
+Yapabildikleri:
+
+- Dosyalar: Ctrl+O (Mac'te ⌘O) ile açın veya dosyayı sayfaya sürükleyin. Ctrl+S (⌘S) ile kaydedin. Chrome, Edge ve diğer Chromium tabanlı masaüstü tarayıcılarda Kaydet, tarayıcı izin istedikten sonra açık dosyaya yazar. Firefox ve Safari'de Kaydet bir kopya indirir. Uygulama Chromium tabanlı bir masaüstü tarayıcıda yüklendiğinde `.txt`, `.log`, `.md`, `.markdown`, `.csv` ve `.json` dosyaları için "Birlikte aç" (macOS'te "Şununla Aç") menüsünde görünür.
+- Arama: Ctrl+F (⌘F), büyük/küçük harf eşleştirme ve düzenli ifade desteği sunan bul ve değiştir özelliğini açar.
+- Markdown ve kod: Alt+M (⌥M), tablolar, görev listeleri ve söz dizimi vurgulamalı kod bloklarıyla GitHub Flavored Markdown biçimli bir önizleme gösterir. [Markdown görüntüleyici sayfası](https://quickwebnotepad.com/markdown-viewer/), açılan, sürüklenip bırakılan veya boş bir nota yapıştırılan içeriği hemen biçimlendirilmiş olarak gösterir. Ctrl+Shift+H (⌘⇧H), JavaScript, Python, HTML, CSS, JSON, SQL, shell, C ve Markdown için söz dizimi vurgulamayı açar. Her iki görünüm de yalnızca okuma içindir. Düzenlemek için metne dönersiniz.
+- Son notlar: Her sekmenin metni, sayfa yeniden yüklendiğinde kaybolmaz. Kapatılan sekmelerin notları bu tarayıcıda saklanır (en fazla 30) ve Son notlar menüsünden yeniden açılabilir veya silinebilir. Bu notların saklanmasını kapatabilirsiniz.
+
+Yapmadıkları: Cihazlar arasında eşitleme yapmaz, buluta yedek almaz, bağlantıyla paylaşım sunmaz, PDF veya Word'e dışa aktarmaz, kendi yazım denetleyicisi yoktur (tarayıcınınki çalışabilir) ve ortak düzenlemeye izin vermez. Her sekmede tek bir belge bulunur. Sitede, düzenleyicinin altındaki ince bir şerit dahil, Google AdSense reklamları gösterilir. Daha fazla bilgi için [Hakkında](https://quickwebnotepad.com/about.html) sayfasına ve [gizlilik politikasına](https://quickwebnotepad.com/privacy.html) bakın.
+
+## Herhangi bir düzenleyiciyi altı adımda test edin
+
+1. Oturum açmanızı isteyip istemediğine bakın. Sayfayı açın ve yazmaya başlamadan önce e-posta veya üyelik isteyip istemediğini kontrol edin.
+2. Neyin gönderildiğini kontrol edin. Chrome'da DevTools'u açmak için Ctrl+Shift+J'ye (Mac'te ⌘⌥J) basın ve Network (Ağ) sekmesine tıklayın. [Chrome DevTools'un ağ belgelerinde](https://developer.chrome.com/docs/devtools/network) açıklandığı gibi panel, etkinliği yalnızca DevTools açıkken kaydeder. Bu yüzden DevTools'u yazmaya başlamadan önce açın. Bir metin yapıştırın ve izleyin. Reklamlar ve sayfadaki diğer kaynaklar da kendi isteklerini oluşturur; yani her yeni satır sizin metniniz değildir. Her tuş vuruşunda bir istek beliriyorsa isteği açıp ne gönderdiğine bakın.
+3. Çevrimdışı test edin. Sayfayı bir kez açın, Wi-Fi bağlantısını kapatın ve sayfayı yeniden yükleyin. Sayfa açılmıyorsa düzenleyici ağa bağımlıdır.
+4. Dosyayı test edin. Düzenleyicinin açma kısayoluyla bir `.txt` dosyası açın, bir satırı değiştirin ve kaydedin. Özgün dosyanın mı değiştiğini, yoksa indirme klasöründe bir kopya mı belirdiğini kontrol edin. Bunu gerçekten kullandığınız tarayıcıda tekrarlayın.
+5. Kalıcılığı test edin. Sekmeyi kapatıp yeniden açın. Metnin yerinde durup durmadığına, nerede saklandığına ve nasıl silineceğine bakın.
+6. Kendi gerçek içeriğinizi kullanın. Tablo içeren bir `.md` dosyası ile büyük bir `.json` dosyası açın ve okumanın hâlâ hızlı olup olmadığına bakın.
+
+## Sık sorulan sorular
+
+### En iyi ücretsiz online metin düzenleyici hangisi?
+
+Yapacağınız işe göre değişir. Üyelik olmadan not almak ve metin dosyası düzenlemek için tarayıcıda çalışan basit bir düzenleyici yeterlidir. Birden çok klasör ve uzantıyla programlama yapacaksanız Web için Visual Studio Code veya yüklü sürümü gibi bir kod düzenleyicisi kullanın.
+
+### Online metin düzenleyici internet olmadan kullanılabilir mi?
+
+Evet, düzenleyici ilk ziyaretten sonra kendi sayfasını cihazda saklıyorsa kullanılabilir. Sunucuya bağımlı olanlar ağ yokken açılmaz; çevrimdışı çalışanlar bile siz yeniden bağlanana kadar hiçbir şeyi eşitlemez.
+
+### Online metin düzenleyici dosyayı bilgisayarıma kaydeder mi?
+
+Kaydeder, ancak sonuç tarayıcıya ve düzenleyiciye bağlıdır. Düzenleyici dosyanın kendisine yazıyorsa, tarayıcıda izin verdikten sonra özgün dosya değişir. Yalnızca kopya indiriyorsa bu kopya tarayıcının indirme klasörüne gider ve özgün dosya olduğu gibi kalır.
+
+### Online not defteri ile düz metin düzenleyici arasındaki fark nedir?
+
+Uygulamada ikisi de biçimlendirilmemiş metinle çalışır. Fark, bunun üzerine sunulanlardadır: dosya açıp kaydetme, bul ve değiştir, Markdown önizlemesi ve kod vurgulama.
+
+### Online bir düzenleyiciye hassas veri yapıştırmak güvenli mi?
+
+Yalnızca metin cihazınızdan çıkmıyorsa. Her şeyi tarayıcıda işleyen ve hesap istemeyen bir düzenleyici veriyi daha az açığa çıkarır, yine de işiniz bitince içeriği silmekte fayda var. Parolalar ve müşteri verileri için yalnızca davranışını doğrulayabildiğiniz bir araç kullanın.
+
+## Kaynaklar
+
+- [Web için Visual Studio Code (resmi belgeler)](https://code.visualstudio.com/docs/setup/vscode-web)
+- [File System Access API: yerel dosyalara basitleştirilmiş erişim (Chrome for Developers)](https://developer.chrome.com/docs/capabilities/web-apis/file-system-access)
+- [Mac'te TextEdit ayarlarını değiştirme (Apple Destek)](https://support.apple.com/pt-br/guide/textedit/txted1063/mac)
+- [TextEdit'te belge oluşturma, açma ve dönüştürme (Apple Destek)](https://support.apple.com/pt-br/guide/textedit/txtee6663a0e/mac)
+- [Chrome DevTools Network paneli (Chrome for Developers)](https://developer.chrome.com/docs/devtools/network)
