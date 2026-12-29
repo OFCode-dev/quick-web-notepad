@@ -1,0 +1,72 @@
+{
+  "slug": "uyeliksiz-online-not-defteri",
+  "lang": "tr",
+  "group": "online-notepad-no-login",
+  "title": "Üyeliksiz Online Not Defteri: Metniniz Nerede Saklanır?",
+  "description": "Üyeliksiz online not defteri metninizi nerede saklar? Sunucu, localStorage, sessionStorage ve dosyaları karşılaştırın, sonra herhangi bir siteyi kendiniz test edin.",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "keywords": [
+    "üyeliksiz online not defteri",
+    "online not defteri güvenli mi",
+    "localStorage notları",
+    "gizli not defteri",
+    "sessionStorage ve localStorage farkı"
+  ],
+  "image": {
+    "file": "online-notepad-no-login.jpg",
+    "alt": "İçinde bir metin sayfası bulunan tarayıcı penceresini ve alttaki çekmeceyi gösteren noktalı bir oku içeren düz çizim.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Üyeliksiz bir online not defteri, metninizi genellikle dört yerden birinde tutar: sitenin sunucusunda, tarayıcınızın localStorage alanında, sekmenizin sessionStorage alanında veya kendi diskinizdeki bir dosyada. Metni kimin okuyabileceğini ve neyin onu yok edeceğini bu yer belirler. Bir sitenin hangisini kullandığını tarayıcınızın geliştirici araçlarıyla birkaç dakikada öğrenebilirsiniz.\n\n## Metninizin bulunabileceği yerler\n\n| Nerede | Sayfa yenilenince kalır mı? | Sekme kapanınca kalır mı? | Başlıca risk |\n|---|---|---|---|\n| Sitenin sunucusu | Evet | Evet, işletmeci sakladığı sürece | Metniniz cihazınızdan çıkar |\n| localStorage | Evet | Evet | Site verileriyle birlikte veya gizli pencere kapanınca silinir |\n| sessionStorage | Evet | Hayır | Sekme kapanınca yok olur |\n| Diskinizdeki bir dosya | Evet | Evet | Yalnızca kaydederseniz var olur ve yalnızca o cihazda bulunur |\n\nBir not defteri bunları birlikte kullanabilir. Bazı siteler ayrıca IndexedDB'den (tarayıcınızdaki daha büyük bir veritabanı), çerezlerden veya notu bağlantının içine kodlayarak web adresinin kendisinden yararlanır. Chrome'un Application (Uygulama) paneli ve Firefox'un Depolama sekmesi, IndexedDB'yi ve çerezleri localStorage ile sessionStorage'ın yanında listeler.\n\n## \"Üyeliksiz\", \"sunucuda değil\" demek değildir\n\nÜyelik girişi, bir nota kimlerin ulaşabileceğini denetler. Giriş olmadan da bir site metninizi sunucuda tutup size bir bağlantı verebilir; o bağlantıya sahip olan herkes notu açabilir.\n\nTestlerden biri hiçbir araç gerektirmez. Bir not yazın, adresin tamamını kopyalayın ve gizli bir pencerede veya başka bir tarayıcıda açın.\n\n- Metniniz görünüyor. Metin ya bir sunucuda ya da adresin kendisindedir. Çok uzun bir adres veya `#` işaretinden sonra uzun bir karakter dizisi içeren bir adres, notun büyük olasılıkla bağlantıya kodlandığını gösterir. Kısa bir adres ise sunucuya işaret eder.\n- Sayfa boş. Metin yalnızca ilk tarayıcıda ya da bir çereze bağlı olarak sunucuda duruyor olabilir. Aşağıdaki ağ kontrolü bu ikisini ayırt eder.\n\n## localStorage: Notları neler tutar, neler siler?\n\nlocalStorage, tarayıcınızın içindeki bir anahtar-değer deposudur. Değerleri dize olarak saklar ve bir son kullanma süresi yoktur. Kaynağa (origin) ve protokole özeldir: Bir sitenin `http` ve `https` sürümleri birbirinin notlarını görmez, başka kaynaklar da bunları okuyamaz.\n\nŞunlar notlarınızı siler veya kaydedilmelerini engeller:\n\n- Site verilerini temizlemek. Bir sitenin verilerini tarayıcı ayarlarından silmek veya anahtarları geliştirici araçlarından silmek notları kaldırır.\n- Gizli pencereler. [MDN'nin localStorage başvuru sayfasına](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) göre, gizli gezinme oturumunda oluşturulan localStorage verileri son gizli sekme kapatıldığında temizlenir.\n- Boyut sınırı. [MDN'nin depolama kotaları ve veri tahliyesi sayfasına](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) göre tarayıcılar her kaynak için en fazla 5 MiB yerel depolama verisi saklayabilir.\n- Safari'nin yedi gün kuralı. Aynı sayfaya göre, siteler arası izlemeyi önleme açıkken Safari, tarayıcıyı kullandığınız son yedi günde bir sitede tıklama veya dokunma yapmadıysanız o sitenin betiklerle oluşturduğu verileri siler.\n\nBundan gizlilikle ilgili iki sonuç çıkar. Sayfadaki her betik localStorage'ı okuyabilir, dolayısıyla bir not defteri notunuzu bir yere gönderebilir. Ayrıca kilidi açık tarayıcınızı kullanabilen herkes, değerleri geliştirici araçlarında okuyabilir.\n\n## sessionStorage ve dosyalar: Kısa ömürlü ve kalıcı\n\n### sessionStorage: Tek sekmeye ait, sekme kapanınca silinir\n\nsessionStorage tek bir sekmeye aittir. Sayfa yenilemelerinde ve geri yüklemelerde korunur, ancak sekmeyi kapatmak onu yok eder; aynı sitedeki ikinci bir sekme de kendi kopyasını alır. Bir not defteri, sekmeyi kapattıktan sonra metninizi kaybediyorsa olası neden sessionStorage'dır.\n\n### Dosya: Sizin denetiminizdeki tek kopya\n\nDosya, tarayıcı depolamasına veya başkasının sunucusuna bağlı değildir ve dosyayı yedekleyebilirsiniz.\n\nBazı tarayıcılar, bir sayfanın File System API aracılığıyla sizin seçtiğiniz bir dosyaya kayıt yapmasına izin verir. [MDN'nin showSaveFilePicker sayfasına](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) göre bu yöntem, kullanıcının mevcut bir dosyayı seçtiği veya yeni bir dosya için ad girdiği bir seçici gösterir. Yalnızca HTTPS üzerinde çalışır, düğmeye basmak gibi bir kullanıcı eylemi gerektirir ve en yaygın kullanılan tarayıcıların bazılarında bulunmaz. Bu özelliğin olmadığı yerde sayfa bir indirme sunabilir; bu durumda her kaydetme yeni bir kopya oluşturur.\n\n## Bir siteyi kendiniz nasıl kontrol edersiniz?\n\nGerçek notlarınızı değil, gözden çıkarabileceğiniz bir deneme ifadesi kullanın.\n\n1. Not defteri sayfasını açın, ardından geliştirici araçlarını açın. Chrome'da F12 veya Ctrl+Shift+I tuşlarına basın (Mac'te Fn+F12 veya ⌘⌥I). Firefox'ta F12 veya Ctrl+Shift+I tuşlarına basın (Mac'te ⌘⌥I) ya da Menü (☰), Daha fazla araç, Web geliştirici araçları yolunu izleyin. Safari'de Ayarlar, İleri Düzey altında \"Web geliştiriciler için özellikleri göster\" seçeneğini açın, ardından Geliştirme menüsünden Web Denetçisi'ni Göster'i seçin.\n2. **Network** (Ağ) sekmesine tıklayın. Geliştirici araçları istekleri yalnızca açıkken kaydeder, bu yüzden şimdi sayfayı yenileyin. Chrome'da görselleri ve betikleri gizlemek için **Fetch/XHR** filtresini kullanabilirsiniz, ancak hiçbir şey gönderilmediğine karar vermeden önce **All** seçeneğine geçin.\n3. Nota `zebra-4821-test` gibi benzersiz bir ifade yazın, ardından birkaç saniye bekleyin.\n4. İfadenizi isteklerde arayın. Bir eşleşme, sitenin metninizi dışarı gönderdiği anlamına gelir.\n   - Chrome: Network panelinde Ctrl+F (Mac'te ⌘F) tuşlarına basın. Bu işlem, istek başlıklarında, yüklerde (payload) ve yanıtlarda arama yapan Search sekmesini açar ([Chrome DevTools ağ başvurusu](https://developer.chrome.com/docs/devtools/network/reference)). Sayfayı yenilemeden önce arama yapın veya istekleri sayfa yüklemeleri arasında korumak için **Preserve log** (Günlüğü koru) seçeneğini işaretleyin.\n   - Firefox ve Safari: Yazarken istek listesini izleyin, ardından her yeni isteği seçin. Firefox'ta ayrıntılar bölmesindeki **İstek** ve **Yanıt** sekmelerini okuyun. Safari'de istek ve yanıtı ayrıntılar kenar çubuğunda okuyun.\n5. Chrome'da **Application** (Uygulama) panelini, Firefox ve Safari'de **Depolama** sekmesini açın. Chrome'da **Storage** altındaki **Local Storage**, **Session Storage**, **IndexedDB** ve **Cookies** öğelerini genişletin, her birinde sitenin adresini seçin ve **Value** sütununda ifadenizi arayın. IndexedDB için önce bir veritabanını, ardından bir nesne deposunu açın. Site, metni kaydetmeden önce kodlayabilir; bu yüzden siz yazdıkça büyüyen bir kaydı, okuyamasanız bile eşleşme sayın.\n6. Tarayıcının yenile düğmesine tıklayın. İfade hâlâ notta duruyorsa site onu sayfa yenilenince kaybolmayan bir yerde tutuyordur. Not boşsa site onu kaydetmiyordur.\n7. Sekmeyi kapatın, ardından siteyi yeni bir sekmede aynı adresten tekrar açın. Not geri geliyorsa sekmeden daha uzun ömürlü bir yerdedir: localStorage, IndexedDB, bir çerez, sunucu veya adres; hangisi olduğunu 5. adım gösterir. Sunucuyu veya adresi tarayıcı depolamasından ayırmak için önceki adres testini tekrarlayın: Kopyaladığınız adresi gizli bir pencerede veya başka bir tarayıcıda açın. Orada görünen metin sunucuda ya da adreste duruyordur. Not, sayfa yenilendiğinde korunduğu halde şimdi kaybolduysa sessionStorage'daydı.\n\nİfadenizi içermediği sürece reklam ve analiz isteklerini göz ardı edin.\n\nNotu localStorage'ın tuttuğunu doğrulamak için Local Storage görünümünde **Clear all** düğmesine tıklayın ve sayfayı yenileyin. Bu işlem sitenin verilerini sildiği için yalnızca deneme metni kullanın. Ayrıca sitenin neleri topladığını ve metnin sunucuya yüklenip yüklenmediğini öğrenmek için gizlilik sayfasını okuyun.\n\n## Gizli pencereler, sitenin metninizle ne yaptığını değiştirmez\n\nGizli pencere, oturum sona erdiğinde genellikle tarayıcı depolamasını temizler. Bir sitenin yazdıklarınızı almasını ise engellemez. [Chrome'un Gizli mod yardım sayfasına](https://support.google.com/chrome/answer/95464) göre ziyaret ettiğiniz web siteleri ile okul, işveren veya internet sağlayıcı gibi ağınızı yöneten kuruluşlar etkinliğinizi görebilir.\n\nGizliliğinizi koruyan bir not defteri için üç şey gerekir:\n\n- Metin cihazınızda kalmalı; bunu ağ kontrolüyle doğrulayabilirsiniz.\n- Tarayıcı profilinizi başka kimse kullanmamalı.\n- Verinin ne zaman silineceğine siz karar vermelisiniz.\n\n## Quick Web Notepad metninizi nasıl saklar?\n\nQuick Web Notepad'de hesap ve arka uç sunucusu (backend) yoktur. Metni tarayıcıda işler ve sunucuya yüklemez; dolayısıyla yukarıdaki ağ kontrolünü bu sitede uygulayabilirsiniz. Sitede Google AdSense reklamları gösterilir, bu yüzden listede reklam istekleri görmeniz normaldir.\n\nDepolama iki katmanda çalışır:\n\n- Açık not. Her sekmenin metni sayfa yenilense de korunur ve sessionStorage'da durur. Yeni sekme boş başlar.\n- Son notlar. Kapatılan sekmelerdeki notlar bu tarayıcının localStorage alanına gider. En fazla 30 not tutulur, bir milyon karakteri aşan notlar saklanmaz. Notları **Recent** (son notlar) menüsünden yeniden açabilir veya silebilirsiniz; saklama özelliğini de kapatabilirsiniz.\n\nKalıcı bir kopya için Ctrl+S (Mac'te ⌘S) ile bir dosya kaydedin. Chrome, Edge ve diğer Chromium tabanlı masaüstü tarayıcılarında kaydetme işlemi, tarayıcı izin istedikten sonra açılan dosyanın üzerine yazar. Firefox ve Safari'de ise bir kopya indirilir.\n\nNotlar cihazlar arasında eşitlenmez, bulut yedeği yoktur ve her sekme tek bir belge tutar. Bu sitenin verilerini temizlemek son notları siler, bu yüzden ihtiyacınız olan her şeyi dosya olarak kaydedin. Depolama ayrıntıları [hakkında sayfasında](/about.html) yer alır. [Gizlilik sayfasını](/privacy.html) da okuyabilirsiniz.",
+  "faq": [
+    {
+      "q": "Üyeliksiz online not defteri güvenli mi?",
+      "a": "Bu, metnin nerede saklandığına bağlıdır. Metni yalnızca tarayıcınızda tutan bir not defteri onu başka bir makineye vermez; notları sunucuya yükleyen bir not defteri ise onları işletmecinin sunucusunda tutar. Geliştirici araçlarında Network (Ağ) panelini açın, bir deneme ifadesi yazın ve herhangi bir istekte görünüp görünmediğine bakın; ardından nerede tutulduğunu görmek için Application (Uygulama) veya Depolama panelini kontrol edin."
+    },
+    {
+      "q": "localStorage notlarımı sunucuya gönderir mi?",
+      "a": "localStorage'a kaydetme işlemi tarayıcınızın içinde gerçekleşir ve kendi başına hiçbir şey göndermez. Yine de sayfadaki bir betik notları okuyup gönderebilir; Network paneli kontrolü bu yüzden önemlidir."
+    },
+    {
+      "q": "localStorage'daki notlar ne kadar süre kalır?",
+      "a": "Son kullanma süreleri yoktur, yani bir şey onları silene kadar kalırlar. Buna site verilerini temizlemek, gizli pencereyi kapatmak veya izlemeyi önleme açıkken tarayıcıyı kullandığınız yedi gün boyunca sitede tıklama ya da dokunma yapmadığınızda Safari'nin yaptığı temizlik dahildir."
+    },
+    {
+      "q": "Sekmeyi kapatırsam metnime ne olur?",
+      "a": "sessionStorage kullanılıyorsa sekme kapanınca metin yok olur. localStorage kullanılıyorsa site verilerini temizlemediğiniz veya gizli pencereyi kapatmadığınız sürece kalır. Sunucu kullanılıyorsa işletmeci sakladığı sürece kalır."
+    },
+    {
+      "q": "Tarayıcıdaki not defterinden notlarımı nasıl yedeklerim?",
+      "a": "Notları dosya olarak kaydedin. Tarayıcı depolaması her an temizlenebilir, diskinizdeki bir dosya ise ona bağlı değildir."
+    }
+  ],
+  "cta": {
+    "lead": "Hesap ve arka uç sunucusu olmayan, metninizin tarayıcınızda kaldığı bir not defteri açın.",
+    "text": "Not defterini aç",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Depolama kotaları ve veri tahliyesi ölçütleri",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Google Chrome Yardım: Gizli modda göz atma",
+      "url": "https://support.google.com/chrome/answer/95464"
+    },
+    {
+      "title": "Chrome DevTools: Ağ özellikleri başvurusu",
+      "url": "https://developer.chrome.com/docs/devtools/network/reference"
+    }
+  ]
+}

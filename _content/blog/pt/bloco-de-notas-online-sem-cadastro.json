@@ -1,0 +1,72 @@
+{
+  "slug": "bloco-de-notas-online-sem-cadastro",
+  "lang": "pt",
+  "group": "online-notepad-no-login",
+  "title": "Bloco de notas online sem cadastro: onde seu texto fica salvo",
+  "description": "Onde um bloco de notas online sem cadastro guarda seu texto? Compare servidor, localStorage, sessionStorage e arquivos; depois, teste você mesmo qualquer site.",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "keywords": [
+    "bloco de notas online sem cadastro",
+    "bloco de notas online é seguro",
+    "notas no localStorage",
+    "bloco de notas privado",
+    "sessionStorage vs localStorage"
+  ],
+  "image": {
+    "file": "online-notepad-no-login.jpg",
+    "alt": "Ilustração plana de uma janela de navegador com uma folha de texto e uma seta pontilhada que aponta para uma gaveta logo abaixo.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Um bloco de notas online sem cadastro nem login costuma guardar seu texto em um destes quatro lugares: no servidor do site, no localStorage do navegador, no sessionStorage da aba ou em um arquivo no seu próprio disco. O lugar define quem pode ler o texto e o que faz com que ele desapareça. Com as ferramentas de desenvolvedor do navegador, você descobre em poucos minutos qual deles um site usa.\n\n## Os lugares onde seu texto pode ficar\n\n| Onde | Resiste ao recarregamento da página | Resiste ao fechamento da aba | Principal risco |\n|---|---|---|---|\n| Servidor do site | Sim | Sim, enquanto o operador o mantiver | Seu texto sai do seu dispositivo |\n| localStorage | Sim | Sim | É apagado junto com os dados do site ou quando uma janela anônima é fechada |\n| sessionStorage | Sim | Não | Some quando a aba é fechada |\n| Um arquivo no seu disco | Sim | Sim | Só existe se você salvar, e só naquele dispositivo |\n\nUm bloco de notas pode combinar essas opções. Alguns sites também usam IndexedDB (um banco de dados maior dentro do navegador), cookies ou o próprio endereço da página, com a nota codificada no link. O painel Application (Aplicativo) do Chrome e a aba Armazenamento do Firefox listam IndexedDB e cookies ao lado de localStorage e sessionStorage.\n\n## \"Sem login\" não significa \"fora de um servidor\"\n\nO login controla quem consegue acessar uma nota. Sem ele, um site ainda pode guardar seu texto em um servidor e entregar um link a você, e qualquer pessoa com esse link pode abrir a nota.\n\nHá um teste que não exige nenhuma ferramenta. Digite uma nota, copie o endereço completo e abra-o em uma janela anônima (privativa) ou em outro navegador.\n\n- Seu texto aparece. Ele está em um servidor ou no próprio endereço. Um endereço muito longo, ou com um `#` seguido de uma longa sequência de caracteres, indica que a nota provavelmente está codificada no link. Um endereço curto aponta para um servidor.\n- A página está vazia. O texto pode existir apenas no primeiro navegador ou em um servidor, vinculado a um cookie. A verificação de rede abaixo permite diferenciar os dois casos.\n\n## localStorage: o que mantém as notas e o que as apaga\n\nO localStorage é um armazenamento do tipo chave-valor dentro do navegador. Ele guarda os valores como strings e não tem prazo de validade. É específico de cada origem e protocolo: as versões `http` e `https` de um site não enxergam as notas uma da outra, e outras origens não conseguem lê-las.\n\nEstas situações removem suas notas ou impedem que sejam salvas:\n\n- Limpeza dos dados do site. Excluir os dados de um site nas configurações do navegador, ou apagar as chaves nas ferramentas de desenvolvedor, remove as notas.\n- Janelas anônimas. A [referência de localStorage do MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) informa que os dados de localStorage de uma sessão de navegação privativa ou anônima são apagados quando a última aba privativa é fechada.\n- O limite de tamanho. A [página do MDN sobre cotas de armazenamento e remoção de dados](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) informa que os navegadores podem armazenar até 5 MiB no localStorage por origem.\n- A regra dos sete dias do Safari. A mesma página diz que, com a prevenção de rastreamento entre sites ativada, o Safari apaga os dados criados por scripts de um site se você não tiver clicado nem tocado nesse site nos últimos sete dias de uso do navegador.\n\nDaí vêm dois pontos sobre privacidade. Qualquer script na página pode ler o localStorage, então um bloco de notas poderia enviar sua nota para algum lugar. E qualquer pessoa que possa usar seu navegador desbloqueado consegue ler os valores nas ferramentas de desenvolvedor.\n\n## sessionStorage e arquivos: o temporário e o duradouro\n\n### sessionStorage: uma única aba, e some quando ela é fechada\n\nO sessionStorage pertence a uma única aba. Ele resiste a recarregamentos e restaurações, mas fechar a aba o destrói, e uma segunda aba no mesmo site recebe a própria cópia. Se um bloco de notas perde seu texto depois que você fecha a aba, o sessionStorage é a causa provável.\n\n### Arquivo: a única cópia que você controla\n\nUm arquivo não depende do armazenamento do navegador nem do servidor de ninguém, e você pode fazer backup dele.\n\nAlguns navegadores permitem que uma página salve em um arquivo escolhido por você, por meio da File System API. A [página do MDN sobre showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) explica que o método abre um seletor no qual o usuário escolhe um arquivo existente ou digita o nome de um novo. Ele só funciona em HTTPS, exige uma ação do usuário, como o clique em um botão, e não está disponível em alguns dos navegadores mais usados. Onde esse recurso não existe, a página pode oferecer um download, e então cada salvamento cria uma nova cópia.\n\n## Como verificar um site por conta própria\n\nUse uma frase descartável, não notas de verdade.\n\n1. Abra a página do bloco de notas e depois as ferramentas de desenvolvedor. No Chrome, pressione F12 ou Ctrl+Shift+I (Fn+F12 ou ⌘⌥I no Mac). No Firefox, pressione F12 ou Ctrl+Shift+I (⌘⌥I no Mac), ou escolha Menu (☰) > Mais ferramentas > Ferramentas de desenvolvimento web. No Safari, ative \"Mostrar recursos para desenvolvedores web\" em Ajustes > Avançado e depois escolha Desenvolvedor > Mostrar Inspetor Web.\n2. Clique na aba **Network** (**Rede**, se as ferramentas estiverem em português). As ferramentas de desenvolvedor só registram requisições enquanto estão abertas, então recarregue a página agora. No Chrome, você pode filtrar por **Fetch/XHR** para ocultar imagens e scripts, mas volte para **All** antes de concluir que nada foi enviado.\n3. Digite na nota uma frase única, como `zebra-4821-test`, e espere alguns segundos.\n4. Procure sua frase nas requisições. Se ela aparecer, o site enviou seu texto para fora.\n   - Chrome: pressione Ctrl+F (⌘F no Mac) no painel Network. Isso abre a aba Search, que pesquisa nos cabeçalhos, nos dados enviados (payloads) e nas respostas ([referência de rede do Chrome DevTools](https://developer.chrome.com/docs/devtools/network/reference)). Faça a busca antes de recarregar a página ou marque **Preserve log** para manter as requisições entre um carregamento e outro.\n   - Firefox e Safari: observe a lista de requisições enquanto digita e depois selecione cada requisição nova. No Firefox, leia as abas **Requisição** e **Resposta** no painel de detalhes. No Safari, leia a requisição e a resposta na barra lateral de detalhes.\n5. Abra o painel **Application** (**Aplicativo**) no Chrome, ou a aba **Armazenamento** (**Storage**, se as ferramentas estiverem em inglês) no Firefox e no Safari. No Chrome, expanda **Local Storage**, **Session Storage**, **IndexedDB** e **Cookies** em **Storage**, selecione o endereço do site em cada um e procure sua frase na coluna **Value**. No IndexedDB, abra um banco de dados e depois um object store. Um site pode codificar o texto antes de salvá-lo, então considere como ocorrência da sua frase uma entrada que cresce enquanto você digita, mesmo que não consiga lê-la.\n6. Clique no botão de recarregar do navegador. Se a frase continuar na nota, o site a guarda em algum lugar que resiste ao recarregamento. Se a nota estiver vazia, o site não a salva.\n7. Feche a aba e abra o site de novo em uma aba nova, no mesmo endereço. Se a nota voltar, ela está em algum lugar que dura mais que a aba: localStorage, IndexedDB, um cookie, o servidor ou o endereço, e o passo 5 mostra qual deles. Para distinguir um servidor ou um endereço do armazenamento do navegador, repita o teste de endereço descrito antes: abra o endereço copiado em uma janela anônima ou em outro navegador. O texto que aparecer ali está em um servidor ou no endereço. Se a nota resistiu ao recarregamento, mas agora sumiu, ela estava no sessionStorage.\n\nIgnore as requisições de anúncios e de analytics, a menos que alguma contenha sua frase.\n\nPara confirmar que é o localStorage que guarda a nota, clique em **Clear all** na visualização de Local Storage e recarregue a página. Use apenas texto de teste, porque isso apaga os dados do site. Leia também a página de privacidade do site para saber o que ele coleta e se o texto é enviado.\n\n## Janelas anônimas não mudam o que um site faz com seu texto\n\nUma janela anônima normalmente apaga o armazenamento do navegador quando a sessão termina. Ela não impede que um site receba o que você digita. A [ajuda do Chrome sobre o modo de navegação anônima](https://support.google.com/chrome/answer/95464) diz que os sites que você visita e as organizações que gerenciam sua rede, como uma escola, uma empresa em que você trabalha ou um provedor de internet, podem conseguir ver sua atividade.\n\nPara ter um bloco de notas privado, você precisa de três coisas:\n\n- O texto fica no seu dispositivo, o que a verificação de rede pode confirmar.\n- Ninguém mais usa seu perfil do navegador.\n- Você decide quando os dados são apagados.\n\n## Como o Quick Web Notepad armazena seu texto\n\nO Quick Web Notepad não tem conta nem backend. Ele processa o texto no navegador e não o envia a um servidor, então você pode fazer nele a verificação de rede descrita acima. O site exibe anúncios do Google AdSense, portanto espere ver requisições de anúncios na lista.\n\nO armazenamento funciona em duas camadas:\n\n- Nota aberta. O texto de cada aba resiste a um recarregamento e fica no sessionStorage. Uma aba nova começa vazia.\n- Notas recentes. As notas de abas fechadas vão para o localStorage deste navegador. São mantidas até 30, e notas com mais de um milhão de caracteres ficam de fora. Você pode reabri-las ou excluí-las no menu **Recentes** e também pode desativar essa retenção.\n\nPara ter uma cópia duradoura, salve um arquivo com Ctrl+S (⌘S no Mac). No Chrome, no Edge e em outros navegadores para computador baseados em Chromium, o comando **Salvar** grava no próprio arquivo aberto, depois que o navegador pede permissão. No Firefox e no Safari, **Salvar** baixa uma cópia.\n\nAs notas não são sincronizadas entre dispositivos, não há backup na nuvem e cada aba contém um único documento. Limpar os dados deste site remove as notas recentes, então salve como arquivo tudo o que for importante. A [página Sobre](/about.html) detalha o armazenamento. Você também pode ler a [página de privacidade](/privacy.html).",
+  "faq": [
+    {
+      "q": "Um bloco de notas online sem login é seguro?",
+      "a": "Depende de onde o texto é armazenado. Um bloco de notas que mantém o texto apenas no navegador nunca o entrega a outra máquina, enquanto um que faz upload das notas as guarda no servidor do operador. Abra o painel Network (Rede) nas ferramentas de desenvolvedor, digite uma frase de teste e veja se ela aparece em alguma requisição. Depois, confira no painel Application (Aplicativo) ou na aba Armazenamento onde ela fica guardada."
+    },
+    {
+      "q": "O localStorage envia minhas notas para um servidor?",
+      "a": "Salvar no localStorage acontece dentro do seu navegador e, por si só, não envia nada. Mesmo assim, um script na página poderia ler as notas e enviá-las, e é por isso que a verificação no painel Network (Rede) é importante."
+    },
+    {
+      "q": "Quanto tempo duram as notas no localStorage?",
+      "a": "Elas não têm prazo de validade, então permanecem até que algo as remova. Isso inclui limpar os dados do site, fechar uma janela anônima ou a limpeza que o Safari faz quando a prevenção de rastreamento está ativada e você passa sete dias de uso do navegador sem clicar nem tocar no site."
+    },
+    {
+      "q": "O que acontece com meu texto se eu fechar a aba?",
+      "a": "Com sessionStorage, o texto é destruído quando a aba é fechada. Com localStorage, ele permanece, a menos que você limpe os dados do site ou feche uma janela anônima. Em um servidor, ele fica pelo tempo que o operador o mantiver."
+    },
+    {
+      "q": "Como fazer backup das notas de um bloco de notas no navegador?",
+      "a": "Salve as notas em um arquivo. O armazenamento do navegador pode ser apagado a qualquer momento, e um arquivo no seu disco não depende dele."
+    }
+  ],
+  "cta": {
+    "lead": "Abra um bloco de notas sem conta e sem backend, em que seu texto fica no seu navegador.",
+    "text": "Abra o bloco de notas",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage (em inglês)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Cotas de armazenamento e critérios de remoção de dados (em inglês)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker() (em inglês)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Ajuda do Google Chrome: Navegar no modo de navegação anônima",
+      "url": "https://support.google.com/chrome/answer/95464"
+    },
+    {
+      "title": "Chrome DevTools: Referência de recursos de rede",
+      "url": "https://developer.chrome.com/docs/devtools/network/reference"
+    }
+  ]
+}

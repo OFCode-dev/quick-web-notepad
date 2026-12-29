@@ -1,0 +1,72 @@
+{
+  "slug": "notepad-online-tanpa-login",
+  "lang": "id",
+  "group": "online-notepad-no-login",
+  "title": "Notepad Online Tanpa Login: Di Mana Teks Anda Disimpan?",
+  "description": "Di mana notepad online tanpa login menyimpan teks Anda? Bandingkan server, localStorage, sessionStorage, dan file, lalu periksa sendiri situs mana pun.",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "keywords": [
+    "notepad online tanpa login",
+    "apakah notepad online aman",
+    "catatan localStorage",
+    "notepad privat",
+    "sessionStorage vs localStorage"
+  ],
+  "image": {
+    "file": "online-notepad-no-login.jpg",
+    "alt": "Ilustrasi datar jendela browser berisi selembar teks, dengan panah titik-titik yang mengarah ke bawah menuju sebuah laci.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Notepad online tanpa login biasanya menyimpan teks Anda di salah satu dari empat tempat: server situs, localStorage di browser Anda, sessionStorage milik tab Anda, atau file di disk Anda sendiri. Tempat penyimpanan itu menentukan siapa yang bisa membaca teks tersebut dan apa yang bisa membuatnya hilang. Dengan alat pengembang di browser, Anda bisa mengetahui tempat mana yang dipakai sebuah situs dalam beberapa menit.\n\n## Tempat teks Anda bisa disimpan\n\n| Lokasi | Bertahan setelah dimuat ulang | Bertahan setelah tab ditutup | Risiko utama |\n|---|---|---|---|\n| Server situs | Ya | Ya, selama operator menyimpannya | Teks Anda keluar dari perangkat |\n| localStorage | Ya | Ya | Terhapus bersama data situs, atau saat jendela pribadi ditutup |\n| sessionStorage | Ya | Tidak | Hilang saat tab ditutup |\n| File di disk Anda | Ya | Ya | Hanya ada jika Anda menyimpannya, dan hanya di perangkat tersebut |\n\nSebuah notepad bisa menggabungkan beberapa cara ini. Sebagian situs juga memakai IndexedDB (database yang lebih besar di browser Anda), cookie, atau alamat web itu sendiri, dengan catatan yang dikodekan ke dalam tautan. Panel Application di Chrome dan tab Storage (Penyimpanan) di Firefox menampilkan IndexedDB dan cookie di samping localStorage dan sessionStorage.\n\n## \"Tanpa login\" bukan berarti \"tidak disimpan di server\"\n\nLogin mengatur siapa yang bisa mengakses sebuah catatan. Tanpa login pun, situs tetap bisa menyimpan teks Anda di server dan memberi Anda tautan, dan siapa saja yang memiliki tautan itu bisa membuka catatan tersebut.\n\nAda satu tes yang tidak memerlukan alat apa pun. Ketik sebuah catatan, salin alamat lengkapnya, lalu buka di jendela pribadi atau browser lain.\n\n- Teks Anda muncul. Berarti teks berada di server atau di dalam alamat itu sendiri. Alamat yang sangat panjang, atau yang berisi `#` diikuti rangkaian karakter panjang, menandakan bahwa catatan kemungkinan besar dikodekan di dalam tautan. Alamat yang pendek mengarah ke penyimpanan di server.\n- Halamannya kosong. Teks mungkin hanya ada di browser pertama, atau di server yang dikaitkan dengan cookie. Pemeriksaan jaringan di bawah bisa membedakan keduanya.\n\n## localStorage: apa yang mempertahankan dan apa yang menghapus catatan\n\nlocalStorage adalah penyimpanan key-value di dalam browser Anda. Nilai disimpan sebagai string dan tidak memiliki waktu kedaluwarsa. Penyimpanan ini terikat pada origin dan protokol: versi `http` dan `https` dari sebuah situs tidak bisa melihat catatan satu sama lain, dan origin lain tidak bisa membacanya.\n\nHal-hal berikut menghapus catatan Anda atau membuatnya tidak tersimpan:\n\n- Menghapus data situs. Jika Anda menghapus data sebuah situs di pengaturan browser, atau menghapus key-nya di alat pengembang, catatan ikut terhapus.\n- Jendela pribadi. [Referensi localStorage di MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) menyebutkan bahwa data localStorage dari sesi penjelajahan pribadi atau mode Samaran (incognito) dihapus saat tab pribadi terakhir ditutup.\n- Batas ukuran. [Halaman MDN tentang kuota penyimpanan dan penghapusan data](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) menyebutkan bahwa browser dapat menyimpan hingga 5 MiB local storage per origin.\n- Aturan tujuh hari Safari. Halaman yang sama menyebutkan bahwa jika pencegahan pelacakan lintas situs aktif, Safari menghapus data buatan skrip milik sebuah situs apabila Anda tidak mengeklik atau mengetuk situs tersebut dalam tujuh hari terakhir pemakaian browser.\n\nAda dua hal terkait privasi yang perlu diperhatikan. Skrip apa pun di halaman bisa membaca localStorage, sehingga sebuah notepad bisa saja mengirim catatan Anda ke tempat lain. Selain itu, siapa pun yang bisa memakai browser Anda yang tidak terkunci dapat membaca nilainya di alat pengembang.\n\n## sessionStorage dan file: yang sementara dan yang tahan lama\n\n### sessionStorage: satu tab, hilang saat tab ditutup\n\nsessionStorage hanya dimiliki oleh satu tab. Datanya bertahan saat halaman dimuat ulang atau dipulihkan, tetapi terhapus saat tab ditutup, dan tab kedua pada situs yang sama mendapat salinannya sendiri. Jika sebuah notepad kehilangan teks Anda setelah tab ditutup, kemungkinan besar penyebabnya adalah sessionStorage.\n\n### File: satu-satunya salinan yang Anda kendalikan\n\nFile tidak bergantung pada penyimpanan browser atau server milik orang lain, dan Anda bisa mencadangkannya.\n\nSebagian browser mengizinkan halaman menyimpan ke file pilihan Anda melalui File System API. [Halaman showSaveFilePicker di MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) menyebutkan bahwa metode ini menampilkan jendela pemilih tempat pengguna memilih file yang sudah ada atau memasukkan nama untuk file baru. Metode ini hanya berfungsi di HTTPS, memerlukan tindakan pengguna seperti menekan tombol, dan tidak tersedia di beberapa browser yang paling banyak dipakai. Jika metode ini tidak tersedia, halaman bisa menawarkan unduhan, sehingga setiap kali menyimpan akan terbentuk salinan baru.\n\n## Cara memeriksa sendiri sebuah situs\n\nGunakan frasa percobaan yang boleh dibuang, bukan catatan asli.\n\n1. Buka halaman notepad, lalu buka alat pengembang. Di Chrome, tekan F12 atau Ctrl+Shift+I (Fn+F12 atau ⌘⌥I di Mac). Di Firefox, tekan F12 atau Ctrl+Shift+I (⌘⌥I di Mac), atau pilih Menu (☰) > Alat Lainnya > Perangkat Pengembang Web. Di Safari, aktifkan \"Tampilkan fitur untuk pengembang web\" di Pengaturan > Lanjutan, lalu pilih Kembangkan > Tampilkan Inspektur Web.\n2. Klik tab **Network** (**Jaringan** jika alat pengembang berbahasa Indonesia). DevTools hanya merekam permintaan selama terbuka, jadi muat ulang halaman sekarang. Di Chrome, Anda bisa memfilter dengan **Fetch/XHR** untuk menyembunyikan gambar dan skrip, tetapi beralihlah ke **All** sebelum menyimpulkan bahwa tidak ada yang dikirim.\n3. Ketik frasa unik seperti `zebra-4821-test` di catatan, lalu tunggu beberapa detik.\n4. Cari frasa Anda di dalam permintaan. Jika ditemukan, berarti situs tersebut mengirim teks Anda keluar.\n   - Chrome: Tekan Ctrl+F (⌘F di Mac) di panel Network. Tindakan ini akan membuka tab Search, yang mencari di header, payload, dan respons permintaan ([referensi jaringan Chrome DevTools](https://developer.chrome.com/docs/devtools/network/reference)). Lakukan pencarian sebelum memuat ulang halaman, atau centang **Preserve log** agar permintaan tetap tersimpan saat halaman dimuat ulang.\n   - Firefox dan Safari: Amati daftar permintaan saat Anda mengetik, lalu pilih setiap permintaan baru. Di Firefox, baca tab **Request** (**Permintaan**) dan **Response** (**Respons**) di panel detail. Di Safari, baca permintaan dan respons di bilah samping detail.\n5. Buka panel **Application** di Chrome, atau tab **Storage** (**Penyimpanan** dalam bahasa Indonesia) di Firefox dan Safari. Di Chrome, luaskan **Local Storage**, **Session Storage**, **IndexedDB**, dan **Cookies** di bawah **Storage**, pilih alamat situs di masing-masing bagian, lalu cari frasa Anda di kolom **Value**. Untuk IndexedDB, buka sebuah database, lalu sebuah object store. Situs bisa saja mengodekan teks sebelum menyimpannya, jadi anggap entri yang bertambah panjang saat Anda mengetik sebagai temuan yang cocok, meskipun Anda tidak bisa membacanya.\n6. Klik tombol muat ulang di browser. Jika frasa masih ada di catatan, situs menyimpannya di tempat yang bertahan setelah halaman dimuat ulang. Jika catatan kosong, situs tidak menyimpannya.\n7. Tutup tab, lalu buka lagi situs tersebut di tab baru pada alamat yang sama. Jika catatan muncul kembali, catatan itu berada di tempat yang bertahan lebih lama daripada tab: localStorage, IndexedDB, cookie, server, atau alamat, dan langkah 5 menunjukkan yang mana. Untuk membedakan server atau alamat dari penyimpanan browser, ulangi tes alamat sebelumnya: buka alamat yang sudah disalin di jendela pribadi atau browser lain. Teks yang muncul di sana berada di server atau di dalam alamat. Jika catatan bertahan setelah dimuat ulang tetapi sekarang hilang, berarti catatan itu tadinya ada di sessionStorage.\n\nAbaikan permintaan iklan dan analitik, kecuali jika ada yang memuat frasa Anda.\n\nUntuk memastikan bahwa catatan disimpan di localStorage, klik **Clear all** di tampilan Local Storage, lalu muat ulang halaman. Gunakan hanya teks percobaan, karena tindakan ini menghapus data situs. Baca juga halaman privasi situs untuk mengetahui data apa yang dikumpulkan dan apakah teks diunggah.\n\n## Jendela pribadi tidak mengubah apa yang dilakukan situs terhadap teks Anda\n\nJendela pribadi biasanya menghapus penyimpanan browser saat sesi berakhir. Namun, jendela ini tidak mencegah situs menerima apa yang Anda ketik. [Bantuan mode Samaran Chrome](https://support.google.com/chrome/answer/95464) menyebutkan bahwa situs yang Anda kunjungi dan organisasi yang mengelola jaringan Anda, seperti sekolah, perusahaan, atau penyedia internet, mungkin dapat melihat aktivitas Anda.\n\nUntuk notepad privat, Anda memerlukan tiga hal:\n\n- Teks tetap berada di perangkat Anda, dan hal ini bisa dipastikan lewat pemeriksaan jaringan.\n- Tidak ada orang lain yang memakai profil browser Anda.\n- Anda yang menentukan kapan data dihapus.\n\n## Cara Quick Web Notepad menyimpan teks Anda\n\nQuick Web Notepad tidak memakai akun dan tidak memiliki backend. Teks diproses di browser dan tidak diunggah, jadi Anda bisa menjalankan pemeriksaan jaringan di atas pada situs ini. Situs ini menampilkan iklan Google AdSense, jadi akan ada permintaan iklan di daftar.\n\nPenyimpanannya bekerja dalam dua lapis:\n\n- Catatan yang sedang terbuka. Teks di setiap tab bertahan saat halaman dimuat ulang dan disimpan di sessionStorage. Tab baru dimulai dalam keadaan kosong.\n- Catatan terbaru. Catatan dari tab yang ditutup masuk ke localStorage di browser ini. Jumlah yang disimpan maksimal 30, dan catatan yang lebih dari satu juta karakter tidak disimpan. Anda bisa membuka kembali atau menghapusnya dari menu **Terbaru**, dan Anda bisa mematikan penyimpanan ini.\n\nUntuk salinan yang tahan lama, simpan sebagai file dengan Ctrl+S (⌘S di Mac). Di Chrome, Edge, dan browser desktop berbasis Chromium lainnya, perintah Simpan menulis kembali ke file yang dibuka setelah browser meminta izin. Di Firefox dan Safari, perintah Simpan mengunduh sebuah salinan.\n\nCatatan tidak disinkronkan antarperangkat, tidak ada cadangan cloud, dan setiap tab menampung satu dokumen. Menghapus data situs ini akan menghapus catatan di menu Terbaru, jadi simpan apa pun yang Anda perlukan sebagai file. [Halaman Tentang](/about.html) memuat rincian penyimpanan. Anda juga bisa membaca [halaman privasi](/privacy.html).",
+  "faq": [
+    {
+      "q": "Apakah notepad online tanpa login aman?",
+      "a": "Tergantung di mana teks disimpan. Notepad yang menyimpan teks hanya di browser Anda tidak pernah menyerahkannya ke mesin lain, sedangkan notepad yang mengunggah catatan menyimpannya di server operator. Buka panel Network di alat pengembang, ketik frasa percobaan dan lihat apakah frasa itu muncul di salah satu permintaan, lalu periksa panel Application atau Storage untuk melihat di mana teks disimpan."
+    },
+    {
+      "q": "Apakah localStorage mengirim catatan saya ke server?",
+      "a": "Penyimpanan ke localStorage terjadi di dalam browser Anda dan dengan sendirinya tidak mengirim apa pun. Namun, skrip di halaman tetap bisa membaca catatan lalu mengirimkannya. Karena itulah pemeriksaan di panel Network penting."
+    },
+    {
+      "q": "Berapa lama catatan di localStorage bertahan?",
+      "a": "Catatan tersebut tidak memiliki waktu kedaluwarsa, jadi tetap ada sampai ada yang menghapusnya. Contohnya penghapusan data situs, penutupan jendela pribadi, atau pembersihan oleh Safari saat pencegahan pelacakan aktif dan Anda tidak mengeklik atau mengetuk situs tersebut selama tujuh hari pemakaian browser."
+    },
+    {
+      "q": "Apa yang terjadi pada teks saya jika tab ditutup?",
+      "a": "Dengan sessionStorage, teks terhapus saat tab ditutup. Dengan localStorage, teks tetap ada kecuali Anda menghapus data situs atau menutup jendela pribadi. Jika disimpan di server, teks tetap ada selama operator menyimpannya."
+    },
+    {
+      "q": "Bagaimana cara mencadangkan catatan dari notepad di browser?",
+      "a": "Simpan sebagai file. Penyimpanan browser bisa dihapus kapan saja, sedangkan file di disk Anda tidak bergantung padanya."
+    }
+  ],
+  "cta": {
+    "lead": "Buka notepad tanpa akun dan tanpa backend, dengan teks yang tetap berada di browser Anda.",
+    "text": "Buka notepad",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Storage quotas and eviction criteria",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Google Chrome Help: Browse in private (Incognito mode)",
+      "url": "https://support.google.com/chrome/answer/95464"
+    },
+    {
+      "title": "Chrome DevTools: Network features reference",
+      "url": "https://developer.chrome.com/docs/devtools/network/reference"
+    }
+  ]
+}

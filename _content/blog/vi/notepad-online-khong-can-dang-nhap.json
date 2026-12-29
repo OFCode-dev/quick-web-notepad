@@ -1,0 +1,72 @@
+{
+  "slug": "notepad-online-khong-can-dang-nhap",
+  "lang": "vi",
+  "group": "online-notepad-no-login",
+  "title": "Notepad online không cần đăng nhập: văn bản lưu ở đâu?",
+  "description": "Notepad online không cần đăng nhập lưu văn bản ở đâu? So sánh máy chủ, localStorage, sessionStorage và tệp, rồi tự kiểm tra bất kỳ trang nào.",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "keywords": [
+    "notepad online không cần đăng nhập",
+    "notepad online có an toàn không",
+    "lưu ghi chú bằng localStorage",
+    "ghi chú online riêng tư",
+    "sessionStorage và localStorage"
+  ],
+  "image": {
+    "file": "online-notepad-no-login.jpg",
+    "alt": "Hình minh họa phẳng: một cửa sổ trình duyệt chứa một tờ văn bản, với mũi tên nét đứt chỉ xuống ngăn kéo bên dưới.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Một notepad online (sổ ghi chú trực tuyến) không cần đăng nhập thường lưu văn bản của bạn ở một trong bốn nơi: máy chủ của trang, localStorage của trình duyệt, sessionStorage của tab, hoặc một tệp trên chính ổ đĩa của bạn. Nơi lưu quyết định ai đọc được văn bản và điều gì khiến nó biến mất. Với công cụ dành cho nhà phát triển của trình duyệt, bạn chỉ mất vài phút để biết một trang đang lưu văn bản ở đâu.\n\n## Văn bản của bạn có thể nằm ở đâu\n\n| Nơi lưu | Còn sau khi tải lại | Còn sau khi đóng tab | Rủi ro chính |\n|---|---|---|---|\n| Máy chủ của trang | Có | Có, chừng nào đơn vị vận hành còn giữ | Văn bản rời khỏi thiết bị của bạn |\n| localStorage | Có | Có | Bị xóa cùng dữ liệu trang, hoặc khi cửa sổ riêng tư đóng |\n| sessionStorage | Có | Không | Mất khi đóng tab |\n| Tệp trên ổ đĩa của bạn | Có | Có | Chỉ tồn tại nếu bạn lưu, và chỉ trên thiết bị đó |\n\nMột notepad có thể kết hợp nhiều cách trên. Một số trang còn dùng IndexedDB (một cơ sở dữ liệu lớn hơn trong trình duyệt), cookie, hoặc chính địa chỉ web, khi ghi chú được mã hóa (encode) vào liên kết. Bảng **Application** của Chrome và tab **Storage** của Firefox (Firefox tiếng Việt: **Lưu trữ**) liệt kê IndexedDB và cookie bên cạnh localStorage và sessionStorage.\n\n## \"Không cần đăng nhập\" không có nghĩa là \"không nằm trên máy chủ\"\n\nĐăng nhập là để kiểm soát ai được truy cập ghi chú. Không có đăng nhập, trang vẫn có thể giữ văn bản của bạn trên máy chủ rồi đưa cho bạn một liên kết, và bất kỳ ai có liên kết đó đều mở được ghi chú.\n\nCó một phép thử không cần công cụ nào. Gõ một ghi chú, sao chép toàn bộ địa chỉ, rồi mở địa chỉ đó trong cửa sổ riêng tư hoặc trình duyệt khác.\n\n- Văn bản của bạn hiện ra. Nó nằm trên máy chủ hoặc ngay trong địa chỉ. Nếu địa chỉ rất dài, hoặc có dấu `#` theo sau là một chuỗi dài, nhiều khả năng ghi chú được mã hóa trong liên kết. Địa chỉ ngắn cho thấy ghi chú nằm trên máy chủ.\n- Trang trống. Văn bản có thể chỉ nằm trong trình duyệt đầu tiên, hoặc trên máy chủ và gắn với một cookie. Bước kiểm tra mạng bên dưới giúp phân biệt hai trường hợp này.\n\n## localStorage: điều gì giữ dữ liệu lại và điều gì xóa mất\n\nlocalStorage là kho lưu trữ dạng khóa – giá trị bên trong trình duyệt. Nó lưu giá trị dưới dạng chuỗi và không có thời điểm hết hạn. Kho này gắn riêng với từng origin (nguồn gốc) và giao thức: phiên bản `http` và `https` của một trang không thấy ghi chú của nhau, và các origin khác không đọc được.\n\nNhững điều sau sẽ xóa ghi chú hoặc khiến chúng không được lưu:\n\n- Xóa dữ liệu trang. Ghi chú sẽ mất khi bạn xóa dữ liệu của trang trong phần cài đặt trình duyệt, hoặc xóa các khóa trong công cụ dành cho nhà phát triển.\n- Cửa sổ riêng tư. [Tài liệu MDN về localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) cho biết dữ liệu localStorage của phiên duyệt web riêng tư hoặc ẩn danh bị xóa khi tab riêng tư cuối cùng đóng lại.\n- Giới hạn dung lượng. [Trang MDN về hạn mức lưu trữ và việc thu hồi dữ liệu](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) cho biết trình duyệt có thể lưu tối đa 5 MiB local storage cho mỗi origin.\n- Quy tắc bảy ngày của Safari. Trang đó cũng cho biết khi tính năng ngăn theo dõi chéo trang được bật, Safari sẽ xóa dữ liệu do script của một trang tạo ra nếu bạn không nhấp hoặc chạm vào trang đó trong bảy ngày sử dụng trình duyệt gần nhất.\n\nTừ đó có hai điểm cần lưu ý về quyền riêng tư. Mọi script trên trang đều đọc được localStorage, nên một notepad hoàn toàn có thể gửi ghi chú của bạn đến nơi khác. Ngoài ra, bất kỳ ai dùng được trình duyệt chưa khóa của bạn đều có thể đọc các giá trị đó trong công cụ dành cho nhà phát triển.\n\n## sessionStorage và tệp: ngắn hạn và lâu bền\n\n### sessionStorage: thuộc về một tab, đóng là mất\n\nsessionStorage thuộc về một tab duy nhất. Dữ liệu vẫn còn sau khi tải lại và khôi phục, nhưng sẽ bị hủy khi đóng tab, và tab thứ hai mở cùng trang sẽ có bản riêng. Nếu một notepad làm mất văn bản sau khi bạn đóng tab, nhiều khả năng nguyên nhân là sessionStorage.\n\n### Tệp: bản sao duy nhất do bạn kiểm soát\n\nTệp không phụ thuộc vào bộ nhớ của trình duyệt hay máy chủ của người khác, và bạn có thể sao lưu nó.\n\nMột số trình duyệt cho phép trang web lưu vào tệp do bạn chọn thông qua File System API. [Trang MDN về showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) cho biết phương thức này mở một hộp thoại để người dùng chọn tệp có sẵn hoặc nhập tên cho tệp mới. Nó chỉ hoạt động trên HTTPS, cần một thao tác của người dùng như nhấn nút, và không có trên một số trình duyệt được dùng rộng rãi nhất. Trên những trình duyệt không hỗ trợ phương thức này, trang có thể cho tải xuống, nên mỗi lần lưu sẽ tạo một bản sao mới.\n\n## Cách tự kiểm tra một trang\n\nHãy dùng một cụm từ thử nghiệm, đừng dùng ghi chú thật.\n\n1. Hãy mở trang notepad, rồi mở công cụ dành cho nhà phát triển. Trong Chrome, nhấn F12 hoặc Ctrl+Shift+I (Fn+F12 hoặc ⌘⌥I trên Mac). Trong Firefox, nhấn F12 hoặc Ctrl+Shift+I (⌘⌥I trên Mac), hoặc chọn Menu (☰) > **Công cụ khác** > **Công cụ phát triển Web**. Trong Safari, bật **Hiển thị các tính năng cho nhà phát triển web** trong **Cài đặt** > **Nâng cao**, rồi chọn **Phát triển** > **Hiển thị Trình kiểm tra Web** (**Show Web Inspector**).\n2. Nhấp vào tab **Network** (Firefox tiếng Việt: **Mạng**). DevTools chỉ ghi lại các yêu cầu khi đang mở, nên hãy tải lại trang ngay lúc này. Trong Chrome, bạn có thể lọc theo **Fetch/XHR** để ẩn hình ảnh và script, nhưng hãy chuyển sang **All** trước khi kết luận là không có gì được gửi đi.\n3. Gõ vào ghi chú một cụm từ không trùng với thứ gì khác, chẳng hạn `zebra-4821-test`, rồi đợi vài giây.\n4. Tìm cụm từ đó trong các yêu cầu. Nếu thấy, nghĩa là trang đã gửi văn bản của bạn ra ngoài.\n   - Chrome: Nhấn Ctrl+F (⌘F trên Mac) trong bảng Network. Thao tác này mở tab **Search**, cho phép tìm kiếm trong header, payload và phản hồi của các yêu cầu ([tài liệu tham khảo về Network trong Chrome DevTools](https://developer.chrome.com/docs/devtools/network/reference)). Hãy tìm trước khi tải lại trang, hoặc chọn **Preserve log** để giữ lại các yêu cầu qua những lần tải trang.\n   - Firefox và Safari: Theo dõi danh sách yêu cầu trong lúc gõ, rồi chọn từng yêu cầu mới. Trong Firefox, đọc tab **Yêu cầu** (**Request**) và **Phản hồi** (**Response**) ở ngăn chi tiết. Trong Safari, đọc yêu cầu và phản hồi ở thanh bên chi tiết.\n5. Mở bảng **Application** trong Chrome, hoặc tab **Storage** (Firefox tiếng Việt: **Lưu trữ**) trong Firefox và Safari. Trong Chrome, mở rộng **Local Storage**, **Session Storage**, **IndexedDB** và **Cookies** bên dưới **Storage**, chọn địa chỉ của trang ở từng mục và tìm cụm từ của bạn trong cột **Value**. Với IndexedDB, mở một cơ sở dữ liệu, rồi mở một object store. Trang có thể mã hóa văn bản trước khi lưu, nên nếu có một mục dài ra theo những gì bạn gõ thì hãy coi là khớp, dù bạn không đọc được nội dung.\n6. Nhấp vào nút tải lại của trình duyệt. Nếu cụm từ vẫn còn trong ghi chú, trang đang giữ nó ở nơi không bị mất khi tải lại. Nếu ghi chú trống, trang không lưu nó.\n7. Đóng tab, rồi mở lại trang trong một tab mới với cùng địa chỉ. Nếu ghi chú xuất hiện lại, nó nằm ở nơi tồn tại lâu hơn tab: localStorage, IndexedDB, cookie, máy chủ hoặc địa chỉ, và bước 5 cho biết đó là nơi nào. Để phân biệt máy chủ hoặc địa chỉ với bộ nhớ trình duyệt, hãy lặp lại phép thử địa chỉ ở trên: mở địa chỉ đã sao chép trong cửa sổ riêng tư hoặc trình duyệt khác. Văn bản hiện ra ở đó nghĩa là nó nằm trên máy chủ hoặc trong địa chỉ. Nếu ghi chú vẫn còn sau khi tải lại nhưng giờ đã mất, thì nó nằm trong sessionStorage.\n\nBỏ qua các yêu cầu quảng cáo và phân tích, trừ khi yêu cầu nào đó chứa cụm từ của bạn.\n\nĐể xác nhận localStorage đang giữ ghi chú, nhấp vào **Clear all** trong phần xem Local Storage rồi tải lại. Chỉ dùng văn bản thử nghiệm, vì thao tác này xóa dữ liệu của trang. Bạn cũng nên đọc trang quyền riêng tư của trang web đó để biết họ thu thập những gì và văn bản có bị tải lên hay không.\n\n## Cửa sổ riêng tư không thay đổi cách trang web xử lý văn bản của bạn\n\nCửa sổ riêng tư thường xóa bộ nhớ trình duyệt khi phiên kết thúc. Nó không ngăn trang web nhận những gì bạn gõ. [Trang trợ giúp về Chế độ ẩn danh của Chrome](https://support.google.com/chrome/answer/95464) cho biết các trang web bạn truy cập và những tổ chức quản lý mạng của bạn, chẳng hạn trường học, công ty hoặc nhà cung cấp dịch vụ Internet, vẫn có thể thấy hoạt động của bạn.\n\nĐể có một notepad riêng tư, bạn cần ba điều:\n\n- Văn bản ở lại trên thiết bị của bạn, điều này có thể xác nhận bằng bước kiểm tra mạng.\n- Không ai khác dùng hồ sơ trình duyệt của bạn.\n- Bạn là người quyết định khi nào dữ liệu bị xóa.\n\n## Quick Web Notepad lưu văn bản của bạn thế nào\n\nQuick Web Notepad không có tài khoản và không có backend. Ứng dụng xử lý văn bản ngay trong trình duyệt và không tải văn bản lên, nên bạn có thể áp dụng bước kiểm tra mạng ở trên cho chính nó. Trang có hiển thị quảng cáo Google AdSense, vì vậy bạn sẽ thấy các yêu cầu quảng cáo trong danh sách.\n\nViệc lưu trữ gồm hai lớp:\n\n- Ghi chú đang mở. Văn bản của mỗi tab vẫn còn sau khi tải lại và nằm trong sessionStorage. Tab mới bắt đầu ở trạng thái trống.\n- Ghi chú gần đây. Ghi chú từ các tab đã đóng được chuyển vào localStorage của trình duyệt này. Ứng dụng giữ tối đa 30 ghi chú và bỏ qua những ghi chú dài hơn một triệu ký tự. Bạn có thể mở lại hoặc xóa chúng từ menu **Gần đây**, và có thể tắt tính năng lưu ghi chú gần đây.\n\nĐể có bản sao lâu bền, hãy lưu thành tệp bằng Ctrl+S (⌘S trên Mac). Trong Chrome, Edge và các trình duyệt Chromium khác trên máy tính, lệnh **Lưu** ghi thẳng vào tệp đã mở sau khi trình duyệt hỏi xin quyền. Trong Firefox và Safari, lệnh **Lưu** tải xuống một bản sao.\n\nGhi chú không đồng bộ giữa các thiết bị, không có sao lưu đám mây, và mỗi tab chỉ chứa một tài liệu. Xóa dữ liệu của trang này sẽ làm mất các ghi chú trong **Gần đây**, nên hãy lưu những gì bạn cần thành tệp. [Trang giới thiệu](/about.html) liệt kê chi tiết về việc lưu trữ. Bạn cũng có thể đọc [trang quyền riêng tư](/privacy.html).",
+  "faq": [
+    {
+      "q": "Notepad online không cần đăng nhập có an toàn không?",
+      "a": "Điều đó tùy vào nơi văn bản được lưu. Notepad chỉ giữ văn bản trong trình duyệt thì không bao giờ chuyển nó sang máy khác, còn notepad tải ghi chú lên thì lưu chúng trên máy chủ của đơn vị vận hành. Hãy mở bảng Network trong công cụ dành cho nhà phát triển, gõ một cụm từ thử nghiệm và xem nó có xuất hiện trong yêu cầu nào không, rồi kiểm tra bảng Application hoặc Storage để biết nó được lưu ở đâu."
+    },
+    {
+      "q": "localStorage có gửi ghi chú của tôi lên máy chủ không?",
+      "a": "Việc lưu vào localStorage diễn ra bên trong trình duyệt và bản thân nó không gửi gì đi. Tuy vậy, một script trên trang vẫn có thể đọc ghi chú rồi gửi đi, vì thế việc kiểm tra bảng Network mới quan trọng."
+    },
+    {
+      "q": "Ghi chú trong localStorage tồn tại bao lâu?",
+      "a": "Chúng không có thời điểm hết hạn, nên sẽ tồn tại cho đến khi bị xóa. Chẳng hạn như khi bạn xóa dữ liệu trang, đóng cửa sổ riêng tư, hoặc khi Safari dọn dẹp dữ liệu vì tính năng ngăn theo dõi đang bật và bạn không nhấp hay chạm vào trang đó trong bảy ngày sử dụng trình duyệt."
+    },
+    {
+      "q": "Văn bản sẽ ra sao nếu tôi đóng tab?",
+      "a": "Với sessionStorage, văn bản bị hủy khi đóng tab. Với localStorage, nó vẫn còn trừ khi bạn xóa dữ liệu trang hoặc đóng cửa sổ riêng tư. Với máy chủ, nó còn chừng nào đơn vị vận hành còn giữ."
+    },
+    {
+      "q": "Làm sao để sao lưu ghi chú từ notepad trên trình duyệt?",
+      "a": "Hãy lưu chúng thành tệp. Bộ nhớ trình duyệt có thể bị xóa bất cứ lúc nào, còn tệp trên ổ đĩa của bạn không phụ thuộc vào bộ nhớ đó."
+    }
+  ],
+  "cta": {
+    "lead": "Mở một notepad không cần tài khoản, không có backend, nơi văn bản của bạn ở lại trong trình duyệt.",
+    "text": "Mở notepad",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: Hạn mức lưu trữ và tiêu chí thu hồi dữ liệu",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Trợ giúp Google Chrome: Duyệt web ở Chế độ ẩn danh",
+      "url": "https://support.google.com/chrome/answer/95464"
+    },
+    {
+      "title": "Chrome DevTools: Tài liệu tham khảo các tính năng Network",
+      "url": "https://developer.chrome.com/docs/devtools/network/reference"
+    }
+  ]
+}
