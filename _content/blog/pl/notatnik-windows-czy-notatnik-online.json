@@ -1,0 +1,68 @@
+{
+  "slug": "notatnik-windows-czy-notatnik-online",
+  "lang": "pl",
+  "group": "bloco-de-notas-windows-ou-online",
+  "title": "Notatnik Windows czy notatnik online: różnice i zastosowania",
+  "description": "Porównaj Notatnik Windows z notatnikiem online w przeglądarce, zobacz, kiedy użyć którego, i otwieraj te same pliki .txt w obu.",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "keywords": [
+    "notatnik",
+    "notatnik windows",
+    "notatnik online",
+    "notepad",
+    "otwieranie pliku txt w przeglądarce"
+  ],
+  "image": {
+    "file": "bloco-de-notas-windows-ou-online.jpg",
+    "alt": "Ilustracja przedstawiająca monitor i laptop obok siebie, każdy z pustą kartką papieru, połączone zakrzywioną strzałką.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Notatnika Windows używaj do codziennej pracy z plikami .txt na komputerze: zapisuje bezpośrednio do pliku, a w nowszych wersjach po ponownym otwarciu przywraca karty. Notatnik online w przeglądarce przyda się, gdy siedzisz przy innym komputerze, nie masz uprawnień do instalowania programów albo chcesz czytać sformatowany Markdown i kod. Oba otwierają ten sam plik .txt, ale w przeglądarce przycisk **Zapisz** aktualizuje otwarty plik tylko w komputerowych przeglądarkach opartych na Chromium.\n\n## Czym się różnią\n\nNotatnik w Windows 11 zmienia się wraz z aktualizacjami aplikacji, więc dostępne funkcje zależą od wersji. Tak wygląda porównanie nowszej wersji Notatnika z Quick Web Notepad, darmowym notatnikiem działającym w przeglądarce:\n\n| | Notatnik Windows 11 | Notatnik w przeglądarce (Quick Web Notepad) |\n|---|---|---|\n| Gdzie działa | Aplikacja systemu Windows | Przeglądarka; w Chrome i Edge można go też zainstalować jako aplikację |\n| Karty | Wiele kart w jednym oknie | Jeden dokument na kartę przeglądarki |\n| Niezapisany tekst | Po ponownym otwarciu przywraca karty i niezapisaną treść, chyba że wyłączysz tę funkcję | Tekst przetrwa odświeżenie strony; notatki z zamkniętych kart trafiają do listy **Ostatnie** (do 30) |\n| Zapis do otwartego pliku | Tak | Zależy od przeglądarki |\n| Markdown | Formatowanie w samym edytorze (pogrubienie, kursywa, linki, listy, nagłówki), które można wyłączyć | Sformatowany podgląd tylko do odczytu (Alt+M, na Macu ⌥M) |\n| Pisownia | Podkreśla błędnie napisane słowa | Brak własnego sprawdzania pisowni; może działać to wbudowane w przeglądarkę |\n| Bez internetu | Aplikacja lokalna | Działa offline po pierwszej wizycie |\n\nAplikacja systemu Windows sama przywraca twoją sesję. W przeglądarce tekst zostaje w pamięci tej konkretnej przeglądarki; aby zachować notatkę na stałe, zapisz ją w pliku.\n\n## Kiedy wybrać Notatnik Windows\n\nAplikacja systemu Windows sprawdzi się lepiej w takich sytuacjach:\n\n- Pliki otwierane na co dzień: po dwukrotnym kliknięciu plik .txt otwiera się w aplikacji ustawionej jako domyślna dla tego typu, a **Zapisz** aktualizuje ten sam plik.\n- Wiele kart z automatycznym przywracaniem: po ponownym otwarciu aplikacja przywraca wcześniej otwarte karty i niezapisaną treść. Nie zmienia to twoich plików: przy zamykaniu karty nadal wybierasz, czy zapisać zmiany, czy je odrzucić. Aby zawsze zaczynać od zera, wyłącz tę funkcję w ustawieniach aplikacji. Microsoft opisuje ją we [wpisie o zapisywaniu sesji w Notatniku (blog Windows Insider, po angielsku)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/).\n- Markdown formatowany w trakcie pisania: w nowszych wersjach aplikacja ma pasek formatowania z pogrubieniem, kursywą, linkami, listami i nagłówkami. Jeszcze nowsze obsługują też przekreślenie i listy zagnieżdżone, których w twojej wersji może brakować. Z menu **Widok** albo przyciskiem na pasku stanu przełączasz się między widokiem sformatowanym a składnią Markdown. Aby wrócić do zwykłego tekstu, usuń formatowanie za pomocą paska formatowania lub menu **Edycja**. Jeśli nie chcesz korzystać z tej funkcji, wyłącz ją w ustawieniach aplikacji. Szczegóły znajdziesz we [wpisie o formatowaniu tekstu w Notatniku (blog Windows Insider, po angielsku)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/).\n\n## Kiedy wybrać notatnik w przeglądarce\n\n[Notatnik online](/pt/) jest darmowy, nie wymaga konta i przetwarza tekst w samej przeglądarce, bez wysyłania go na serwer. Lepiej sprawdza się w takich sytuacjach:\n\n- Komputer, na którym nie możesz instalować programów albo który nie działa pod kontrolą Windows: wystarczy otworzyć stronę w przeglądarce.\n- Czytanie Markdowna i kodu: podgląd Markdown (Alt+M, na Macu ⌥M) pokazuje sformatowane tabele, listy zadań i bloki kodu. Widok składni (Ctrl+Shift+H, na Macu ⌘⇧H) podświetla JavaScript, Python, HTML, CSS, JSON, SQL, shell, C i Markdown. Oba są tylko do odczytu. Jeśli chcesz jedynie przeczytać plik .md, [czytnik plików Markdown](/markdown-viewer/) pokaże sformatowany tekst od razu po otwarciu lub upuszczeniu pliku albo po wklejeniu treści do pustej notatki.\n- Ochrona przed przypadkową edycją: tryb blokady (Ctrl+Shift+L, na Macu ⌘⇧L) uniemożliwia pisanie, wklejanie, zastępowanie i czyszczenie.\n\nMa też ograniczenia. Nie synchronizuje danych między urządzeniami, nie tworzy kopii zapasowej w chmurze, nie udostępnia notatek przez link, otwiera jeden dokument na kartę i nie eksportuje do PDF ani Worda. Witryna ma otwarty kod źródłowy (licencja MIT) i wyświetla reklamy Google AdSense, w tym wąski pasek pod edytorem. Na stronie [„O aplikacji”](/pt/sobre.html) znajdziesz listę funkcji, informacje o przechowywaniu danych i skróty klawiszowe.\n\n## Jak otworzyć ten sam plik .txt w obu programach\n\n### W Notatniku Windows\n\n1. Otwórz menu **Start**, wpisz **Notatnik** i wybierz aplikację.\n2. Kliknij **Plik**, a następnie **Otwórz**.\n3. Wybierz plik .txt i kliknij **Otwórz**.\n\nMożesz też dwukrotnie kliknąć plik. Aby wybrać aplikację, która ma w ten sposób otwierać pliki .txt, przejdź do **Ustawienia** > **Aplikacje** > **Aplikacje domyślne**, wpisz .txt w polu wyszukiwania, wybierz wynik i wskaż aplikację. Tę ścieżkę opisuje strona [jak zmienić aplikacje domyślne w Windows (Pomoc techniczna firmy Microsoft, po angielsku)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows).\n\n### W przeglądarce\n\n1. Otwórz [notatnik online](/pt/).\n2. Naciśnij Ctrl+O (na Macu ⌘O) i wybierz plik. Możesz też przeciągnąć plik w dowolne miejsce na stronie.\n3. Edytuj tekst.\n4. Naciśnij Ctrl+S (na Macu ⌘S), aby zapisać.\n\nW Chrome, Edge i innych komputerowych przeglądarkach opartych na Chromium przeglądarka prosi o zgodę, zanim zapisze cokolwiek w otwartym pliku. Gdy się zgodzisz, **Zapisz** zapisuje zmiany z powrotem w tym pliku. W Firefoksie i Safari **Zapisz** pobiera kopię, a oryginalny plik pozostaje bez zmian.\n\n### Z menu „Otwórz za pomocą”\n\nJeśli zainstalujesz Quick Web Notepad jako aplikację w Chrome lub Edge na komputerze (opcja instalacji pojawia się na pasku adresu lub w menu przeglądarki), może on otwierać pliki .txt, .log, .md, .markdown, .csv i .json z systemowego menu „Otwórz za pomocą”.\n\n### Uwaga na plik używany w obu programach\n\nNie edytuj tego samego pliku w obu programach jednocześnie. Zamknij go w jednym, zanim otworzysz w drugim, żeby zapis z jednego nie nadpisał zapisu z drugiego.\n\nJeśli po otwarciu pliku w którymkolwiek z nich zamiast polskich znaków widzisz dziwne symbole, nie zapisuj. Plik zmienia się dopiero przy zapisie, a zapis utrwaliłby w nim tekst w takiej postaci, w jakiej widać go na ekranie, czyli z błędnymi symbolami. Zamknij plik bez zapisywania, a jeśli chcesz spróbować innego sposobu, najpierw zrób jego kopię.",
+  "faq": [
+    {
+      "q": "Czy notatnik online otwiera pliki .txt z Windows?",
+      "a": "Tak. Naciśnij Ctrl+O (na Macu ⌘O) i wybierz plik albo upuść go w dowolnym miejscu na stronie."
+    },
+    {
+      "q": "Czy notatnik online działa bez internetu?",
+      "a": "Połączenia wymaga tylko pierwsza wizyta. Przeglądarka zapamiętuje wtedy to, czego strona potrzebuje, i przy kolejnych odwiedzinach otwiera ją nawet bez sieci."
+    },
+    {
+      "q": "Czy Notatnik Windows sam zapisuje to, co wpisuję?",
+      "a": "Nie w pliku. Aplikacja przechowuje sesję, czyli karty i niezapisany tekst, aby można było do niej wrócić, ale plik .txt zmienia się dopiero wtedy, gdy go zapiszesz."
+    },
+    {
+      "q": "Czy w przeglądarce można zapisać zmiany w tym samym pliku?",
+      "a": "To zależy od przeglądarki. W Chrome lub Edge na komputerze wyrażasz zgodę na dostęp i przycisk Zapisz nadpisuje wybrany plik. W Firefoksie lub Safari powstaje nowy pobrany plik, więc masz i oryginał, i kopię."
+    },
+    {
+      "q": "Czy notatki z notatnika online trafiają do chmury?",
+      "a": "Nie, bo nie ma konta ani synchronizacji. Notatka zostaje w przeglądarce, w której powstała, a inna przeglądarka czy inny komputer jej nie zobaczy; to, co ważne, zapisz w pliku."
+    }
+  ],
+  "cta": {
+    "lead": "Aby od razu otworzyć plik .txt, bez instalowania czegokolwiek, skorzystaj z notatnika prosto w przeglądarce.",
+    "text": "Otwórz notatnik online",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/"
+    },
+    {
+      "title": "Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, 21.01.2026)",
+      "url": "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Change default apps in Windows (Microsoft Support)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    }
+  ]
+}
