@@ -1,0 +1,123 @@
+# Notatnik online bez logowania: gdzie trafia twój tekst
+
+> Gdzie notatnik online bez logowania trzyma tekst? Porównaj serwer, localStorage, sessionStorage i plik, a potem sprawdź dowolną stronę samodzielnie.
+
+Autor: zespół Quick Web Notepad · 2026-12-31 · https://quickwebnotepad.com/pl/blog/notatnik-online-bez-logowania/
+
+Notatnik online bez logowania przechowuje tekst zwykle w jednym z czterech miejsc: na serwerze witryny, w localStorage przeglądarki, w sessionStorage karty albo w pliku na twoim dysku. Od tego miejsca zależy, kto może przeczytać tekst i co sprawia, że znika. Które z nich wykorzystuje dana strona, sprawdzisz w kilka minut za pomocą narzędzi deweloperskich przeglądarki.
+
+## Gdzie może trafić twój tekst
+
+| Gdzie | Przetrwa odświeżenie strony | Przetrwa zamknięcie karty | Główne ryzyko |
+|---|---|---|---|
+| Serwer witryny | Tak | Tak, dopóki operator go przechowuje | Tekst opuszcza twoje urządzenie |
+| localStorage | Tak | Tak | Znika po wyczyszczeniu danych witryny lub po zamknięciu okna prywatnego |
+| sessionStorage | Tak | Nie | Znika po zamknięciu karty |
+| Plik na dysku | Tak | Tak | Istnieje tylko wtedy, gdy go zapiszesz, i tylko na tym urządzeniu |
+
+Notatnik może łączyć te sposoby. Niektóre witryny korzystają też z IndexedDB (większej bazy danych w przeglądarce), plików cookie albo samego adresu strony, gdy notatka jest zakodowana w linku. Panel **Application** w Chrome i karta **Dane** w Firefoksie pokazują IndexedDB i pliki cookie obok localStorage i sessionStorage.
+
+## „Bez logowania” nie znaczy „bez serwera”
+
+Logowanie decyduje o tym, kto ma dostęp do notatki. Bez niego witryna i tak może przechowywać tekst na serwerze i dać ci link, a każdy, kto ma ten link, może otworzyć notatkę.
+
+Jeden test nie wymaga żadnych narzędzi. Wpisz notatkę, skopiuj pełny adres i otwórz go w oknie prywatnym albo w innej przeglądarce.
+
+- Tekst się pojawia. Jest na serwerze albo w samym adresie. Bardzo długi adres lub adres ze znakiem `#`, po którym następuje długi ciąg znaków, oznacza, że notatka jest prawdopodobnie zakodowana w linku. Krótki adres wskazuje na serwer.
+- Strona jest pusta. Tekst może istnieć tylko w pierwszej przeglądarce albo na serwerze, powiązany z plikiem cookie. Te dwa przypadki rozróżnisz, sprawdzając ruch sieciowy w sposób opisany niżej.
+
+## localStorage: kiedy notatki zostają, a kiedy znikają
+
+localStorage to wbudowany w przeglądarkę magazyn typu klucz–wartość. Przechowuje wartości jako ciągi znaków i nie ma terminu wygaśnięcia. Jest przypisany do źródła (origin) i protokołu: wersje `http` i `https` tej samej witryny nie widzą nawzajem swoich notatek, a inne źródła nie mogą ich odczytać.
+
+Oto co usuwa notatki albo uniemożliwia ich zapisanie:
+
+- Czyszczenie danych witryny. Usunięcie danych witryny w ustawieniach przeglądarki albo skasowanie kluczy w narzędziach deweloperskich usuwa notatki.
+- Okna prywatne. Według [dokumentacji localStorage w MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) dane localStorage z sesji przeglądania prywatnego (incognito) są usuwane po zamknięciu ostatniej karty prywatnej.
+- Limit rozmiaru. Według [strony MDN o limitach pamięci i usuwaniu danych](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) przeglądarki mogą przechowywać do 5 MiB danych localStorage na jedno źródło.
+- Siedmiodniowa reguła Safari. Ta sama strona podaje, że przy włączonej ochronie przed śledzeniem między witrynami Safari usuwa dane utworzone przez skrypty witryny, jeśli w ciągu ostatnich siedmiu dni korzystania z przeglądarki na tej witrynie nie było ani jednego kliknięcia czy stuknięcia z twojej strony.
+
+Z działaniem localStorage wiążą się dwie kwestie dotyczące prywatności. Każdy skrypt na stronie może odczytać localStorage, więc notatnik mógłby gdzieś wysłać twoją notatkę. Poza tym każdy, kto może korzystać z twojej odblokowanej przeglądarki, może odczytać te wartości w narzędziach deweloperskich.
+
+## sessionStorage i pliki: dane ulotne i trwałe
+
+### sessionStorage: jedna karta, dane znikają po jej zamknięciu
+
+sessionStorage należy do jednej karty. Przetrwa odświeżanie i przywracanie strony, ale zamknięcie karty usuwa zapisane w nim dane, a druga karta z tą samą witryną dostaje własną kopię. Jeśli notatnik gubi tekst po zamknięciu karty, prawdopodobną przyczyną jest sessionStorage.
+
+### Plik: jedyna kopia, nad którą masz kontrolę
+
+Plik nie zależy od pamięci przeglądarki ani od czyjegoś serwera i możesz zrobić jego kopię zapasową.
+
+Niektóre przeglądarki pozwalają stronie zapisywać do wybranego przez ciebie pliku za pośrednictwem File System API. Według [strony MDN o showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) ta metoda wyświetla okno wyboru, w którym użytkownik wskazuje istniejący plik albo podaje nazwę nowego. Działa tylko przez HTTPS, wymaga działania użytkownika, np. naciśnięcia przycisku, i nie jest dostępna w niektórych z najpopularniejszych przeglądarek. Tam, gdzie jej brakuje, strona może zaoferować pobranie pliku, więc każdy zapis tworzy nową kopię.
+
+## Jak samodzielnie sprawdzić stronę
+
+Użyj frazy testowej, a nie prawdziwych notatek.
+
+1. Otwórz stronę notatnika, a potem narzędzia deweloperskie. W Chrome naciśnij F12 lub Ctrl+Shift+I (na Macu Fn+F12 lub ⌘⌥I). W Firefoksie naciśnij F12 lub Ctrl+Shift+I (na Macu ⌘⌥I) albo wybierz menu (☰) > **Więcej narzędzi** > **Narzędzia dla twórców witryn**. W Safari wybierz **Ustawienia** > **Zaawansowane**, włącz **Pokaż funkcje dla deweloperów www**, a potem wybierz **Programowanie** > **Pokaż Inspektora www**. Nazwy z narzędzi Chrome i Safari podano niżej po angielsku; jeśli masz te narzędzia po polsku, zobaczysz polskie odpowiedniki.
+2. Kliknij kartę **Network** (po polsku, np. w Firefoksie: **Sieć**). Narzędzia deweloperskie rejestrują żądania tylko wtedy, gdy są otwarte, więc teraz odśwież stronę. W Chrome możesz użyć filtra **Fetch/XHR**, żeby ukryć obrazy i skrypty, ale zanim uznasz, że nic nie zostało wysłane, przełącz na **All**.
+3. Wpisz w notatce unikalną frazę, np. `zebra-4821-test`, i odczekaj kilka sekund.
+4. Poszukaj swojej frazy w żądaniach. Trafienie oznacza, że strona wysłała tekst na zewnątrz.
+   - Chrome: Naciśnij Ctrl+F (⌘F na Macu) w panelu Network. Otworzy się karta Search, która przeszukuje nagłówki żądań, przesyłane dane i odpowiedzi ([dokumentacja panelu Network w Chrome DevTools](https://developer.chrome.com/docs/devtools/network/reference)). Wyszukaj frazę przed odświeżeniem strony albo zaznacz **Preserve log**, żeby zachować żądania między kolejnymi wczytaniami strony.
+   - Firefox i Safari: Obserwuj listę żądań podczas pisania, a potem zaznaczaj po kolei każde nowe żądanie. W Firefoksie przejrzyj karty **Żądanie** i **Odpowiedź** w panelu szczegółów. W Safari przeczytaj żądanie i odpowiedź w bocznym panelu szczegółów.
+5. Otwórz panel **Application** w Chrome, kartę **Dane** w Firefoksie lub kartę **Storage** w Safari. W Chrome rozwiń **Local Storage**, **Session Storage**, **IndexedDB** i **Cookies** w sekcji **Storage**, w każdej z tych pozycji wybierz adres witryny i poszukaj swojej frazy w kolumnie **Value**. W przypadku IndexedDB otwórz bazę danych, a potem magazyn obiektów. Strona może zakodować tekst przed zapisaniem, więc wpis, który rośnie w miarę pisania, traktuj jak trafienie, nawet jeśli nie da się go odczytać.
+6. Kliknij przycisk odświeżania w przeglądarce. Jeśli fraza nadal jest w notatce, strona przechowuje ją w miejscu, w którym przetrwa odświeżenie. Jeśli notatka jest pusta, strona jej nie zapisuje.
+7. Zamknij kartę, a potem otwórz witrynę w nowej karcie pod tym samym adresem. Jeśli notatka wraca, leży w miejscu, które jest trwalsze niż karta: w localStorage, IndexedDB, pliku cookie, na serwerze albo w adresie, a krok 5 pokazuje, gdzie dokładnie. Aby odróżnić serwer lub adres od pamięci przeglądarki, powtórz wcześniejszy test z adresem: otwórz skopiowany adres w oknie prywatnym albo w innej przeglądarce. Tekst, który się tam pojawi, znajduje się na serwerze lub w adresie. Jeśli notatka przetrwała odświeżenie, a teraz jej nie ma, była w sessionStorage.
+
+Pomiń żądania reklamowe i analityczne, chyba że któreś zawiera twoją frazę.
+
+Aby potwierdzić, że notatka jest w localStorage, kliknij **Clear all** w widoku Local Storage i odśwież stronę. Używaj tylko tekstu testowego, bo ta operacja usuwa dane witryny. Przeczytaj też stronę o prywatności danej witryny, żeby wiedzieć, jakie dane zbiera i czy przesyła tekst.
+
+## Okna prywatne nie zmieniają tego, co strona robi z tekstem
+
+Okno prywatne zwykle czyści pamięć przeglądarki po zakończeniu sesji. Nie powstrzymuje jednak strony przed odbieraniem tego, co wpisujesz. Według [pomocy Chrome o trybie incognito](https://support.google.com/chrome/answer/95464) odwiedzane witryny oraz organizacje zarządzające twoją siecią, takie jak szkoła, pracodawca lub dostawca internetu, mogą widzieć twoją aktywność.
+
+Prywatny notatnik wymaga trzech rzeczy:
+
+- Tekst zostaje na twoim urządzeniu, co potwierdzisz, sprawdzając ruch sieciowy.
+- Nikt inny nie korzysta z twojego profilu przeglądarki.
+- To ty decydujesz, kiedy dane zostaną usunięte.
+
+## Jak Quick Web Notepad przechowuje twój tekst
+
+Quick Web Notepad nie ma kont ani backendu. Przetwarza tekst w przeglądarce i nigdzie go nie przesyła, więc możesz sprawdzić jego ruch sieciowy w opisany wyżej sposób. Strona wyświetla reklamy Google AdSense, więc spodziewaj się żądań reklamowych na liście.
+
+Przechowywanie działa na dwóch poziomach:
+
+- Otwarta notatka. Tekst w każdej karcie przetrwa odświeżenie i znajduje się w sessionStorage. Nowa karta jest na początku pusta.
+- Ostatnie notatki. Notatki z zamkniętych kart trafiają do localStorage tej przeglądarki. Przechowywanych jest maksymalnie 30, a notatki dłuższe niż milion znaków są pomijane. Możesz je ponownie otworzyć lub usunąć w menu **Recent**, możesz też wyłączyć przechowywanie ostatnich notatek.
+
+Jeśli potrzebujesz trwałej kopii, zapisz plik skrótem Ctrl+S (⌘S na Macu). W Chrome, Edge i innych przeglądarkach komputerowych opartych na Chromium polecenie Save zapisuje zmiany w otwartym pliku po tym, jak przeglądarka poprosi o zgodę. W Firefoksie i Safari polecenie Save pobiera kopię.
+
+Notatki nie synchronizują się między urządzeniami, nie ma kopii zapasowej w chmurze, a każda karta mieści jeden dokument. Wyczyszczenie danych tej witryny usuwa ostatnie notatki z menu **Recent**, więc wszystko, czego potrzebujesz, zapisz jako plik. Szczegóły dotyczące przechowywania danych znajdziesz na [stronie o notatniku](https://quickwebnotepad.com/about.html). Możesz też przeczytać [informacje o prywatności](https://quickwebnotepad.com/privacy.html).
+
+## Najczęściej zadawane pytania
+
+### Czy notatnik online bez logowania jest bezpieczny?
+
+To zależy od tego, gdzie przechowywany jest tekst. Notatnik, który trzyma tekst tylko w twojej przeglądarce, nigdy nie przekazuje go na inne urządzenie, a taki, który przesyła notatki, przechowuje je na serwerze operatora. Otwórz panel Network (po polsku, np. w Firefoksie: Sieć) w narzędziach deweloperskich, wpisz frazę testową i zobacz, czy pojawia się w którymś żądaniu, a potem sprawdź w panelu Application (Chrome), Dane (Firefox) lub Storage (Safari), gdzie jest zapisana. W narzędziach po polsku nazwy tych paneli mogą być przetłumaczone.
+
+### Czy localStorage wysyła moje notatki na serwer?
+
+Zapis do localStorage odbywa się wewnątrz przeglądarki i sam niczego nie wysyła. Skrypt na stronie nadal mógłby jednak odczytać notatki i je wysłać, dlatego warto sprawdzić panel Network.
+
+### Jak długo przetrwają notatki w localStorage?
+
+Nie mają terminu wygaśnięcia, więc zostają, dopóki coś ich nie usunie. Może to być wyczyszczenie danych witryny, zamknięcie okna prywatnego albo porządki robione przez Safari, gdy włączona jest ochrona przed śledzeniem i przez siedem dni korzystania z przeglądarki na tej witrynie nie było ani jednego kliknięcia czy stuknięcia z twojej strony.
+
+### Co się stanie z tekstem po zamknięciu karty?
+
+W przypadku sessionStorage tekst jest usuwany w chwili zamknięcia karty. W localStorage zostaje, chyba że wyczyścisz dane witryny lub zamkniesz okno prywatne. Na serwerze pozostaje tak długo, jak przechowuje go operator.
+
+### Jak zrobić kopię zapasową notatek z notatnika w przeglądarce?
+
+Zapisz je jako plik. Pamięć przeglądarki może zostać wyczyszczona w każdej chwili, a plik na dysku od niej nie zależy.
+
+## Źródła
+
+- [MDN: Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
+- [MDN: Limity pamięci i kryteria usuwania danych](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria)
+- [MDN: Window.showSaveFilePicker()](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker)
+- [Pomoc Google Chrome: Przeglądanie w trybie incognito](https://support.google.com/chrome/answer/95464)
+- [Chrome DevTools: opis funkcji panelu Network](https://developer.chrome.com/docs/devtools/network/reference)

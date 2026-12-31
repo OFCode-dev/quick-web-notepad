@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Üyeliksiz Online Not Defteri: Metniniz Nerede Saklanır? | Quick Web Notepad</title>
+  <meta name="description" content="Üyeliksiz online not defteri metninizi nerede saklar? Sunucu, localStorage, sessionStorage ve dosyaları karşılaştırın, sonra herhangi bir siteyi kendiniz test edin.">
+  <link rel="canonical" href="https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/notepad-online-tanpa-login/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/online-notizblock-ohne-anmeldung/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/bloc-de-notas-online-sin-registro/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/bloc-notes-en-ligne-sans-inscription/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/blocco-note-online-senza-registrazione/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/notatnik-online-bez-logowania/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/bloco-de-notas-online-sem-cadastro/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/onlayn-bloknot-bez-registratsii/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/mufakira-online-bidun-tasjil-dukhul/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/bina-login-online-notepad/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/rogeuin-eomneun-ollain-memojang/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/post.txt">
+  <meta property="article:published_time" content="2026-12-31">
+  <meta property="article:modified_time" content="2026-12-31">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/">
+  <meta property="og:title" content="Üyeliksiz Online Not Defteri: Metniniz Nerede Saklanır? | Quick Web Notepad">
+  <meta property="og:description" content="Üyeliksiz online not defteri metninizi nerede saklar? Sunucu, localStorage, sessionStorage ve dosyaları karşılaştırın, sonra herhangi bir siteyi kendiniz test edin.">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/tr/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/#post","headline":"Üyeliksiz Online Not Defteri: Metniniz Nerede Saklanır?","description":"Üyeliksiz online not defteri metninizi nerede saklar? Sunucu, localStorage, sessionStorage ve dosyaları karşılaştırın, sonra herhangi bir siteyi kendiniz test edin.","image":["https://quickwebnotepad.com/blog/img/online-notepad-no-login.jpg","https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg"],"datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"tr","url":"https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/","mainEntityOfPage":"https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/online-notepad-no-login/#post"},"keywords":"üyeliksiz online not defteri, online not defteri güvenli mi, localStorage notları, gizli not defteri, sessionStorage ve localStorage farkı","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/tr/blog/#blog","url":"https://quickwebnotepad.com/tr/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/tr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://quickwebnotepad.com/tr/blog/"},{"@type":"ListItem","position":3,"name":"Üyeliksiz Online Not Defteri: Metniniz Nerede Saklanır?","item":"https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/#faq","mainEntity":[{"@type":"Question","name":"Üyeliksiz online not defteri güvenli mi?","acceptedAnswer":{"@type":"Answer","text":"Bu, metnin nerede saklandığına bağlıdır. Metni yalnızca tarayıcınızda tutan bir not defteri onu başka bir makineye vermez; notları sunucuya yükleyen bir not defteri ise onları işletmecinin sunucusunda tutar. Geliştirici araçlarında Network (Ağ) panelini açın, bir deneme ifadesi yazın ve herhangi bir istekte görünüp görünmediğine bakın; ardından nerede tutulduğunu görmek için Application (Uygulama) veya Depolama panelini kontrol edin."}},{"@type":"Question","name":"localStorage notlarımı sunucuya gönderir mi?","acceptedAnswer":{"@type":"Answer","text":"localStorage'a kaydetme işlemi tarayıcınızın içinde gerçekleşir ve kendi başına hiçbir şey göndermez. Yine de sayfadaki bir betik notları okuyup gönderebilir; Network paneli kontrolü bu yüzden önemlidir."}},{"@type":"Question","name":"localStorage'daki notlar ne kadar süre kalır?","acceptedAnswer":{"@type":"Answer","text":"Son kullanma süreleri yoktur, yani bir şey onları silene kadar kalırlar. Buna site verilerini temizlemek, gizli pencereyi kapatmak veya izlemeyi önleme açıkken tarayıcıyı kullandığınız yedi gün boyunca sitede tıklama ya da dokunma yapmadığınızda Safari'nin yaptığı temizlik dahildir."}},{"@type":"Question","name":"Sekmeyi kapatırsam metnime ne olur?","acceptedAnswer":{"@type":"Answer","text":"sessionStorage kullanılıyorsa sekme kapanınca metin yok olur. localStorage kullanılıyorsa site verilerini temizlemediğiniz veya gizli pencereyi kapatmadığınız sürece kalır. Sunucu kullanılıyorsa işletmeci sakladığı sürece kalır."}},{"@type":"Question","name":"Tarayıcıdaki not defterinden notlarımı nasıl yedeklerim?","acceptedAnswer":{"@type":"Answer","text":"Notları dosya olarak kaydedin. Tarayıcı depolaması her an temizlenebilir, diskinizdeki bir dosya ise ona bağlı değildir."}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/tr/blog/">← Blog</a>
+    <article>
+      <h1>Üyeliksiz Online Not Defteri: Metniniz Nerede Saklanır?</h1>
+      <p class="meta">Yayın tarihi: <time datetime="2026-12-31">31 Aralık 2026</time> · 7 dk okuma<br>Quick Web Notepad ekibi · Özgün metin: <a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>Diğer diller</summary>
+        <ul class="langs">
+          <li><a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/notepad-online-tanpa-login/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/online-notizblock-ohne-anmeldung/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/bloc-de-notas-online-sin-registro/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/bloc-notes-en-ligne-sans-inscription/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/blocco-note-online-senza-registrazione/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/notatnik-online-bez-logowania/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/bloco-de-notas-online-sem-cadastro/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/notepad-online-khong-can-dang-nhap/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/ru/blog/onlayn-bloknot-bez-registratsii/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/mufakira-online-bidun-tasjil-dukhul/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/bina-login-online-notepad/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/notepad-online-mai-tong-login/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/zh/blog/mian-denglu-zaixian-jishiben/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ja/blog/online-memocho-login-fuyou/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/rogeuin-eomneun-ollain-memojang/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/online-notepad-no-login.jpg" width="1376" height="768" alt="İçinde bir metin sayfası bulunan tarayıcı penceresini ve alttaki çekmeceyi gösteren noktalı bir oku içeren düz çizim." decoding="async" fetchpriority="high">
+<p>Üyeliksiz bir online not defteri, metninizi genellikle dört yerden birinde tutar: sitenin sunucusunda, tarayıcınızın localStorage alanında, sekmenizin sessionStorage alanında veya kendi diskinizdeki bir dosyada. Metni kimin okuyabileceğini ve neyin onu yok edeceğini bu yer belirler. Bir sitenin hangisini kullandığını tarayıcınızın geliştirici araçlarıyla birkaç dakikada öğrenebilirsiniz.</p>
+<h2 id="metninizin-bulunabilecegi-yerler">Metninizin bulunabileceği yerler</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Nerede</th>
+<th>Sayfa yenilenince kalır mı?</th>
+<th>Sekme kapanınca kalır mı?</th>
+<th>Başlıca risk</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sitenin sunucusu</td>
+<td>Evet</td>
+<td>Evet, işletmeci sakladığı sürece</td>
+<td>Metniniz cihazınızdan çıkar</td>
+</tr>
+<tr>
+<td>localStorage</td>
+<td>Evet</td>
+<td>Evet</td>
+<td>Site verileriyle birlikte veya gizli pencere kapanınca silinir</td>
+</tr>
+<tr>
+<td>sessionStorage</td>
+<td>Evet</td>
+<td>Hayır</td>
+<td>Sekme kapanınca yok olur</td>
+</tr>
+<tr>
+<td>Diskinizdeki bir dosya</td>
+<td>Evet</td>
+<td>Evet</td>
+<td>Yalnızca kaydederseniz var olur ve yalnızca o cihazda bulunur</td>
+</tr>
+</tbody></table>
+</div><p>Bir not defteri bunları birlikte kullanabilir. Bazı siteler ayrıca IndexedDB&#39;den (tarayıcınızdaki daha büyük bir veritabanı), çerezlerden veya notu bağlantının içine kodlayarak web adresinin kendisinden yararlanır. Chrome&#39;un Application (Uygulama) paneli ve Firefox&#39;un Depolama sekmesi, IndexedDB&#39;yi ve çerezleri localStorage ile sessionStorage&#39;ın yanında listeler.</p>
+<h2 id="uyeliksiz-sunucuda-degil-demek-degildir">&quot;Üyeliksiz&quot;, &quot;sunucuda değil&quot; demek değildir</h2>
+<p>Üyelik girişi, bir nota kimlerin ulaşabileceğini denetler. Giriş olmadan da bir site metninizi sunucuda tutup size bir bağlantı verebilir; o bağlantıya sahip olan herkes notu açabilir.</p>
+<p>Testlerden biri hiçbir araç gerektirmez. Bir not yazın, adresin tamamını kopyalayın ve gizli bir pencerede veya başka bir tarayıcıda açın.</p>
+<ul>
+<li>Metniniz görünüyor. Metin ya bir sunucuda ya da adresin kendisindedir. Çok uzun bir adres veya <code>#</code> işaretinden sonra uzun bir karakter dizisi içeren bir adres, notun büyük olasılıkla bağlantıya kodlandığını gösterir. Kısa bir adres ise sunucuya işaret eder.</li>
+<li>Sayfa boş. Metin yalnızca ilk tarayıcıda ya da bir çereze bağlı olarak sunucuda duruyor olabilir. Aşağıdaki ağ kontrolü bu ikisini ayırt eder.</li>
+</ul>
+<h2 id="localstorage-notları-neler-tutar-neler-siler">localStorage: Notları neler tutar, neler siler?</h2>
+<p>localStorage, tarayıcınızın içindeki bir anahtar-değer deposudur. Değerleri dize olarak saklar ve bir son kullanma süresi yoktur. Kaynağa (origin) ve protokole özeldir: Bir sitenin <code>http</code> ve <code>https</code> sürümleri birbirinin notlarını görmez, başka kaynaklar da bunları okuyamaz.</p>
+<p>Şunlar notlarınızı siler veya kaydedilmelerini engeller:</p>
+<ul>
+<li>Site verilerini temizlemek. Bir sitenin verilerini tarayıcı ayarlarından silmek veya anahtarları geliştirici araçlarından silmek notları kaldırır.</li>
+<li>Gizli pencereler. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage">MDN&#39;nin localStorage başvuru sayfasına</a> göre, gizli gezinme oturumunda oluşturulan localStorage verileri son gizli sekme kapatıldığında temizlenir.</li>
+<li>Boyut sınırı. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria">MDN&#39;nin depolama kotaları ve veri tahliyesi sayfasına</a> göre tarayıcılar her kaynak için en fazla 5 MiB yerel depolama verisi saklayabilir.</li>
+<li>Safari&#39;nin yedi gün kuralı. Aynı sayfaya göre, siteler arası izlemeyi önleme açıkken Safari, tarayıcıyı kullandığınız son yedi günde bir sitede tıklama veya dokunma yapmadıysanız o sitenin betiklerle oluşturduğu verileri siler.</li>
+</ul>
+<p>Bundan gizlilikle ilgili iki sonuç çıkar. Sayfadaki her betik localStorage&#39;ı okuyabilir, dolayısıyla bir not defteri notunuzu bir yere gönderebilir. Ayrıca kilidi açık tarayıcınızı kullanabilen herkes, değerleri geliştirici araçlarında okuyabilir.</p>
+<h2 id="sessionstorage-ve-dosyalar-kısa-omurlu-ve-kalıcı">sessionStorage ve dosyalar: Kısa ömürlü ve kalıcı</h2>
+<h3 id="sessionstorage-tek-sekmeye-ait-sekme-kapanınca-silinir">sessionStorage: Tek sekmeye ait, sekme kapanınca silinir</h3>
+<p>sessionStorage tek bir sekmeye aittir. Sayfa yenilemelerinde ve geri yüklemelerde korunur, ancak sekmeyi kapatmak onu yok eder; aynı sitedeki ikinci bir sekme de kendi kopyasını alır. Bir not defteri, sekmeyi kapattıktan sonra metninizi kaybediyorsa olası neden sessionStorage&#39;dır.</p>
+<h3 id="dosya-sizin-denetiminizdeki-tek-kopya">Dosya: Sizin denetiminizdeki tek kopya</h3>
+<p>Dosya, tarayıcı depolamasına veya başkasının sunucusuna bağlı değildir ve dosyayı yedekleyebilirsiniz.</p>
+<p>Bazı tarayıcılar, bir sayfanın File System API aracılığıyla sizin seçtiğiniz bir dosyaya kayıt yapmasına izin verir. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker">MDN&#39;nin showSaveFilePicker sayfasına</a> göre bu yöntem, kullanıcının mevcut bir dosyayı seçtiği veya yeni bir dosya için ad girdiği bir seçici gösterir. Yalnızca HTTPS üzerinde çalışır, düğmeye basmak gibi bir kullanıcı eylemi gerektirir ve en yaygın kullanılan tarayıcıların bazılarında bulunmaz. Bu özelliğin olmadığı yerde sayfa bir indirme sunabilir; bu durumda her kaydetme yeni bir kopya oluşturur.</p>
+<h2 id="bir-siteyi-kendiniz-nasıl-kontrol-edersiniz">Bir siteyi kendiniz nasıl kontrol edersiniz?</h2>
+<p>Gerçek notlarınızı değil, gözden çıkarabileceğiniz bir deneme ifadesi kullanın.</p>
+<ol>
+<li>Not defteri sayfasını açın, ardından geliştirici araçlarını açın. Chrome&#39;da F12 veya Ctrl+Shift+I tuşlarına basın (Mac&#39;te Fn+F12 veya ⌘⌥I). Firefox&#39;ta F12 veya Ctrl+Shift+I tuşlarına basın (Mac&#39;te ⌘⌥I) ya da Menü (☰), Daha fazla araç, Web geliştirici araçları yolunu izleyin. Safari&#39;de Ayarlar, İleri Düzey altında &quot;Web geliştiriciler için özellikleri göster&quot; seçeneğini açın, ardından Geliştirme menüsünden Web Denetçisi&#39;ni Göster&#39;i seçin.</li>
+<li><strong>Network</strong> (Ağ) sekmesine tıklayın. Geliştirici araçları istekleri yalnızca açıkken kaydeder, bu yüzden şimdi sayfayı yenileyin. Chrome&#39;da görselleri ve betikleri gizlemek için <strong>Fetch/XHR</strong> filtresini kullanabilirsiniz, ancak hiçbir şey gönderilmediğine karar vermeden önce <strong>All</strong> seçeneğine geçin.</li>
+<li>Nota <code>zebra-4821-test</code> gibi benzersiz bir ifade yazın, ardından birkaç saniye bekleyin.</li>
+<li>İfadenizi isteklerde arayın. Bir eşleşme, sitenin metninizi dışarı gönderdiği anlamına gelir.<ul>
+<li>Chrome: Network panelinde Ctrl+F (Mac&#39;te ⌘F) tuşlarına basın. Bu işlem, istek başlıklarında, yüklerde (payload) ve yanıtlarda arama yapan Search sekmesini açar (<a href="https://developer.chrome.com/docs/devtools/network/reference">Chrome DevTools ağ başvurusu</a>). Sayfayı yenilemeden önce arama yapın veya istekleri sayfa yüklemeleri arasında korumak için <strong>Preserve log</strong> (Günlüğü koru) seçeneğini işaretleyin.</li>
+<li>Firefox ve Safari: Yazarken istek listesini izleyin, ardından her yeni isteği seçin. Firefox&#39;ta ayrıntılar bölmesindeki <strong>İstek</strong> ve <strong>Yanıt</strong> sekmelerini okuyun. Safari&#39;de istek ve yanıtı ayrıntılar kenar çubuğunda okuyun.</li>
+</ul>
+</li>
+<li>Chrome&#39;da <strong>Application</strong> (Uygulama) panelini, Firefox ve Safari&#39;de <strong>Depolama</strong> sekmesini açın. Chrome&#39;da <strong>Storage</strong> altındaki <strong>Local Storage</strong>, <strong>Session Storage</strong>, <strong>IndexedDB</strong> ve <strong>Cookies</strong> öğelerini genişletin, her birinde sitenin adresini seçin ve <strong>Value</strong> sütununda ifadenizi arayın. IndexedDB için önce bir veritabanını, ardından bir nesne deposunu açın. Site, metni kaydetmeden önce kodlayabilir; bu yüzden siz yazdıkça büyüyen bir kaydı, okuyamasanız bile eşleşme sayın.</li>
+<li>Tarayıcının yenile düğmesine tıklayın. İfade hâlâ notta duruyorsa site onu sayfa yenilenince kaybolmayan bir yerde tutuyordur. Not boşsa site onu kaydetmiyordur.</li>
+<li>Sekmeyi kapatın, ardından siteyi yeni bir sekmede aynı adresten tekrar açın. Not geri geliyorsa sekmeden daha uzun ömürlü bir yerdedir: localStorage, IndexedDB, bir çerez, sunucu veya adres; hangisi olduğunu 5. adım gösterir. Sunucuyu veya adresi tarayıcı depolamasından ayırmak için önceki adres testini tekrarlayın: Kopyaladığınız adresi gizli bir pencerede veya başka bir tarayıcıda açın. Orada görünen metin sunucuda ya da adreste duruyordur. Not, sayfa yenilendiğinde korunduğu halde şimdi kaybolduysa sessionStorage&#39;daydı.</li>
+</ol>
+<p>İfadenizi içermediği sürece reklam ve analiz isteklerini göz ardı edin.</p>
+<p>Notu localStorage&#39;ın tuttuğunu doğrulamak için Local Storage görünümünde <strong>Clear all</strong> düğmesine tıklayın ve sayfayı yenileyin. Bu işlem sitenin verilerini sildiği için yalnızca deneme metni kullanın. Ayrıca sitenin neleri topladığını ve metnin sunucuya yüklenip yüklenmediğini öğrenmek için gizlilik sayfasını okuyun.</p>
+<h2 id="gizli-pencereler-sitenin-metninizle-ne-yaptıgını-degistirmez">Gizli pencereler, sitenin metninizle ne yaptığını değiştirmez</h2>
+<p>Gizli pencere, oturum sona erdiğinde genellikle tarayıcı depolamasını temizler. Bir sitenin yazdıklarınızı almasını ise engellemez. <a href="https://support.google.com/chrome/answer/95464">Chrome&#39;un Gizli mod yardım sayfasına</a> göre ziyaret ettiğiniz web siteleri ile okul, işveren veya internet sağlayıcı gibi ağınızı yöneten kuruluşlar etkinliğinizi görebilir.</p>
+<p>Gizliliğinizi koruyan bir not defteri için üç şey gerekir:</p>
+<ul>
+<li>Metin cihazınızda kalmalı; bunu ağ kontrolüyle doğrulayabilirsiniz.</li>
+<li>Tarayıcı profilinizi başka kimse kullanmamalı.</li>
+<li>Verinin ne zaman silineceğine siz karar vermelisiniz.</li>
+</ul>
+<h2 id="quick-web-notepad-metninizi-nasıl-saklar">Quick Web Notepad metninizi nasıl saklar?</h2>
+<p>Quick Web Notepad&#39;de hesap ve arka uç sunucusu (backend) yoktur. Metni tarayıcıda işler ve sunucuya yüklemez; dolayısıyla yukarıdaki ağ kontrolünü bu sitede uygulayabilirsiniz. Sitede Google AdSense reklamları gösterilir, bu yüzden listede reklam istekleri görmeniz normaldir.</p>
+<p>Depolama iki katmanda çalışır:</p>
+<ul>
+<li>Açık not. Her sekmenin metni sayfa yenilense de korunur ve sessionStorage&#39;da durur. Yeni sekme boş başlar.</li>
+<li>Son notlar. Kapatılan sekmelerdeki notlar bu tarayıcının localStorage alanına gider. En fazla 30 not tutulur, bir milyon karakteri aşan notlar saklanmaz. Notları <strong>Recent</strong> (son notlar) menüsünden yeniden açabilir veya silebilirsiniz; saklama özelliğini de kapatabilirsiniz.</li>
+</ul>
+<p>Kalıcı bir kopya için Ctrl+S (Mac&#39;te ⌘S) ile bir dosya kaydedin. Chrome, Edge ve diğer Chromium tabanlı masaüstü tarayıcılarında kaydetme işlemi, tarayıcı izin istedikten sonra açılan dosyanın üzerine yazar. Firefox ve Safari&#39;de ise bir kopya indirilir.</p>
+<p>Notlar cihazlar arasında eşitlenmez, bulut yedeği yoktur ve her sekme tek bir belge tutar. Bu sitenin verilerini temizlemek son notları siler, bu yüzden ihtiyacınız olan her şeyi dosya olarak kaydedin. Depolama ayrıntıları <a href="/about.html">hakkında sayfasında</a> yer alır. <a href="/privacy.html">Gizlilik sayfasını</a> da okuyabilirsiniz.</p>
+      <aside class="try">
+        <p>Hesap ve arka uç sunucusu olmayan, metninizin tarayıcınızda kaldığı bir not defteri açın.</p>
+        <p><a class="cta" href="/">Not defterini aç</a></p>
+      </aside>
+      <h2 id="faq">Sık sorulan sorular</h2>
+      <h3>Üyeliksiz online not defteri güvenli mi?</h3>
+      <p>Bu, metnin nerede saklandığına bağlıdır. Metni yalnızca tarayıcınızda tutan bir not defteri onu başka bir makineye vermez; notları sunucuya yükleyen bir not defteri ise onları işletmecinin sunucusunda tutar. Geliştirici araçlarında Network (Ağ) panelini açın, bir deneme ifadesi yazın ve herhangi bir istekte görünüp görünmediğine bakın; ardından nerede tutulduğunu görmek için Application (Uygulama) veya Depolama panelini kontrol edin.</p>
+      <h3>localStorage notlarımı sunucuya gönderir mi?</h3>
+      <p>localStorage'a kaydetme işlemi tarayıcınızın içinde gerçekleşir ve kendi başına hiçbir şey göndermez. Yine de sayfadaki bir betik notları okuyup gönderebilir; Network paneli kontrolü bu yüzden önemlidir.</p>
+      <h3>localStorage'daki notlar ne kadar süre kalır?</h3>
+      <p>Son kullanma süreleri yoktur, yani bir şey onları silene kadar kalırlar. Buna site verilerini temizlemek, gizli pencereyi kapatmak veya izlemeyi önleme açıkken tarayıcıyı kullandığınız yedi gün boyunca sitede tıklama ya da dokunma yapmadığınızda Safari'nin yaptığı temizlik dahildir.</p>
+      <h3>Sekmeyi kapatırsam metnime ne olur?</h3>
+      <p>sessionStorage kullanılıyorsa sekme kapanınca metin yok olur. localStorage kullanılıyorsa site verilerini temizlemediğiniz veya gizli pencereyi kapatmadığınız sürece kalır. Sunucu kullanılıyorsa işletmeci sakladığı sürece kalır.</p>
+      <h3>Tarayıcıdaki not defterinden notlarımı nasıl yedeklerim?</h3>
+      <p>Notları dosya olarak kaydedin. Tarayıcı depolaması her an temizlenebilir, diskinizdeki bir dosya ise ona bağlı değildir.</p>
+      <h2 id="sources">Kaynaklar</h2>
+      <ul class="sources">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage" rel="noopener">MDN: Window.localStorage</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria" rel="noopener">MDN: Depolama kotaları ve veri tahliyesi ölçütleri</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker" rel="noopener">MDN: Window.showSaveFilePicker()</a></li>
+        <li><a href="https://support.google.com/chrome/answer/95464" rel="noopener">Google Chrome Yardım: Gizli modda göz atma</a></li>
+        <li><a href="https://developer.chrome.com/docs/devtools/network/reference" rel="noopener">Chrome DevTools: Ağ özellikleri başvurusu</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/tr/">Not defteri</a>
+      <a href="/markdown-viewer/">Markdown görüntüleyici</a>
+      <a href="/tr/blog/">Blog</a>
+      <a href="/about.html">Hakkında</a>
+      <a href="/privacy.html">Gizlilik</a>
+    </nav>
+  </main>
+</body>
+</html>

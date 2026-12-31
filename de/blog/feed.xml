@@ -7,6 +7,13 @@
   <language>de</language>
   <atom:link href="https://quickwebnotepad.com/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Online-Notizblock ohne Anmeldung: Wo Ihr Text gespeichert wird</title>
+    <link>https://quickwebnotepad.com/de/blog/online-notizblock-ohne-anmeldung/</link>
+    <guid>https://quickwebnotepad.com/de/blog/online-notizblock-ohne-anmeldung/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Wo speichert ein Online-Notizblock ohne Anmeldung Ihren Text? Server, localStorage, sessionStorage und Datei im Vergleich – so prüfen Sie jede Website selbst.</description>
+  </item>
+  <item>
     <title>Online-Texteditor: Was Sie vor der Auswahl vergleichen sollten</title>
     <link>https://quickwebnotepad.com/de/blog/online-texteditor/</link>
     <guid>https://quickwebnotepad.com/de/blog/online-texteditor/</guid>

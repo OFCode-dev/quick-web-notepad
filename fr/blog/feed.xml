@@ -7,6 +7,13 @@
   <language>fr</language>
   <atom:link href="https://quickwebnotepad.com/fr/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Bloc-notes en ligne sans inscription : où est stocké votre texte ?</title>
+    <link>https://quickwebnotepad.com/fr/blog/bloc-notes-en-ligne-sans-inscription/</link>
+    <guid>https://quickwebnotepad.com/fr/blog/bloc-notes-en-ligne-sans-inscription/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Où un bloc-notes en ligne sans inscription garde-t-il votre texte ? Serveur, localStorage, sessionStorage, fichier : comparez, puis vérifiez tout site vous-même.</description>
+  </item>
+  <item>
     <title>Éditeur de texte en ligne : que comparer avant de choisir</title>
     <link>https://quickwebnotepad.com/fr/blog/editeur-de-texte-en-ligne/</link>
     <guid>https://quickwebnotepad.com/fr/blog/editeur-de-texte-en-ligne/</guid>

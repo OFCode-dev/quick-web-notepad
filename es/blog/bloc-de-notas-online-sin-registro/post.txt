@@ -1,0 +1,123 @@
+# Bloc de notas online sin registro: dónde se guarda tu texto
+
+> ¿Dónde guarda tu texto un bloc de notas online sin registro? Compara servidor, localStorage, sessionStorage y archivos, y revisa cualquier web.
+
+Por el equipo de Quick Web Notepad · 2026-12-31 · https://quickwebnotepad.com/es/blog/bloc-de-notas-online-sin-registro/
+
+Un bloc de notas online sin registro suele guardar tu texto en uno de estos cuatro lugares: el servidor del sitio, el localStorage de tu navegador, el sessionStorage de tu pestaña o un archivo en tu propio disco. El lugar determina quién puede leer el texto y qué lo hace desaparecer. Con las herramientas para desarrolladores del navegador puedes averiguar en unos minutos cuál usa un sitio.
+
+## Dónde puede estar tu texto
+
+| Dónde | Sobrevive a una recarga | Sobrevive al cierre de la pestaña | Riesgo principal |
+|---|---|---|---|
+| El servidor del sitio | Sí | Sí, mientras el operador lo conserve | Tu texto sale de tu dispositivo |
+| localStorage | Sí | Sí | Se borra con los datos del sitio o al cerrar una ventana privada |
+| sessionStorage | Sí | No | Desaparece al cerrar la pestaña |
+| Un archivo en tu disco | Sí | Sí | Solo existe si lo guardas, y solo en ese dispositivo |
+
+Un bloc de notas puede combinar varias de estas opciones. Algunos sitios usan también IndexedDB (una base de datos más grande dentro del navegador), cookies o la propia dirección web, con la nota codificada en el enlace. El panel **Aplicación** (**Application**) de Chrome y la pestaña **Almacenamiento** (**Storage**) de Firefox muestran IndexedDB y las cookies junto a localStorage y sessionStorage.
+
+## «Sin registro» no significa que tu texto no esté en un servidor
+
+Un inicio de sesión controla quién puede acceder a una nota. Sin él, un sitio puede guardar igualmente tu texto en un servidor y darte un enlace, y cualquiera que tenga ese enlace podrá abrir la nota.
+
+Hay una prueba que no requiere ninguna herramienta. Escribe una nota, copia la dirección completa y ábrela en una ventana privada o en otro navegador.
+
+- Aparece tu texto. Está en un servidor o en la propia dirección. Si la dirección es muy larga, o tiene un `#` seguido de una cadena larga, lo más probable es que la nota esté codificada en el enlace. Una dirección corta apunta a un servidor.
+- La página está vacía. Puede que el texto exista solo en el primer navegador, o en un servidor, vinculado a una cookie. La comprobación de red que verás más abajo permite distinguir ambos casos.
+
+## localStorage: qué lo conserva y qué lo borra
+
+localStorage es un almacén de pares clave-valor dentro del navegador. Guarda los valores como cadenas de texto y no tiene fecha de caducidad. Es específico del origen y del protocolo: ninguna de las versiones `http` y `https` de un sitio ve las notas de la otra, y otros orígenes no pueden leerlas.
+
+Estas situaciones eliminan tus notas o impiden que se guarden:
+
+- Borrar los datos del sitio. Si eliminas los datos de un sitio en la configuración del navegador, o borras las claves en las herramientas para desarrolladores, las notas desaparecen.
+- Las ventanas privadas. La [referencia de localStorage en MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) indica que los datos de localStorage de una sesión de navegación privada o de incógnito se borran al cerrar la última pestaña privada.
+- El límite de tamaño. La [página de MDN sobre cuotas de almacenamiento y eliminación de datos](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) dice que los navegadores pueden guardar hasta 5 MiB de almacenamiento local por origen.
+- La regla de los siete días de Safari. Esa misma página explica que, con la prevención del seguimiento entre sitios activada, Safari elimina los datos que un sitio ha creado mediante scripts si no has hecho clic en ese sitio ni lo has tocado durante los últimos siete días de uso del navegador.
+
+De aquí se derivan dos cuestiones de privacidad. Cualquier script de la página puede leer localStorage, así que un bloc de notas podría enviar tu nota a otra parte. Y cualquiera que pueda usar tu navegador desbloqueado puede leer los valores en las herramientas para desarrolladores.
+
+## sessionStorage y archivos: lo efímero y lo duradero
+
+### sessionStorage: una sola pestaña, y desaparece al cerrarla
+
+sessionStorage pertenece a una única pestaña. Sobrevive a las recargas y a las restauraciones, pero se destruye al cerrar la pestaña, y una segunda pestaña del mismo sitio tiene su propia copia. Si un bloc de notas pierde tu texto cuando cierras la pestaña, probablemente la causa sea sessionStorage.
+
+### Un archivo: la única copia que controlas tú
+
+Un archivo no depende del almacenamiento del navegador ni del servidor de nadie, y puedes hacer una copia de seguridad de él.
+
+Algunos navegadores permiten que una página guarde en un archivo que tú elijas mediante la File System API. La [página de MDN sobre showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) explica que el método muestra un selector en el que el usuario elige un archivo existente o escribe el nombre de uno nuevo. Solo funciona con HTTPS, requiere una acción del usuario, como pulsar un botón, y no está disponible en algunos de los navegadores más utilizados. En los navegadores que no lo admiten, la página puede ofrecer una descarga, de modo que cada vez que guardas se crea una copia nueva.
+
+## Cómo comprobar un sitio por tu cuenta
+
+Usa una frase de prueba, no notas reales.
+
+1. Abre la página del bloc de notas y, después, las herramientas para desarrolladores. En Chrome, pulsa F12 o Ctrl+Shift+I (Fn+F12 o ⌘⌥I en un Mac). En Firefox, pulsa F12 o Ctrl+Shift+I (⌘⌥I en un Mac), o elige el menú (☰), **Más herramientas**, **Herramientas para desarrolladores web**. En Safari, activa **Mostrar funciones para desarrolladores web** en **Ajustes**, **Avanzado**; después, elige **Desarrollo** y luego **Mostrar inspector web**.
+2. Haz clic en la pestaña **Red** (**Network**). Las herramientas solo registran las solicitudes mientras están abiertas, así que recarga la página ahora. En Chrome, puedes filtrar por **Fetch/XHR** para ocultar imágenes y scripts, pero cambia a **Todo** (**All**) antes de dar por hecho que no se ha enviado nada.
+3. Escribe en la nota una frase única, como `zebra-4821-test`, y espera unos segundos.
+4. Busca tu frase en las solicitudes. Si aparece, el sitio ha enviado tu texto fuera.
+   - Chrome: pulsa Ctrl+F (⌘F en un Mac) en el panel **Red**. Se abre la pestaña de búsqueda (**Search**), que busca en las cabeceras, los datos enviados y las respuestas de las solicitudes ([referencia de red de Chrome DevTools](https://developer.chrome.com/docs/devtools/network/reference)). Haz la búsqueda antes de recargar la página, o marca **Conservar registro** (**Preserve log**) para mantener las solicitudes entre cargas de página.
+   - Firefox y Safari: observa la lista de solicitudes mientras escribes y después selecciona cada solicitud nueva. En Firefox, lee las pestañas **Solicitud** y **Respuesta** del panel de detalles. En Safari, lee la solicitud y la respuesta en la barra lateral de detalles.
+5. Abre el panel **Aplicación** (**Application**) en Chrome, o la pestaña **Almacenamiento** (**Storage**) en Firefox y Safari. En Chrome, despliega **Almacenamiento local** (**Local Storage**), **Almacenamiento de sesión** (**Session Storage**), **IndexedDB** y **Cookies** dentro de **Almacenamiento** (**Storage**), selecciona la dirección del sitio en cada uno y busca tu frase en la columna **Valor** (**Value**). En IndexedDB, abre una base de datos y luego un almacén de objetos. Un sitio puede codificar el texto antes de guardarlo, así que considera una coincidencia cualquier entrada que crezca mientras escribes, aunque no puedas leerla.
+6. Haz clic en el botón de recargar del navegador. Si la frase sigue en la nota, el sitio la guarda en algún lugar que sobrevive a una recarga. Si la nota está vacía, el sitio no la guarda.
+7. Cierra la pestaña y vuelve a abrir el sitio en una pestaña nueva, con la misma dirección. Si la nota reaparece, está en algún lugar que dura más que la pestaña: localStorage, IndexedDB, una cookie, el servidor o la dirección, y el paso 5 muestra cuál. Para distinguir entre un servidor o una dirección y el almacenamiento del navegador, repite la prueba anterior de la dirección: abre la dirección copiada en una ventana privada o en otro navegador. El texto que aparezca allí está en un servidor o en la dirección. Si la nota sobrevivió a la recarga pero ahora ha desaparecido, estaba en sessionStorage.
+
+Ignora las solicitudes de anuncios y de analítica, salvo que alguna contenga tu frase.
+
+Para confirmar que la nota está en localStorage, haz clic en **Borrar todo** (**Clear all**) en la vista de **Almacenamiento local** y recarga. Usa solo texto de prueba, porque esto elimina los datos del sitio. Lee también la página de privacidad del sitio para saber qué recopila y si sube el texto.
+
+## Las ventanas privadas no cambian lo que un sitio hace con tu texto
+
+Una ventana privada suele borrar el almacenamiento del navegador cuando termina la sesión. Lo que no hace es impedir que un sitio reciba lo que escribes. La [ayuda de Chrome sobre el modo Incógnito](https://support.google.com/chrome/answer/95464) dice que los sitios web que visitas y las organizaciones que gestionan tu red, como tu centro educativo, tu empresa o tu proveedor de Internet, pueden llegar a ver tu actividad.
+
+Para tener un bloc de notas privado, necesitas tres cosas:
+
+- Que el texto se quede en tu dispositivo, algo que la comprobación de red puede confirmar.
+- Que nadie más use tu perfil del navegador.
+- Que seas tú quien decida cuándo se borran los datos.
+
+## Cómo guarda tu texto Quick Web Notepad
+
+Quick Web Notepad no tiene cuentas ni backend. Procesa el texto en el navegador y no lo sube, así que puedes someterlo a la comprobación de red anterior. El sitio muestra anuncios de Google AdSense, así que verás solicitudes de anuncios en la lista.
+
+El almacenamiento funciona en dos niveles:
+
+- Nota abierta. El texto de cada pestaña sobrevive a una recarga y se guarda en sessionStorage. Una pestaña nueva empieza vacía.
+- Notas recientes. Las notas de las pestañas cerradas pasan al localStorage de este navegador. Conserva hasta 30 y omite las notas de más de un millón de caracteres. Puedes volver a abrirlas o eliminarlas desde el menú **Recientes**, y puedes desactivar el guardado de notas recientes.
+
+Para tener una copia duradera, guarda un archivo con Ctrl+S (⌘S en un Mac). En Chrome, Edge y otros navegadores de escritorio basados en Chromium, **Guardar** escribe en el archivo abierto después de que el navegador te pida permiso. En Firefox y Safari, **Guardar** descarga una copia.
+
+Las notas no se sincronizan entre dispositivos, no hay copia de seguridad en la nube y cada pestaña contiene un solo documento. Si borras los datos de este sitio, se eliminan las notas recientes, así que guarda como archivo todo lo que necesites. La [página Acerca de](https://quickwebnotepad.com/es/acerca.html) detalla cómo funciona el almacenamiento. También puedes leer la [página de privacidad](https://quickwebnotepad.com/privacy.html).
+
+## Preguntas frecuentes
+
+### ¿Es seguro un bloc de notas online sin registro?
+
+Depende de dónde se guarde el texto. Un bloc de notas que conserva el texto solo en tu navegador nunca lo entrega a otra máquina, mientras que uno que sube las notas las mantiene en el servidor del operador. Abre el panel Red (Network) en las herramientas para desarrolladores, escribe una frase de prueba y mira si aparece en alguna solicitud; después, revisa el panel Aplicación (Application) o Almacenamiento (Storage) para ver dónde se guarda.
+
+### ¿localStorage envía mis notas a un servidor?
+
+El guardado en localStorage ocurre dentro del navegador y no envía nada por sí mismo. Aun así, un script de la página podría leer las notas y enviarlas, y por eso importa la comprobación en el panel Red.
+
+### ¿Cuánto duran las notas guardadas en localStorage?
+
+No tienen fecha de caducidad, así que permanecen hasta que algo las elimina. Puede ocurrir al borrar los datos del sitio, al cerrar una ventana privada o con la limpieza de Safari cuando la prevención del seguimiento está activada y no has hecho clic en el sitio ni lo has tocado durante siete días de uso del navegador.
+
+### ¿Qué pasa con mi texto si cierro la pestaña?
+
+Con sessionStorage, el texto se destruye al cerrar la pestaña. Con localStorage, permanece salvo que borres los datos del sitio o cierres una ventana privada. En un servidor, permanece mientras el operador lo conserve.
+
+### ¿Cómo hago una copia de seguridad de las notas de un bloc de notas del navegador?
+
+Guárdalas como archivo. El almacenamiento del navegador se puede borrar en cualquier momento, y un archivo en tu disco no depende de él.
+
+## Fuentes
+
+- [MDN: Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
+- [MDN: cuotas de almacenamiento y criterios de eliminación de datos](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria)
+- [MDN: Window.showSaveFilePicker()](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker)
+- [Ayuda de Google Chrome: navegar en modo Incógnito](https://support.google.com/chrome/answer/95464)
+- [Chrome DevTools: referencia de las funciones de red](https://developer.chrome.com/docs/devtools/network/reference)

@@ -7,6 +7,13 @@
   <language>ja</language>
   <atom:link href="https://quickwebnotepad.com/ja/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>ログイン不要のオンラインメモ帳｜文章の保存先はどこ？</title>
+    <link>https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/</link>
+    <guid>https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+    <description>ログイン不要のオンラインメモ帳は文章をどこに保存する？サーバー、localStorage、sessionStorage、ファイルの違いと確認方法を解説します。</description>
+  </item>
+  <item>
     <title>オンラインテキストエディターの選び方と比較ポイント</title>
     <link>https://quickwebnotepad.com/ja/blog/online-text-editor/</link>
     <guid>https://quickwebnotepad.com/ja/blog/online-text-editor/</guid>

@@ -7,6 +7,13 @@
   <language>zh-Hans</language>
   <atom:link href="https://quickwebnotepad.com/zh/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>免登录在线记事本：你的文字存在哪里？</title>
+    <link>https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/</link>
+    <guid>https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+    <description>免登录在线记事本把文字存在哪里？对比服务器、localStorage、sessionStorage 和本地文件的区别，再亲自检查任意网站。</description>
+  </item>
+  <item>
     <title>在线文本编辑器怎么选？先比较这几点</title>
     <link>https://quickwebnotepad.com/zh/blog/zaixian-wenben-bianjiqi/</link>
     <guid>https://quickwebnotepad.com/zh/blog/zaixian-wenben-bianjiqi/</guid>

@@ -1,0 +1,72 @@
+{
+  "slug": "blocco-note-online-senza-registrazione",
+  "lang": "it",
+  "group": "online-notepad-no-login",
+  "title": "Blocco note online senza registrazione: dove finisce il testo",
+  "description": "Dove salva il testo un blocco note online senza registrazione? Confronta server, localStorage, sessionStorage e file, poi controlla da te qualsiasi sito.",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "keywords": [
+    "blocco note online senza registrazione",
+    "blocco note online è sicuro",
+    "note in localStorage",
+    "blocco note privato",
+    "differenza tra sessionStorage e localStorage"
+  ],
+  "image": {
+    "file": "online-notepad-no-login.jpg",
+    "alt": "Illustrazione piatta di una finestra del browser con un foglio di testo e una freccia tratteggiata che punta in basso verso un cassetto.",
+    "width": 1376,
+    "height": 768
+  },
+  "body": "Un blocco note online senza registrazione di solito conserva il testo in uno di questi quattro posti: il server del sito, il localStorage del browser, il sessionStorage della scheda o un file sul tuo disco. Dal posto dipende chi può leggere il testo e che cosa può farlo sparire. Con gli strumenti per sviluppatori del browser bastano pochi minuti per scoprire quale usa un sito.\n\n## Dove può stare il tuo testo\n\n| Dove | Sopravvive al ricaricamento | Sopravvive alla chiusura della scheda | Rischio principale |\n|---|---|---|---|\n| Il server del sito | Sì | Sì, finché il gestore lo conserva | Il testo lascia il tuo dispositivo |\n| localStorage | Sì | Sì | Cancellato insieme ai dati del sito o alla chiusura di una finestra privata |\n| sessionStorage | Sì | No | Sparisce quando si chiude la scheda |\n| Un file sul tuo disco | Sì | Sì | Esiste solo se lo salvi, e solo su quel dispositivo |\n\nUn blocco note può combinare più soluzioni. Alcuni siti usano anche IndexedDB (un database più capiente all'interno del browser), i cookie o l'indirizzo web stesso, con la nota codificata nel link. Il pannello Application di Chrome e la scheda Archiviazione di Firefox elencano IndexedDB e cookie accanto a localStorage e sessionStorage.\n\n## «Senza login» non vuol dire «non su un server»\n\nIl login controlla chi può accedere a una nota. Anche senza, un sito può conservare il testo su un server e darti un link: chiunque abbia quel link può aprire la nota.\n\nC'è una prova che non richiede strumenti. Scrivi una nota, copia l'indirizzo completo e aprilo in una finestra privata o in un altro browser.\n\n- Il testo compare. Si trova su un server o nell'indirizzo stesso. Un indirizzo molto lungo, o con un `#` seguito da una lunga stringa, indica che probabilmente la nota è codificata nel link. Un indirizzo breve fa pensare a un server.\n- La pagina è vuota. Il testo potrebbe esistere solo nel primo browser, oppure su un server legato a un cookie. Il controllo di rete descritto più avanti permette di distinguere i due casi.\n\n## localStorage: che cosa conserva le note e che cosa le cancella\n\nlocalStorage è un archivio chiave-valore all'interno del browser. Salva i valori come stringhe e non ha una scadenza. È specifico per origine e protocollo: le versioni `http` e `https` di un sito non vedono le note l'una dell'altra, e le altre origini non possono leggerle.\n\nEcco che cosa può cancellare le note o impedirne il salvataggio:\n\n- La cancellazione dei dati del sito. Se elimini i dati di un sito nelle impostazioni del browser, o le chiavi negli strumenti per sviluppatori, le note vengono rimosse.\n- Le finestre private. Secondo la [documentazione MDN su localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage), i dati di localStorage di una sessione di navigazione privata o in incognito vengono cancellati quando si chiude l'ultima scheda privata.\n- Il limite di spazio. La [pagina di MDN sulle quote di archiviazione e la rimozione dei dati](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) indica che i browser possono memorizzare fino a 5 MiB di local storage per origine.\n- La regola dei sette giorni di Safari. Secondo la stessa pagina, quando è attiva la prevenzione del monitoraggio tra siti, Safari elimina i dati creati dagli script di un sito se non hai fatto clic su quel sito né lo hai toccato negli ultimi sette giorni di utilizzo del browser.\n\nNe derivano due considerazioni sulla privacy. Qualsiasi script presente nella pagina può leggere localStorage, quindi un blocco note potrebbe inviare la tua nota altrove. E chiunque possa usare il tuo browser sbloccato può leggere i valori negli strumenti per sviluppatori.\n\n## sessionStorage e file: soluzioni temporanee e durature\n\n### sessionStorage: una sola scheda, sparisce quando la chiudi\n\nsessionStorage appartiene a una singola scheda. Sopravvive a ricaricamenti e ripristini, ma chiudendo la scheda viene distrutto, e una seconda scheda sullo stesso sito ne ha una copia propria. Se un blocco note perde il testo dopo che hai chiuso la scheda, la causa probabile è sessionStorage.\n\n### Un file: l'unica copia sotto il tuo controllo\n\nUn file non dipende dall'archiviazione del browser né dal server di qualcun altro, e puoi farne un backup.\n\nAlcuni browser permettono a una pagina di salvare in un file scelto da te, tramite la File System API. La [pagina di MDN su showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) spiega che il metodo apre una finestra di selezione in cui l'utente sceglie un file esistente o inserisce il nome di uno nuovo. Funziona solo su HTTPS, richiede un'azione dell'utente, come la pressione di un pulsante, e non è disponibile in alcuni dei browser più diffusi. Dove manca, la pagina può offrire un download, quindi ogni salvataggio crea una nuova copia.\n\n## Come controllare un sito da te\n\nUsa una frase di prova, non note vere.\n\n1. Apri la pagina del blocco note, poi apri gli strumenti per sviluppatori. In Chrome, premi F12 o Ctrl+Shift+I (Fn+F12 o ⌘⌥I su Mac). In Firefox, premi F12 o Ctrl+Shift+I (⌘⌥I su Mac), oppure scegli Menu (☰) > Altri strumenti > Strumenti di sviluppo web. In Safari, attiva «Mostra le funzionalità per gli sviluppatori web» in Impostazioni > Avanzate, poi scegli Sviluppo > Mostra inspector web.\n2. Fai clic sulla scheda **Network** (in Firefox e Safari si chiama **Rete**). DevTools registra le richieste solo mentre è aperto, quindi ora ricarica la pagina. In Chrome puoi filtrare per **Fetch/XHR** per nascondere immagini e script, ma passa ad **All** prima di concludere che non è stato inviato nulla. Per Chrome sono indicati i nomi dell'interfaccia in inglese: se i tuoi DevTools sono in italiano, le etichette possono essere tradotte.\n3. Scrivi nella nota una frase unica, per esempio `zebra-4821-test`, poi aspetta qualche secondo.\n4. Cerca la tua frase nelle richieste. Se la trovi, il sito ha inviato il testo all'esterno.\n   - Chrome: premi Ctrl+F (⌘F su Mac) nel pannello Network. Si apre la scheda Search, che cerca nelle intestazioni e nei payload delle richieste e nelle risposte ([riferimento al pannello Network di Chrome DevTools](https://developer.chrome.com/docs/devtools/network/reference)). Fai la ricerca prima di ricaricare la pagina, oppure seleziona **Preserve log** per conservare le richieste tra un caricamento e l'altro.\n   - Firefox e Safari: osserva l'elenco delle richieste mentre scrivi, poi seleziona ogni nuova richiesta. In Firefox, leggi le schede **Richiesta** e **Risposta** nel riquadro dei dettagli. In Safari, leggi la richiesta e la risposta nella barra laterale dei dettagli.\n5. Apri il pannello **Application** in Chrome o la scheda **Archiviazione** in Firefox e Safari. In Chrome, espandi **Local Storage**, **Session Storage**, **IndexedDB** e **Cookies** sotto **Storage**, seleziona in ciascuno l'indirizzo del sito e cerca la tua frase nella colonna **Value**. Per IndexedDB, apri un database e poi un object store. Un sito può codificare il testo prima di salvarlo: considera quindi una corrispondenza anche una voce che cresce mentre scrivi, pur se non riesci a leggerla.\n6. Fai clic sul pulsante del browser per ricaricare la pagina. Se la frase è ancora nella nota, il sito la conserva in un posto che sopravvive al ricaricamento. Se la nota è vuota, il sito non la salva.\n7. Chiudi la scheda, poi riapri il sito in una nuova scheda allo stesso indirizzo. Se la nota ricompare, si trova in un posto che dura più della scheda: localStorage, IndexedDB, un cookie, il server o l'indirizzo, e il passaggio 5 ti dice quale. Per distinguere un server o un indirizzo dall'archiviazione del browser, ripeti la prova dell'indirizzo vista prima: apri l'indirizzo copiato in una finestra privata o in un altro browser. Il testo che compare lì si trova su un server o nell'indirizzo. Se la nota aveva superato il ricaricamento ma ora non c'è più, era in sessionStorage.\n\nIgnora le richieste pubblicitarie e di analisi, a meno che una non contenga la tua frase.\n\nPer avere conferma che la nota sia in localStorage, fai clic su **Clear all** nella vista Local Storage e ricarica. Usa solo testo di prova, perché così cancelli i dati del sito. Leggi anche la pagina sulla privacy del sito per sapere che cosa raccoglie e se il testo viene caricato su un server.\n\n## Le finestre private non cambiano ciò che un sito fa con il tuo testo\n\nDi solito una finestra privata cancella l'archiviazione del browser alla fine della sessione. Non impedisce però a un sito di ricevere ciò che scrivi. La [guida di Chrome sulla modalità Incognito](https://support.google.com/chrome/answer/95464) spiega che i siti che visiti e le organizzazioni che gestiscono la tua rete, come la scuola, il datore di lavoro o il provider di servizi internet, potrebbero vedere la tua attività.\n\nPer un blocco note davvero privato ti servono tre cose:\n\n- Il testo resta sul tuo dispositivo, e il controllo di rete può confermarlo.\n- Nessun altro usa il tuo profilo del browser.\n- Decidi tu quando cancellare i dati.\n\n## Come Quick Web Notepad salva il tuo testo\n\nQuick Web Notepad non ha account né backend. Elabora il testo nel browser e non lo carica su alcun server, quindi puoi sottoporlo al controllo di rete descritto sopra. Il sito mostra annunci Google AdSense, perciò aspettati richieste pubblicitarie nell'elenco.\n\nL'archiviazione funziona su due livelli:\n\n- Nota aperta. Il testo di ogni scheda sopravvive al ricaricamento e si trova in sessionStorage. Una nuova scheda parte vuota.\n- Note recenti. Le note delle schede chiuse finiscono nel localStorage del browser in uso. Ne vengono conservate fino a 30, escluse quelle con più di un milione di caratteri. Puoi riaprirle o eliminarle dal menu **Recent**, e puoi disattivarne il salvataggio.\n\nPer una copia duratura, salva un file con Ctrl+S (⌘S su Mac). In Chrome, Edge e negli altri browser desktop basati su Chromium, il salvataggio scrive direttamente nel file aperto, dopo che il browser ha chiesto l'autorizzazione. In Firefox e Safari, il salvataggio scarica una copia.\n\nLe note non si sincronizzano tra dispositivi, non c'è backup nel cloud e ogni scheda contiene un solo documento. Se cancelli i dati di questo sito elimini anche le note recenti, quindi salva come file tutto ciò che ti serve. La [pagina informativa](/about.html) descrive nel dettaglio l'archiviazione. Puoi leggere anche l'[informativa sulla privacy](/privacy.html).",
+  "faq": [
+    {
+      "q": "Un blocco note online senza registrazione è sicuro?",
+      "a": "Dipende da dove viene salvato il testo. Un blocco note che lo tiene solo nel browser non lo consegna mai a un'altra macchina, mentre uno che carica online le note le conserva sul server del gestore. Apri il pannello Network (Rete in Firefox) negli strumenti per sviluppatori, scrivi una frase di prova e controlla se compare in qualche richiesta, poi guarda nel pannello Application di Chrome, o nella scheda Archiviazione di Firefox e Safari, per capire dove viene conservata."
+    },
+    {
+      "q": "localStorage invia le mie note a un server?",
+      "a": "Il salvataggio in localStorage avviene dentro il browser e di per sé non invia nulla. Uno script nella pagina potrebbe comunque leggere le note e inviarle: per questo è importante il controllo nel pannello Network."
+    },
+    {
+      "q": "Quanto durano le note in localStorage?",
+      "a": "Non hanno una scadenza, quindi restano finché qualcosa non le rimuove. Succede, per esempio, se cancelli i dati del sito o chiudi una finestra privata, oppure con la pulizia di Safari, quando la prevenzione del monitoraggio è attiva e non hai fatto clic sul sito né lo hai toccato per sette giorni di utilizzo del browser."
+    },
+    {
+      "q": "Che cosa succede al testo se chiudo la scheda?",
+      "a": "Con sessionStorage, il testo viene distrutto quando la scheda si chiude. Con localStorage resta, a meno che tu non cancelli i dati del sito o chiuda una finestra privata. Con un server, resta finché il gestore lo conserva."
+    },
+    {
+      "q": "Come faccio il backup delle note di un blocco note nel browser?",
+      "a": "Salvale come file. L'archiviazione del browser può essere cancellata in qualsiasi momento, mentre un file sul tuo disco non dipende da essa."
+    }
+  ],
+  "cta": {
+    "lead": "Apri un blocco note senza account e senza backend, dove il testo resta nel tuo browser.",
+    "text": "Apri il blocco note",
+    "href": "/"
+  },
+  "sources": [
+    {
+      "title": "MDN: Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    },
+    {
+      "title": "MDN: quote di archiviazione e criteri di rimozione dei dati",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "MDN: Window.showSaveFilePicker()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker"
+    },
+    {
+      "title": "Guida di Google Chrome: Naviga in modalità Incognito",
+      "url": "https://support.google.com/chrome/answer/95464"
+    },
+    {
+      "title": "Chrome DevTools: riferimento alle funzionalità di rete",
+      "url": "https://developer.chrome.com/docs/devtools/network/reference"
+    }
+  ]
+}

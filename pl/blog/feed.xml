@@ -7,6 +7,13 @@
   <language>pl</language>
   <atom:link href="https://quickwebnotepad.com/pl/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Notatnik online bez logowania: gdzie trafia twój tekst</title>
+    <link>https://quickwebnotepad.com/pl/blog/notatnik-online-bez-logowania/</link>
+    <guid>https://quickwebnotepad.com/pl/blog/notatnik-online-bez-logowania/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Gdzie notatnik online bez logowania trzyma tekst? Porównaj serwer, localStorage, sessionStorage i plik, a potem sprawdź dowolną stronę samodzielnie.</description>
+  </item>
+  <item>
     <title>Edytor tekstu online: co porównać przed wyborem</title>
     <link>https://quickwebnotepad.com/pl/blog/edytor-tekstu-online/</link>
     <guid>https://quickwebnotepad.com/pl/blog/edytor-tekstu-online/</guid>

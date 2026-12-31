@@ -7,6 +7,13 @@
   <language>es</language>
   <atom:link href="https://quickwebnotepad.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Bloc de notas online sin registro: dónde se guarda tu texto</title>
+    <link>https://quickwebnotepad.com/es/blog/bloc-de-notas-online-sin-registro/</link>
+    <guid>https://quickwebnotepad.com/es/blog/bloc-de-notas-online-sin-registro/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+    <description>¿Dónde guarda tu texto un bloc de notas online sin registro? Compara servidor, localStorage, sessionStorage y archivos, y revisa cualquier web.</description>
+  </item>
+  <item>
     <title>Editor de texto online: qué comparar antes de elegir</title>
     <link>https://quickwebnotepad.com/es/blog/editor-de-texto-online/</link>
     <guid>https://quickwebnotepad.com/es/blog/editor-de-texto-online/</guid>

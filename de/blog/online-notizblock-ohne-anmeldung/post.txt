@@ -1,0 +1,123 @@
+# Online-Notizblock ohne Anmeldung: Wo Ihr Text gespeichert wird
+
+> Wo speichert ein Online-Notizblock ohne Anmeldung Ihren Text? Server, localStorage, sessionStorage und Datei im Vergleich – so prüfen Sie jede Website selbst.
+
+Vom Team von Quick Web Notepad · 2026-12-31 · https://quickwebnotepad.com/de/blog/online-notizblock-ohne-anmeldung/
+
+Ein Online-Notizblock ohne Anmeldung speichert Ihren Text in der Regel an einem von vier Orten: auf dem Server der Website, im localStorage Ihres Browsers, im sessionStorage Ihres Tabs oder in einer Datei auf Ihrem eigenen Datenträger. Der Speicherort entscheidet darüber, wer den Text lesen kann und wodurch er verschwindet. Welchen davon eine Website nutzt, finden Sie mit den Entwicklertools Ihres Browsers in wenigen Minuten heraus.
+
+## Wo Ihr Text liegen kann
+
+| Speicherort | Übersteht ein Neuladen | Übersteht das Schließen des Tabs | Größtes Risiko |
+|---|---|---|---|
+| Server der Website | Ja | Ja, solange der Betreiber ihn aufbewahrt | Ihr Text verlässt Ihr Gerät |
+| localStorage | Ja | Ja | Wird mit den Websitedaten gelöscht oder beim Schließen eines privaten Fensters |
+| sessionStorage | Ja | Nein | Weg, sobald der Tab geschlossen wird |
+| Datei auf Ihrem Datenträger | Ja | Ja | Existiert nur, wenn Sie sie speichern, und nur auf diesem Gerät |
+
+Ein Notizblock kann diese Orte kombinieren. Manche Websites nutzen außerdem IndexedDB (eine größere Datenbank in Ihrem Browser), Cookies oder die Webadresse selbst, wobei die Notiz im Link codiert ist. Das Panel „Application“ in Chrome und der Tab „Web-Speicher“ in Firefox führen IndexedDB und Cookies neben localStorage und sessionStorage auf.
+
+## „Ohne Anmeldung“ heißt nicht „nicht auf einem Server“
+
+Eine Anmeldung regelt, wer an eine Notiz herankommt. Auch ohne Anmeldung kann eine Website Ihren Text auf einem Server speichern und Ihnen einen Link geben, und jeder, der diesen Link hat, kann die Notiz öffnen.
+
+Ein Test kommt ganz ohne Werkzeuge aus. Geben Sie eine Notiz ein, kopieren Sie die vollständige Adresse und öffnen Sie sie in einem privaten Fenster oder in einem anderen Browser.
+
+- Ihr Text erscheint. Dann liegt er auf einem Server oder in der Adresse selbst. Eine sehr lange Adresse oder eine mit einem `#`, auf das eine lange Zeichenfolge folgt, bedeutet, dass die Notiz wahrscheinlich im Link codiert ist. Eine kurze Adresse deutet auf einen Server hin.
+- Die Seite ist leer. Der Text liegt dann möglicherweise nur im ersten Browser oder auf einem Server, verknüpft mit einem Cookie. Die Netzwerkprüfung weiter unten unterscheidet die beiden Fälle.
+
+## localStorage: Was die Notizen bewahrt und was sie entfernt
+
+Der localStorage ist ein Schlüssel-Wert-Speicher in Ihrem Browser. Er speichert Werte als Zeichenfolgen und hat kein Ablaufdatum. Er ist an den Ursprung (Origin) und das Protokoll gebunden: Die `http`- und die `https`-Version einer Website sehen die Notizen der jeweils anderen nicht, und andere Ursprünge können sie nicht lesen.
+
+Folgendes entfernt Ihre Notizen oder verhindert, dass sie gespeichert werden:
+
+- Websitedaten löschen. Wenn Sie in den Browsereinstellungen die Daten einer Website löschen oder in den Entwicklertools die Schlüssel entfernen, sind die Notizen weg.
+- Private Fenster. Laut der [MDN-Referenz zu localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) werden localStorage-Daten aus einer privaten Surf- oder Inkognito-Sitzung gelöscht, wenn der letzte private Tab geschlossen wird.
+- Die Größenbeschränkung. Laut der [MDN-Seite zu Speicherkontingenten und zum Entfernen von Daten](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) können Browser pro Ursprung bis zu 5 MiB im localStorage speichern.
+- Die Sieben-Tage-Regel von Safari. Laut derselben Seite löscht Safari bei aktivierter Option „Websiteübergreifendes Tracking verhindern“ die per Skript erzeugten Daten einer Website, wenn Sie in den letzten sieben Tagen der Browsernutzung auf dieser Website nichts angeklickt oder angetippt haben.
+
+Daraus folgen zwei Punkte zum Datenschutz. Jedes Skript auf der Seite kann den localStorage lesen, ein Notizblock könnte Ihre Notiz also irgendwohin senden. Und jeder, der Ihren entsperrten Browser benutzen kann, kann die Werte in den Entwicklertools lesen.
+
+## sessionStorage und Dateien: kurzlebig und dauerhaft
+
+### sessionStorage: ein Tab, beim Schließen gelöscht
+
+Der sessionStorage gehört zu einem einzelnen Tab. Er übersteht das Neuladen und Wiederherstellen, aber beim Schließen des Tabs wird er gelöscht, und ein zweiter Tab derselben Website erhält eine eigene Kopie. Wenn ein Notizblock Ihren Text verliert, nachdem Sie den Tab geschlossen haben, ist wahrscheinlich der sessionStorage die Ursache.
+
+### Datei: die einzige Kopie, die Sie selbst kontrollieren
+
+Eine Datei hängt weder vom Browserspeicher noch von einem fremden Server ab, und Sie können ein Backup davon anlegen.
+
+Manche Browser erlauben es einer Seite, über die File System API in eine von Ihnen gewählte Datei zu speichern. Laut der [MDN-Seite zu showSaveFilePicker](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker) zeigt die Methode einen Auswahldialog an, in dem man eine vorhandene Datei auswählt oder einen Namen für eine neue eingibt. Sie funktioniert nur über HTTPS, erfordert eine Benutzeraktion wie das Betätigen einer Schaltfläche und steht in einigen der am weitesten verbreiteten Browser nicht zur Verfügung. Wo sie fehlt, kann eine Seite einen Download anbieten, sodass jedes Speichern eine neue Kopie erzeugt.
+
+## So prüfen Sie eine Website selbst
+
+Verwenden Sie dafür eine belanglose Testphrase, keine echten Notizen.
+
+1. Öffnen Sie die Seite mit dem Notizblock und dann die Entwicklertools. Drücken Sie in Chrome F12 oder Strg+Umschalt+I (auf dem Mac Fn+F12 oder ⌘⌥I). Drücken Sie in Firefox F12 oder Strg+Umschalt+I (auf dem Mac ⌘⌥I), oder wählen Sie das Menü (☰), **Weitere Werkzeuge**, **Werkzeuge für Web-Entwickler**. Aktivieren Sie in Safari unter „Einstellungen“, „Erweitert“ die Option „Funktionen für Webentwickler anzeigen“ und wählen Sie dann „Entwickler“, „Webinformationen einblenden“.
+2. Klicken Sie auf den Tab **Network** (in Firefox **Netzwerkanalyse**, in Safari **Netzwerk**). Die Entwicklertools zeichnen Anfragen nur auf, solange sie geöffnet sind, laden Sie die Seite also jetzt neu. In Chrome können Sie nach **Fetch/XHR** filtern, um Bilder und Skripte auszublenden. Wechseln Sie aber zu **All**, bevor Sie entscheiden, dass nichts gesendet wurde.
+3. Geben Sie eine eindeutige Phrase wie `zebra-4821-test` in die Notiz ein und warten Sie dann einige Sekunden.
+4. Suchen Sie in den Anfragen nach Ihrer Phrase. Ein Treffer bedeutet, dass die Website Ihren Text nach außen gesendet hat.
+   - Chrome: Drücken Sie im Panel „Network“ Strg+F (⌘F auf dem Mac). Damit öffnet sich der Tab „Search“, der die Header, Nutzdaten und Antworten der Anfragen durchsucht ([Referenz zum Network-Panel der Chrome DevTools](https://developer.chrome.com/docs/devtools/network/reference)). Suchen Sie, bevor Sie die Seite neu laden, oder aktivieren Sie **Preserve log**, damit die Anfragen über Seitenladevorgänge hinweg erhalten bleiben.
+   - Firefox und Safari: Beobachten Sie beim Tippen die Liste der Anfragen und wählen Sie dann jede neue Anfrage aus. Sehen Sie sich in Firefox die Tabs **Anfrage** und **Antwort** in der Detailansicht an. Lesen Sie in Safari die Anfrage und die Antwort in der Seitenleiste mit den Details.
+5. Öffnen Sie in Chrome das Panel **Application**, in Firefox den Tab **Web-Speicher** oder in Safari den Tab **Speicher**. Klappen Sie in Chrome unter **Storage** die Einträge **Local Storage**, **Session Storage**, **IndexedDB** und **Cookies** auf, wählen Sie jeweils die Adresse der Website aus und suchen Sie Ihre Phrase in der Spalte **Value**. Öffnen Sie bei IndexedDB zuerst eine Datenbank und dann einen Objektspeicher. Eine Website kann Text vor dem Speichern codieren. Werten Sie daher einen Eintrag, der beim Tippen wächst, als Treffer, auch wenn Sie ihn nicht lesen können.
+6. Klicken Sie im Browser auf die Schaltfläche zum Neuladen. Steht die Phrase noch in der Notiz, bewahrt die Website sie an einem Ort auf, der ein Neuladen übersteht. Ist die Notiz leer, speichert die Website sie nicht.
+7. Schließen Sie den Tab und öffnen Sie die Website dann in einem neuen Tab erneut unter derselben Adresse. Kommt die Notiz zurück, liegt sie an einem Ort, der den Tab überdauert: im localStorage, in IndexedDB, in einem Cookie, auf dem Server oder in der Adresse. Schritt 5 zeigt, wo. Um Server oder Adresse vom Browserspeicher zu unterscheiden, wiederholen Sie den Adresstest von oben: Öffnen Sie die kopierte Adresse in einem privaten Fenster oder in einem anderen Browser. Text, der dort erscheint, liegt auf einem Server oder in der Adresse. Hat die Notiz das Neuladen überstanden, ist jetzt aber weg, lag sie im sessionStorage.
+
+Ignorieren Sie Werbe- und Analyseanfragen, sofern keine davon Ihre Phrase enthält.
+
+Um zu bestätigen, dass die Notiz im localStorage liegt, klicken Sie in der Ansicht „Local Storage“ auf **Clear all** und laden die Seite neu. Verwenden Sie nur Testtext, denn damit löschen Sie die Daten der Website. Lesen Sie außerdem in der Datenschutzerklärung der Website nach, was sie erfasst und ob Text hochgeladen wird.
+
+## Private Fenster ändern nicht, was eine Website mit Ihrem Text macht
+
+Ein privates Fenster löscht den Browserspeicher normalerweise, wenn die Sitzung endet. Es hindert eine Website nicht daran, das zu empfangen, was Sie eingeben. Laut der [Chrome-Hilfe zum Inkognitomodus](https://support.google.com/chrome/answer/95464) können die besuchten Websites und die Organisationen, die Ihr Netzwerk verwalten, etwa eine Schule, ein Arbeitgeber oder ein Internetanbieter, Ihre Aktivitäten möglicherweise sehen.
+
+Für einen privaten Notizblock brauchen Sie drei Dinge:
+
+- Der Text bleibt auf Ihrem Gerät, was sich mit der Netzwerkprüfung bestätigen lässt.
+- Niemand sonst verwendet Ihr Browserprofil.
+- Sie entscheiden, wann die Daten gelöscht werden.
+
+## So speichert Quick Web Notepad Ihren Text
+
+Quick Web Notepad hat kein Benutzerkonto und kein Backend. Der Text wird im Browser verarbeitet und nicht hochgeladen, Sie können also die oben beschriebene Netzwerkprüfung darauf anwenden. Die Website zeigt Google-AdSense-Anzeigen, rechnen Sie daher mit Werbeanfragen in der Liste.
+
+Gespeichert wird auf zwei Ebenen:
+
+- Geöffnete Notiz. Der Text jedes Tabs übersteht ein Neuladen und liegt im sessionStorage. Ein neuer Tab ist zunächst leer.
+- Letzte Notizen. Notizen aus geschlossenen Tabs wandern in den localStorage dieses Browsers. Dort werden bis zu 30 aufbewahrt, Notizen mit mehr als einer Million Zeichen werden übersprungen. Sie können sie im Menü **Zuletzt** erneut öffnen oder löschen, und Sie können die Aufbewahrung auch abschalten.
+
+Für eine dauerhafte Kopie speichern Sie mit Strg+S (⌘S auf dem Mac) eine Datei. In Chrome, Edge und anderen Chromium-Browsern auf dem Desktop schreibt „Speichern“ in die geöffnete Datei zurück, nachdem der Browser um Erlaubnis gefragt hat. In Firefox und Safari lädt „Speichern“ eine Kopie herunter.
+
+Notizen werden nicht zwischen Geräten synchronisiert, es gibt kein Cloud-Backup, und jeder Tab enthält ein Dokument. Wenn Sie die Daten dieser Website löschen, werden auch die Notizen im Menü „Zuletzt“ entfernt. Speichern Sie daher alles, was Sie brauchen, als Datei. Die Details zur Speicherung stehen auf der [Info-Seite](https://quickwebnotepad.com/about.html). Sie können auch die [Datenschutzerklärung](https://quickwebnotepad.com/privacy.html) lesen.
+
+## Häufige Fragen
+
+### Ist ein Online-Notizblock ohne Anmeldung sicher?
+
+Das hängt davon ab, wo der Text gespeichert wird. Ein Notizblock, der Text nur in Ihrem Browser speichert, gibt ihn nie an einen anderen Rechner weiter, während einer, der Notizen hochlädt, sie auf dem Server des Betreibers aufbewahrt. Öffnen Sie in den Entwicklertools das Network-Panel (in Firefox „Netzwerkanalyse“, in Safari „Netzwerk“), geben Sie eine Testphrase ein und prüfen Sie, ob sie in einer Anfrage auftaucht. Sehen Sie dann im Panel „Application“ (in Firefox „Web-Speicher“, in Safari „Speicher“) nach, wo sie gespeichert wird.
+
+### Sendet localStorage meine Notizen an einen Server?
+
+Das Speichern im localStorage geschieht innerhalb Ihres Browsers und sendet von sich aus nichts. Ein Skript auf der Seite könnte die Notizen dennoch lesen und versenden. Deshalb ist die Prüfung im Network-Panel wichtig.
+
+### Wie lange bleiben Notizen im localStorage erhalten?
+
+Sie haben kein Ablaufdatum und bleiben daher erhalten, bis etwas sie entfernt. Dazu gehören das Löschen der Websitedaten, das Schließen eines privaten Fensters oder die Bereinigung durch Safari, wenn die Verhinderung von Tracking aktiv ist und Sie in den letzten sieben Tagen der Browsernutzung auf der Website nichts angeklickt oder angetippt haben.
+
+### Was passiert mit meinem Text, wenn ich den Tab schließe?
+
+Beim sessionStorage wird der Text mit dem Schließen des Tabs gelöscht. Beim localStorage bleibt er erhalten, sofern Sie nicht die Websitedaten löschen oder ein privates Fenster schließen. Auf einem Server bleibt er so lange, wie der Betreiber ihn aufbewahrt.
+
+### Wie kann ich Notizen aus einem Browser-Notizblock sichern?
+
+Speichern Sie sie als Datei. Der Browserspeicher kann jederzeit geleert werden, und eine Datei auf Ihrem Datenträger ist davon unabhängig.
+
+## Quellen
+
+- [MDN: Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
+- [MDN: Speicherkontingente und Kriterien für das Entfernen von Daten](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria)
+- [MDN: Window.showSaveFilePicker()](https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker)
+- [Google Chrome-Hilfe: Privat surfen (Inkognitomodus)](https://support.google.com/chrome/answer/95464)
+- [Chrome DevTools: Referenz zu den Network-Funktionen](https://developer.chrome.com/docs/devtools/network/reference)

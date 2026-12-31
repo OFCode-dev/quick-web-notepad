@@ -7,6 +7,13 @@
   <language>vi</language>
   <atom:link href="https://quickwebnotepad.com/vi/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Notepad online không cần đăng nhập: văn bản lưu ở đâu?</title>
+    <link>https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/</link>
+    <guid>https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Notepad online không cần đăng nhập lưu văn bản ở đâu? So sánh máy chủ, localStorage, sessionStorage và tệp, rồi tự kiểm tra bất kỳ trang nào.</description>
+  </item>
+  <item>
     <title>Trình soạn thảo văn bản online: cần so sánh gì trước khi chọn</title>
     <link>https://quickwebnotepad.com/vi/blog/trinh-soan-thao-van-ban-online/</link>
     <guid>https://quickwebnotepad.com/vi/blog/trinh-soan-thao-van-ban-online/</guid>

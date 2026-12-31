@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ログイン不要のオンラインメモ帳｜文章の保存先はどこ？ | Quick Web Notepad</title>
+  <meta name="description" content="ログイン不要のオンラインメモ帳は文章をどこに保存する？サーバー、localStorage、sessionStorage、ファイルの違いと確認方法を解説します。">
+  <link rel="canonical" href="https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/notepad-online-tanpa-login/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/online-notizblock-ohne-anmeldung/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/bloc-de-notas-online-sin-registro/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/bloc-notes-en-ligne-sans-inscription/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/blocco-note-online-senza-registrazione/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/notatnik-online-bez-logowania/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/bloco-de-notas-online-sem-cadastro/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/onlayn-bloknot-bez-registratsii/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/mufakira-online-bidun-tasjil-dukhul/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/bina-login-online-notepad/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/rogeuin-eomneun-ollain-memojang/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/post.txt">
+  <meta property="article:published_time" content="2026-12-31">
+  <meta property="article:modified_time" content="2026-12-31">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/">
+  <meta property="og:title" content="ログイン不要のオンラインメモ帳｜文章の保存先はどこ？ | Quick Web Notepad">
+  <meta property="og:description" content="ログイン不要のオンラインメモ帳は文章をどこに保存する？サーバー、localStorage、sessionStorage、ファイルの違いと確認方法を解説します。">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/ja/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/#post","headline":"ログイン不要のオンラインメモ帳｜文章の保存先はどこ？","description":"ログイン不要のオンラインメモ帳は文章をどこに保存する？サーバー、localStorage、sessionStorage、ファイルの違いと確認方法を解説します。","image":["https://quickwebnotepad.com/blog/img/online-notepad-no-login.jpg","https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg"],"datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"ja","url":"https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/","mainEntityOfPage":"https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/online-notepad-no-login/#post"},"keywords":"オンラインメモ帳 ログイン不要, オンラインメモ帳 安全性, localStorage メモ, プライベート メモ帳, sessionStorage localStorage 違い","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/ja/blog/#blog","url":"https://quickwebnotepad.com/ja/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/ja/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://quickwebnotepad.com/ja/blog/"},{"@type":"ListItem","position":3,"name":"ログイン不要のオンラインメモ帳｜文章の保存先はどこ？","item":"https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/#faq","mainEntity":[{"@type":"Question","name":"ログイン不要のオンラインメモ帳は安全ですか？","acceptedAnswer":{"@type":"Answer","text":"文章の保存先によります。ブラウザー内にのみ保存するメモ帳は文章をほかのマシンに渡しませんが、メモをアップロードするメモ帳の場合、メモは運営者のサーバーに保管されます。開発者ツールの[Network]（ネットワーク）パネルを開き、テスト用の語句を入力して、いずれかのリクエストに含まれていないかを確認してください。そのうえで、Chromeでは[Application]パネル、FirefoxとSafariでは[ストレージ]タブで保存場所を確認します。"}},{"@type":"Question","name":"localStorageに保存すると、メモはサーバーに送られますか？","acceptedAnswer":{"@type":"Answer","text":"localStorageへの保存はブラウザー内で行われ、それ自体では何も送信されません。ただし、ページ上のスクリプトがメモを読み取って送信することは可能なため、Networkパネルでの確認が重要です。"}},{"@type":"Question","name":"localStorageのメモはいつまで残りますか？","acceptedAnswer":{"@type":"Answer","text":"有効期限はないため、何かで削除されるまで残ります。削除の原因には、サイトデータの消去、プライベートウィンドウを閉じること、Safariによる自動削除があります。Safariの削除は、トラッキング防止が有効で、ブラウザーを使用した7日間にそのサイトをクリックもタップもしていない場合に行われます。"}},{"@type":"Question","name":"タブを閉じると文章はどうなりますか？","acceptedAnswer":{"@type":"Answer","text":"sessionStorageの場合、タブを閉じると文章は破棄されます。localStorageの場合は、サイトデータを消去したり、プライベートウィンドウを閉じたりしない限り残ります。サーバーの場合は、運営者が保持している間は残ります。"}},{"@type":"Question","name":"ブラウザーのメモ帳のメモは、どうすればバックアップできますか？","acceptedAnswer":{"@type":"Answer","text":"ファイルとして保存します。ブラウザーのストレージはいつ消去されるかわかりませんが、ディスク上のファイルはその影響を受けません。"}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/ja/blog/">← ブログ</a>
+    <article>
+      <h1>ログイン不要のオンラインメモ帳｜文章の保存先はどこ？</h1>
+      <p class="meta">公開日: <time datetime="2026-12-31">2026年12月31日</time> · 約10分で読めます<br>Quick Web Notepad チーム · 原文: <a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>他の言語</summary>
+        <ul class="langs">
+          <li><a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/notepad-online-tanpa-login/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/online-notizblock-ohne-anmeldung/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/bloc-de-notas-online-sin-registro/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/bloc-notes-en-ligne-sans-inscription/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/blocco-note-online-senza-registrazione/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/notatnik-online-bez-logowania/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/bloco-de-notas-online-sem-cadastro/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/notepad-online-khong-can-dang-nhap/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/tr/blog/uyeliksiz-online-not-defteri/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/onlayn-bloknot-bez-registratsii/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/mufakira-online-bidun-tasjil-dukhul/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/bina-login-online-notepad/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/notepad-online-mai-tong-login/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/zh/blog/mian-denglu-zaixian-jishiben/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ko/blog/rogeuin-eomneun-ollain-memojang/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/online-notepad-no-login.jpg" width="1376" height="768" alt="テキストが書かれたシートを表示するブラウザーウィンドウから、下の引き出しへ点線の矢印が伸びているフラットイラスト。" decoding="async" fetchpriority="high">
+<p>ログイン不要のオンラインメモ帳は、たいてい次の4か所のいずれかに文章を保存します。サイトのサーバー、ブラウザーのlocalStorage、タブのsessionStorage、自分のディスク上のファイルです。保存先によって、誰が文章を読めるのか、何をすると消えるのかが決まります。サイトがどれを使っているかは、ブラウザーの開発者ツールを使えば数分で調べられます。</p>
+<h2 id="文章が保存される場所">文章が保存される場所</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>保存先</th>
+<th>再読み込み後も残るか</th>
+<th>タブを閉じても残るか</th>
+<th>主なリスク</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>サイトのサーバー</td>
+<td>はい</td>
+<td>はい（運営者が保持している間）</td>
+<td>文章が端末の外に出る</td>
+</tr>
+<tr>
+<td>localStorage</td>
+<td>はい</td>
+<td>はい</td>
+<td>サイトデータの削除や、プライベートウィンドウを閉じることで消える</td>
+</tr>
+<tr>
+<td>sessionStorage</td>
+<td>はい</td>
+<td>いいえ</td>
+<td>タブを閉じると消える</td>
+</tr>
+<tr>
+<td>ディスク上のファイル</td>
+<td>はい</td>
+<td>はい</td>
+<td>保存しなければ存在せず、保存してもその端末にしかない</td>
+</tr>
+</tbody></table>
+</div><p>これらを組み合わせるメモ帳もあります。ほかに、IndexedDB（ブラウザー内にある、より大きなデータベース）やCookieを使うサイトや、メモをリンクに埋め込み、ウェブアドレスそのものに保存するサイトもあります。IndexedDBとCookieは、Chromeの[Application]パネルやFirefoxの[ストレージ]タブで、localStorageやsessionStorageと並んで表示されます。</p>
+<h2 id="ログイン不要-でもサーバーに保存されないとは限らない">「ログイン不要」でもサーバーに保存されないとは限らない</h2>
+<p>ログインは、誰がメモにアクセスできるかを管理する仕組みです。ログインがなくても、サイトは文章をサーバーに保存してリンクを発行できます。そのリンクを知っていれば、誰でもメモを開けます。</p>
+<p>ツールを使わずに確かめる方法があります。メモを入力し、アドレス全体をコピーして、プライベートウィンドウか別のブラウザーで開きます。</p>
+<ul>
+<li>文章が表示される場合：サーバーか、アドレスそのものに保存されています。アドレスが非常に長いか、<code>#</code>の後に長い文字列が続いていれば、メモはリンクに埋め込まれていると考えられます。アドレスが短ければ、保存先はサーバーと考えられます。</li>
+<li>ページが空の場合：文章は最初のブラウザーにしかないか、Cookieにひも付けてサーバーに保存されている可能性があります。どちらなのかは、後述するネットワークの確認で見分けられます。</li>
+</ul>
+<h2 id="localstorage-データが残る条件と消える条件">localStorage：データが残る条件と消える条件</h2>
+<p>localStorageは、ブラウザー内にあるキーと値の保存領域です。値は文字列として保存され、有効期限はありません。保存領域はオリジンとプロトコルごとに分かれています。同じサイトでも<code>http</code>版と<code>https</code>版は互いのメモを参照できず、ほかのオリジンから読み取ることもできません。</p>
+<p>次のような場合は、メモが削除されたり、保存されなくなったりします。</p>
+<ul>
+<li>サイトデータの削除：ブラウザーの設定でサイトのデータを削除するか、開発者ツールでキーを削除すると、メモは消えます。</li>
+<li>プライベートウィンドウ：<a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage">MDNのlocalStorageのリファレンス</a>によると、プライベートブラウジングやシークレットモードのセッションで保存されたlocalStorageのデータは、最後のプライベートタブを閉じると消去されます。</li>
+<li>容量の上限：<a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria">ストレージの容量制限とデータ削除の基準を解説したMDNのページ</a>によると、ブラウザーがlocalStorageに保存できるのは、オリジンごとに最大5MiBです。</li>
+<li>Safariの7日間ルール：同じページによると、サイト越えトラッキングの防止が有効な場合、ブラウザーを使用した直近7日間にそのサイトをクリックもタップもしていないと、Safariはそのサイトのスクリプトが作成したデータを削除します。</li>
+</ul>
+<p>プライバシーの面では、次の2点に注意が必要です。ページ上のスクリプトはどれもlocalStorageを読み取れるため、メモ帳がメモをどこかに送信することは可能です。また、ロックされていないブラウザーを操作できる人は、開発者ツールで値を読めます。</p>
+<h2 id="sessionstorageとファイル-一時的な保存と長く残る保存">sessionStorageとファイル：一時的な保存と長く残る保存</h2>
+<h3 id="sessionstorage-タブ単位で保持し-閉じると消える">sessionStorage：タブ単位で保持し、閉じると消える</h3>
+<p>sessionStorageは、1つのタブに属します。ページの再読み込みやタブの復元をしても残りますが、タブを閉じると破棄されます。同じサイトを2つ目のタブで開くと、そのタブには独立した別のsessionStorageが用意されます。タブを閉じた後に文章が消えるメモ帳は、sessionStorageを使っている可能性が高いでしょう。</p>
+<h3 id="ファイル-自分で管理できる唯一のコピー">ファイル：自分で管理できる唯一のコピー</h3>
+<p>ファイルは、ブラウザーのストレージにも他者のサーバーにも依存せず、バックアップも取れます。</p>
+<p>一部のブラウザーでは、File System APIを通じて、ユーザーが選んだファイルにページから保存できます。<a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker">MDNのshowSaveFilePickerのページ</a>によると、このメソッドはファイル選択画面を表示し、ユーザーはそこで既存のファイルを選ぶか、新しいファイルの名前を入力します。動作するのはHTTPSのみで、ボタンを押すなどのユーザー操作が必要です。また、広く使われているブラウザーの中にも対応していないものがあります。非対応の場合、ページは代わりにダウンロードを提供できますが、保存するたびに新しいコピーが作られます。</p>
+<h2 id="サイトの保存先を自分で確認する">サイトの保存先を自分で確認する</h2>
+<p>本物のメモではなく、使い捨てのテスト用の語句を使います。</p>
+<ol>
+<li>メモ帳のページを開いてから、開発者ツールを開きます。ChromeではF12かCtrl+Shift+I（MacではFn+F12か⌘⌥I）を押します。FirefoxではF12かCtrl+Shift+I（Macでは⌘⌥I）を押すか、メニュー（☰） &gt; [その他のツール] &gt; [ウェブ開発ツール]を選択します。Safariでは、「設定」の「詳細」で「Webデベロッパ用の機能を表示」をオンにしてから、「開発」 &gt; 「Webインスペクタを表示」を選択します。</li>
+<li>[<strong>Network</strong>]タブ（日本語表示では[<strong>ネットワーク</strong>]タブ）をクリックします。開発者ツールがリクエストを記録するのは開いている間だけなので、ここでページを再読み込みします。Chromeでは[<strong>Fetch/XHR</strong>]で絞り込むと画像やスクリプトを非表示にできますが、何も送信されていないと判断する前に、[<strong>All</strong>]に切り替えてください。</li>
+<li><code>zebra-4821-test</code>のようなほかと重複しない語句をメモに入力し、数秒待ちます。</li>
+<li>リクエストの中にその語句がないかを探します。見つかれば、サイトは文章を外部に送信しています。<ul>
+<li>Chrome：NetworkパネルでCtrl+F（Macでは⌘F）を押します。[Search]タブが開き、リクエストのヘッダー、ペイロード、レスポンスを検索できます（<a href="https://developer.chrome.com/docs/devtools/network/reference">Chrome DevToolsのネットワークリファレンス</a>）。ページを再読み込みする前に検索するか、[<strong>Preserve log</strong>]にチェックを入れて、ページを読み込み直してもリクエストが残るようにします。</li>
+<li>FirefoxとSafari：入力しながらリクエストの一覧を確認し、新しいリクエストを1つずつ選択します。Firefoxでは詳細ペインの[<strong>要求</strong>]タブと[<strong>応答</strong>]タブの内容を確認します。Safariでは詳細サイドバーでリクエストとレスポンスを確認します。</li>
+</ul>
+</li>
+<li>Chromeでは[<strong>Application</strong>]パネル、FirefoxとSafariでは[<strong>ストレージ</strong>]タブを開きます。Chromeでは、[<strong>Storage</strong>]の下にある[<strong>Local Storage</strong>]、[<strong>Session Storage</strong>]、[<strong>IndexedDB</strong>]、[<strong>Cookies</strong>]を展開し、それぞれでサイトのアドレスを選択して、[<strong>Value</strong>]列に語句がないかを探します。IndexedDBは、データベース、オブジェクトストアの順に開きます。サイトは文章をエンコードしてから保存することがあるため、入力に合わせて大きくなる項目があれば、読めなくても一致したとみなします。</li>
+<li>ブラウザーの再読み込みボタンをクリックします。語句がメモに残っていれば、サイトは再読み込みしても消えない場所に保存しています。メモが空なら、サイトは保存していません。</li>
+<li>タブを閉じ、新しいタブで同じアドレスのサイトをもう一度開きます。メモが戻れば、タブを閉じても残る場所、つまりlocalStorage、IndexedDB、Cookie、サーバー、アドレスのいずれかにあり、どれなのかは手順5でわかります。サーバーやアドレスなのか、ブラウザーのストレージなのかを切り分けるには、先ほどのアドレスのテストを繰り返し、コピーしたアドレスをプライベートウィンドウか別のブラウザーで開きます。そこに文章が表示されれば、サーバーかアドレスにあります。再読み込みでは残ったメモが今回は消えていれば、sessionStorageにあったことになります。</li>
+</ol>
+<p>広告やアクセス解析のリクエストは、語句が含まれていない限り無視してかまいません。</p>
+<p>メモがlocalStorageにあることを確かめるには、Local Storageの画面で[<strong>Clear all</strong>]をクリックして再読み込みします。この操作はサイトのデータを削除するため、テスト用の文章でのみ行ってください。あわせて、サイトのプライバシーポリシーを読み、何が収集されるのか、文章がアップロードされるのかを確認します。</p>
+<h2 id="プライベートウィンドウでもサイト側の扱いは変わらない">プライベートウィンドウでもサイト側の扱いは変わらない</h2>
+<p>プライベートウィンドウは通常、セッションが終わるとブラウザーのストレージを消去します。ただし、入力した内容がサイトに届くのを防ぐわけではありません。<a href="https://support.google.com/chrome/answer/95464">Chromeのシークレットモードのヘルプ</a>によると、アクセスしたウェブサイトや、ネットワークを管理している組織（学校、勤務先、インターネットサービスプロバイダなど）には、アクティビティが知られる可能性があります。</p>
+<p>メモを他人に見られないようにしたい場合、必要な条件は次の3つです。</p>
+<ul>
+<li>文章が端末内にとどまること（ネットワークの確認で確かめられます）。</li>
+<li>自分のブラウザープロフィールをほかの人が使わないこと。</li>
+<li>データをいつ削除するかを自分で決められること。</li>
+</ul>
+<h2 id="quick-web-notepadの文章の保存方法">Quick Web Notepadの文章の保存方法</h2>
+<p>Quick Web Notepadには、アカウントもバックエンドもありません。文章はブラウザー内で処理され、アップロードされません。上で紹介したネットワークの確認で、実際に確かめることもできます。サイトにはGoogle AdSenseの広告が表示されるので、一覧には広告のリクエストが現れます。</p>
+<p>保存の仕組みは2段階です。</p>
+<ul>
+<li>開いているメモ：各タブの文章はsessionStorageに保存され、再読み込みしても残ります。新しいタブは空の状態で始まります。</li>
+<li>最近のメモ：閉じたタブのメモは、そのブラウザーのlocalStorageに保存されます。保持するのは最大30件で、100万文字を超えるメモは保存されません。[<strong>最近</strong>]メニューから開き直したり削除したりでき、保持をオフにすることもできます。</li>
+</ul>
+<p>長く残るコピーが必要な場合は、Ctrl+S（Macでは⌘S）でファイルに保存します。Chrome、EdgeなどのChromium系デスクトップブラウザーでは、ブラウザーの確認で許可すると、開いたファイルに上書き保存されます。FirefoxとSafariでは、保存するとコピーがダウンロードされます。</p>
+<p>メモは端末間で同期されず、クラウドバックアップもありません。また、1つのタブで扱える文書は1つです。このサイトのデータを削除すると最近のメモも消えるため、必要なものはファイルに保存してください。保存に関する詳細は<a href="/about.html">概要ページ</a>に記載しています。<a href="/privacy.html">プライバシーポリシー</a>も参照できます。</p>
+      <aside class="try">
+        <p>アカウントもバックエンドもなく、文章がブラウザー内にとどまるメモ帳を開いてみましょう。</p>
+        <p><a class="cta" href="/">メモ帳を開く</a></p>
+      </aside>
+      <h2 id="faq">よくある質問</h2>
+      <h3>ログイン不要のオンラインメモ帳は安全ですか？</h3>
+      <p>文章の保存先によります。ブラウザー内にのみ保存するメモ帳は文章をほかのマシンに渡しませんが、メモをアップロードするメモ帳の場合、メモは運営者のサーバーに保管されます。開発者ツールの[Network]（ネットワーク）パネルを開き、テスト用の語句を入力して、いずれかのリクエストに含まれていないかを確認してください。そのうえで、Chromeでは[Application]パネル、FirefoxとSafariでは[ストレージ]タブで保存場所を確認します。</p>
+      <h3>localStorageに保存すると、メモはサーバーに送られますか？</h3>
+      <p>localStorageへの保存はブラウザー内で行われ、それ自体では何も送信されません。ただし、ページ上のスクリプトがメモを読み取って送信することは可能なため、Networkパネルでの確認が重要です。</p>
+      <h3>localStorageのメモはいつまで残りますか？</h3>
+      <p>有効期限はないため、何かで削除されるまで残ります。削除の原因には、サイトデータの消去、プライベートウィンドウを閉じること、Safariによる自動削除があります。Safariの削除は、トラッキング防止が有効で、ブラウザーを使用した7日間にそのサイトをクリックもタップもしていない場合に行われます。</p>
+      <h3>タブを閉じると文章はどうなりますか？</h3>
+      <p>sessionStorageの場合、タブを閉じると文章は破棄されます。localStorageの場合は、サイトデータを消去したり、プライベートウィンドウを閉じたりしない限り残ります。サーバーの場合は、運営者が保持している間は残ります。</p>
+      <h3>ブラウザーのメモ帳のメモは、どうすればバックアップできますか？</h3>
+      <p>ファイルとして保存します。ブラウザーのストレージはいつ消去されるかわかりませんが、ディスク上のファイルはその影響を受けません。</p>
+      <h2 id="sources">参考資料</h2>
+      <ul class="sources">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage" rel="noopener">MDN: Window.localStorage</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria" rel="noopener">MDN: Storage quotas and eviction criteria</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker" rel="noopener">MDN: Window.showSaveFilePicker()</a></li>
+        <li><a href="https://support.google.com/chrome/answer/95464" rel="noopener">Google Chrome Help: Browse in private (Incognito mode)</a></li>
+        <li><a href="https://developer.chrome.com/docs/devtools/network/reference" rel="noopener">Chrome DevTools: Network features reference</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/ja/">メモ帳</a>
+      <a href="/markdown-viewer/">Markdown ビューアー</a>
+      <a href="/ja/blog/">ブログ</a>
+      <a href="/about.html">概要</a>
+      <a href="/privacy.html">プライバシー</a>
+    </nav>
+  </main>
+</body>
+</html>

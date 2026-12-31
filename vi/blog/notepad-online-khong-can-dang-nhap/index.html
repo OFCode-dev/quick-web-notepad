@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Notepad online không cần đăng nhập: văn bản lưu ở đâu? | Quick Web Notepad</title>
+  <meta name="description" content="Notepad online không cần đăng nhập lưu văn bản ở đâu? So sánh máy chủ, localStorage, sessionStorage và tệp, rồi tự kiểm tra bất kỳ trang nào.">
+  <link rel="canonical" href="https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/notepad-online-tanpa-login/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/online-notizblock-ohne-anmeldung/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/bloc-de-notas-online-sin-registro/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/bloc-notes-en-ligne-sans-inscription/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/blocco-note-online-senza-registrazione/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/notatnik-online-bez-logowania/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/bloco-de-notas-online-sem-cadastro/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/onlayn-bloknot-bez-registratsii/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/mufakira-online-bidun-tasjil-dukhul/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/bina-login-online-notepad/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/rogeuin-eomneun-ollain-memojang/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/post.txt">
+  <meta property="article:published_time" content="2026-12-31">
+  <meta property="article:modified_time" content="2026-12-31">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:url" content="https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/">
+  <meta property="og:title" content="Notepad online không cần đăng nhập: văn bản lưu ở đâu? | Quick Web Notepad">
+  <meta property="og:description" content="Notepad online không cần đăng nhập lưu văn bản ở đâu? So sánh máy chủ, localStorage, sessionStorage và tệp, rồi tự kiểm tra bất kỳ trang nào.">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/vi/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/#post","headline":"Notepad online không cần đăng nhập: văn bản lưu ở đâu?","description":"Notepad online không cần đăng nhập lưu văn bản ở đâu? So sánh máy chủ, localStorage, sessionStorage và tệp, rồi tự kiểm tra bất kỳ trang nào.","image":["https://quickwebnotepad.com/blog/img/online-notepad-no-login.jpg","https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg"],"datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"vi","url":"https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/","mainEntityOfPage":"https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/online-notepad-no-login/#post"},"keywords":"notepad online không cần đăng nhập, notepad online có an toàn không, lưu ghi chú bằng localStorage, ghi chú online riêng tư, sessionStorage và localStorage","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/vi/blog/#blog","url":"https://quickwebnotepad.com/vi/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/vi/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://quickwebnotepad.com/vi/blog/"},{"@type":"ListItem","position":3,"name":"Notepad online không cần đăng nhập: văn bản lưu ở đâu?","item":"https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/#faq","mainEntity":[{"@type":"Question","name":"Notepad online không cần đăng nhập có an toàn không?","acceptedAnswer":{"@type":"Answer","text":"Điều đó tùy vào nơi văn bản được lưu. Notepad chỉ giữ văn bản trong trình duyệt thì không bao giờ chuyển nó sang máy khác, còn notepad tải ghi chú lên thì lưu chúng trên máy chủ của đơn vị vận hành. Hãy mở bảng Network trong công cụ dành cho nhà phát triển, gõ một cụm từ thử nghiệm và xem nó có xuất hiện trong yêu cầu nào không, rồi kiểm tra bảng Application hoặc Storage để biết nó được lưu ở đâu."}},{"@type":"Question","name":"localStorage có gửi ghi chú của tôi lên máy chủ không?","acceptedAnswer":{"@type":"Answer","text":"Việc lưu vào localStorage diễn ra bên trong trình duyệt và bản thân nó không gửi gì đi. Tuy vậy, một script trên trang vẫn có thể đọc ghi chú rồi gửi đi, vì thế việc kiểm tra bảng Network mới quan trọng."}},{"@type":"Question","name":"Ghi chú trong localStorage tồn tại bao lâu?","acceptedAnswer":{"@type":"Answer","text":"Chúng không có thời điểm hết hạn, nên sẽ tồn tại cho đến khi bị xóa. Chẳng hạn như khi bạn xóa dữ liệu trang, đóng cửa sổ riêng tư, hoặc khi Safari dọn dẹp dữ liệu vì tính năng ngăn theo dõi đang bật và bạn không nhấp hay chạm vào trang đó trong bảy ngày sử dụng trình duyệt."}},{"@type":"Question","name":"Văn bản sẽ ra sao nếu tôi đóng tab?","acceptedAnswer":{"@type":"Answer","text":"Với sessionStorage, văn bản bị hủy khi đóng tab. Với localStorage, nó vẫn còn trừ khi bạn xóa dữ liệu trang hoặc đóng cửa sổ riêng tư. Với máy chủ, nó còn chừng nào đơn vị vận hành còn giữ."}},{"@type":"Question","name":"Làm sao để sao lưu ghi chú từ notepad trên trình duyệt?","acceptedAnswer":{"@type":"Answer","text":"Hãy lưu chúng thành tệp. Bộ nhớ trình duyệt có thể bị xóa bất cứ lúc nào, còn tệp trên ổ đĩa của bạn không phụ thuộc vào bộ nhớ đó."}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/vi/blog/">← Blog</a>
+    <article>
+      <h1>Notepad online không cần đăng nhập: văn bản lưu ở đâu?</h1>
+      <p class="meta">Đăng ngày <time datetime="2026-12-31">31 tháng 12, 2026</time> · 11 phút đọc<br>Đội ngũ Quick Web Notepad · Bài gốc: <a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>Ngôn ngữ khác</summary>
+        <ul class="langs">
+          <li><a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/notepad-online-tanpa-login/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/online-notizblock-ohne-anmeldung/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/bloc-de-notas-online-sin-registro/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/bloc-notes-en-ligne-sans-inscription/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/blocco-note-online-senza-registrazione/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/notatnik-online-bez-logowania/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/bloco-de-notas-online-sem-cadastro/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/tr/blog/uyeliksiz-online-not-defteri/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/onlayn-bloknot-bez-registratsii/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/mufakira-online-bidun-tasjil-dukhul/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/bina-login-online-notepad/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/notepad-online-mai-tong-login/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/zh/blog/mian-denglu-zaixian-jishiben/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ja/blog/online-memocho-login-fuyou/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/rogeuin-eomneun-ollain-memojang/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/online-notepad-no-login.jpg" width="1376" height="768" alt="Hình minh họa phẳng: một cửa sổ trình duyệt chứa một tờ văn bản, với mũi tên nét đứt chỉ xuống ngăn kéo bên dưới." decoding="async" fetchpriority="high">
+<p>Một notepad online (sổ ghi chú trực tuyến) không cần đăng nhập thường lưu văn bản của bạn ở một trong bốn nơi: máy chủ của trang, localStorage của trình duyệt, sessionStorage của tab, hoặc một tệp trên chính ổ đĩa của bạn. Nơi lưu quyết định ai đọc được văn bản và điều gì khiến nó biến mất. Với công cụ dành cho nhà phát triển của trình duyệt, bạn chỉ mất vài phút để biết một trang đang lưu văn bản ở đâu.</p>
+<h2 id="van-ban-cua-ban-co-the-nam-o-đau">Văn bản của bạn có thể nằm ở đâu</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Nơi lưu</th>
+<th>Còn sau khi tải lại</th>
+<th>Còn sau khi đóng tab</th>
+<th>Rủi ro chính</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Máy chủ của trang</td>
+<td>Có</td>
+<td>Có, chừng nào đơn vị vận hành còn giữ</td>
+<td>Văn bản rời khỏi thiết bị của bạn</td>
+</tr>
+<tr>
+<td>localStorage</td>
+<td>Có</td>
+<td>Có</td>
+<td>Bị xóa cùng dữ liệu trang, hoặc khi cửa sổ riêng tư đóng</td>
+</tr>
+<tr>
+<td>sessionStorage</td>
+<td>Có</td>
+<td>Không</td>
+<td>Mất khi đóng tab</td>
+</tr>
+<tr>
+<td>Tệp trên ổ đĩa của bạn</td>
+<td>Có</td>
+<td>Có</td>
+<td>Chỉ tồn tại nếu bạn lưu, và chỉ trên thiết bị đó</td>
+</tr>
+</tbody></table>
+</div><p>Một notepad có thể kết hợp nhiều cách trên. Một số trang còn dùng IndexedDB (một cơ sở dữ liệu lớn hơn trong trình duyệt), cookie, hoặc chính địa chỉ web, khi ghi chú được mã hóa (encode) vào liên kết. Bảng <strong>Application</strong> của Chrome và tab <strong>Storage</strong> của Firefox (Firefox tiếng Việt: <strong>Lưu trữ</strong>) liệt kê IndexedDB và cookie bên cạnh localStorage và sessionStorage.</p>
+<h2 id="khong-can-đang-nhap-khong-co-nghia-la-khong-nam-tren-may-chu">&quot;Không cần đăng nhập&quot; không có nghĩa là &quot;không nằm trên máy chủ&quot;</h2>
+<p>Đăng nhập là để kiểm soát ai được truy cập ghi chú. Không có đăng nhập, trang vẫn có thể giữ văn bản của bạn trên máy chủ rồi đưa cho bạn một liên kết, và bất kỳ ai có liên kết đó đều mở được ghi chú.</p>
+<p>Có một phép thử không cần công cụ nào. Gõ một ghi chú, sao chép toàn bộ địa chỉ, rồi mở địa chỉ đó trong cửa sổ riêng tư hoặc trình duyệt khác.</p>
+<ul>
+<li>Văn bản của bạn hiện ra. Nó nằm trên máy chủ hoặc ngay trong địa chỉ. Nếu địa chỉ rất dài, hoặc có dấu <code>#</code> theo sau là một chuỗi dài, nhiều khả năng ghi chú được mã hóa trong liên kết. Địa chỉ ngắn cho thấy ghi chú nằm trên máy chủ.</li>
+<li>Trang trống. Văn bản có thể chỉ nằm trong trình duyệt đầu tiên, hoặc trên máy chủ và gắn với một cookie. Bước kiểm tra mạng bên dưới giúp phân biệt hai trường hợp này.</li>
+</ul>
+<h2 id="localstorage-đieu-gi-giu-du-lieu-lai-va-đieu-gi-xoa-mat">localStorage: điều gì giữ dữ liệu lại và điều gì xóa mất</h2>
+<p>localStorage là kho lưu trữ dạng khóa – giá trị bên trong trình duyệt. Nó lưu giá trị dưới dạng chuỗi và không có thời điểm hết hạn. Kho này gắn riêng với từng origin (nguồn gốc) và giao thức: phiên bản <code>http</code> và <code>https</code> của một trang không thấy ghi chú của nhau, và các origin khác không đọc được.</p>
+<p>Những điều sau sẽ xóa ghi chú hoặc khiến chúng không được lưu:</p>
+<ul>
+<li>Xóa dữ liệu trang. Ghi chú sẽ mất khi bạn xóa dữ liệu của trang trong phần cài đặt trình duyệt, hoặc xóa các khóa trong công cụ dành cho nhà phát triển.</li>
+<li>Cửa sổ riêng tư. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage">Tài liệu MDN về localStorage</a> cho biết dữ liệu localStorage của phiên duyệt web riêng tư hoặc ẩn danh bị xóa khi tab riêng tư cuối cùng đóng lại.</li>
+<li>Giới hạn dung lượng. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria">Trang MDN về hạn mức lưu trữ và việc thu hồi dữ liệu</a> cho biết trình duyệt có thể lưu tối đa 5 MiB local storage cho mỗi origin.</li>
+<li>Quy tắc bảy ngày của Safari. Trang đó cũng cho biết khi tính năng ngăn theo dõi chéo trang được bật, Safari sẽ xóa dữ liệu do script của một trang tạo ra nếu bạn không nhấp hoặc chạm vào trang đó trong bảy ngày sử dụng trình duyệt gần nhất.</li>
+</ul>
+<p>Từ đó có hai điểm cần lưu ý về quyền riêng tư. Mọi script trên trang đều đọc được localStorage, nên một notepad hoàn toàn có thể gửi ghi chú của bạn đến nơi khác. Ngoài ra, bất kỳ ai dùng được trình duyệt chưa khóa của bạn đều có thể đọc các giá trị đó trong công cụ dành cho nhà phát triển.</p>
+<h2 id="sessionstorage-va-tep-ngan-han-va-lau-ben">sessionStorage và tệp: ngắn hạn và lâu bền</h2>
+<h3 id="sessionstorage-thuoc-ve-mot-tab-đong-la-mat">sessionStorage: thuộc về một tab, đóng là mất</h3>
+<p>sessionStorage thuộc về một tab duy nhất. Dữ liệu vẫn còn sau khi tải lại và khôi phục, nhưng sẽ bị hủy khi đóng tab, và tab thứ hai mở cùng trang sẽ có bản riêng. Nếu một notepad làm mất văn bản sau khi bạn đóng tab, nhiều khả năng nguyên nhân là sessionStorage.</p>
+<h3 id="tep-ban-sao-duy-nhat-do-ban-kiem-soat">Tệp: bản sao duy nhất do bạn kiểm soát</h3>
+<p>Tệp không phụ thuộc vào bộ nhớ của trình duyệt hay máy chủ của người khác, và bạn có thể sao lưu nó.</p>
+<p>Một số trình duyệt cho phép trang web lưu vào tệp do bạn chọn thông qua File System API. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker">Trang MDN về showSaveFilePicker</a> cho biết phương thức này mở một hộp thoại để người dùng chọn tệp có sẵn hoặc nhập tên cho tệp mới. Nó chỉ hoạt động trên HTTPS, cần một thao tác của người dùng như nhấn nút, và không có trên một số trình duyệt được dùng rộng rãi nhất. Trên những trình duyệt không hỗ trợ phương thức này, trang có thể cho tải xuống, nên mỗi lần lưu sẽ tạo một bản sao mới.</p>
+<h2 id="cach-tu-kiem-tra-mot-trang">Cách tự kiểm tra một trang</h2>
+<p>Hãy dùng một cụm từ thử nghiệm, đừng dùng ghi chú thật.</p>
+<ol>
+<li>Hãy mở trang notepad, rồi mở công cụ dành cho nhà phát triển. Trong Chrome, nhấn F12 hoặc Ctrl+Shift+I (Fn+F12 hoặc ⌘⌥I trên Mac). Trong Firefox, nhấn F12 hoặc Ctrl+Shift+I (⌘⌥I trên Mac), hoặc chọn Menu (☰) &gt; <strong>Công cụ khác</strong> &gt; <strong>Công cụ phát triển Web</strong>. Trong Safari, bật <strong>Hiển thị các tính năng cho nhà phát triển web</strong> trong <strong>Cài đặt</strong> &gt; <strong>Nâng cao</strong>, rồi chọn <strong>Phát triển</strong> &gt; <strong>Hiển thị Trình kiểm tra Web</strong> (<strong>Show Web Inspector</strong>).</li>
+<li>Nhấp vào tab <strong>Network</strong> (Firefox tiếng Việt: <strong>Mạng</strong>). DevTools chỉ ghi lại các yêu cầu khi đang mở, nên hãy tải lại trang ngay lúc này. Trong Chrome, bạn có thể lọc theo <strong>Fetch/XHR</strong> để ẩn hình ảnh và script, nhưng hãy chuyển sang <strong>All</strong> trước khi kết luận là không có gì được gửi đi.</li>
+<li>Gõ vào ghi chú một cụm từ không trùng với thứ gì khác, chẳng hạn <code>zebra-4821-test</code>, rồi đợi vài giây.</li>
+<li>Tìm cụm từ đó trong các yêu cầu. Nếu thấy, nghĩa là trang đã gửi văn bản của bạn ra ngoài.<ul>
+<li>Chrome: Nhấn Ctrl+F (⌘F trên Mac) trong bảng Network. Thao tác này mở tab <strong>Search</strong>, cho phép tìm kiếm trong header, payload và phản hồi của các yêu cầu (<a href="https://developer.chrome.com/docs/devtools/network/reference">tài liệu tham khảo về Network trong Chrome DevTools</a>). Hãy tìm trước khi tải lại trang, hoặc chọn <strong>Preserve log</strong> để giữ lại các yêu cầu qua những lần tải trang.</li>
+<li>Firefox và Safari: Theo dõi danh sách yêu cầu trong lúc gõ, rồi chọn từng yêu cầu mới. Trong Firefox, đọc tab <strong>Yêu cầu</strong> (<strong>Request</strong>) và <strong>Phản hồi</strong> (<strong>Response</strong>) ở ngăn chi tiết. Trong Safari, đọc yêu cầu và phản hồi ở thanh bên chi tiết.</li>
+</ul>
+</li>
+<li>Mở bảng <strong>Application</strong> trong Chrome, hoặc tab <strong>Storage</strong> (Firefox tiếng Việt: <strong>Lưu trữ</strong>) trong Firefox và Safari. Trong Chrome, mở rộng <strong>Local Storage</strong>, <strong>Session Storage</strong>, <strong>IndexedDB</strong> và <strong>Cookies</strong> bên dưới <strong>Storage</strong>, chọn địa chỉ của trang ở từng mục và tìm cụm từ của bạn trong cột <strong>Value</strong>. Với IndexedDB, mở một cơ sở dữ liệu, rồi mở một object store. Trang có thể mã hóa văn bản trước khi lưu, nên nếu có một mục dài ra theo những gì bạn gõ thì hãy coi là khớp, dù bạn không đọc được nội dung.</li>
+<li>Nhấp vào nút tải lại của trình duyệt. Nếu cụm từ vẫn còn trong ghi chú, trang đang giữ nó ở nơi không bị mất khi tải lại. Nếu ghi chú trống, trang không lưu nó.</li>
+<li>Đóng tab, rồi mở lại trang trong một tab mới với cùng địa chỉ. Nếu ghi chú xuất hiện lại, nó nằm ở nơi tồn tại lâu hơn tab: localStorage, IndexedDB, cookie, máy chủ hoặc địa chỉ, và bước 5 cho biết đó là nơi nào. Để phân biệt máy chủ hoặc địa chỉ với bộ nhớ trình duyệt, hãy lặp lại phép thử địa chỉ ở trên: mở địa chỉ đã sao chép trong cửa sổ riêng tư hoặc trình duyệt khác. Văn bản hiện ra ở đó nghĩa là nó nằm trên máy chủ hoặc trong địa chỉ. Nếu ghi chú vẫn còn sau khi tải lại nhưng giờ đã mất, thì nó nằm trong sessionStorage.</li>
+</ol>
+<p>Bỏ qua các yêu cầu quảng cáo và phân tích, trừ khi yêu cầu nào đó chứa cụm từ của bạn.</p>
+<p>Để xác nhận localStorage đang giữ ghi chú, nhấp vào <strong>Clear all</strong> trong phần xem Local Storage rồi tải lại. Chỉ dùng văn bản thử nghiệm, vì thao tác này xóa dữ liệu của trang. Bạn cũng nên đọc trang quyền riêng tư của trang web đó để biết họ thu thập những gì và văn bản có bị tải lên hay không.</p>
+<h2 id="cua-so-rieng-tu-khong-thay-đoi-cach-trang-web-xu-ly-van-ban-cua-ban">Cửa sổ riêng tư không thay đổi cách trang web xử lý văn bản của bạn</h2>
+<p>Cửa sổ riêng tư thường xóa bộ nhớ trình duyệt khi phiên kết thúc. Nó không ngăn trang web nhận những gì bạn gõ. <a href="https://support.google.com/chrome/answer/95464">Trang trợ giúp về Chế độ ẩn danh của Chrome</a> cho biết các trang web bạn truy cập và những tổ chức quản lý mạng của bạn, chẳng hạn trường học, công ty hoặc nhà cung cấp dịch vụ Internet, vẫn có thể thấy hoạt động của bạn.</p>
+<p>Để có một notepad riêng tư, bạn cần ba điều:</p>
+<ul>
+<li>Văn bản ở lại trên thiết bị của bạn, điều này có thể xác nhận bằng bước kiểm tra mạng.</li>
+<li>Không ai khác dùng hồ sơ trình duyệt của bạn.</li>
+<li>Bạn là người quyết định khi nào dữ liệu bị xóa.</li>
+</ul>
+<h2 id="quick-web-notepad-luu-van-ban-cua-ban-the-nao">Quick Web Notepad lưu văn bản của bạn thế nào</h2>
+<p>Quick Web Notepad không có tài khoản và không có backend. Ứng dụng xử lý văn bản ngay trong trình duyệt và không tải văn bản lên, nên bạn có thể áp dụng bước kiểm tra mạng ở trên cho chính nó. Trang có hiển thị quảng cáo Google AdSense, vì vậy bạn sẽ thấy các yêu cầu quảng cáo trong danh sách.</p>
+<p>Việc lưu trữ gồm hai lớp:</p>
+<ul>
+<li>Ghi chú đang mở. Văn bản của mỗi tab vẫn còn sau khi tải lại và nằm trong sessionStorage. Tab mới bắt đầu ở trạng thái trống.</li>
+<li>Ghi chú gần đây. Ghi chú từ các tab đã đóng được chuyển vào localStorage của trình duyệt này. Ứng dụng giữ tối đa 30 ghi chú và bỏ qua những ghi chú dài hơn một triệu ký tự. Bạn có thể mở lại hoặc xóa chúng từ menu <strong>Gần đây</strong>, và có thể tắt tính năng lưu ghi chú gần đây.</li>
+</ul>
+<p>Để có bản sao lâu bền, hãy lưu thành tệp bằng Ctrl+S (⌘S trên Mac). Trong Chrome, Edge và các trình duyệt Chromium khác trên máy tính, lệnh <strong>Lưu</strong> ghi thẳng vào tệp đã mở sau khi trình duyệt hỏi xin quyền. Trong Firefox và Safari, lệnh <strong>Lưu</strong> tải xuống một bản sao.</p>
+<p>Ghi chú không đồng bộ giữa các thiết bị, không có sao lưu đám mây, và mỗi tab chỉ chứa một tài liệu. Xóa dữ liệu của trang này sẽ làm mất các ghi chú trong <strong>Gần đây</strong>, nên hãy lưu những gì bạn cần thành tệp. <a href="/about.html">Trang giới thiệu</a> liệt kê chi tiết về việc lưu trữ. Bạn cũng có thể đọc <a href="/privacy.html">trang quyền riêng tư</a>.</p>
+      <aside class="try">
+        <p>Mở một notepad không cần tài khoản, không có backend, nơi văn bản của bạn ở lại trong trình duyệt.</p>
+        <p><a class="cta" href="/">Mở notepad</a></p>
+      </aside>
+      <h2 id="faq">Câu hỏi thường gặp</h2>
+      <h3>Notepad online không cần đăng nhập có an toàn không?</h3>
+      <p>Điều đó tùy vào nơi văn bản được lưu. Notepad chỉ giữ văn bản trong trình duyệt thì không bao giờ chuyển nó sang máy khác, còn notepad tải ghi chú lên thì lưu chúng trên máy chủ của đơn vị vận hành. Hãy mở bảng Network trong công cụ dành cho nhà phát triển, gõ một cụm từ thử nghiệm và xem nó có xuất hiện trong yêu cầu nào không, rồi kiểm tra bảng Application hoặc Storage để biết nó được lưu ở đâu.</p>
+      <h3>localStorage có gửi ghi chú của tôi lên máy chủ không?</h3>
+      <p>Việc lưu vào localStorage diễn ra bên trong trình duyệt và bản thân nó không gửi gì đi. Tuy vậy, một script trên trang vẫn có thể đọc ghi chú rồi gửi đi, vì thế việc kiểm tra bảng Network mới quan trọng.</p>
+      <h3>Ghi chú trong localStorage tồn tại bao lâu?</h3>
+      <p>Chúng không có thời điểm hết hạn, nên sẽ tồn tại cho đến khi bị xóa. Chẳng hạn như khi bạn xóa dữ liệu trang, đóng cửa sổ riêng tư, hoặc khi Safari dọn dẹp dữ liệu vì tính năng ngăn theo dõi đang bật và bạn không nhấp hay chạm vào trang đó trong bảy ngày sử dụng trình duyệt.</p>
+      <h3>Văn bản sẽ ra sao nếu tôi đóng tab?</h3>
+      <p>Với sessionStorage, văn bản bị hủy khi đóng tab. Với localStorage, nó vẫn còn trừ khi bạn xóa dữ liệu trang hoặc đóng cửa sổ riêng tư. Với máy chủ, nó còn chừng nào đơn vị vận hành còn giữ.</p>
+      <h3>Làm sao để sao lưu ghi chú từ notepad trên trình duyệt?</h3>
+      <p>Hãy lưu chúng thành tệp. Bộ nhớ trình duyệt có thể bị xóa bất cứ lúc nào, còn tệp trên ổ đĩa của bạn không phụ thuộc vào bộ nhớ đó.</p>
+      <h2 id="sources">Nguồn</h2>
+      <ul class="sources">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage" rel="noopener">MDN: Window.localStorage</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria" rel="noopener">MDN: Hạn mức lưu trữ và tiêu chí thu hồi dữ liệu</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker" rel="noopener">MDN: Window.showSaveFilePicker()</a></li>
+        <li><a href="https://support.google.com/chrome/answer/95464" rel="noopener">Trợ giúp Google Chrome: Duyệt web ở Chế độ ẩn danh</a></li>
+        <li><a href="https://developer.chrome.com/docs/devtools/network/reference" rel="noopener">Chrome DevTools: Tài liệu tham khảo các tính năng Network</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/vi/">Notepad</a>
+      <a href="/markdown-viewer/">Trình xem Markdown</a>
+      <a href="/vi/blog/">Blog</a>
+      <a href="/about.html">Giới thiệu</a>
+      <a href="/privacy.html">Quyền riêng tư</a>
+    </nav>
+  </main>
+</body>
+</html>

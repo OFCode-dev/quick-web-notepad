@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>โน้ตแพดออนไลน์ ไม่ต้องล็อกอิน ข้อความเก็บไว้ที่ไหน | Quick Web Notepad</title>
+  <meta name="description" content="โน้ตแพดออนไลน์ ไม่ต้องล็อกอิน เก็บข้อความไว้ที่ไหน เปรียบเทียบเซิร์ฟเวอร์ localStorage, sessionStorage และไฟล์ แล้วตรวจสอบเว็บใดก็ได้ด้วยตัวเอง">
+  <link rel="canonical" href="https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/notepad-online-tanpa-login/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/online-notizblock-ohne-anmeldung/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/bloc-de-notas-online-sin-registro/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/bloc-notes-en-ligne-sans-inscription/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/blocco-note-online-senza-registrazione/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/notatnik-online-bez-logowania/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/bloco-de-notas-online-sem-cadastro/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/onlayn-bloknot-bez-registratsii/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/mufakira-online-bidun-tasjil-dukhul/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/bina-login-online-notepad/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/rogeuin-eomneun-ollain-memojang/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/post.txt">
+  <meta property="article:published_time" content="2026-12-31">
+  <meta property="article:modified_time" content="2026-12-31">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:url" content="https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/">
+  <meta property="og:title" content="โน้ตแพดออนไลน์ ไม่ต้องล็อกอิน ข้อความเก็บไว้ที่ไหน | Quick Web Notepad">
+  <meta property="og:description" content="โน้ตแพดออนไลน์ ไม่ต้องล็อกอิน เก็บข้อความไว้ที่ไหน เปรียบเทียบเซิร์ฟเวอร์ localStorage, sessionStorage และไฟล์ แล้วตรวจสอบเว็บใดก็ได้ด้วยตัวเอง">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/th/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/#post","headline":"โน้ตแพดออนไลน์ ไม่ต้องล็อกอิน ข้อความเก็บไว้ที่ไหน","description":"โน้ตแพดออนไลน์ ไม่ต้องล็อกอิน เก็บข้อความไว้ที่ไหน เปรียบเทียบเซิร์ฟเวอร์ localStorage, sessionStorage และไฟล์ แล้วตรวจสอบเว็บใดก็ได้ด้วยตัวเอง","image":["https://quickwebnotepad.com/blog/img/online-notepad-no-login.jpg","https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg"],"datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"th","url":"https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/","mainEntityOfPage":"https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/online-notepad-no-login/#post"},"keywords":"โน้ตแพดออนไลน์ ไม่ต้องล็อกอิน, โน้ตแพดออนไลน์ ปลอดภัยไหม, โน้ต localStorage, โน้ตแพดส่วนตัว, sessionStorage กับ localStorage","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/th/blog/#blog","url":"https://quickwebnotepad.com/th/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/th/"},{"@type":"ListItem","position":2,"name":"บล็อก","item":"https://quickwebnotepad.com/th/blog/"},{"@type":"ListItem","position":3,"name":"โน้ตแพดออนไลน์ ไม่ต้องล็อกอิน ข้อความเก็บไว้ที่ไหน","item":"https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/#faq","mainEntity":[{"@type":"Question","name":"โน้ตแพดออนไลน์ที่ไม่ต้องล็อกอินปลอดภัยไหม","acceptedAnswer":{"@type":"Answer","text":"ขึ้นอยู่กับว่าข้อความถูกเก็บไว้ที่ไหน โน้ตแพดที่เก็บข้อความไว้ในเบราว์เซอร์ของคุณเท่านั้นจะไม่ส่งข้อความไปยังเครื่องอื่นเลย ส่วนโน้ตแพดที่อัปโหลดโน้ตจะเก็บโน้ตไว้บนเซิร์ฟเวอร์ของผู้ให้บริการ ให้เปิดแผง Network ในเครื่องมือสำหรับนักพัฒนา พิมพ์วลีทดสอบ แล้วดูว่าวลีนั้นปรากฏในคำขอใดหรือไม่ จากนั้นตรวจแผง Application หรือ Storage ว่าข้อความถูกเก็บไว้ที่ไหน"}},{"@type":"Question","name":"localStorage ส่งโน้ตของฉันไปยังเซิร์ฟเวอร์หรือไม่","acceptedAnswer":{"@type":"Answer","text":"การบันทึกลง localStorage เกิดขึ้นภายในเบราว์เซอร์ของคุณ และไม่ได้ส่งอะไรออกไปเอง แต่สคริปต์บนหน้าเว็บยังอ่านโน้ตแล้วส่งออกไปได้ การตรวจสอบที่แผง Network จึงสำคัญ"}},{"@type":"Question","name":"โน้ตใน localStorage อยู่ได้นานแค่ไหน","acceptedAnswer":{"@type":"Answer","text":"โน้ตไม่มีวันหมดอายุ จึงอยู่จนกว่าจะมีอะไรมาลบ เช่น การล้างข้อมูลเว็บไซต์ การปิดหน้าต่างส่วนตัว หรือการล้างข้อมูลของ Safari เมื่อเปิดการป้องกันการติดตามอยู่และคุณไม่ได้คลิกหรือแตะบนเว็บไซต์นั้นตลอดเจ็ดวันที่ใช้งานเบราว์เซอร์"}},{"@type":"Question","name":"ถ้าปิดแท็บ ข้อความของฉันจะเป็นอย่างไร","acceptedAnswer":{"@type":"Answer","text":"ถ้าเก็บใน sessionStorage ข้อความจะถูกทำลายเมื่อปิดแท็บ ถ้าเก็บใน localStorage ข้อความจะยังอยู่ เว้นแต่คุณล้างข้อมูลเว็บไซต์หรือปิดหน้าต่างส่วนตัว ถ้าเก็บบนเซิร์ฟเวอร์ ข้อความจะอยู่ตราบที่ผู้ให้บริการยังเก็บไว้"}},{"@type":"Question","name":"จะสำรองโน้ตจากโน้ตแพดในเบราว์เซอร์ได้อย่างไร","acceptedAnswer":{"@type":"Answer","text":"บันทึกโน้ตเป็นไฟล์ พื้นที่จัดเก็บของเบราว์เซอร์อาจถูกล้างได้ทุกเมื่อ ส่วนไฟล์บนดิสก์ของคุณไม่ได้พึ่งพาพื้นที่นั้น"}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/th/blog/">← บล็อก</a>
+    <article>
+      <h1>โน้ตแพดออนไลน์ ไม่ต้องล็อกอิน ข้อความเก็บไว้ที่ไหน</h1>
+      <p class="meta">เผยแพร่เมื่อ <time datetime="2026-12-31">31 ธันวาคม 2569</time> · อ่าน 8 นาที<br>โดยทีม Quick Web Notepad · บทความต้นฉบับ: <a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>ภาษาอื่น</summary>
+        <ul class="langs">
+          <li><a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/notepad-online-tanpa-login/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/online-notizblock-ohne-anmeldung/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/bloc-de-notas-online-sin-registro/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/bloc-notes-en-ligne-sans-inscription/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/blocco-note-online-senza-registrazione/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/notatnik-online-bez-logowania/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/bloco-de-notas-online-sem-cadastro/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/notepad-online-khong-can-dang-nhap/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/tr/blog/uyeliksiz-online-not-defteri/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/onlayn-bloknot-bez-registratsii/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/mufakira-online-bidun-tasjil-dukhul/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/bina-login-online-notepad/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/zh/blog/mian-denglu-zaixian-jishiben/" lang="zh-Hans" hreflang="zh">中文</a></li>
+          <li><a href="/ja/blog/online-memocho-login-fuyou/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/rogeuin-eomneun-ollain-memojang/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/online-notepad-no-login.jpg" width="1376" height="768" alt="ภาพประกอบแบบแฟลตของหน้าต่างเบราว์เซอร์ที่มีแผ่นข้อความอยู่ข้างใน พร้อมลูกศรเส้นประชี้ลงไปยังลิ้นชักด้านล่าง" decoding="async" fetchpriority="high">
+<p>โน้ตแพดออนไลน์ที่ไม่ต้องล็อกอินมักเก็บข้อความไว้ในหนึ่งในสี่ที่ ได้แก่ เซิร์ฟเวอร์ของเว็บไซต์, localStorage ของเบราว์เซอร์, sessionStorage ของแท็บ หรือไฟล์บนดิสก์ของคุณเอง ที่เก็บเป็นตัวกำหนดว่าใครอ่านข้อความได้ และอะไรทำให้ข้อความหายไป คุณตรวจสอบได้ภายในไม่กี่นาทีว่าเว็บไซต์ใช้ที่เก็บแบบไหน ด้วยเครื่องมือสำหรับนักพัฒนา (developer tools) ของเบราว์เซอร์</p>
+<h2 id="ข้อความของคุณอยู่ที่ไหนได้บ้าง">ข้อความของคุณอยู่ที่ไหนได้บ้าง</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>ที่เก็บ</th>
+<th>ยังอยู่หลังโหลดหน้าใหม่</th>
+<th>ยังอยู่หลังปิดแท็บ</th>
+<th>ความเสี่ยงหลัก</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>เซิร์ฟเวอร์ของเว็บไซต์</td>
+<td>อยู่</td>
+<td>อยู่ ตราบที่ผู้ให้บริการยังเก็บไว้</td>
+<td>ข้อความออกไปจากอุปกรณ์ของคุณ</td>
+</tr>
+<tr>
+<td>localStorage</td>
+<td>อยู่</td>
+<td>อยู่</td>
+<td>ถูกลบเมื่อล้างข้อมูลเว็บไซต์ หรือเมื่อปิดหน้าต่างส่วนตัว</td>
+</tr>
+<tr>
+<td>sessionStorage</td>
+<td>อยู่</td>
+<td>ไม่อยู่</td>
+<td>หายไปเมื่อปิดแท็บ</td>
+</tr>
+<tr>
+<td>ไฟล์บนดิสก์ของคุณ</td>
+<td>อยู่</td>
+<td>อยู่</td>
+<td>มีอยู่ก็ต่อเมื่อคุณบันทึก และอยู่บนอุปกรณ์เครื่องนั้นเท่านั้น</td>
+</tr>
+</tbody></table>
+</div><p>โน้ตแพดอาจใช้หลายวิธีร่วมกัน บางเว็บไซต์ยังใช้ IndexedDB (ฐานข้อมูลขนาดใหญ่กว่าในเบราว์เซอร์ของคุณ), คุกกี้ หรือตัวที่อยู่เว็บเอง โดยแปลง (encode) โน้ตใส่ไว้ในลิงก์ แผง Application ของ Chrome และแท็บ Storage ของ Firefox แสดง IndexedDB และคุกกี้ไว้ข้าง ๆ localStorage และ sessionStorage</p>
+<h2 id="ไม่ต้องล็อกอิน-ไม่ได้แปลว่า-ไม่อยู่บนเซิร์ฟเวอร์">&quot;ไม่ต้องล็อกอิน&quot; ไม่ได้แปลว่า &quot;ไม่อยู่บนเซิร์ฟเวอร์&quot;</h2>
+<p>การล็อกอินเป็นตัวควบคุมว่าใครเข้าถึงโน้ตได้ แม้ไม่มีระบบล็อกอิน เว็บไซต์ก็ยังเก็บข้อความของคุณไว้บนเซิร์ฟเวอร์แล้วให้ลิงก์กับคุณได้ และใครก็ตามที่มีลิงก์นั้นก็เปิดโน้ตได้</p>
+<p>มีวิธีทดสอบหนึ่งที่ไม่ต้องใช้เครื่องมือใด ๆ พิมพ์โน้ต คัดลอกที่อยู่เว็บแบบเต็ม แล้วเปิดในหน้าต่างส่วนตัวหรือเบราว์เซอร์อื่น</p>
+<ul>
+<li>ข้อความของคุณปรากฏขึ้น: ข้อความอยู่บนเซิร์ฟเวอร์หรืออยู่ในที่อยู่เว็บเอง ถ้าที่อยู่ยาวมาก หรือมี <code>#</code> ตามด้วยสตริงยาว ๆ โน้ตน่าจะถูกแปลงใส่ไว้ในลิงก์ ส่วนที่อยู่สั้น ๆ บ่งชี้ว่าข้อความอยู่บนเซิร์ฟเวอร์</li>
+<li>หน้าเว็บว่างเปล่า: ข้อความอาจอยู่ในเบราว์เซอร์แรกเท่านั้น หรืออยู่บนเซิร์ฟเวอร์โดยผูกกับคุกกี้ การตรวจสอบเครือข่ายด้านล่างจะแยกสองกรณีนี้ออกจากกันได้</li>
+</ul>
+<h2 id="localstorage-อะไรทําให้โน้ตยังอยู่-และอะไรทําให้หายไป">localStorage: อะไรทำให้โน้ตยังอยู่ และอะไรทำให้หายไป</h2>
+<p>localStorage คือที่เก็บข้อมูลแบบคีย์-ค่า (key-value) ภายในเบราว์เซอร์ของคุณ เก็บค่าเป็นสตริงและไม่มีวันหมดอายุ ข้อมูลผูกกับต้นทาง (origin) และโปรโตคอลโดยเฉพาะ เว็บไซต์เดียวกันในเวอร์ชัน <code>http</code> กับ <code>https</code> จึงไม่เห็นโน้ตของกันและกัน และต้นทางอื่นก็อ่านโน้ตเหล่านี้ไม่ได้</p>
+<p>สิ่งต่อไปนี้จะลบโน้ตของคุณ หรือทำให้โน้ตไม่ถูกบันทึก</p>
+<ul>
+<li>การล้างข้อมูลเว็บไซต์: การลบข้อมูลของเว็บไซต์ในการตั้งค่าเบราว์เซอร์ หรือการลบคีย์ในเครื่องมือสำหรับนักพัฒนา จะลบโน้ตออกไป</li>
+<li>หน้าต่างส่วนตัว: <a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage">เอกสารอ้างอิง localStorage ของ MDN</a> ระบุว่าข้อมูล localStorage จากเซสชันการเรียกดูแบบส่วนตัวหรือโหมดไม่ระบุตัวตนจะถูกล้างเมื่อปิดแท็บส่วนตัวแท็บสุดท้าย</li>
+<li>ขีดจำกัดขนาด: <a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria">หน้าของ MDN เรื่องโควตาพื้นที่จัดเก็บและการลบข้อมูล</a> ระบุว่าเบราว์เซอร์เก็บ local storage ได้สูงสุด 5 MiB ต่อหนึ่งต้นทาง</li>
+<li>กฎเจ็ดวันของ Safari: หน้าเดียวกันระบุว่า เมื่อเปิดการป้องกันการติดตามข้ามไซต์อยู่ Safari จะลบข้อมูลของเว็บไซต์ที่สคริปต์สร้างไว้ หากคุณไม่ได้คลิกหรือแตะบนเว็บไซต์นั้นเลยในช่วงเจ็ดวันล่าสุดที่ใช้งานเบราว์เซอร์</li>
+</ul>
+<p>จากเรื่องนี้มีประเด็นความเป็นส่วนตัวสองข้อ ข้อแรก สคริปต์ใดก็ตามบนหน้าเว็บอ่าน localStorage ได้ โน้ตแพดจึงอาจส่งโน้ตของคุณไปที่อื่นได้ ข้อสอง ใครก็ตามที่ใช้เบราว์เซอร์ของคุณขณะไม่ได้ล็อกเครื่องไว้ ก็อ่านค่าต่าง ๆ ได้ในเครื่องมือสำหรับนักพัฒนา</p>
+<h2 id="sessionstorage-กับไฟล์-แบบอายุสั้นและแบบคงทน">sessionStorage กับไฟล์: แบบอายุสั้นและแบบคงทน</h2>
+<h3 id="sessionstorage-อยู่กับแท็บเดียว-ปิดแล้วหาย">sessionStorage: อยู่กับแท็บเดียว ปิดแล้วหาย</h3>
+<p>sessionStorage เป็นของแท็บใดแท็บหนึ่งเท่านั้น ข้อมูลยังอยู่หลังโหลดหน้าใหม่และหลังกู้คืนแท็บ แต่การปิดแท็บจะทำลายข้อมูล และแท็บที่สองของเว็บไซต์เดียวกันจะได้ข้อมูลชุดของตัวเอง ถ้าโน้ตแพดทำข้อความหายหลังปิดแท็บ สาเหตุน่าจะมาจาก sessionStorage</p>
+<h3 id="ไฟล์-สําเนาเดียวที่คุณควบคุมได้">ไฟล์: สำเนาเดียวที่คุณควบคุมได้</h3>
+<p>ไฟล์ไม่ต้องพึ่งพื้นที่จัดเก็บของเบราว์เซอร์หรือเซิร์ฟเวอร์ของใคร และคุณสำรองไฟล์ได้</p>
+<p>เบราว์เซอร์บางตัวให้หน้าเว็บบันทึกลงไฟล์ที่คุณเลือกได้ผ่าน File System API <a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker">หน้า showSaveFilePicker ของ MDN</a> ระบุว่าเมธอดนี้จะแสดงหน้าต่างให้ผู้ใช้เลือกไฟล์ที่มีอยู่ หรือตั้งชื่อไฟล์ใหม่ เมธอดนี้ใช้ได้บน HTTPS เท่านั้น ต้องเกิดจากการกระทำของผู้ใช้ เช่น การกดปุ่ม และไม่มีให้ใช้ในเบราว์เซอร์ยอดนิยมที่สุดบางตัว ในเบราว์เซอร์ที่ไม่มีเมธอดนี้ หน้าเว็บอาจให้ดาวน์โหลดแทน การบันทึกแต่ละครั้งจึงสร้างสำเนาใหม่</p>
+<h2 id="วิธีตรวจสอบเว็บไซต์ด้วยตัวเอง">วิธีตรวจสอบเว็บไซต์ด้วยตัวเอง</h2>
+<p>ใช้วลีทดสอบที่ไม่สำคัญ อย่าใช้โน้ตจริง</p>
+<ol>
+<li>เปิดหน้าโน้ตแพด แล้วเปิดเครื่องมือสำหรับนักพัฒนา ใน Chrome ให้กด F12 หรือ Ctrl+Shift+I (บน Mac ใช้ Fn+F12 หรือ ⌘⌥I) ใน Firefox ให้กด F12 หรือ Ctrl+Shift+I (บน Mac ใช้ ⌘⌥I) หรือเลือก <strong>เมนู</strong> (☰) &gt; <strong>เครื่องมือเพิ่มเติม</strong> (More tools) &gt; <strong>เครื่องมือนักพัฒนาเว็บ</strong> (Web Developer Tools) ใน Safari ให้เปิดใช้ <strong>แสดงคุณสมบัติสำหรับนักพัฒนาเว็บ</strong> (Show features for web developers) ใน <strong>การตั้งค่า</strong> (Settings) &gt; <strong>ขั้นสูง</strong> (Advanced) จากนั้นเลือก <strong>พัฒนา</strong> (Develop) &gt; <strong>แสดงตัวตรวจสอบเว็บ</strong> (Show Web Inspector)</li>
+<li>คลิกแท็บ <strong>Network</strong> แล้วโหลดหน้าใหม่ตอนนี้ เพราะ DevTools จะบันทึกคำขอ (request) เฉพาะตอนที่เปิดอยู่ ใน Chrome คุณกรองด้วย <strong>Fetch/XHR</strong> เพื่อซ่อนรูปภาพและสคริปต์ได้ แต่ให้สลับเป็น <strong>All</strong> ก่อนจะสรุปว่าไม่มีอะไรถูกส่งออกไป</li>
+<li>พิมพ์วลีที่ไม่ซ้ำกับข้อความอื่น เช่น <code>zebra-4821-test</code> ลงในโน้ต แล้วรอสองสามวินาที</li>
+<li>มองหาวลีของคุณในคำขอ ถ้าพบ แปลว่าเว็บไซต์ส่งข้อความของคุณออกไป<ul>
+<li>Chrome: กด Ctrl+F (บน Mac ใช้ ⌘F) ในแผง Network เพื่อเปิดแท็บ Search ซึ่งค้นหาในส่วนหัว (header) และเพย์โหลดของคำขอ รวมถึงการตอบกลับ (<a href="https://developer.chrome.com/docs/devtools/network/reference">ข้อมูลอ้างอิง Network ของ Chrome DevTools</a>) ให้ค้นหาก่อนโหลดหน้าใหม่ หรือเลือก <strong>Preserve log</strong> เพื่อเก็บคำขอไว้ข้ามการโหลดหน้า</li>
+<li>Firefox และ Safari: ดูรายการคำขอขณะพิมพ์ แล้วเลือกดูคำขอใหม่ทีละรายการ ใน Firefox ให้อ่านแท็บ <strong>Request</strong> และ <strong>Response</strong> ในบานหน้าต่างรายละเอียด ใน Safari ให้อ่านคำขอและการตอบกลับในแถบข้างรายละเอียด</li>
+</ul>
+</li>
+<li>เปิดแผง <strong>Application</strong> ใน Chrome หรือแท็บ <strong>Storage</strong> ใน Firefox และ Safari ใน Chrome ให้ขยาย <strong>Local Storage</strong>, <strong>Session Storage</strong>, <strong>IndexedDB</strong> และ <strong>Cookies</strong> ใต้ <strong>Storage</strong> เลือกที่อยู่ของเว็บไซต์ในแต่ละรายการ แล้วมองหาวลีของคุณในคอลัมน์ <strong>Value</strong> สำหรับ IndexedDB ให้เปิดฐานข้อมูล แล้วเปิด object store เว็บไซต์อาจแปลง (encode) ข้อความก่อนบันทึก ดังนั้นถ้ามีรายการใดใหญ่ขึ้นตามที่คุณพิมพ์ ให้ถือว่าเป็นรายการที่ตรงกัน แม้จะอ่านไม่ออกก็ตาม</li>
+<li>คลิกปุ่มโหลดหน้าใหม่ของเบราว์เซอร์ ถ้าวลียังอยู่ในโน้ต แปลว่าเว็บไซต์เก็บไว้ในที่ที่ไม่หายเมื่อโหลดหน้าใหม่ ถ้าโน้ตว่างเปล่า แปลว่าเว็บไซต์ไม่ได้บันทึกไว้</li>
+<li>ปิดแท็บ แล้วเปิดเว็บไซต์อีกครั้งในแท็บใหม่ด้วยที่อยู่เดิม ถ้าโน้ตกลับมา แปลว่าโน้ตอยู่ในที่ที่คงอยู่ได้นานกว่าแท็บ คือ localStorage, IndexedDB, คุกกี้, เซิร์ฟเวอร์ หรือที่อยู่เว็บ ซึ่งขั้นตอนที่ 5 จะบอกว่าเป็นที่ไหน หากต้องการแยกกรณีที่เก็บไว้บนเซิร์ฟเวอร์หรือในที่อยู่เว็บออกจากพื้นที่จัดเก็บของเบราว์เซอร์ ให้ทำการทดสอบที่อยู่เว็บข้างต้นอีกครั้ง โดยเปิดที่อยู่ที่คัดลอกไว้ในหน้าต่างส่วนตัวหรือเบราว์เซอร์อื่น ข้อความที่ปรากฏที่นั่นแสดงว่าอยู่บนเซิร์ฟเวอร์หรือในที่อยู่เว็บ ถ้าโน้ตยังอยู่หลังโหลดหน้าใหม่แต่หายไปในขั้นตอนนี้ แปลว่าโน้ตอยู่ใน sessionStorage</li>
+</ol>
+<p>ไม่ต้องสนใจคำขอของโฆษณาและระบบวิเคราะห์ เว้นแต่คำขอนั้นมีวลีของคุณอยู่</p>
+<p>หากต้องการยืนยันว่าโน้ตอยู่ใน localStorage ให้คลิก <strong>Clear all</strong> ในมุมมอง Local Storage แล้วโหลดหน้าใหม่ ใช้กับข้อความทดสอบเท่านั้น เพราะวิธีนี้จะลบข้อมูลของเว็บไซต์ นอกจากนี้ให้อ่านหน้าความเป็นส่วนตัวของเว็บไซต์ด้วยว่าเก็บข้อมูลอะไรบ้าง และมีการอัปโหลดข้อความหรือไม่</p>
+<h2 id="หน้าต่างส่วนตัวไม่ได้เปลี่ยนสิ่งที่เว็บไซต์ทํากับข้อความของคุณ">หน้าต่างส่วนตัวไม่ได้เปลี่ยนสิ่งที่เว็บไซต์ทำกับข้อความของคุณ</h2>
+<p>โดยปกติหน้าต่างส่วนตัวจะล้างพื้นที่จัดเก็บของเบราว์เซอร์เมื่อจบเซสชัน แต่ไม่ได้กันไม่ให้เว็บไซต์รับสิ่งที่คุณพิมพ์ <a href="https://support.google.com/chrome/answer/95464">ความช่วยเหลือของ Chrome เรื่องโหมดไม่ระบุตัวตน</a> ระบุว่าเว็บไซต์ที่คุณเข้าชม และองค์กรที่จัดการเครือข่ายของคุณ เช่น โรงเรียน นายจ้าง หรือผู้ให้บริการอินเทอร์เน็ต อาจยังเห็นกิจกรรมของคุณได้</p>
+<p>โน้ตแพดที่เป็นส่วนตัวต้องมีสามข้อนี้</p>
+<ul>
+<li>ข้อความอยู่บนอุปกรณ์ของคุณ ซึ่งยืนยันได้ด้วยการตรวจสอบเครือข่าย</li>
+<li>ไม่มีคนอื่นใช้โปรไฟล์เบราว์เซอร์ของคุณ</li>
+<li>คุณเป็นคนกำหนดว่าจะลบข้อมูลเมื่อใด</li>
+</ul>
+<h2 id="quick-web-notepad-เก็บข้อความของคุณอย่างไร">Quick Web Notepad เก็บข้อความของคุณอย่างไร</h2>
+<p>Quick Web Notepad ไม่มีบัญชีผู้ใช้และไม่มีระบบแบ็กเอนด์ ข้อความถูกประมวลผลในเบราว์เซอร์และไม่ถูกอัปโหลด คุณจึงใช้วิธีตรวจสอบเครือข่ายข้างต้นกับเว็บนี้ได้ เว็บไซต์แสดงโฆษณา Google AdSense ดังนั้นคุณจะเห็นคำขอของโฆษณาในรายการด้วย</p>
+<p>การจัดเก็บทำงานเป็นสองชั้น</p>
+<ul>
+<li>โน้ตที่เปิดอยู่: ข้อความของแต่ละแท็บยังอยู่หลังโหลดหน้าใหม่ โดยเก็บไว้ใน sessionStorage ส่วนแท็บใหม่จะเริ่มจากหน้าว่าง</li>
+<li>โน้ตล่าสุด: โน้ตจากแท็บที่ปิดแล้วจะไปอยู่ใน localStorage ของเบราว์เซอร์นี้ เก็บได้สูงสุด 30 รายการ และไม่เก็บโน้ตที่ยาวเกินหนึ่งล้านอักขระ คุณเปิดโน้ตเหล่านี้ขึ้นมาอีกครั้งหรือลบออกได้จากเมนู <strong>ล่าสุด</strong> และปิดการเก็บโน้ตล่าสุดได้</li>
+</ul>
+<p>หากต้องการสำเนาที่คงทน ให้บันทึกเป็นไฟล์ด้วย Ctrl+S (บน Mac ใช้ ⌘S) ใน Chrome, Edge และเบราว์เซอร์เดสก์ท็อปอื่นที่ใช้ Chromium คำสั่ง <strong>บันทึก</strong> จะเขียนกลับลงไฟล์ที่เปิดอยู่หลังจากเบราว์เซอร์ขออนุญาต ส่วนใน Firefox และ Safari คำสั่ง <strong>บันทึก</strong> จะดาวน์โหลดเป็นสำเนา</p>
+<p>โน้ตไม่ซิงค์ข้ามอุปกรณ์ ไม่มีการสำรองข้อมูลบนคลาวด์ และแต่ละแท็บมีได้หนึ่งเอกสาร การล้างข้อมูลของเว็บไซต์นี้จะลบโน้ตล่าสุดออกไป จึงควรบันทึกสิ่งที่ต้องใช้ไว้เป็นไฟล์ <a href="/about.html">หน้าเกี่ยวกับ</a> แจกแจงรายละเอียดการจัดเก็บไว้ และคุณอ่าน<a href="/privacy.html">หน้าความเป็นส่วนตัว</a>ได้ด้วย</p>
+      <aside class="try">
+        <p>เปิดโน้ตแพดที่ไม่มีบัญชีและไม่มีระบบแบ็กเอนด์ ข้อความของคุณอยู่ในเบราว์เซอร์ของคุณ</p>
+        <p><a class="cta" href="/">เปิดโน้ตแพด</a></p>
+      </aside>
+      <h2 id="faq">คำถามที่พบบ่อย</h2>
+      <h3>โน้ตแพดออนไลน์ที่ไม่ต้องล็อกอินปลอดภัยไหม</h3>
+      <p>ขึ้นอยู่กับว่าข้อความถูกเก็บไว้ที่ไหน โน้ตแพดที่เก็บข้อความไว้ในเบราว์เซอร์ของคุณเท่านั้นจะไม่ส่งข้อความไปยังเครื่องอื่นเลย ส่วนโน้ตแพดที่อัปโหลดโน้ตจะเก็บโน้ตไว้บนเซิร์ฟเวอร์ของผู้ให้บริการ ให้เปิดแผง Network ในเครื่องมือสำหรับนักพัฒนา พิมพ์วลีทดสอบ แล้วดูว่าวลีนั้นปรากฏในคำขอใดหรือไม่ จากนั้นตรวจแผง Application หรือ Storage ว่าข้อความถูกเก็บไว้ที่ไหน</p>
+      <h3>localStorage ส่งโน้ตของฉันไปยังเซิร์ฟเวอร์หรือไม่</h3>
+      <p>การบันทึกลง localStorage เกิดขึ้นภายในเบราว์เซอร์ของคุณ และไม่ได้ส่งอะไรออกไปเอง แต่สคริปต์บนหน้าเว็บยังอ่านโน้ตแล้วส่งออกไปได้ การตรวจสอบที่แผง Network จึงสำคัญ</p>
+      <h3>โน้ตใน localStorage อยู่ได้นานแค่ไหน</h3>
+      <p>โน้ตไม่มีวันหมดอายุ จึงอยู่จนกว่าจะมีอะไรมาลบ เช่น การล้างข้อมูลเว็บไซต์ การปิดหน้าต่างส่วนตัว หรือการล้างข้อมูลของ Safari เมื่อเปิดการป้องกันการติดตามอยู่และคุณไม่ได้คลิกหรือแตะบนเว็บไซต์นั้นตลอดเจ็ดวันที่ใช้งานเบราว์เซอร์</p>
+      <h3>ถ้าปิดแท็บ ข้อความของฉันจะเป็นอย่างไร</h3>
+      <p>ถ้าเก็บใน sessionStorage ข้อความจะถูกทำลายเมื่อปิดแท็บ ถ้าเก็บใน localStorage ข้อความจะยังอยู่ เว้นแต่คุณล้างข้อมูลเว็บไซต์หรือปิดหน้าต่างส่วนตัว ถ้าเก็บบนเซิร์ฟเวอร์ ข้อความจะอยู่ตราบที่ผู้ให้บริการยังเก็บไว้</p>
+      <h3>จะสำรองโน้ตจากโน้ตแพดในเบราว์เซอร์ได้อย่างไร</h3>
+      <p>บันทึกโน้ตเป็นไฟล์ พื้นที่จัดเก็บของเบราว์เซอร์อาจถูกล้างได้ทุกเมื่อ ส่วนไฟล์บนดิสก์ของคุณไม่ได้พึ่งพาพื้นที่นั้น</p>
+      <h2 id="sources">แหล่งอ้างอิง</h2>
+      <ul class="sources">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage" rel="noopener">MDN: Window.localStorage</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria" rel="noopener">MDN: โควตาพื้นที่จัดเก็บและเกณฑ์การลบข้อมูล</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker" rel="noopener">MDN: Window.showSaveFilePicker()</a></li>
+        <li><a href="https://support.google.com/chrome/answer/95464" rel="noopener">ความช่วยเหลือของ Google Chrome: การเรียกดูแบบส่วนตัว (โหมดไม่ระบุตัวตน)</a></li>
+        <li><a href="https://developer.chrome.com/docs/devtools/network/reference" rel="noopener">Chrome DevTools: ข้อมูลอ้างอิงฟีเจอร์ Network</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/th/">โน้ตแพด</a>
+      <a href="/markdown-viewer/">โปรแกรมดู Markdown</a>
+      <a href="/th/blog/">บล็อก</a>
+      <a href="/about.html">เกี่ยวกับ</a>
+      <a href="/privacy.html">ความเป็นส่วนตัว</a>
+    </nav>
+  </main>
+</body>
+</html>

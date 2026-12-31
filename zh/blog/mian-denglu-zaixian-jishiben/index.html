@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>免登录在线记事本：你的文字存在哪里？ | Quick Web Notepad</title>
+  <meta name="description" content="免登录在线记事本把文字存在哪里？对比服务器、localStorage、sessionStorage 和本地文件的区别，再亲自检查任意网站。">
+  <link rel="canonical" href="https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/">
+  <link rel="alternate" hreflang="en" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" hreflang="id" href="https://quickwebnotepad.com/id/blog/notepad-online-tanpa-login/">
+  <link rel="alternate" hreflang="de" href="https://quickwebnotepad.com/de/blog/online-notizblock-ohne-anmeldung/">
+  <link rel="alternate" hreflang="es" href="https://quickwebnotepad.com/es/blog/bloc-de-notas-online-sin-registro/">
+  <link rel="alternate" hreflang="fr" href="https://quickwebnotepad.com/fr/blog/bloc-notes-en-ligne-sans-inscription/">
+  <link rel="alternate" hreflang="it" href="https://quickwebnotepad.com/it/blog/blocco-note-online-senza-registrazione/">
+  <link rel="alternate" hreflang="pl" href="https://quickwebnotepad.com/pl/blog/notatnik-online-bez-logowania/">
+  <link rel="alternate" hreflang="pt" href="https://quickwebnotepad.com/pt/blog/bloco-de-notas-online-sem-cadastro/">
+  <link rel="alternate" hreflang="vi" href="https://quickwebnotepad.com/vi/blog/notepad-online-khong-can-dang-nhap/">
+  <link rel="alternate" hreflang="tr" href="https://quickwebnotepad.com/tr/blog/uyeliksiz-online-not-defteri/">
+  <link rel="alternate" hreflang="ru" href="https://quickwebnotepad.com/ru/blog/onlayn-bloknot-bez-registratsii/">
+  <link rel="alternate" hreflang="ar" href="https://quickwebnotepad.com/ar/blog/mufakira-online-bidun-tasjil-dukhul/">
+  <link rel="alternate" hreflang="hi" href="https://quickwebnotepad.com/hi/blog/bina-login-online-notepad/">
+  <link rel="alternate" hreflang="th" href="https://quickwebnotepad.com/th/blog/notepad-online-mai-tong-login/">
+  <link rel="alternate" hreflang="zh" href="https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/">
+  <link rel="alternate" hreflang="ja" href="https://quickwebnotepad.com/ja/blog/online-memocho-login-fuyou/">
+  <link rel="alternate" hreflang="ko" href="https://quickwebnotepad.com/ko/blog/rogeuin-eomneun-ollain-memojang/">
+  <link rel="alternate" hreflang="x-default" href="https://quickwebnotepad.com/blog/online-notepad-no-login/">
+  <link rel="alternate" type="text/plain" title="Markdown" href="https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/post.txt">
+  <meta property="article:published_time" content="2026-12-31">
+  <meta property="article:modified_time" content="2026-12-31">
+  <meta property="og:site_name" content="Quick Web Notepad">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/">
+  <meta property="og:title" content="免登录在线记事本：你的文字存在哪里？ | Quick Web Notepad">
+  <meta property="og:description" content="免登录在线记事本把文字存在哪里？对比服务器、localStorage、sessionStorage 和本地文件的区别，再亲自检查任意网站。">
+  <meta property="og:image" content="https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <script>/* The theme chosen in the notepad, before first paint. */(function(){var t;try{t=JSON.parse(localStorage.getItem('qwn:prefs')||'{}').theme}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})();</script>
+  <script src="/assets/consent.js"></script>
+  <link rel="stylesheet" href="/assets/page.css">
+  <link rel="alternate" type="application/rss+xml" title="Quick Web Notepad blog" href="https://quickwebnotepad.com/zh/blog/feed.xml">
+  <meta name="google-adsense-account" content="ca-pub-6268520629380408">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6268520629380408" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/#post","headline":"免登录在线记事本：你的文字存在哪里？","description":"免登录在线记事本把文字存在哪里？对比服务器、localStorage、sessionStorage 和本地文件的区别，再亲自检查任意网站。","image":["https://quickwebnotepad.com/blog/img/online-notepad-no-login.jpg","https://quickwebnotepad.com/blog/img/og/online-notepad-no-login.jpg"],"datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"zh-Hans","url":"https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/","mainEntityOfPage":"https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/","translationOfWork":{"@id":"https://quickwebnotepad.com/blog/online-notepad-no-login/#post"},"keywords":"免登录在线记事本, 在线记事本安全吗, localStorage 笔记, 私密记事本, sessionStorage 和 localStorage 的区别","author":{"@type":"Organization","name":"OFCode-dev","url":"https://github.com/OFCode-dev"},"publisher":{"@id":"https://quickwebnotepad.com/#publisher"},"isPartOf":{"@type":"Blog","@id":"https://quickwebnotepad.com/zh/blog/#blog","url":"https://quickwebnotepad.com/zh/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quick Web Notepad","item":"https://quickwebnotepad.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://quickwebnotepad.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"免登录在线记事本：你的文字存在哪里？","item":"https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/"}]},{"@type":"FAQPage","@id":"https://quickwebnotepad.com/zh/blog/mian-denglu-zaixian-jishiben/#faq","mainEntity":[{"@type":"Question","name":"免登录的在线记事本安全吗？","acceptedAnswer":{"@type":"Answer","text":"这取决于文字存在哪里。只把文字保存在浏览器里的记事本，不会把它交给别的机器；会上传笔记的记事本，则把笔记存放在运营者的服务器上。打开开发者工具的 Network（网络）面板，输入一段测试短语，看它是否出现在某个请求里，再到 Application（应用）或 Storage（存储）面板查看它保存在哪里。"}},{"@type":"Question","name":"localStorage 会把我的笔记发送到服务器吗？","acceptedAnswer":{"@type":"Answer","text":"保存到 localStorage 的过程发生在浏览器内部，这个操作本身不会发送任何数据。但页面上的脚本仍可能读取笔记并发送出去，所以才需要用 Network 面板检查。"}},{"@type":"Question","name":"localStorage 里的笔记能保存多久？","acceptedAnswer":{"@type":"Answer","text":"它们没有过期时间，会一直保留，直到被某种操作删除。例如清除网站数据、关闭无痕窗口，或者 Safari 的清理：开启跟踪防护时，如果在你最近使用浏览器的七天里，从未点击或轻点过该网站，数据就会被删除。"}},{"@type":"Question","name":"关闭标签页后，我的文字会怎样？","acceptedAnswer":{"@type":"Answer","text":"如果存在 sessionStorage 中，关闭标签页时文字即被销毁。如果存在 localStorage 中，文字会一直保留，除非你清除网站数据或关闭无痕窗口。如果存在服务器上，运营者保存多久，它就保留多久。"}},{"@type":"Question","name":"浏览器记事本里的笔记怎么备份？","acceptedAnswer":{"@type":"Answer","text":"把笔记保存成文件。浏览器存储随时可能被清除，而磁盘上的文件不依赖它。"}}]},{"@type":"Organization","@id":"https://quickwebnotepad.com/#publisher","name":"OFCode-dev","url":"https://github.com/OFCode-dev"}]}
+  </script>
+</head>
+<body>
+  <!-- Generated by _tools/build-blog.mjs from _content/blog/. Do not edit by hand. -->
+  <main>
+    <a class="back" href="/zh/blog/">← 博客</a>
+    <article>
+      <h1>免登录在线记事本：你的文字存在哪里？</h1>
+      <p class="meta">发布于 <time datetime="2026-12-31">2026年12月31日</time> · 阅读约 9 分钟<br>Quick Web Notepad 团队 · 原文: <a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></p>
+      <details class="versions">
+        <summary>其他语言</summary>
+        <ul class="langs">
+          <li><a href="/blog/online-notepad-no-login/" lang="en-US" hreflang="en">English</a></li>
+          <li><a href="/id/blog/notepad-online-tanpa-login/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+          <li><a href="/de/blog/online-notizblock-ohne-anmeldung/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/es/blog/bloc-de-notas-online-sin-registro/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/fr/blog/bloc-notes-en-ligne-sans-inscription/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/it/blog/blocco-note-online-senza-registrazione/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pl/blog/notatnik-online-bez-logowania/" lang="pl" hreflang="pl">Polski</a></li>
+          <li><a href="/pt/blog/bloco-de-notas-online-sem-cadastro/" lang="pt-BR" hreflang="pt">Português</a></li>
+          <li><a href="/vi/blog/notepad-online-khong-can-dang-nhap/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="/tr/blog/uyeliksiz-online-not-defteri/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/ru/blog/onlayn-bloknot-bez-registratsii/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/ar/blog/mufakira-online-bidun-tasjil-dukhul/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/hi/blog/bina-login-online-notepad/" lang="hi" hreflang="hi">हिन्दी</a></li>
+          <li><a href="/th/blog/notepad-online-mai-tong-login/" lang="th" hreflang="th">ภาษาไทย</a></li>
+          <li><a href="/ja/blog/online-memocho-login-fuyou/" lang="ja" hreflang="ja">日本語</a></li>
+          <li><a href="/ko/blog/rogeuin-eomneun-ollain-memojang/" lang="ko" hreflang="ko">한국어</a></li>
+        </ul>
+      </details>
+      <img class="cover" src="/blog/img/online-notepad-no-login.jpg" width="1376" height="768" alt="扁平风格插画：浏览器窗口里放着一页文字，一条虚线箭头向下指向下方的抽屉。" decoding="async" fetchpriority="high">
+<p>免登录的在线记事本通常把文字存在以下四个地方之一：网站的服务器、浏览器的 localStorage、标签页的 sessionStorage，或者你自己磁盘上的文件。存放位置决定了谁能读到这些文字，以及什么情况会让它消失。用浏览器的开发者工具，几分钟就能查出一个网站用的是哪一种。</p>
+<h2 id="文字可能存放在哪里">文字可能存放在哪里</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>刷新后是否保留</th>
+<th>关闭标签页后是否保留</th>
+<th>主要风险</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>网站的服务器</td>
+<td>是</td>
+<td>是，只要运营者还保存着</td>
+<td>文字离开了你的设备</td>
+</tr>
+<tr>
+<td>localStorage</td>
+<td>是</td>
+<td>是</td>
+<td>清除网站数据或关闭无痕（隐私）窗口时被清掉</td>
+</tr>
+<tr>
+<td>sessionStorage</td>
+<td>是</td>
+<td>否</td>
+<td>标签页一关就消失</td>
+</tr>
+<tr>
+<td>磁盘上的文件</td>
+<td>是</td>
+<td>是</td>
+<td>保存了才有，而且只在那台设备上</td>
+</tr>
+</tbody></table>
+</div><p>一个记事本可能同时用到其中几种。有些网站还会使用 IndexedDB（浏览器里一种容量更大的数据库）、Cookie，或者网址本身，也就是把笔记编码进链接里。Chrome 的 <strong>Application</strong>（应用）面板和 Firefox 的 <strong>Storage</strong>（存储）标签页，会把 IndexedDB、Cookie 与 localStorage、sessionStorage 列在一起。</p>
+<h2 id="免登录-不等于-不存服务器">“免登录”不等于“不存服务器”</h2>
+<p>登录控制的是谁能访问笔记。没有登录功能的网站，照样可以把你的文字存在服务器上，再给你一个链接，任何拿到链接的人都能打开这条笔记。</p>
+<p>有一个测试不需要任何工具：输入一条笔记，复制完整网址，然后在无痕窗口或另一个浏览器中打开。</p>
+<ul>
+<li>文字出现了。它存在服务器上，或者就在网址里。如果网址很长，或者带有 <code>#</code> 加一长串字符，笔记很可能编码在链接中。如果网址很短，则说明在服务器上。</li>
+<li>页面是空的。文字可能只存在于第一个浏览器里，也可能存在服务器上并与某个 Cookie 绑定。下文的网络检查可以区分这两种情况。</li>
+</ul>
+<h2 id="localstorage-笔记何时保留-何时被删除">localStorage：笔记何时保留，何时被删除</h2>
+<p>localStorage 是浏览器内部的键值存储。它以字符串形式保存值，没有过期时间。它按源（origin）和协议隔离：同一网站的 <code>http</code> 版本和 <code>https</code> 版本看不到彼此的笔记，其他源也读不到。</p>
+<p>以下情况会删除笔记，或让笔记无法保存下来：</p>
+<ul>
+<li>清除网站数据。在浏览器设置中删除某个网站的数据，或者在开发者工具中删除对应的键，笔记就没了。</li>
+<li>无痕窗口。<a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage">MDN 的 localStorage 参考文档</a>指出，隐私浏览或无痕会话中的 localStorage 数据，会在最后一个无痕标签页关闭时清除。</li>
+<li>容量上限。<a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria">MDN 关于存储配额与清理标准的页面</a>指出，浏览器为每个源最多可存储 5 MiB 的本地存储数据。</li>
+<li>Safari 的七天规则。同一页面指出，在开启跨站跟踪防护的情况下，如果在你最近使用浏览器的七天里，从未点击或轻点过某个网站，Safari 会删除该网站由脚本创建的数据。</li>
+</ul>
+<p>由此带来两个隐私问题。页面上的任何脚本都能读取 localStorage，所以记事本有可能把你的笔记发到别处。另外，任何能使用你未锁定浏览器的人，都能在开发者工具里看到这些值。</p>
+<h2 id="sessionstorage-与文件-一个短暂-一个持久">sessionStorage 与文件：一个短暂，一个持久</h2>
+<h3 id="sessionstorage-只属于一个标签页-关闭即消失">sessionStorage：只属于一个标签页，关闭即消失</h3>
+<p>sessionStorage 属于单个标签页。刷新或恢复页面后数据仍在，但关闭标签页就会销毁；在同一网站打开第二个标签页，它会有自己独立的一份。如果一个记事本在你关闭标签页后丢了文字，原因很可能就是 sessionStorage。</p>
+<h3 id="文件-唯一由你掌控的副本">文件：唯一由你掌控的副本</h3>
+<p>文件不依赖浏览器存储，也不依赖别人的服务器，而且可以备份。</p>
+<p>有些浏览器允许网页通过 File System API 保存到你选定的文件。<a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker">MDN 的 showSaveFilePicker 页面</a>指出，该方法会弹出一个选择器，让用户选择已有文件，或为新文件输入名称。它只能在 HTTPS 下使用，需要由按钮点击之类的用户操作触发，而且一些使用最广泛的浏览器并不支持。遇到不支持的浏览器，网页可以改为提供下载，这样每次保存都会生成一份新副本。</p>
+<h2 id="如何亲自检查一个网站">如何亲自检查一个网站</h2>
+<p>用一段随便编的测试短语，不要用真实笔记。</p>
+<ol>
+<li>打开记事本页面，再打开开发者工具。在 Chrome 中按 F12 或 Ctrl+Shift+I（Mac 上为 Fn+F12 或 ⌘⌥I）。在 Firefox 中按 F12 或 Ctrl+Shift+I（Mac 上为 ⌘⌥I），也可以选择“菜单（☰） &gt; 更多工具 &gt; Web 开发者工具”。在 Safari 中，先到“设置”的“高级”里开启“显示网页开发者功能”，然后选择“开发 &gt; 显示网页检查器”。</li>
+<li>点击 <strong>Network</strong>（网络）标签页。开发者工具只记录它打开期间的请求，所以现在刷新一次页面。在 Chrome 中，可以用 <strong>Fetch/XHR</strong> 过滤掉图片和脚本，但在断定“什么都没发送”之前，要切换到 <strong>All</strong>（全部）。</li>
+<li>在笔记里输入一个独特的短语，例如 <code>zebra-4821-test</code>，然后等几秒。</li>
+<li>在请求中查找这个短语。如果匹配到了，说明网站把你的文字发了出去。<ul>
+<li>Chrome：在 Network 面板中按 Ctrl+F（Mac 上为 ⌘F）。这会打开 Search（搜索）标签页，它可以搜索请求标头、载荷和响应（<a href="https://developer.chrome.com/docs/devtools/network/reference">Chrome DevTools 网络功能参考</a>）。要在刷新页面之前搜索，或者勾选 <strong>Preserve log</strong>（保留日志），让请求在页面重新加载后依然保留。</li>
+<li>Firefox 和 Safari：一边输入一边观察请求列表，然后逐个选中新出现的请求。在 Firefox 中，查看详情窗格里的 <strong>Request</strong>（请求）和 <strong>Response</strong>（响应）标签页。在 Safari 中，到详情边栏里查看请求和响应。</li>
+</ul>
+</li>
+<li>打开 Chrome 的 <strong>Application</strong>（应用）面板，或者 Firefox、Safari 的 <strong>Storage</strong>（存储）标签页。在 Chrome 中，展开 <strong>Storage</strong>（存储空间）下的 <strong>Local Storage</strong>（本地存储空间）、<strong>Session Storage</strong>（会话存储空间）、<strong>IndexedDB</strong> 和 <strong>Cookies</strong>，分别选中该网站的地址，在 <strong>Value</strong>（值）列中查找你的短语。查看 IndexedDB 时，先打开一个数据库，再打开对象存储区（object store）。网站可能先把文字编码再保存，所以只要某个条目随着你的输入不断变大，即使读不懂内容，也应视为匹配。</li>
+<li>点击浏览器的刷新按钮。如果短语还在笔记里，说明网站把它存在了刷新后仍然保留的地方。如果笔记空了，说明网站没有保存它。</li>
+<li>关闭标签页，然后在新标签页中用同一网址重新打开网站。如果笔记回来了，说明它存在比标签页更持久的地方：localStorage、IndexedDB、Cookie、服务器或网址，具体是哪一种，看第 5 步的结果。要区分“服务器或网址”与“浏览器存储”，就重做前面的网址测试：在无痕窗口或另一个浏览器中打开复制的网址。能看到文字，说明它在服务器上或网址里。如果笔记在刷新后还在、现在却没了，那它原来存在 sessionStorage 中。</li>
+</ol>
+<p>广告和统计分析类请求可以忽略，除非其中包含你的短语。</p>
+<p>要确认笔记确实存在 localStorage 中，可以在 Local Storage 视图里点击 <strong>Clear all</strong>（全部清除），然后刷新页面。这一步只能用测试文字来做，因为它会删除该网站的数据。另外，也要看看网站的隐私页面，了解它收集什么，以及文字是否会上传。</p>
+<h2 id="无痕窗口不会改变网站处理文字的方式">无痕窗口不会改变网站处理文字的方式</h2>
+<p>无痕窗口通常会在会话结束时清除浏览器存储，但它并不能阻止网站接收你输入的内容。<a href="https://support.google.com/chrome/answer/95464">Chrome 的无痕模式帮助页面</a>指出，你访问的网站，以及管理你所用网络的组织（例如学校、雇主或网络服务提供商），可能都能看到你的活动。</p>
+<p>想要一个私密的记事本，需要满足这三点：</p>
+<ul>
+<li>文字留在你的设备上，这一点可以用网络检查来确认。</li>
+<li>没有别人使用你的浏览器个人资料。</li>
+<li>数据什么时候删除，由你决定。</li>
+</ul>
+<h2 id="quick-web-notepad-如何存储你的文字">Quick Web Notepad 如何存储你的文字</h2>
+<p>Quick Web Notepad 没有账号，也没有后端。它在浏览器中处理文字，不会上传，所以你可以对它做上面的网络检查。网站会展示 Google AdSense 广告，因此请求列表里会出现广告请求。</p>
+<p>存储分为两层：</p>
+<ul>
+<li>当前打开的笔记。每个标签页的文字保存在 sessionStorage 中，刷新后仍在。新标签页是空白的。</li>
+<li>最近的笔记。已关闭标签页的笔记会存入当前浏览器的 localStorage。最多保留 30 条，超过一百万个字符的笔记不保留。你可以在 <strong>最近</strong> 菜单中重新打开或删除它们，也可以关闭最近笔记的保留功能。</li>
+</ul>
+<p>想要一份持久的副本，就按 Ctrl+S（Mac 上为 ⌘S）保存成文件。在 Chrome、Edge 和其他基于 Chromium 的桌面浏览器中，浏览器征得你的许可后，“保存”会直接写回打开的文件。在 Firefox 和 Safari 中，“保存”会下载一份副本。</p>
+<p>笔记不会在设备之间同步，没有云端备份，每个标签页只放一个文档。清除本网站的数据会删掉“最近”里的笔记，所以需要的内容请保存成文件。<a href="/about.html">关于页面</a>列出了存储细节，你也可以阅读<a href="/privacy.html">隐私页面</a>。</p>
+      <aside class="try">
+        <p>打开一个无需账号、没有后端的记事本，你的文字就留在自己的浏览器里。</p>
+        <p><a class="cta" href="/">打开记事本</a></p>
+      </aside>
+      <h2 id="faq">常见问题</h2>
+      <h3>免登录的在线记事本安全吗？</h3>
+      <p>这取决于文字存在哪里。只把文字保存在浏览器里的记事本，不会把它交给别的机器；会上传笔记的记事本，则把笔记存放在运营者的服务器上。打开开发者工具的 Network（网络）面板，输入一段测试短语，看它是否出现在某个请求里，再到 Application（应用）或 Storage（存储）面板查看它保存在哪里。</p>
+      <h3>localStorage 会把我的笔记发送到服务器吗？</h3>
+      <p>保存到 localStorage 的过程发生在浏览器内部，这个操作本身不会发送任何数据。但页面上的脚本仍可能读取笔记并发送出去，所以才需要用 Network 面板检查。</p>
+      <h3>localStorage 里的笔记能保存多久？</h3>
+      <p>它们没有过期时间，会一直保留，直到被某种操作删除。例如清除网站数据、关闭无痕窗口，或者 Safari 的清理：开启跟踪防护时，如果在你最近使用浏览器的七天里，从未点击或轻点过该网站，数据就会被删除。</p>
+      <h3>关闭标签页后，我的文字会怎样？</h3>
+      <p>如果存在 sessionStorage 中，关闭标签页时文字即被销毁。如果存在 localStorage 中，文字会一直保留，除非你清除网站数据或关闭无痕窗口。如果存在服务器上，运营者保存多久，它就保留多久。</p>
+      <h3>浏览器记事本里的笔记怎么备份？</h3>
+      <p>把笔记保存成文件。浏览器存储随时可能被清除，而磁盘上的文件不依赖它。</p>
+      <h2 id="sources">参考来源</h2>
+      <ul class="sources">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage" rel="noopener">MDN：Window.localStorage</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria" rel="noopener">MDN：存储配额与清理标准</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/showSaveFilePicker" rel="noopener">MDN：Window.showSaveFilePicker()</a></li>
+        <li><a href="https://support.google.com/chrome/answer/95464" rel="noopener">Google Chrome 帮助：以无痕模式私密浏览</a></li>
+        <li><a href="https://developer.chrome.com/docs/devtools/network/reference" rel="noopener">Chrome DevTools：网络功能参考</a></li>
+      </ul>
+    </article>
+    <nav>
+      <a href="/zh/">记事本</a>
+      <a href="/markdown-viewer/">Markdown 查看器</a>
+      <a href="/zh/blog/">博客</a>
+      <a href="/about.html">关于</a>
+      <a href="/privacy.html">隐私</a>
+    </nav>
+  </main>
+</body>
+</html>

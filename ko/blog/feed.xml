@@ -7,6 +7,13 @@
   <language>ko</language>
   <atom:link href="https://quickwebnotepad.com/ko/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>로그인 없는 온라인 메모장, 글은 어디에 저장될까</title>
+    <link>https://quickwebnotepad.com/ko/blog/rogeuin-eomneun-ollain-memojang/</link>
+    <guid>https://quickwebnotepad.com/ko/blog/rogeuin-eomneun-ollain-memojang/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+    <description>로그인 없는 온라인 메모장은 글을 어디에 저장할까요? 서버, localStorage, sessionStorage, 파일을 비교하고 어느 사이트든 직접 확인하세요.</description>
+  </item>
+  <item>
     <title>온라인 텍스트 편집기·메모장: 선택 전 비교할 점</title>
     <link>https://quickwebnotepad.com/ko/blog/onrain-tekseuteu-pyeonjipgi/</link>
     <guid>https://quickwebnotepad.com/ko/blog/onrain-tekseuteu-pyeonjipgi/</guid>
