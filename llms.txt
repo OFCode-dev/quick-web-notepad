@@ -30,6 +30,7 @@
 
 ## Blog posts as plain Markdown
 Each post has a Markdown copy at `post.txt` in its folder.
+- [Bloco de Notas do Windows x online: diferenças e usos](https://quickwebnotepad.com/pt/blog/bloco-de-notas-windows-ou-online/post.txt): Compare o Bloco de Notas do Windows com um bloco de notas no navegador, veja quando usar cada um e abra os mesmos arquivos .txt nos dois.
 - [Online text editor: what to compare before you choose](https://quickwebnotepad.com/blog/online-text-editor/post.txt): Compare online text editors for plain text, Markdown, and code: accounts, privacy, offline use, and how they open and save your files.
 - [Online notepad: how to use it with no sign-up and offline](https://quickwebnotepad.com/blog/online-notepad/post.txt): How to use a free online notepad with no sign-up: where your text is saved, how to open and save .txt files, and how to use it offline and on your phone.
 - [Online Notepad No Login: Where Your Text Is Stored](https://quickwebnotepad.com/blog/online-notepad-no-login/post.txt): Where does a no-login online notepad keep your text? Compare server, localStorage, sessionStorage and files, then check any site yourself.

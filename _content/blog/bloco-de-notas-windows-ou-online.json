@@ -1,0 +1,67 @@
+{
+  "slug": "bloco-de-notas-windows-ou-online",
+  "lang": "pt",
+  "title": "Bloco de Notas do Windows x online: diferenças e usos",
+  "description": "Compare o Bloco de Notas do Windows com um bloco de notas no navegador, veja quando usar cada um e abra os mesmos arquivos .txt nos dois.",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "keywords": [
+    "bloco de notas",
+    "bloco de notas do windows",
+    "bloco de notas online",
+    "notepad",
+    "abrir arquivo txt no navegador"
+  ],
+  "image": {
+    "file": "bloco-de-notas-windows-ou-online.jpg",
+    "alt": "Ilustração de um monitor e um notebook lado a lado, cada um com uma folha de papel em branco, ligados por uma seta curva.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Use o Bloco de Notas do Windows para o trabalho diário com arquivos .txt no PC: ele grava direto no arquivo e, nas versões recentes, retoma as abas ao reabrir. Use um bloco de notas no navegador quando estiver em outra máquina, sem permissão para instalar programas, ou quando quiser ler Markdown e código formatados. Os dois abrem o mesmo .txt, mas no navegador o **Salvar** só atualiza o arquivo aberto em navegadores Chromium para computador.\n\n## O que muda entre os dois\n\nO Bloco de Notas do Windows 11 muda com as atualizações do app, então os recursos variam conforme a versão. Em versão recente, ele e o Quick Web Notepad, um bloco de notas gratuito que roda no navegador, ficam assim:\n\n| | Bloco de Notas do Windows 11 | Bloco de notas no navegador (Quick Web Notepad) |\n|---|---|---|\n| Onde roda | Aplicativo do Windows | Navegador; também pode ser instalado como app no Chrome e no Edge |\n| Abas | Várias abas na mesma janela | Um documento por aba do navegador |\n| Texto não salvo | Restaura abas e conteúdo não salvo ao reabrir, a menos que você desligue o recurso | O texto sobrevive a um recarregamento; notas de abas fechadas ficam em Recentes (até 30) |\n| Salvar no arquivo aberto | Sim | Depende do navegador |\n| Markdown | Formatação no próprio editor (negrito, itálico, links, listas, títulos), que pode ser desativada | Prévia formatada somente leitura (Alt+M, ou ⌥M no Mac) |\n| Ortografia | Sublinha palavras erradas | Sem corretor próprio; o do navegador pode funcionar |\n| Sem internet | App local | Funciona offline depois da primeira visita |\n\nO app do Windows reabre sua sessão sozinho. No navegador, o texto fica no armazenamento daquele navegador; para guardar uma nota de forma definitiva, salve-a em arquivo.\n\n## Quando usar o Bloco de Notas do Windows\n\nPrefira o app do Windows nestes casos:\n\n- Arquivos que você abre todo dia: o .txt abre com dois cliques no app definido como padrão para esse tipo, e **Salvar** atualiza o próprio arquivo.\n- Várias abas com retomada automática: ao reabrir, o app restaura as abas que estavam abertas e o conteúdo não salvo. Isso não altera seus arquivos: ao fechar uma aba, você ainda escolhe entre salvar e descartar. Para começar sempre do zero, desligue o recurso nas configurações do app. A Microsoft descreve o recurso no [post sobre salvamento de sessão no Bloco de Notas (blog do Windows Insider, em inglês)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/).\n- Markdown com formatação enquanto você digita: em versões recentes, o app tem uma barra de formatação para negrito, itálico, links, listas e títulos. Versões mais novas também aceitam tachado e listas aninhadas, que podem faltar na sua. Pelo menu **Exibir**, ou pelo botão na barra de status, você alterna entre a visão formatada e a sintaxe Markdown. Para voltar ao texto simples, remova a formatação pela barra de formatação ou pelo menu **Editar**. Se preferir não usar o recurso, desative-o nas configurações do app. Os detalhes estão no [post sobre formatação de texto no Bloco de Notas (blog do Windows Insider, em inglês)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/).\n\n## Quando usar o bloco de notas no navegador\n\nO [bloco de notas online](/pt/) é gratuito, não pede conta e processa o texto no próprio navegador, sem enviá-lo. Ele serve melhor nestes casos:\n\n- Computador em que você não pode instalar programas, ou que não roda Windows: basta abrir a página no navegador.\n- Ler Markdown e código: a Visualização Markdown (Alt+M, ou ⌥M no Mac) mostra tabelas, listas de tarefas e blocos de código formatados. A Visualização Sintaxe (Ctrl+Shift+H, ou ⌘⇧H no Mac) destaca JavaScript, Python, HTML, CSS, JSON, SQL, shell, C e Markdown. As duas são somente leitura. Se você só quer ler um arquivo .md, o [visualizador de Markdown](/markdown-viewer/) mostra o texto formatado assim que você abre ou solta o arquivo, ou cola o conteúdo em uma nota vazia.\n- Evitar edição acidental: o modo de bloqueio (Ctrl+Shift+L, ou ⌘⇧L no Mac) impede digitar, colar, substituir e limpar.\n\nEle também tem limites. Não sincroniza entre dispositivos, não faz backup na nuvem, não compartilha por link, abre um documento por aba e não exporta para PDF ou Word. O site tem código aberto (licença MIT) e mostra anúncios do Google AdSense, inclusive uma faixa fina abaixo do editor. A [página Sobre](/pt/sobre.html) lista recursos, armazenamento e atalhos.\n\n## Como abrir o mesmo arquivo .txt nos dois\n\n### No Bloco de Notas do Windows\n\n1. Abra o menu **Iniciar**, digite **Bloco de Notas** e selecione o app.\n2. Clique em **Arquivo** e depois em **Abrir**.\n3. Escolha o arquivo .txt e clique em **Abrir**.\n\nVocê também pode dar dois cliques no arquivo. Para escolher qual app abre o .txt desse jeito, vá em **Configurações** > **Aplicativos** > **Aplicativos padrão**, digite .txt na busca, selecione o resultado e escolha o app. O caminho está na página [como alterar aplicativos padrão no Windows (Suporte da Microsoft, em inglês)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows).\n\n### No navegador\n\n1. Acesse o [bloco de notas online](/pt/).\n2. Pressione Ctrl+O (⌘O no Mac) e escolha o arquivo. Também dá para arrastar o arquivo para qualquer parte da página.\n3. Edite o texto.\n4. Pressione Ctrl+S (⌘S no Mac) para salvar.\n\nNo Chrome, no Edge e em outros navegadores Chromium para computador, o navegador pede permissão antes de gravar no arquivo aberto. Depois que você autoriza, **Salvar** grava de volta nele. No Firefox e no Safari, **Salvar** baixa uma cópia, e o arquivo original continua como estava.\n\n### Pelo menu \"Abrir com\"\n\nSe você instalar o Quick Web Notepad como app no Chrome ou no Edge para computador (a opção de instalar aparece na barra de endereço ou no menu do navegador), ele pode abrir arquivos .txt, .log, .md, .markdown, .csv e .json pelo menu \"Abrir com\" do sistema.\n\n### Cuidados com o arquivo compartilhado\n\nEvite editar o mesmo arquivo nos dois programas ao mesmo tempo. Feche-o em um antes de abrir no outro, para que um salvamento não sobrescreva o do outro.\n\nSe os acentos aparecerem trocados por símbolos ao abrir o arquivo em qualquer um dos dois, não salve. O arquivo só muda quando você salva, e salvar gravaria nele o texto como aparece na tela, com os símbolos errados. Feche sem salvar e, se quiser testar outra abordagem, faça antes uma cópia do arquivo.",
+  "faq": [
+    {
+      "q": "O bloco de notas online abre arquivos .txt do Windows?",
+      "a": "Sim. Pressione Ctrl+O (⌘O no Mac) e escolha o arquivo, ou solte-o em qualquer parte da página."
+    },
+    {
+      "q": "O bloco de notas online funciona sem internet?",
+      "a": "Só a primeira visita exige conexão. Nela o navegador guarda o que a página precisa, e nas visitas seguintes ela abre mesmo sem rede."
+    },
+    {
+      "q": "O Bloco de Notas do Windows salva sozinho o que eu digito?",
+      "a": "Não no arquivo. O app guarda a sessão, com as abas e o texto não salvo, para você retomar depois, mas o .txt só muda quando você salva."
+    },
+    {
+      "q": "Dá para salvar no mesmo arquivo pelo navegador?",
+      "a": "Depende do navegador. No Chrome ou no Edge para computador, você autoriza o acesso e o Salvar sobrescreve o arquivo escolhido. No Firefox ou no Safari, o resultado é um novo download, e você fica com o original e a cópia."
+    },
+    {
+      "q": "As notas do bloco de notas online ficam na nuvem?",
+      "a": "Não, porque não há conta nem sincronização. A nota fica no navegador em que você a escreveu, e outro navegador ou outro computador não a enxerga; salve em arquivo o que for importante."
+    }
+  ],
+  "cta": {
+    "lead": "Para abrir um arquivo .txt agora, sem instalar nada, use o bloco de notas direto no navegador.",
+    "text": "Abrir o bloco de notas online",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/"
+    },
+    {
+      "title": "Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, 21/01/2026)",
+      "url": "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Change default apps in Windows (Microsoft Support)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    }
+  ]
+}
