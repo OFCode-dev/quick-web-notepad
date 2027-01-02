@@ -1,0 +1,99 @@
+# Notepad Windows và Notepad online: khác gì, khi nào nên dùng
+
+> So sánh Notepad trên Windows với Notepad online chạy trong trình duyệt, xem khi nào nên dùng công cụ nào và cách mở cùng một tệp .txt trên cả hai.
+
+Đội ngũ Quick Web Notepad · 2027-01-02 · https://quickwebnotepad.com/vi/blog/notepad-windows-va-notepad-online/
+
+Hãy dùng Notepad trên Windows cho công việc hằng ngày với tệp .txt trên máy tính: ứng dụng ghi thẳng vào tệp và, ở các phiên bản gần đây, còn khôi phục các tab khi bạn mở lại. Dùng Notepad online trên trình duyệt khi bạn đang ngồi ở máy khác, không có quyền cài đặt phần mềm, hoặc muốn đọc Markdown và mã đã được định dạng. Cả hai đều mở được cùng một tệp .txt, nhưng với Notepad online, **Lưu** chỉ cập nhật tệp đang mở khi bạn dùng trình duyệt Chromium trên máy tính.
+
+## Hai công cụ khác nhau ở điểm nào
+
+Notepad trên Windows 11 thay đổi theo các bản cập nhật ứng dụng, nên tính năng có thể khác nhau tùy phiên bản. Dưới đây là so sánh giữa ứng dụng này ở phiên bản gần đây và Quick Web Notepad, một notepad miễn phí chạy trên trình duyệt:
+
+| | Notepad trên Windows 11 | Notepad online (Quick Web Notepad) |
+|---|---|---|
+| Nơi chạy | Ứng dụng Windows | Trình duyệt; cũng có thể cài đặt làm ứng dụng trên Chrome và Edge |
+| Tab | Nhiều tab trong cùng một cửa sổ | Mỗi tab trình duyệt một tài liệu |
+| Văn bản chưa lưu | Khôi phục tab và nội dung chưa lưu khi mở lại, trừ khi bạn tắt tính năng này | Văn bản vẫn còn sau khi tải lại trang; ghi chú của các tab đã đóng nằm trong **Gần đây** (tối đa 30) |
+| Lưu vào tệp đang mở | Có | Tùy trình duyệt |
+| Markdown | Định dạng ngay trong trình soạn thảo (in đậm, in nghiêng, liên kết, danh sách, tiêu đề), có thể tắt | Bản xem trước đã định dạng, chỉ đọc (Alt+M, hoặc ⌥M trên Mac) |
+| Chính tả | Gạch chân từ viết sai | Không có trình kiểm tra chính tả riêng; trình kiểm tra của trình duyệt có thể hoạt động |
+| Không có mạng | Ứng dụng chạy trên máy | Dùng ngoại tuyến được sau lần truy cập đầu tiên |
+
+Ứng dụng trên Windows tự mở lại phiên làm việc của bạn. Trên trình duyệt, văn bản nằm trong bộ nhớ lưu trữ của chính trình duyệt đó; muốn giữ một ghi chú lâu dài, hãy lưu nó thành tệp.
+
+## Khi nào nên dùng Notepad trên Windows
+
+Nên chọn ứng dụng Windows trong các trường hợp sau:
+
+- Tệp bạn mở hằng ngày: chỉ cần nhấp đúp là tệp .txt mở bằng ứng dụng được đặt làm mặc định cho loại tệp này, và **Lưu** sẽ cập nhật chính tệp đó.
+- Nhiều tab và tự động khôi phục: khi mở lại, ứng dụng khôi phục các tab đang mở cùng nội dung chưa lưu. Việc này không làm thay đổi tệp của bạn: khi đóng một tab, bạn vẫn được chọn lưu hay bỏ. Nếu muốn lần nào cũng bắt đầu từ đầu, hãy tắt tính năng này trong phần cài đặt của ứng dụng. Microsoft mô tả tính năng này trong [bài viết về lưu phiên làm việc trong Notepad (Windows Insider Blog, tiếng Anh)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/).
+- Định dạng Markdown ngay khi gõ: ở các phiên bản gần đây, ứng dụng có thanh công cụ định dạng cho in đậm, in nghiêng, liên kết, danh sách và tiêu đề. Các phiên bản mới hơn còn hỗ trợ gạch ngang chữ và danh sách lồng nhau, có thể bản của bạn chưa có. Qua menu **Xem** (View) hoặc nút trên thanh trạng thái, bạn chuyển qua lại giữa chế độ xem đã định dạng và cú pháp Markdown. Để trở về văn bản thuần túy, hãy xóa định dạng bằng thanh công cụ định dạng hoặc menu **Chỉnh sửa** (Edit). Nếu không muốn dùng tính năng này, hãy tắt nó trong phần cài đặt của ứng dụng. Chi tiết có trong [bài viết về định dạng văn bản trong Notepad (Windows Insider Blog, tiếng Anh)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/).
+
+## Khi nào nên dùng Notepad online
+
+[Notepad online](https://quickwebnotepad.com/vi/) này miễn phí, không yêu cầu tài khoản và xử lý văn bản ngay trong trình duyệt, không gửi văn bản đi đâu. Công cụ này phù hợp hơn trong các trường hợp sau:
+
+- Máy tính không cho bạn cài đặt phần mềm, hoặc không chạy Windows: chỉ cần mở trang trên trình duyệt.
+- Đọc Markdown và mã: chế độ xem **Markdown** (Alt+M, hoặc ⌥M trên Mac) hiển thị bảng, danh sách công việc và khối mã đã được định dạng. Chế độ xem **Cú pháp** (Ctrl+Shift+H, hoặc ⌘⇧H trên Mac) tô sáng JavaScript, Python, HTML, CSS, JSON, SQL, shell, C và Markdown. Cả hai đều chỉ để đọc. Nếu bạn chỉ muốn đọc một tệp .md, [trình xem Markdown](https://quickwebnotepad.com/markdown-viewer/) sẽ hiển thị văn bản đã định dạng ngay khi bạn mở hoặc thả tệp vào, hay dán nội dung vào một ghi chú trống.
+- Tránh sửa nhầm: chế độ **Khóa** (Ctrl+Shift+L, hoặc ⌘⇧L trên Mac) chặn việc gõ, dán, thay thế và xóa.
+
+Công cụ này cũng có giới hạn. Nó không đồng bộ giữa các thiết bị, không sao lưu lên đám mây, không chia sẻ bằng liên kết, mỗi tab chỉ mở một tài liệu và không xuất ra PDF hay Word. Trang web là mã nguồn mở (giấy phép MIT) và có hiển thị quảng cáo Google AdSense, trong đó có một dải mỏng bên dưới trình soạn thảo. [Trang Giới thiệu](https://quickwebnotepad.com/about.html) liệt kê các tính năng, cách lưu trữ và phím tắt.
+
+## Cách mở cùng một tệp .txt trên cả hai
+
+### Trên Notepad của Windows
+
+1. Hãy mở menu **Bắt đầu**, nhập **Notepad** rồi chọn ứng dụng.
+2. Nhấp vào **Tệp**, sau đó nhấp vào **Mở**.
+3. Chọn tệp .txt rồi nhấp vào **Mở**.
+
+Bạn cũng có thể nhấp đúp vào tệp. Để chọn ứng dụng mở tệp .txt theo cách này, hãy vào **Cài đặt** > **Ứng dụng** > **Ứng dụng mặc định**, nhập .txt vào ô tìm kiếm, chọn kết quả rồi chọn ứng dụng. Đường dẫn này được nêu trong trang [cách thay đổi ứng dụng mặc định trong Windows (Hỗ trợ của Microsoft, tiếng Anh)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows).
+
+### Trên trình duyệt
+
+1. Truy cập [Notepad online](https://quickwebnotepad.com/vi/).
+2. Nhấn Ctrl+O (⌘O trên Mac) và chọn tệp. Bạn cũng có thể kéo tệp rồi thả vào bất kỳ chỗ nào trên trang.
+3. Chỉnh sửa văn bản.
+4. Nhấn Ctrl+S (⌘S trên Mac) để lưu.
+
+Trên Chrome, Edge và các trình duyệt Chromium khác cho máy tính, trình duyệt sẽ xin phép trước khi ghi vào tệp đang mở. Sau khi bạn cho phép, **Lưu** sẽ ghi thẳng vào tệp đó. Trên Firefox và Safari, **Lưu** tải xuống một bản sao, còn tệp gốc vẫn như cũ.
+
+### Qua menu "Mở bằng"
+
+Nếu bạn cài đặt Quick Web Notepad làm ứng dụng trên Chrome hoặc Edge cho máy tính (tùy chọn cài đặt nằm ở thanh địa chỉ hoặc trong menu của trình duyệt), ứng dụng này có thể mở các tệp .txt, .log, .md, .markdown, .csv và .json từ menu **Mở bằng** của hệ thống.
+
+### Lưu ý khi dùng chung một tệp
+
+Tránh chỉnh sửa cùng một tệp ở cả hai chương trình cùng lúc. Hãy đóng tệp ở chương trình này trước khi mở ở chương trình kia, để lần lưu của bên này không ghi đè lên nội dung bên kia đã lưu.
+
+Nếu mở tệp ở một trong hai nơi mà chữ có dấu bị biến thành ký hiệu lạ, đừng lưu. Tệp chỉ thay đổi khi bạn lưu, và nếu lưu, văn bản sẽ được ghi vào tệp đúng như đang hiển thị trên màn hình, kèm cả các ký hiệu sai. Hãy đóng mà không lưu, và nếu muốn thử cách khác, hãy tạo một bản sao của tệp trước.
+
+## Câu hỏi thường gặp
+
+### Notepad online có mở được tệp .txt của Windows không?
+
+Có. Nhấn Ctrl+O (⌘O trên Mac) và chọn tệp, hoặc thả tệp vào bất kỳ chỗ nào trên trang.
+
+### Notepad online có dùng được khi không có mạng không?
+
+Chỉ lần truy cập đầu tiên cần kết nối. Trong lần đó, trình duyệt lưu lại những gì trang cần, và ở các lần truy cập sau, trang mở được ngay cả khi không có mạng.
+
+### Notepad trên Windows có tự lưu những gì tôi gõ không?
+
+Không lưu vào tệp. Ứng dụng giữ lại phiên làm việc, gồm các tab và văn bản chưa lưu, để bạn tiếp tục sau, nhưng tệp .txt chỉ thay đổi khi bạn lưu.
+
+### Có thể lưu vào chính tệp đang mở từ trình duyệt không?
+
+Tùy trình duyệt. Trên Chrome hoặc Edge cho máy tính, bạn cấp quyền truy cập và lệnh Lưu sẽ ghi đè lên tệp đã chọn. Trên Firefox hoặc Safari, kết quả là một tệp mới được tải xuống, và bạn sẽ có cả bản gốc lẫn bản sao.
+
+### Ghi chú trong Notepad online có được lưu trên đám mây không?
+
+Không, vì không có tài khoản cũng không có đồng bộ. Ghi chú nằm trong trình duyệt mà bạn đã dùng để viết, trình duyệt khác hoặc máy tính khác không thấy được; hãy lưu những gì quan trọng thành tệp.
+
+## Nguồn
+
+- [New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/)
+- [Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/)
+- [Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, 21/01/2026)](https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/)
+- [Change default apps in Windows (Microsoft Support)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows)

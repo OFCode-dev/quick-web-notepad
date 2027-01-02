@@ -1,0 +1,68 @@
+{
+  "slug": "windows-editor-oder-notepad-online",
+  "lang": "de",
+  "group": "bloco-de-notas-windows-ou-online",
+  "title": "Windows-Editor oder Notepad online? Unterschiede und Einsatzbereiche",
+  "description": "Windows-Editor oder Notepad online im Browser? Wann sich was eignet und wie Sie dieselben .txt-Dateien in beiden öffnen.",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "keywords": [
+    "windows editor",
+    "notepad online",
+    "editor online",
+    "notepad",
+    "txt datei im browser öffnen"
+  ],
+  "image": {
+    "file": "bloco-de-notas-windows-ou-online.jpg",
+    "alt": "Illustration eines Monitors und eines Notebooks nebeneinander, jeweils mit einem leeren Blatt Papier, verbunden durch einen geschwungenen Pfeil.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Nutzen Sie den Windows-Editor (Notepad) für die tägliche Arbeit mit .txt-Dateien am PC: Er speichert direkt in die Datei und stellt in neueren Versionen beim erneuten Öffnen Ihre Tabs wieder her. Nutzen Sie ein Online-Notepad im Browser, wenn Sie an einem anderen Rechner sitzen, keine Programme installieren dürfen oder Markdown und Code formatiert lesen möchten. Beide öffnen dieselbe .txt-Datei, im Browser aktualisiert **Speichern** die geöffnete Datei aber nur in Chromium-Browsern für den Computer.\n\n## Die Unterschiede im Überblick\n\nDer Editor von Windows 11 ändert sich mit den App-Updates, daher hängen die Funktionen von der Version ab. Eine aktuelle Version und Quick Web Notepad, ein kostenloser Editor, der im Browser läuft, unterscheiden sich so:\n\n| | Windows-Editor (Windows 11) | Editor im Browser (Quick Web Notepad) |\n|---|---|---|\n| Ausführung | Windows-App | Browser; in Chrome und Edge auch als App installierbar |\n| Tabs | Mehrere Tabs im selben Fenster | Ein Dokument pro Browsertab |\n| Nicht gespeicherter Text | Stellt beim erneuten Öffnen Tabs und nicht gespeicherte Inhalte wieder her, sofern Sie die Funktion nicht deaktivieren | Der Text übersteht ein Neuladen; Notizen aus geschlossenen Tabs bleiben unter „Zuletzt“ (bis zu 30) |\n| In die geöffnete Datei speichern | Ja | Je nach Browser |\n| Markdown | Formatierung direkt im Editor (fett, kursiv, Links, Listen, Überschriften), abschaltbar | Formatierte Vorschau, nur zum Lesen (Alt+M, am Mac ⌥M) |\n| Rechtschreibung | Unterstreicht falsch geschriebene Wörter | Keine eigene Rechtschreibprüfung; die des Browsers funktioniert möglicherweise |\n| Ohne Internet | Lokale App | Funktioniert nach dem ersten Besuch offline |\n\nDie Windows-App öffnet Ihre Sitzung von selbst wieder. Im Browser liegt der Text im Speicher genau dieses Browsers. Wenn Sie eine Notiz dauerhaft aufbewahren möchten, speichern Sie sie als Datei.\n\n## Wann sich der Windows-Editor eignet\n\nIn diesen Fällen ist die Windows-App die bessere Wahl:\n\n- Dateien, die Sie täglich öffnen: Die .txt-Datei öffnet sich per Doppelklick in der App, die als Standard für diesen Dateityp festgelegt ist, und **Speichern** aktualisiert die Datei selbst.\n- Mehrere Tabs mit automatischer Wiederherstellung: Beim erneuten Öffnen stellt die App die zuvor geöffneten Tabs und die nicht gespeicherten Inhalte wieder her. Ihre Dateien ändert das nicht: Beim Schließen eines Tabs entscheiden Sie weiterhin, ob Sie speichern oder verwerfen. Wenn Sie immer neu beginnen möchten, deaktivieren Sie die Funktion in den Einstellungen der App. Microsoft beschreibt die Funktion im [Beitrag zum Speichern der Sitzung im Editor (Windows Insider Blog, auf Englisch)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/).\n- Markdown mit Formatierung schon beim Tippen: Neuere Versionen der App haben eine Formatierungsleiste für fett, kursiv, Links, Listen und Überschriften. Noch neuere Versionen unterstützen auch Durchstreichen und verschachtelte Listen, die in Ihrer Version fehlen können. Über das Menü **Ansicht** oder die Schaltfläche in der Statusleiste wechseln Sie zwischen der formatierten Ansicht und der Markdown-Syntax. Um zu reinem Text zurückzukehren, entfernen Sie die Formatierung über die Formatierungsleiste oder das Menü **Bearbeiten**. Wenn Sie die Funktion nicht nutzen möchten, schalten Sie sie in den Einstellungen der App ab. Die Details stehen im [Beitrag zur Textformatierung im Editor (Windows Insider Blog, auf Englisch)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/).\n\n## Wann sich der Editor im Browser eignet\n\n[Notepad online](/pt/) ist kostenlos, verlangt kein Konto und verarbeitet den Text direkt in Ihrem Browser, ohne ihn hochzuladen. Besonders geeignet ist der Editor in diesen Fällen:\n\n- Ein Rechner, auf dem Sie keine Programme installieren dürfen oder auf dem kein Windows läuft: Sie öffnen einfach die Seite im Browser.\n- Markdown und Code lesen: Die Markdown-Ansicht (Alt+M, am Mac ⌥M) zeigt Tabellen, Aufgabenlisten und Codeblöcke formatiert an. Die Syntax-Ansicht (Strg+Umschalt+H, am Mac ⌘⇧H) bietet Syntaxhervorhebung für JavaScript, Python, HTML, CSS, JSON, SQL, Shell, C und Markdown. Beide Ansichten sind schreibgeschützt. Wenn Sie nur eine .md-Datei lesen möchten, zeigt der [Markdown-Viewer](/markdown-viewer/) den Text formatiert an, sobald Sie die Datei öffnen oder auf der Seite ablegen oder den Inhalt in eine leere Notiz einfügen.\n- Versehentliche Änderungen verhindern: Der Sperrmodus (Strg+Umschalt+L, am Mac ⌘⇧L) blockiert Tippen, Einfügen, Ersetzen und Leeren.\n\nAuch dieser Editor hat Grenzen. Er synchronisiert nicht zwischen Geräten, erstellt kein Backup in der Cloud, teilt nichts per Link, öffnet nur ein Dokument pro Tab und exportiert nicht nach PDF oder Word. Die Website ist Open Source (MIT-Lizenz) und zeigt Anzeigen von Google AdSense, einschließlich eines schmalen Banners unter dem Editor. Die [Seite „Über“](/pt/sobre.html) nennt Funktionen, Speicherung und Tastenkombinationen.\n\n## Dieselbe .txt-Datei in beiden öffnen\n\n### Im Windows-Editor\n\n1. Öffnen Sie das Menü **Start**, geben Sie **Editor** ein und wählen Sie die App aus.\n2. Klicken Sie auf **Datei** und dann auf **Öffnen**.\n3. Wählen Sie die .txt-Datei aus und klicken Sie auf **Öffnen**.\n\nSie können die Datei auch doppelt anklicken. Um festzulegen, welche App .txt-Dateien auf diese Weise öffnet, gehen Sie zu **Einstellungen** > **Apps** > **Standard-Apps**, geben Sie in der Suchleiste .txt ein, wählen Sie das Ergebnis aus und legen Sie die App fest. Der Weg ist auf der Seite [Standard-Apps in Windows ändern (Microsoft Support, auf Englisch)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows) beschrieben.\n\n### Im Browser\n\n1. Rufen Sie [Notepad online](/pt/) auf.\n2. Drücken Sie Strg+O (am Mac ⌘O) und wählen Sie die Datei aus. Sie können die Datei auch auf eine beliebige Stelle der Seite ziehen.\n3. Bearbeiten Sie den Text.\n4. Drücken Sie Strg+S (am Mac ⌘S), um zu speichern.\n\nIn Chrome, Edge und anderen Chromium-Browsern für den Computer fragt der Browser um Erlaubnis, bevor in die geöffnete Datei geschrieben wird. Sobald Sie zugestimmt haben, schreibt **Speichern** die Änderungen in diese Datei zurück. In Firefox und Safari lädt **Speichern** eine Kopie herunter, und die Originaldatei bleibt unverändert.\n\n### Über das Menü „Öffnen mit“\n\nWenn Sie Quick Web Notepad in Chrome oder Edge am Computer als App installieren (die Installationsoption finden Sie in der Adressleiste oder im Browsermenü), kann die App .txt-, .log-, .md-, .markdown-, .csv- und .json-Dateien über das Menü „Öffnen mit“ des Systems öffnen.\n\n### Vorsicht bei derselben Datei in beiden Programmen\n\nBearbeiten Sie dieselbe Datei nicht gleichzeitig in beiden Programmen. Schließen Sie sie in einem, bevor Sie sie im anderen öffnen, damit nicht ein Speichervorgang den anderen überschreibt.\n\nErscheinen beim Öffnen in einem der beiden Programme statt Umlauten oder Akzentbuchstaben falsche Zeichen, speichern Sie nicht. Die Datei ändert sich erst beim Speichern, und dabei würde der Text so hineingeschrieben, wie er auf dem Bildschirm erscheint, also mit den falschen Zeichen. Schließen Sie die Datei, ohne zu speichern. Wenn Sie etwas anderes ausprobieren möchten, legen Sie vorher eine Kopie der Datei an.",
+  "faq": [
+    {
+      "q": "Kann Notepad online .txt-Dateien aus Windows öffnen?",
+      "a": "Ja. Drücken Sie Strg+O (am Mac ⌘O) und wählen Sie die Datei aus, oder ziehen Sie sie auf eine beliebige Stelle der Seite."
+    },
+    {
+      "q": "Funktioniert Notepad online ohne Internet?",
+      "a": "Nur der erste Besuch erfordert eine Verbindung. Dabei speichert der Browser, was die Seite braucht, und bei späteren Besuchen öffnet sie sich auch ohne Netz."
+    },
+    {
+      "q": "Speichert der Windows-Editor automatisch, was ich tippe?",
+      "a": "Nicht in die Datei. Die App sichert die Sitzung mit den Tabs und dem nicht gespeicherten Text, damit Sie später weitermachen können. Die .txt-Datei ändert sich aber erst, wenn Sie speichern."
+    },
+    {
+      "q": "Kann ich im Browser in dieselbe Datei speichern?",
+      "a": "Das hängt vom Browser ab. In Chrome oder Edge am Computer erlauben Sie den Zugriff, und „Speichern“ überschreibt die gewählte Datei. In Firefox oder Safari entsteht ein neuer Download, sodass Sie das Original und die Kopie haben."
+    },
+    {
+      "q": "Liegen die Notizen aus Notepad online in der Cloud?",
+      "a": "Nein, denn es gibt weder ein Konto noch eine Synchronisierung. Die Notiz bleibt in dem Browser, in dem Sie sie geschrieben haben, und ein anderer Browser oder Computer sieht sie nicht. Speichern Sie Wichtiges als Datei."
+    }
+  ],
+  "cta": {
+    "lead": "Wenn Sie jetzt eine .txt-Datei öffnen möchten, ohne etwas zu installieren, nutzen Sie den Editor direkt im Browser.",
+    "text": "Notepad online öffnen",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/"
+    },
+    {
+      "title": "Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, 21.01.2026)",
+      "url": "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Change default apps in Windows (Microsoft Support)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "windows-notepad-vs-online-notepad",
+  "lang": "en",
+  "group": "bloco-de-notas-windows-ou-online",
+  "title": "Windows Notepad vs. online notepad: differences and when to use each",
+  "description": "Compare Windows Notepad with an online notepad that runs in your browser, see when to use each one, and open the same .txt files in both.",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "keywords": [
+    "notepad",
+    "windows notepad",
+    "online notepad",
+    "windows notepad vs online notepad",
+    "open txt file in browser"
+  ],
+  "image": {
+    "file": "bloco-de-notas-windows-ou-online.jpg",
+    "alt": "Illustration of a monitor and a laptop side by side, each with a blank sheet of paper, connected by a curved arrow.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Use Windows Notepad for everyday work with .txt files on your PC: it writes straight to the file and, in recent versions, restores your tabs when you reopen it. Use a notepad in your browser when you're on another machine, don't have permission to install programs, or want to read formatted Markdown and code. Both open the same .txt file, but in the browser, **Save** updates the opened file only in Chromium desktop browsers.\n\n## How the two differ\n\nNotepad in Windows 11 changes with app updates, so its features vary by version. In a recent version, here's how it compares with Quick Web Notepad, a free notepad that runs in the browser:\n\n| | Windows 11 Notepad | Browser notepad (Quick Web Notepad) |\n|---|---|---|\n| Where it runs | Windows app | Browser; can also be installed as an app in Chrome and Edge |\n| Tabs | Multiple tabs in one window | One document per browser tab |\n| Unsaved text | Restores tabs and unsaved content when you reopen it, unless you turn the feature off | Text survives a reload; notes from closed tabs are kept under Recent (up to 30) |\n| Save to the opened file | Yes | Depends on the browser |\n| Markdown | Formatting in the editor itself (bold, italic, links, lists, headings), which you can turn off | Read-only formatted preview (Alt+M, or ⌥M on a Mac) |\n| Spelling | Underlines misspelled words | No spell checker of its own; the browser's may work |\n| Without internet | Local app | Works offline after the first visit |\n\nThe Windows app reopens your session on its own. In the browser, your text stays in that browser's storage; to keep a note for good, save it to a file.\n\n## When to use Windows Notepad\n\nGo with the Windows app in these cases:\n\n- Files you open every day: double-clicking a .txt file opens it in the app set as the default for that type, and **Save** updates the file itself.\n- Multiple tabs that come back automatically: when you reopen it, the app restores the tabs you had open and any unsaved content. This doesn't change your files: when you close a tab, you still choose whether to save or discard. To start fresh every time, turn the feature off in the app settings. Microsoft describes it in the [Windows Insider Blog post about session saving in Notepad](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/).\n- Markdown formatting as you type: in recent versions, the app has a formatting toolbar for bold, italic, links, lists, and headings. Newer versions also support strikethrough and nested lists, which yours might not have. Use the **View** menu, or the button in the status bar, to switch between the formatted view and Markdown syntax. To go back to plain text, clear the formatting from the formatting toolbar or the **Edit** menu. If you'd rather not use the feature, turn it off in the app settings. You'll find the details in the [Windows Insider Blog post about text formatting in Notepad](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/).\n\n## When to use a notepad in your browser\n\nThe [online notepad](/pt/) is free, doesn't ask for an account, and processes your text right in the browser without uploading it. It's the better fit in these cases:\n\n- A computer where you can't install programs, or one that doesn't run Windows: just open the page in a browser.\n- Reading Markdown and code: Markdown view (Alt+M, or ⌥M on a Mac) shows formatted tables, task lists, and code blocks. Syntax view (Ctrl+Shift+H, or ⌘⇧H on a Mac) highlights JavaScript, Python, HTML, CSS, JSON, SQL, shell, C, and Markdown. Both are read-only. If you only want to read an .md file, the [Markdown viewer](/markdown-viewer/) shows the formatted text as soon as you open or drop the file, or paste its content into an empty note.\n- Preventing accidental edits: Lock mode (Ctrl+Shift+L, or ⌘⇧L on a Mac) blocks typing, pasting, replacing, and clearing.\n\nIt has limits too. It doesn't sync between devices, back up to the cloud, or share by link. It opens one document per tab and doesn't export to PDF or Word. The site is open source (MIT license) and shows Google AdSense ads, including a thin strip under the editor. The [About page](/pt/sobre.html) lists features, storage, and shortcuts.\n\n## How to open the same .txt file in both\n\n### In Windows Notepad\n\n1. Open the **Start** menu, type **Notepad**, and select the app.\n2. Select **File**, then **Open**.\n3. Choose the .txt file and select **Open**.\n\nYou can also double-click the file. To choose which app opens .txt files that way, go to **Settings** > **Apps** > **Default apps**, type .txt in the search box, select the result, and choose the app. For these steps, see [how to change default apps in Windows (Microsoft Support)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows).\n\n### In the browser\n\n1. Go to the [online notepad](/pt/).\n2. Press Ctrl+O (⌘O on a Mac) and choose the file. You can also drag and drop the file anywhere on the page.\n3. Edit the text.\n4. Press Ctrl+S (⌘S on a Mac) to save.\n\nIn Chrome, Edge, and other Chromium desktop browsers, the browser asks for permission before writing to the opened file. After you allow it, **Save** writes back to that file. In Firefox and Safari, **Save** downloads a copy, and the original file stays as it was.\n\n### From the \"Open with\" menu\n\nIf you install Quick Web Notepad as an app in Chrome or Edge on a computer (the install option appears in the address bar or the browser menu), it can open .txt, .log, .md, .markdown, .csv, and .json files from the system's \"Open with\" menu.\n\n### Precautions for a file you use in both\n\nAvoid editing the same file in both programs at the same time. Close it in one before you open it in the other, so that saving in one doesn't overwrite what you saved in the other.\n\nIf accented characters show up as odd symbols when you open the file in either one, don't save. The file changes only when you save, and saving would write the text to it as it appears on screen, wrong symbols and all. Close it without saving and, if you want to try another approach, make a copy of the file first.",
+  "faq": [
+    {
+      "q": "Can the online notepad open .txt files from Windows?",
+      "a": "Yes. Press Ctrl+O (⌘O on a Mac) and choose the file, or drop it anywhere on the page."
+    },
+    {
+      "q": "Does the online notepad work without internet?",
+      "a": "Only the first visit needs a connection. During that visit, your browser stores what the page needs, and on later visits it opens even without a network."
+    },
+    {
+      "q": "Does Windows Notepad automatically save what I type?",
+      "a": "Not to the file. The app keeps your session, with its tabs and unsaved text, so you can pick up where you left off, but the .txt file changes only when you save."
+    },
+    {
+      "q": "Can I save to the same file from the browser?",
+      "a": "It depends on the browser. In Chrome or Edge on a computer, you allow access and Save overwrites the file you chose. In Firefox or Safari, you get a new download, so you end up with both the original and the copy."
+    },
+    {
+      "q": "Are notes from the online notepad stored in the cloud?",
+      "a": "No, because there's no account and no sync. A note stays in the browser where you wrote it, and another browser or computer can't see it, so save anything important to a file."
+    }
+  ],
+  "cta": {
+    "lead": "To open a .txt file right now without installing anything, use the notepad directly in your browser.",
+    "text": "Open the online notepad",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/"
+    },
+    {
+      "title": "Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, January 21, 2026)",
+      "url": "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Change default apps in Windows (Microsoft Support)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "windows-not-defteri-veya-online-not-defteri",
+  "lang": "tr",
+  "group": "bloco-de-notas-windows-ou-online",
+  "title": "Windows Not Defteri mi, online not defteri mi? Farklar ve kullanım",
+  "description": "Windows Not Defteri ile tarayıcıdaki online not defterini karşılaştırın, hangisini ne zaman kullanacağınızı görün ve aynı .txt dosyasını ikisinde de açın.",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "keywords": [
+    "not defteri",
+    "windows not defteri",
+    "online not defteri",
+    "notepad",
+    "txt dosyasını tarayıcıda açma"
+  ],
+  "image": {
+    "file": "bloco-de-notas-windows-ou-online.jpg",
+    "alt": "Yan yana duran bir monitör ile bir dizüstü bilgisayar çizimi; her birinde boş bir kâğıt var ve ikisi kavisli bir okla birbirine bağlanmış.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Bilgisayarınızda .txt dosyalarıyla yaptığınız günlük işler için Windows Not Defteri'ni kullanın: doğrudan dosyaya yazar ve güncel sürümlerde yeniden açtığınızda sekmeleri geri getirir. Başka bir bilgisayardaysanız, program yükleme izniniz yoksa ya da Markdown ve kodu biçimlendirilmiş olarak okumak istiyorsanız tarayıcıda çalışan bir not defteri kullanın. İkisi de aynı .txt dosyasını açar; ancak tarayıcıda **Kaydet**, açılan dosyayı yalnızca masaüstü Chromium tarayıcılarında günceller.\n\n## İkisi arasında neler farklı?\n\nWindows 11'deki Not Defteri uygulama güncellemeleriyle değiştiği için özellikleri sürüme göre farklılık gösterir. Güncel bir sürümü, tarayıcıda çalışan ücretsiz bir not defteri olan Quick Web Notepad ile şöyle karşılaştırılabilir:\n\n| | Windows 11 Not Defteri | Tarayıcıdaki not defteri (Quick Web Notepad) |\n|---|---|---|\n| Nerede çalışır | Windows uygulaması | Tarayıcı; Chrome ve Edge'de uygulama olarak da yüklenebilir |\n| Sekmeler | Aynı pencerede birden çok sekme | Her tarayıcı sekmesinde bir belge |\n| Kaydedilmemiş metin | Özelliği kapatmadığınız sürece, yeniden açıldığında sekmeleri ve kaydedilmemiş içeriği geri yükler | Metin, sayfa yenilense de korunur; kapatılan sekmelerin notları Son notlar'da kalır (en fazla 30) |\n| Açılan dosyaya kaydetme | Evet | Tarayıcıya bağlı |\n| Markdown | Düzenleyicinin içinde biçimlendirme (kalın, italik, bağlantı, liste, başlık); kapatılabilir | Salt okunur biçimlendirilmiş önizleme (Alt+M, Mac'te ⌥M) |\n| Yazım denetimi | Yanlış yazılan sözcüklerin altını çizer | Kendi yazım denetimi yok; tarayıcınınki çalışabilir |\n| İnternetsiz kullanım | Yerel uygulama | İlk ziyaretten sonra çevrimdışı çalışır |\n\nWindows uygulaması oturumunuzu kendiliğinden yeniden açar. Tarayıcıda ise metin o tarayıcının depolama alanında tutulur; bir notu kalıcı olarak saklamak için dosyaya kaydedin.\n\n## Windows Not Defteri ne zaman kullanılmalı?\n\nŞu durumlarda Windows uygulamasını tercih edin:\n\n- Her gün açtığınız dosyalar: .txt dosyası, üzerine çift tıkladığınızda bu tür için varsayılan olarak ayarlanmış uygulamada açılır ve **Kaydet** dosyanın kendisini günceller.\n- Kaldığı yerden kendiliğinden devam eden birden çok sekme: uygulama yeniden açıldığında açık olan sekmeleri ve kaydedilmemiş içeriği geri yükler. Bu, dosyalarınızı değiştirmez: bir sekmeyi kapatırken kaydetmeyi mi yoksa değişiklikleri atmayı mı istediğinizi yine siz seçersiniz. Her seferinde sıfırdan başlamak için özelliği uygulamanın ayarlarından kapatın. Microsoft bu özelliği [Not Defteri'nde oturum kaydetme yazısında (Windows Insider blogu, İngilizce)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/) anlatıyor.\n- Siz yazarken biçimlendirilen Markdown: son sürümlerde uygulamada kalın, italik, bağlantı, liste ve başlık için bir biçimlendirme araç çubuğu bulunur. Daha yeni sürümler üstü çizili metni ve iç içe listeleri de destekler; sizdeki sürümde bunlar olmayabilir. **Görünüm** menüsünden veya durum çubuğundaki düğmeyle biçimlendirilmiş görünüm ile Markdown söz dizimi arasında geçiş yapabilirsiniz. Düz metne dönmek için biçimlendirmeyi, biçimlendirme araç çubuğundan veya **Düzenle** menüsünden kaldırın. Özelliği kullanmak istemiyorsanız uygulamanın ayarlarından devre dışı bırakabilirsiniz. Ayrıntılar [Not Defteri'nde metin biçimlendirme yazısında (Windows Insider blogu, İngilizce)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/) yer alıyor.\n\n## Tarayıcıdaki not defteri ne zaman kullanılmalı?\n\n[Online not defteri](/pt/) ücretsizdir, hesap istemez ve metni hiçbir yere göndermeden tarayıcının içinde işler. En çok şu durumlarda işinize yarar:\n\n- Program yükleyemediğiniz veya Windows çalıştırmayan bir bilgisayar: sayfayı tarayıcıda açmanız yeterlidir.\n- Markdown ve kod okuma: Markdown görünümü (Alt+M, Mac'te ⌥M) tabloları, görev listelerini ve kod bloklarını biçimlendirilmiş olarak gösterir. Söz dizimi görünümü (Ctrl+Shift+H, Mac'te ⌘⇧H) JavaScript, Python, HTML, CSS, JSON, SQL, shell, C ve Markdown'ı vurgular. İkisi de salt okunurdur. Yalnızca bir .md dosyası okumak istiyorsanız [Markdown görüntüleyici](/markdown-viewer/), dosyayı açtığınız veya sayfaya bıraktığınız ya da içeriği boş bir nota yapıştırdığınız anda metni biçimlendirilmiş olarak gösterir.\n- Yanlışlıkla düzenlemeyi önleme: kilit modu (Ctrl+Shift+L, Mac'te ⌘⇧L) yazmayı, yapıştırmayı, değiştirmeyi ve temizlemeyi engeller.\n\nBunun da sınırları var. Cihazlar arasında eşitleme yapmaz, bulut yedeği almaz, bağlantıyla paylaşım sunmaz, her sekmede tek belge açar ve PDF ya da Word biçiminde dışa aktarmaz. Site açık kaynaklıdır (MIT lisansı) ve düzenleyicinin altındaki ince bir şerit dahil Google AdSense reklamları gösterir. [Hakkında sayfası](/pt/sobre.html) özellikleri, depolamayı ve kısayolları listeler.\n\n## Aynı .txt dosyası ikisinde de nasıl açılır?\n\n### Windows Not Defteri'nde\n\n1. **Başlat** menüsünü açın, **Not Defteri** yazın ve uygulamayı seçin.\n2. **Dosya**'ya, ardından **Aç**'a tıklayın.\n3. .txt dosyasını seçip **Aç**'a tıklayın.\n\nDosyayı çift tıklayarak da açabilirsiniz. .txt dosyalarının bu şekilde hangi uygulamayla açılacağını belirlemek için **Ayarlar** > **Uygulamalar** > **Varsayılan uygulamalar** bölümüne gidin, arama kutusuna .txt yazın, sonucu seçin ve uygulamayı belirleyin. Bu yol, [Windows'ta varsayılan uygulamaları değiştirme sayfasında (Microsoft Desteği, İngilizce)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows) anlatılıyor.\n\n### Tarayıcıda\n\n1. [Online not defterine](/pt/) gidin.\n2. Ctrl+O (Mac'te ⌘O) tuşlarına basın ve dosyayı seçin. Dosyayı sayfanın herhangi bir yerine sürükleyip bırakabilirsiniz de.\n3. Metni düzenleyin.\n4. Kaydetmek için Ctrl+S (Mac'te ⌘S) tuşlarına basın.\n\nChrome, Edge ve diğer masaüstü Chromium tarayıcılarında tarayıcı, açılan dosyaya yazmadan önce izin ister. İzin verdikten sonra **Kaydet** metni o dosyaya geri yazar. Firefox ve Safari'de ise **Kaydet** bir kopya indirir, orijinal dosya olduğu gibi kalır.\n\n### \"Birlikte aç\" menüsünden\n\nQuick Web Notepad'i masaüstünde Chrome veya Edge ile uygulama olarak yüklerseniz (yükleme seçeneği adres çubuğunda veya tarayıcı menüsünde görünür), bu uygulama sistemin \"Birlikte aç\" menüsünden (macOS'te \"Şununla Aç\") .txt, .log, .md, .markdown, .csv ve .json dosyalarını açabilir.\n\n### Ortak kullanılan dosyada dikkat edilmesi gerekenler\n\nAynı dosyayı iki programda aynı anda düzenlemekten kaçının. Birinde yapılan kayıt diğerindekinin üzerine yazmasın diye, dosyayı bir programda açmadan önce ötekinde kapatın.\n\nDosyayı ikisinden birinde açtığınızda Türkçe karakterlerin yerinde semboller görünüyorsa kaydetmeyin. Dosya yalnızca kaydettiğinizde değişir; kaydederseniz metin ekranda göründüğü gibi, yani yanlış sembollerle dosyaya yazılır. Kaydetmeden kapatın; başka bir yöntem denemek isterseniz önce dosyanın bir kopyasını alın.",
+  "faq": [
+    {
+      "q": "Online not defteri Windows'taki .txt dosyalarını açar mı?",
+      "a": "Evet. Ctrl+O (Mac'te ⌘O) tuşlarına basıp dosyayı seçin veya dosyayı sayfanın herhangi bir yerine bırakın."
+    },
+    {
+      "q": "Online not defteri internetsiz çalışır mı?",
+      "a": "Yalnızca ilk ziyarette bağlantı gerekir. Tarayıcı bu sırada sayfanın ihtiyaç duyduğu dosyaları saklar; sonraki ziyaretlerde sayfa ağ bağlantısı olmadan da açılır."
+    },
+    {
+      "q": "Windows Not Defteri yazdıklarımı kendiliğinden kaydeder mi?",
+      "a": "Dosyaya kaydetmez. Uygulama, daha sonra devam edebilmeniz için sekmeleri ve kaydedilmemiş metni içeren oturumu saklar; .txt dosyası ise yalnızca siz kaydettiğinizde değişir."
+    },
+    {
+      "q": "Tarayıcıdan aynı dosyaya kaydedebilir miyim?",
+      "a": "Tarayıcıya bağlıdır. Masaüstü Chrome veya Edge'de erişime izin verirsiniz ve Kaydet, seçtiğiniz dosyanın üzerine yazar. Firefox veya Safari'de ise yeni bir dosya indirilir; elinizde hem orijinal dosya hem de kopya olur."
+    },
+    {
+      "q": "Online not defterindeki notlar bulutta mı saklanır?",
+      "a": "Hayır, çünkü hesap da eşitleme de yoktur. Not, onu yazdığınız tarayıcıda kalır; başka bir tarayıcı veya bilgisayar onu göremez. Önemli notlarınızı dosyaya kaydedin."
+    }
+  ],
+  "cta": {
+    "lead": "Hiçbir şey yüklemeden hemen bir .txt dosyası açmak için not defterini doğrudan tarayıcıda kullanın.",
+    "text": "Online not defterini açın",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/"
+    },
+    {
+      "title": "Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, 21.01.2026)",
+      "url": "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Change default apps in Windows (Microsoft Support)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    }
+  ]
+}

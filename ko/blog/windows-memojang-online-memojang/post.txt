@@ -1,0 +1,99 @@
+# 윈도우 메모장 vs 온라인 메모장: 차이점과 용도
+
+> 윈도우 메모장과 온라인 메모장의 차이를 비교하고, 상황별 선택법과 같은 .txt 파일을 두 곳에서 여는 방법을 정리합니다.
+
+Quick Web Notepad 팀 · 2027-01-02 · https://quickwebnotepad.com/ko/blog/windows-memojang-online-memojang/
+
+PC에서 .txt 파일로 매일 작업할 때는 윈도우 메모장을 사용하세요. 파일에 바로 저장하고, 최신 버전에서는 다시 열면 탭을 이어서 보여 줍니다. 다른 컴퓨터를 쓰거나, 프로그램을 설치할 권한이 없거나, 서식이 적용된 마크다운과 코드를 읽고 싶을 때는 브라우저 메모장이 알맞습니다. 두 곳 모두 같은 .txt 파일을 열 수 있지만, 브라우저 메모장에서 **저장**을 했을 때 열어 둔 파일까지 갱신되는 것은 데스크톱용 Chromium 브라우저뿐입니다.
+
+## 두 메모장의 차이점
+
+Windows 11 메모장은 앱 업데이트에 따라 바뀌므로 버전마다 기능이 다를 수 있습니다. 최신 버전의 메모장과 브라우저에서 실행되는 무료 메모장 Quick Web Notepad를 비교하면 다음과 같습니다.
+
+| | Windows 11 메모장 | 브라우저 메모장(Quick Web Notepad) |
+|---|---|---|
+| 실행 환경 | Windows 앱 | 브라우저. Chrome과 Edge에서는 앱으로 설치할 수도 있음 |
+| 탭 | 한 창에 여러 탭 | 브라우저 탭 하나에 문서 하나 |
+| 저장하지 않은 텍스트 | 기능을 끄지 않으면 다시 열 때 탭과 저장하지 않은 내용을 복원 | 새로 고침해도 텍스트 유지. 닫은 탭의 메모는 **최근**에 보관(최대 30개) |
+| 열어 둔 파일에 저장 | 가능 | 브라우저에 따라 다름 |
+| 마크다운 | 편집기에서 바로 서식 적용(굵게, 기울임꼴, 링크, 목록, 제목), 끌 수 있음 | 읽기 전용 서식 미리 보기(Alt+M, Mac에서는 ⌥M) |
+| 맞춤법 | 틀린 단어에 밑줄 표시 | 자체 검사기 없음. 브라우저의 검사기는 작동할 수 있음 |
+| 인터넷이 없을 때 | 로컬 앱 | 첫 방문 이후에는 오프라인에서 작동 |
+
+윈도우 메모장은 이전 세션을 알아서 다시 엽니다. 브라우저에서는 텍스트가 해당 브라우저의 저장 공간에 남으므로, 메모를 확실하게 보관하려면 파일로 저장하세요.
+
+## 윈도우 메모장이 적합한 경우
+
+다음과 같은 경우에는 Windows 앱이 낫습니다.
+
+- 매일 여는 파일: .txt 파일을 두 번 클릭하면 이 형식의 기본 앱으로 지정된 앱에서 열리고, **저장**하면 그 파일 자체가 갱신됩니다.
+- 여러 탭과 자동 복원: 앱을 다시 열면 열려 있던 탭과 저장하지 않은 내용이 복원됩니다. 그렇다고 파일이 바뀌지는 않습니다. 탭을 닫을 때는 여전히 저장할지 버릴지 직접 선택합니다. 항상 빈 상태로 시작하려면 앱 설정에서 이 기능을 끄세요. Microsoft는 [메모장의 세션 저장 기능을 소개한 게시물(Windows Insider 블로그, 영문)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/)에서 이 기능을 설명합니다.
+- 입력하면서 바로 확인하는 마크다운 서식: 최근 버전에는 굵게, 기울임꼴, 링크, 목록, 제목을 적용하는 서식 도구 모음이 있습니다. 더 최신 버전은 취소선과 중첩 목록도 지원하지만, 사용 중인 버전에는 없을 수 있습니다. **보기** 메뉴나 상태 표시줄의 버튼으로 서식이 적용된 보기와 마크다운 구문 보기를 전환합니다. 일반 텍스트로 되돌리려면 서식 도구 모음이나 **편집** 메뉴에서 서식을 지우세요. 이 기능이 필요 없으면 앱 설정에서 끌 수 있습니다. 자세한 내용은 [메모장의 텍스트 서식 기능을 소개한 게시물(Windows Insider 블로그, 영문)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/)에서 확인할 수 있습니다.
+
+## 브라우저 메모장이 적합한 경우
+
+[온라인 메모장](https://quickwebnotepad.com/ko/)은 무료이고 계정이 필요 없으며, 텍스트를 어디로도 전송하지 않고 브라우저 안에서 처리합니다. 다음과 같은 경우에 더 알맞습니다.
+
+- 프로그램을 설치할 수 없거나 Windows가 아닌 컴퓨터: 브라우저에서 페이지를 열기만 하면 됩니다.
+- 마크다운과 코드 읽기: **Markdown** 보기(Alt+M, Mac에서는 ⌥M)는 표, 작업 목록, 코드 블록을 서식이 적용된 모습으로 보여 줍니다. **구문** 보기(Ctrl+Shift+H, Mac에서는 ⌘⇧H)는 JavaScript, Python, HTML, CSS, JSON, SQL, 셸, C, 마크다운의 구문을 강조합니다. 두 보기 모두 읽기 전용입니다. .md 파일을 읽기만 하면 된다면 [마크다운 뷰어](https://quickwebnotepad.com/markdown-viewer/)를 사용하세요. 파일을 열거나 끌어다 놓거나 빈 메모에 내용을 붙여넣으면 바로 서식이 적용되어 표시됩니다.
+- 실수로 수정하는 일 방지: **잠금** 모드(Ctrl+Shift+L, Mac에서는 ⌘⇧L)는 입력, 붙여넣기, 바꾸기, 지우기를 차단합니다.
+
+한계도 있습니다. 기기 간 동기화, 클라우드 백업, 링크 공유 기능이 없고, 탭 하나에 문서 하나만 열며, PDF나 Word로 내보낼 수 없습니다. 이 사이트는 오픈 소스(MIT 라이선스)이며, 편집기 아래의 얇은 띠 광고를 포함한 Google AdSense 광고가 표시됩니다. 기능, 저장 방식, 단축키는 [소개 페이지](https://quickwebnotepad.com/about.html)에 정리되어 있습니다.
+
+## 같은 .txt 파일을 두 곳에서 여는 방법
+
+### 윈도우 메모장에서 열기
+
+1. **시작** 메뉴를 열고 **메모장**을 입력한 다음 앱을 선택하세요.
+2. **파일**을 클릭한 다음 **열기**를 클릭하세요.
+3. .txt 파일을 선택하고 **열기**를 클릭하세요.
+
+파일을 두 번 클릭해서 열 수도 있습니다. 이때 .txt 파일을 여는 앱을 바꾸려면 **설정** > **앱** > **기본 앱**으로 이동해 검색창에 .txt를 입력하고, 결과를 선택한 뒤 앱을 고르세요. 이 경로는 [Windows에서 기본 앱을 변경하는 방법(Microsoft 지원, 영문)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows) 페이지에 안내되어 있습니다.
+
+### 브라우저에서 열기
+
+1. [온라인 메모장](https://quickwebnotepad.com/ko/)에 접속하세요.
+2. Ctrl+O(Mac에서는 ⌘O)를 누르고 파일을 선택하세요. 파일을 페이지 아무 곳에나 끌어다 놓아도 됩니다.
+3. 텍스트를 편집하세요.
+4. Ctrl+S(Mac에서는 ⌘S)를 눌러 저장하세요.
+
+Chrome, Edge 등 데스크톱용 Chromium 브라우저에서는 열어 둔 파일에 쓰기 전에 브라우저가 권한을 요청합니다. 허용하면 **저장**할 때 그 파일에 다시 기록됩니다. Firefox와 Safari에서는 **저장**하면 사본이 다운로드되고 원본 파일은 그대로 남습니다.
+
+### 연결 프로그램 메뉴로 열기
+
+데스크톱용 Chrome이나 Edge에서 Quick Web Notepad를 앱으로 설치하면(설치 옵션은 주소 표시줄이나 브라우저 메뉴에 있습니다), 시스템의 **연결 프로그램**(macOS에서는 **다음으로 열기**) 메뉴에서 .txt, .log, .md, .markdown, .csv, .json 파일을 열 수 있습니다.
+
+### 파일을 함께 쓸 때의 주의점
+
+같은 파일을 두 프로그램에서 동시에 편집하지 않는 것이 좋습니다. 한쪽의 저장이 다른 쪽에서 저장한 내용을 덮어쓰지 않도록, 한 곳에서 파일을 닫은 뒤 다른 곳에서 여세요.
+
+어느 쪽에서든 파일을 열었을 때 한글이나 특수 문자가 이상한 기호로 깨져 보이면 저장하지 마세요. 파일은 저장할 때만 바뀌는데, 이 상태로 저장하면 화면에 보이는 잘못된 기호가 그대로 파일에 기록됩니다. 저장하지 않고 닫은 다음, 다른 방법을 시도하려면 먼저 파일의 사본을 만드세요.
+
+## 자주 묻는 질문
+
+### 온라인 메모장에서 Windows의 .txt 파일을 열 수 있나요?
+
+네. Ctrl+O(Mac에서는 ⌘O)를 눌러 파일을 선택하거나, 페이지 아무 곳에나 파일을 끌어다 놓으세요.
+
+### 온라인 메모장은 인터넷 없이도 작동하나요?
+
+첫 방문에만 인터넷 연결이 필요합니다. 이때 브라우저가 페이지에 필요한 것을 저장해 두므로, 이후에는 네트워크가 없어도 열립니다.
+
+### 윈도우 메모장은 입력한 내용을 자동으로 저장하나요?
+
+파일에 저장하지는 않습니다. 나중에 이어서 작업할 수 있도록 탭과 저장하지 않은 텍스트를 세션으로 보관하지만, .txt 파일은 저장해야만 바뀝니다.
+
+### 브라우저에서 같은 파일에 저장할 수 있나요?
+
+브라우저에 따라 다릅니다. 데스크톱용 Chrome이나 Edge에서는 접근을 허용하면 저장할 때 선택한 파일을 덮어씁니다. Firefox나 Safari에서는 새 파일이 다운로드되어 원본과 사본이 모두 남습니다.
+
+### 온라인 메모장의 메모는 클라우드에 저장되나요?
+
+아니요. 계정도 동기화 기능도 없습니다. 메모는 작성한 브라우저에 남으며 다른 브라우저나 컴퓨터에서는 보이지 않으므로, 중요한 내용은 파일로 저장하세요.
+
+## 출처
+
+- [New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/)
+- [Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/)
+- [Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, 2026-01-21)](https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/)
+- [Change default apps in Windows (Microsoft Support)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows)

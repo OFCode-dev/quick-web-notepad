@@ -1,0 +1,68 @@
+{
+  "slug": "notepad-windows-vs-notepad-online",
+  "lang": "id",
+  "group": "bloco-de-notas-windows-ou-online",
+  "title": "Notepad Windows vs Notepad Online: Perbedaan dan Kegunaan",
+  "description": "Bandingkan Notepad Windows dengan notepad online di browser, pahami kapan memakai masing-masing, dan buka file .txt yang sama di keduanya.",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "keywords": [
+    "notepad",
+    "notepad windows",
+    "notepad online",
+    "catatan online",
+    "buka file txt di browser"
+  ],
+  "image": {
+    "file": "bloco-de-notas-windows-ou-online.jpg",
+    "alt": "Ilustrasi monitor dan laptop berdampingan, masing-masing dengan selembar kertas kosong, dihubungkan oleh panah melengkung.",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "Gunakan Notepad Windows untuk pekerjaan harian dengan file .txt di PC: aplikasi ini menyimpan langsung ke file dan, pada versi-versi baru, memulihkan tab saat dibuka kembali. Gunakan notepad online di browser saat Anda memakai komputer lain, tidak punya izin untuk menginstal program, atau ingin membaca Markdown dan kode dalam tampilan berformat. Keduanya bisa membuka file .txt yang sama, tetapi di browser, **Simpan** hanya memperbarui file yang dibuka jika Anda memakai browser Chromium desktop.\n\n## Apa perbedaan keduanya\n\nNotepad Windows 11 berubah seiring pembaruan aplikasinya, jadi fiturnya berbeda-beda tergantung versi. Pada versi-versi baru, perbandingannya dengan Quick Web Notepad, notepad gratis yang berjalan di browser, adalah sebagai berikut:\n\n| | Notepad Windows 11 | Notepad di browser (Quick Web Notepad) |\n|---|---|---|\n| Dijalankan di | Aplikasi Windows | Browser; juga bisa diinstal sebagai aplikasi di Chrome dan Edge |\n| Tab | Beberapa tab dalam satu jendela | Satu dokumen per tab browser |\n| Teks yang belum disimpan | Memulihkan tab dan isi yang belum disimpan saat dibuka kembali, kecuali fitur ini Anda matikan | Teks tetap ada setelah halaman dimuat ulang; catatan dari tab yang ditutup tersimpan di Terbaru (hingga 30) |\n| Menyimpan ke file yang dibuka | Ya | Tergantung browser |\n| Markdown | Pemformatan langsung di editor (tebal, miring, tautan, daftar, heading atau judul bagian), bisa dinonaktifkan | Pratinjau berformat hanya-baca (Alt+M, atau ⌥M di Mac) |\n| Ejaan | Menggarisbawahi kata yang salah eja | Tidak punya pemeriksa ejaan sendiri; milik browser mungkin berfungsi |\n| Tanpa internet | Aplikasi lokal | Berfungsi offline setelah kunjungan pertama |\n\nAplikasi Windows membuka kembali sesi Anda dengan sendirinya. Di browser, teks berada di penyimpanan browser tersebut; agar catatan tersimpan secara permanen, simpan sebagai file.\n\n## Kapan memakai Notepad Windows\n\nPilih aplikasi Windows dalam situasi berikut:\n\n- File yang Anda buka setiap hari: file .txt terbuka dengan klik dua kali di aplikasi yang ditetapkan sebagai default untuk jenis file itu, dan **Simpan** memperbarui file itu sendiri.\n- Beberapa tab yang dipulihkan otomatis: saat dibuka kembali, aplikasi memulihkan tab yang tadinya terbuka beserta isi yang belum disimpan. Ini tidak mengubah file Anda: saat menutup sebuah tab, Anda tetap memilih antara menyimpan atau membuang perubahan. Jika ingin selalu mulai dari awal, matikan fitur ini di pengaturan aplikasi. Microsoft menjelaskan fitur ini dalam [artikel tentang penyimpanan sesi di Notepad (Windows Insider Blog, berbahasa Inggris)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/).\n- Markdown berformat selagi Anda mengetik: pada versi-versi baru, aplikasi ini punya bilah alat pemformatan untuk tebal, miring, tautan, daftar, dan heading. Versi yang lebih baru juga mendukung teks coret dan daftar bertingkat, yang mungkin belum ada di versi Anda. Lewat menu **Tampilan**, atau tombol di bilah status, Anda bisa beralih antara tampilan berformat dan sintaks Markdown. Untuk kembali ke teks biasa, hapus pemformatan melalui bilah alat pemformatan atau menu **Edit**. Jika tidak ingin memakai fitur ini, nonaktifkan di pengaturan aplikasi. Rinciannya ada di [artikel tentang pemformatan teks di Notepad (Windows Insider Blog, berbahasa Inggris)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/).\n\n## Kapan memakai notepad di browser\n\n[Notepad online](/pt/) ini gratis, tidak meminta akun, dan memproses teks langsung di browser tanpa mengunggahnya. Notepad ini paling cocok untuk situasi berikut:\n\n- Komputer tempat Anda tidak bisa menginstal program, atau yang tidak menjalankan Windows: cukup buka halamannya di browser.\n- Membaca Markdown dan kode: Tampilan Markdown (Alt+M, atau ⌥M di Mac) menampilkan tabel, daftar tugas, dan blok kode berformat. Tampilan Sintaks (Ctrl+Shift+H, atau ⌘⇧H di Mac) memberi penyorotan sintaks pada JavaScript, Python, HTML, CSS, JSON, SQL, shell, C, dan Markdown. Keduanya hanya-baca. Jika Anda hanya ingin membaca file .md, [penampil Markdown](/markdown-viewer/) langsung menampilkan teks berformat begitu Anda membuka file, menyeret dan melepasnya ke halaman, atau menempelkan isinya ke catatan kosong.\n- Mencegah perubahan tak sengaja: mode kunci (Ctrl+Shift+L, atau ⌘⇧L di Mac) memblokir pengetikan, penempelan, penggantian, dan pengosongan teks.\n\nNotepad ini juga punya keterbatasan. Tidak ada sinkronisasi antarperangkat, tidak ada cadangan cloud, tidak bisa berbagi lewat tautan, hanya satu dokumen per tab, dan tidak bisa mengekspor ke PDF atau Word. Situs ini bersumber terbuka (lisensi MIT) dan menampilkan iklan Google AdSense, termasuk satu bilah tipis di bawah editor. [Halaman Tentang](/pt/sobre.html) memuat daftar fitur, cara penyimpanan, dan pintasan.\n\n## Cara membuka file .txt yang sama di keduanya\n\n### Di Notepad Windows\n\n1. Buka menu **Mulai**, ketik **Notepad**, lalu pilih aplikasinya.\n2. Klik **File**, lalu klik **Buka**.\n3. Pilih file .txt, lalu klik **Buka**.\n\nAnda juga bisa mengklik dua kali file tersebut. Untuk memilih aplikasi yang membuka .txt dengan cara ini, buka **Pengaturan** > **Aplikasi** > **Aplikasi default**, ketik .txt di kotak pencarian, pilih hasilnya, lalu tentukan aplikasinya. Langkah ini dijelaskan di halaman [cara mengubah aplikasi default di Windows (Dukungan Microsoft, berbahasa Inggris)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows).\n\n### Di browser\n\n1. Buka [notepad online](/pt/).\n2. Tekan Ctrl+O (⌘O di Mac), lalu pilih file. Anda juga bisa menyeret file ke bagian mana pun di halaman.\n3. Edit teksnya.\n4. Tekan Ctrl+S (⌘S di Mac) untuk menyimpan.\n\nDi Chrome, Edge, dan browser Chromium desktop lainnya, browser meminta izin sebelum menulis ke file yang dibuka. Setelah Anda mengizinkan, **Simpan** menulis kembali ke file tersebut. Di Firefox dan Safari, **Simpan** mengunduh salinan, sedangkan file asli tetap seperti semula.\n\n### Lewat menu \"Buka dengan\"\n\nJika Anda menginstal Quick Web Notepad sebagai aplikasi di Chrome atau Edge desktop (opsi instal muncul di bilah alamat atau menu browser), aplikasi ini bisa membuka file .txt, .log, .md, .markdown, .csv, dan .json lewat menu \"Buka dengan\" di sistem.\n\n### Hati-hati saat memakai satu file di dua program\n\nHindari mengedit file yang sama di kedua program sekaligus. Tutup file di satu program sebelum membukanya di program lain, agar penyimpanan dari satu program tidak menimpa hasil penyimpanan program lainnya.\n\nJika huruf beraksen berubah menjadi simbol saat file dibuka di salah satu dari keduanya, jangan simpan. File tersebut hanya berubah ketika Anda menyimpannya, dan menyimpan akan menulis teks persis seperti yang tampil di layar, lengkap dengan simbol yang salah. Tutup tanpa menyimpan dan, jika ingin mencoba cara lain, buat dulu salinan file tersebut.",
+  "faq": [
+    {
+      "q": "Apakah notepad online bisa membuka file .txt dari Windows?",
+      "a": "Bisa. Tekan Ctrl+O (⌘O di Mac) lalu pilih file, atau seret dan lepas file ke bagian mana pun di halaman."
+    },
+    {
+      "q": "Apakah notepad online bisa dipakai tanpa internet?",
+      "a": "Hanya kunjungan pertama yang memerlukan koneksi. Saat itu browser menyimpan apa yang dibutuhkan halaman, sehingga pada kunjungan berikutnya halaman bisa dibuka tanpa jaringan."
+    },
+    {
+      "q": "Apakah Notepad Windows otomatis menyimpan yang saya ketik?",
+      "a": "Tidak ke file. Aplikasi menyimpan sesi, termasuk tab dan teks yang belum disimpan, agar bisa Anda lanjutkan nanti, tetapi file .txt baru berubah saat Anda menyimpannya."
+    },
+    {
+      "q": "Bisakah menyimpan ke file yang sama lewat browser?",
+      "a": "Tergantung browsernya. Di Chrome atau Edge desktop, Anda memberi izin akses, lalu Simpan akan menimpa file yang dipilih. Di Firefox atau Safari, hasilnya adalah unduhan baru, sehingga Anda memiliki file asli dan salinannya."
+    },
+    {
+      "q": "Apakah catatan di notepad online tersimpan di cloud?",
+      "a": "Tidak, karena tidak ada akun maupun sinkronisasi. Catatan berada di browser tempat Anda menulisnya, dan browser atau komputer lain tidak bisa melihatnya; simpan yang penting sebagai file."
+    }
+  ],
+  "cta": {
+    "lead": "Untuk membuka file .txt sekarang tanpa menginstal apa pun, gunakan notepad langsung di browser.",
+    "text": "Buka notepad online",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/"
+    },
+    {
+      "title": "Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, 21/01/2026)",
+      "url": "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Change default apps in Windows (Microsoft Support)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    }
+  ]
+}

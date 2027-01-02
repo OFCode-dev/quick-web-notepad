@@ -1,0 +1,99 @@
+# Blocco note di Windows o online: differenze e quando usarli
+
+> Confronta il Blocco note di Windows con un blocco note online, scopri quando usare l'uno o l'altro e apri gli stessi file .txt in entrambi.
+
+A cura del team di Quick Web Notepad · 2027-01-02 · https://quickwebnotepad.com/it/blog/blocco-note-windows-o-online/
+
+Usa il Blocco note di Windows per il lavoro quotidiano con i file .txt sul PC: salva direttamente nel file e, nelle versioni recenti, ripristina le schede quando lo riapri. Usa un blocco note nel browser quando sei su un altro computer, senza il permesso di installare programmi, oppure quando vuoi leggere Markdown e codice formattati. Entrambi aprono lo stesso .txt, ma nel browser **Salva** aggiorna il file aperto solo nei browser Chromium per computer.
+
+## Cosa cambia tra i due
+
+Il Blocco note di Windows 11 cambia con gli aggiornamenti dell'app, quindi le funzioni variano a seconda della versione. Ecco il confronto tra una versione recente e Quick Web Notepad, un blocco note gratuito che funziona nel browser:
+
+| | Blocco note di Windows 11 | Blocco note nel browser (Quick Web Notepad) |
+|---|---|---|
+| Dove funziona | Applicazione di Windows | Browser; si può anche installare come app in Chrome e Edge |
+| Schede | Più schede nella stessa finestra | Un documento per ogni scheda del browser |
+| Testo non salvato | Alla riapertura ripristina schede e contenuto non salvato, a meno che tu non disattivi la funzione | Il testo resta dopo un ricaricamento della pagina; le note delle schede chiuse finiscono in Recenti (fino a 30) |
+| Salvataggio nel file aperto | Sì | Dipende dal browser |
+| Markdown | Formattazione direttamente nell'editor (grassetto, corsivo, link, elenchi, titoli), disattivabile | Anteprima formattata in sola lettura (Alt+M, o ⌥M sul Mac) |
+| Ortografia | Sottolinea le parole errate | Nessun correttore proprio; quello del browser potrebbe funzionare |
+| Senza internet | App locale | Funziona offline dopo la prima visita |
+
+L'app di Windows riapre la sessione da sola. Nel browser, il testo resta nella memoria di quel browser; per conservare una nota in modo definitivo, salvala in un file.
+
+## Quando usare il Blocco note di Windows
+
+Scegli l'app di Windows in questi casi:
+
+- File che apri ogni giorno: il .txt si apre con un doppio clic nell'app impostata come predefinita per quel tipo di file, e **Salva** aggiorna il file stesso.
+- Più schede con ripristino automatico: alla riapertura, l'app ripristina le schede che erano aperte e il contenuto non salvato. Questo non modifica i tuoi file: quando chiudi una scheda, scegli comunque se salvare o ignorare le modifiche. Per ripartire ogni volta da zero, disattiva la funzione nelle impostazioni dell'app. Microsoft la descrive nel [post sul salvataggio della sessione in Blocco note (blog di Windows Insider, in inglese)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/).
+- Markdown formattato mentre scrivi: nelle versioni recenti, l'app ha una barra di formattazione per grassetto, corsivo, link, elenchi e titoli. Le versioni più nuove supportano anche il barrato e gli elenchi nidificati, che nella tua potrebbero mancare. Dal menu **Visualizza**, o con il pulsante sulla barra di stato, passi dalla vista formattata alla sintassi Markdown e viceversa. Per tornare al testo semplice, rimuovi la formattazione dalla barra di formattazione o dal menu **Modifica**. Se preferisci non usare la funzione, disattivala nelle impostazioni dell'app. Trovi i dettagli nel [post sulla formattazione del testo in Blocco note (blog di Windows Insider, in inglese)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/).
+
+## Quando usare il blocco note nel browser
+
+Il [blocco note online](https://quickwebnotepad.com/it/) è gratuito, non richiede un account ed elabora il testo direttamente nel browser, senza inviarlo. È la scelta migliore in questi casi:
+
+- Computer su cui non puoi installare programmi, o che non usa Windows: basta aprire la pagina nel browser.
+- Lettura di Markdown e codice: la vista Markdown (Alt+M, o ⌥M sul Mac) mostra in versione formattata tabelle, elenchi di attività e blocchi di codice. La vista Sintassi (Ctrl+Shift+H, o ⌘⇧H sul Mac) evidenzia JavaScript, Python, HTML, CSS, JSON, SQL, shell, C e Markdown. Sono entrambe di sola lettura. Se vuoi solo leggere un file .md, il [visualizzatore Markdown](https://quickwebnotepad.com/markdown-viewer/) mostra il testo formattato non appena apri o trascini il file, oppure incolli il contenuto in una nota vuota.
+- Protezione dalle modifiche accidentali: la modalità di blocco (Ctrl+Shift+L, o ⌘⇧L sul Mac) impedisce di digitare, incollare, sostituire e svuotare la nota.
+
+Ha anche dei limiti. Non sincronizza tra dispositivi, non fa il backup nel cloud, non permette di condividere tramite link, apre un documento per scheda e non esporta in PDF o Word. Il sito è open source (licenza MIT) e mostra annunci Google AdSense, inclusa una striscia sottile sotto l'editor. La [pagina Info](https://quickwebnotepad.com/about.html) elenca funzioni, archiviazione dei dati e scorciatoie da tastiera.
+
+## Come aprire lo stesso file .txt in entrambi
+
+### Nel Blocco note di Windows
+
+1. Apri il menu **Start**, digita **Blocco note** e seleziona l'app.
+2. Fai clic su **File** e poi su **Apri**.
+3. Scegli il file .txt e fai clic su **Apri**.
+
+Puoi anche fare doppio clic sul file. Per scegliere quale app apre i file .txt in questo modo, vai in **Impostazioni** > **App** > **App predefinite**, digita .txt nella barra di ricerca, seleziona il risultato e scegli l'app. Il percorso è descritto nella pagina [come modificare le app predefinite in Windows (Supporto Microsoft, in inglese)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows).
+
+### Nel browser
+
+1. Apri il [blocco note online](https://quickwebnotepad.com/it/).
+2. Premi Ctrl+O (⌘O sul Mac) e scegli il file. Puoi anche trascinarlo in un punto qualsiasi della pagina.
+3. Modifica il testo.
+4. Premi Ctrl+S (⌘S sul Mac) per salvare.
+
+In Chrome, Edge e altri browser Chromium per computer, il browser chiede il permesso prima di scrivere nel file aperto. Dopo la tua autorizzazione, **Salva** scrive direttamente in quel file. In Firefox e Safari, **Salva** scarica una copia e il file originale resta com'era.
+
+### Dal menu "Apri con"
+
+Se installi Quick Web Notepad come app in Chrome o Edge per computer (l'opzione di installazione compare nella barra degli indirizzi o nel menu del browser), l'app può aprire file .txt, .log, .md, .markdown, .csv e .json dal menu "Apri con" del sistema.
+
+### Precauzioni con il file in comune
+
+Evita di modificare lo stesso file nei due programmi contemporaneamente. Chiudilo in uno prima di aprirlo nell'altro, così il salvataggio di uno non sovrascrive quello dell'altro.
+
+Se, aprendo il file in uno dei due, al posto delle lettere accentate compaiono dei simboli, non salvare. Il file cambia solo quando salvi, e salvando vi scriveresti il testo così come appare sullo schermo, con i simboli errati. Chiudi senza salvare e, se vuoi provare un altro metodo, fai prima una copia del file.
+
+## Domande frequenti
+
+### Il blocco note online apre i file .txt di Windows?
+
+Sì. Premi Ctrl+O (⌘O sul Mac) e scegli il file, oppure trascinalo in un punto qualsiasi della pagina.
+
+### Il blocco note online funziona senza internet?
+
+Solo la prima visita richiede la connessione. In quell'occasione il browser conserva ciò che serve alla pagina, che nelle visite successive si apre anche senza rete.
+
+### Il Blocco note di Windows salva da solo quello che scrivo?
+
+Non nel file. L'app conserva la sessione, con le schede e il testo non salvato, così puoi riprendere più tardi, ma il .txt cambia solo quando salvi.
+
+### Si può salvare nello stesso file dal browser?
+
+Dipende dal browser. In Chrome o Edge per computer autorizzi l'accesso e Salva sovrascrive il file scelto. In Firefox o Safari ottieni un nuovo download e ti ritrovi con l'originale e la copia.
+
+### Le note del blocco note online finiscono nel cloud?
+
+No, perché non ci sono né account né sincronizzazione. La nota resta nel browser in cui l'hai scritta e un altro browser o un altro computer non può vederla; salva in un file ciò che è importante.
+
+## Fonti
+
+- [New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/)
+- [Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/)
+- [Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, 21/01/2026)](https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/)
+- [Change default apps in Windows (Microsoft Support)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows)

@@ -1,0 +1,68 @@
+{
+  "slug": "windows-jishiben-zaixian-jishiben-qubie",
+  "lang": "zh",
+  "group": "bloco-de-notas-windows-ou-online",
+  "title": "Windows 记事本和在线记事本：区别与用法",
+  "description": "对比 Windows 记事本和浏览器里的在线记事本：了解两者有什么区别、各适合什么场景，以及如何用它们打开同一个 .txt 文件。",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "keywords": [
+    "记事本",
+    "Windows 记事本",
+    "在线记事本",
+    "notepad",
+    "浏览器打开 txt 文件"
+  ],
+  "image": {
+    "file": "bloco-de-notas-windows-ou-online.jpg",
+    "alt": "插图：一台显示器和一台笔记本电脑并排摆放，各有一张空白纸页，两者由一条弯箭头连接。",
+    "width": 1344,
+    "height": 756
+  },
+  "body": "日常在电脑上处理 .txt 文件，用 Windows 记事本：它直接写入文件，较新版本重新打开时还会恢复标签页。如果换了一台电脑、没有安装程序的权限，或者想阅读排版后的 Markdown 和代码，就用浏览器里的记事本。两者都能打开同一个 .txt，但在浏览器中，只有使用基于 Chromium 的桌面版浏览器时，**保存**才会更新打开的文件。\n\n## 两者有什么不同\n\nWindows 11 记事本会随应用更新而变化，因此功能因版本而异。以较新版本为例，它和 Quick Web Notepad（一款在浏览器中运行的免费记事本）对比如下：\n\n| | Windows 11 记事本 | 浏览器记事本（Quick Web Notepad） |\n|---|---|---|\n| 运行环境 | Windows 应用 | 浏览器；在 Chrome 和 Edge 中也可以安装为应用 |\n| 标签页 | 同一窗口内多个标签页 | 每个浏览器标签页一个文档 |\n| 未保存的文本 | 重新打开时恢复标签页和未保存的内容，除非你关闭此功能 | 刷新页面后文本仍在；已关闭标签页中的笔记保存在“最近”里（最多 30 条） |\n| 保存到打开的文件 | 支持 | 取决于浏览器 |\n| Markdown | 直接在编辑器中设置格式（加粗、斜体、链接、列表、标题），可以关闭 | 只读的格式化预览（Alt+M，Mac 上为 ⌥M） |\n| 拼写检查 | 给拼错的单词加下划线 | 没有自带的拼写检查；浏览器的拼写检查可能有效 |\n| 无网络时 | 本地应用 | 首次访问后可离线使用 |\n\nWindows 应用会自行恢复你的会话。在浏览器中，文本存放在这个浏览器的存储空间里；想长期保留某条笔记，就把它保存为文件。\n\n## 什么时候用 Windows 记事本\n\n以下情况优先用 Windows 应用：\n\n- 每天都要打开的文件：双击 .txt 文件，它会用这类文件的默认应用打开，**保存**直接更新文件本身。\n- 支持自动恢复的多标签页：重新打开时，应用会恢复之前打开的标签页和未保存的内容。这不会改动你的文件：关闭标签页时，仍由你选择保存还是丢弃。如果想每次都从空白开始，在应用设置中关闭此功能即可。微软在[关于记事本会话保存的文章（Windows Insider 博客，英文）](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/)中介绍了这项功能。\n- 边输入边呈现 Markdown 格式：较新版本的应用带有格式工具栏，可设置加粗、斜体、链接、列表和标题。更新的版本还支持删除线和嵌套列表，你的版本可能还没有。通过**查看**菜单或状态栏上的按钮，可以在格式化视图和 Markdown 语法视图之间切换。要变回纯文本，用格式工具栏或**编辑**菜单清除格式。不想用这项功能，可以在应用设置中将其关闭。详情见[关于记事本文本格式的文章（Windows Insider 博客，英文）](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/)。\n\n## 什么时候用浏览器记事本\n\n这款[在线记事本](/pt/)免费、无需账号，文本就在浏览器里处理，不会上传。它更适合以下情况：\n\n- 电脑上不能安装程序，或者运行的不是 Windows：在浏览器中打开页面即可。\n- 阅读 Markdown 和代码：Markdown 视图（Alt+M，Mac 上为 ⌥M）会显示排版好的表格、任务列表和代码块。语法视图（Ctrl+Shift+H，Mac 上为 ⌘⇧H）可为 JavaScript、Python、HTML、CSS、JSON、SQL、shell、C 和 Markdown 提供语法高亮。这两种视图都是只读的。如果只想看一个 .md 文件，可以用 [Markdown 查看器](/markdown-viewer/)：打开或拖入文件，或者把内容粘贴到空白笔记中，就会立即显示排版后的文本。\n- 防止误改：锁定模式（Ctrl+Shift+L，Mac 上为 ⌘⇧L）会阻止输入、粘贴、替换和清空。\n\n它也有局限：不能在设备之间同步，没有云备份，不能通过链接分享，每个标签页只能打开一个文档，也不能导出为 PDF 或 Word。网站代码开源（MIT 许可证），页面上会显示 Google AdSense 广告，其中包括编辑区下方的一条窄横幅。[“关于”页面](/pt/sobre.html)列出了功能、存储方式和快捷键。\n\n## 如何用两者打开同一个 .txt 文件\n\n### 在 Windows 记事本中\n\n1. 打开**开始**菜单，输入**记事本**，然后选择该应用。\n2. 点击**文件**，再点击**打开**。\n3. 选择 .txt 文件，点击**打开**。\n\n也可以直接双击文件。要指定双击时用哪个应用打开 .txt，依次进入**设置** > **应用** > **默认应用**，在搜索框中输入 .txt，选中搜索结果，再选择应用。具体路径见[如何更改 Windows 中的默认应用（Microsoft 支持，英文）](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows)。\n\n### 在浏览器中\n\n1. 访问[在线记事本](/pt/)。\n2. 按 Ctrl+O（Mac 上为 ⌘O），选择文件。也可以把文件拖到页面的任意位置。\n3. 编辑文本。\n4. 按 Ctrl+S（Mac 上为 ⌘S）保存。\n\n在 Chrome、Edge 和其他桌面版 Chromium 浏览器中，写入已打开的文件之前，浏览器会先请求权限。授权后，**保存**会直接写回该文件。在 Firefox 和 Safari 中，**保存**会下载一个副本，原文件保持不变。\n\n### 通过“打开方式”菜单\n\n如果在桌面版 Chrome 或 Edge 中将 Quick Web Notepad 安装为应用（安装选项在地址栏或浏览器菜单中），就可以通过系统的“打开方式”菜单用它打开 .txt、.log、.md、.markdown、.csv 和 .json 文件。\n\n### 共用文件时的注意事项\n\n不要在两个程序中同时编辑同一个文件。先在一个程序里关闭它，再用另一个打开，以免一方保存时覆盖另一方保存的内容。\n\n如果用其中任何一个打开文件后，中文或带重音符号的字母变成了乱码，不要保存。文件只有在你保存时才会改变，而一旦保存，屏幕上显示的文本（包括那些乱码）就会原样写进文件。直接关闭、不保存；如果想换个办法试试，先复制一份文件。",
+  "faq": [
+    {
+      "q": "在线记事本能打开 Windows 的 .txt 文件吗？",
+      "a": "能。按 Ctrl+O（Mac 上为 ⌘O）选择文件，或把文件拖到页面的任意位置。"
+    },
+    {
+      "q": "在线记事本没有网络也能用吗？",
+      "a": "只有首次访问需要联网。那时浏览器会存下页面所需的内容，之后再访问，即使没有网络也能打开。"
+    },
+    {
+      "q": "Windows 记事本会自动保存我输入的内容吗？",
+      "a": "不会自动存进文件。应用会保存会话（包括标签页和未保存的文本），方便你之后继续，但 .txt 文件只有在你保存时才会改变。"
+    },
+    {
+      "q": "用浏览器能保存回同一个文件吗？",
+      "a": "取决于浏览器。在桌面版 Chrome 或 Edge 中，授权访问后，“保存”会覆盖你选择的文件。在 Firefox 或 Safari 中则会下载一个新文件，你会同时有原文件和副本。"
+    },
+    {
+      "q": "在线记事本里的笔记会存到云端吗？",
+      "a": "不会，因为没有账号，也没有同步功能。笔记留在你编写它的浏览器里，其他浏览器或电脑看不到；重要内容要保存为文件。"
+    }
+  ],
+  "cta": {
+    "lead": "想马上打开一个 .txt 文件，又不想安装任何东西？直接在浏览器里用记事本。",
+    "text": "打开在线记事本",
+    "href": "/pt/"
+  },
+  "sources": [
+    {
+      "title": "New Updates for Snipping Tool and Notepad for Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/"
+    },
+    {
+      "title": "Text Formatting in Notepad begin rolling out to Windows Insiders (Windows Insider Blog)",
+      "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Notepad and Paint updates begin rolling out to Windows Insiders (Windows Insider Blog, 2026-01-21)",
+      "url": "https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/"
+    },
+    {
+      "title": "Change default apps in Windows (Microsoft Support)",
+      "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+    }
+  ]
+}

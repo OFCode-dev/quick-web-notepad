@@ -1,0 +1,99 @@
+# Bloc-notes Windows ou bloc-notes en ligne : différences et usages
+
+> Comparez le Bloc-notes Windows à un bloc-notes en ligne : quand utiliser chacun et comment ouvrir les mêmes fichiers .txt dans les deux.
+
+Par l’équipe de Quick Web Notepad · 2027-01-02 · https://quickwebnotepad.com/fr/blog/bloc-notes-windows-ou-en-ligne/
+
+Utilisez le Bloc-notes Windows pour le travail quotidien sur des fichiers .txt sur PC : il écrit directement dans le fichier et, dans les versions récentes, restaure les onglets à la réouverture. Utilisez un bloc-notes dans le navigateur lorsque vous êtes sur une autre machine, sans autorisation d’installer des programmes, ou lorsque vous voulez lire du Markdown et du code mis en forme. Les deux ouvrent le même fichier .txt, mais dans le navigateur, **Enregistrer** ne met à jour le fichier ouvert que dans les navigateurs Chromium pour ordinateur.
+
+## Les différences entre les deux
+
+Le Bloc-notes de Windows 11 évolue avec les mises à jour de l’application : ses fonctions varient donc selon la version. Dans une version récente, voici comment il se compare à Quick Web Notepad, un bloc-notes gratuit qui fonctionne dans le navigateur :
+
+| | Bloc-notes de Windows 11 | Bloc-notes en ligne (Quick Web Notepad) |
+|---|---|---|
+| Où il s’exécute | Application Windows | Navigateur ; peut aussi être installé comme application dans Chrome et Edge |
+| Onglets | Plusieurs onglets dans la même fenêtre | Un document par onglet du navigateur |
+| Texte non enregistré | Restaure les onglets et le contenu non enregistré à la réouverture, sauf si vous désactivez la fonction | Le texte survit à un rechargement ; les notes des onglets fermés restent dans Récents (jusqu’à 30) |
+| Enregistrement dans le fichier ouvert | Oui | Selon le navigateur |
+| Markdown | Mise en forme dans l’éditeur même (gras, italique, liens, listes, titres), désactivable | Aperçu mis en forme en lecture seule (Alt+M, ou ⌥M sur Mac) |
+| Orthographe | Souligne les mots mal orthographiés | Pas de correcteur intégré ; celui du navigateur peut fonctionner |
+| Sans Internet | Application locale | Fonctionne hors connexion après la première visite |
+
+L’application Windows rouvre votre session toute seule. Dans le navigateur, le texte reste dans le stockage de ce navigateur ; pour conserver une note durablement, enregistrez-la dans un fichier.
+
+## Quand utiliser le Bloc-notes Windows
+
+Préférez l’application Windows dans les cas suivants :
+
+- Des fichiers ouverts tous les jours : un double-clic ouvre le fichier .txt dans l’application définie par défaut pour ce type, et **Enregistrer** met à jour le fichier lui-même.
+- Plusieurs onglets restaurés automatiquement : à la réouverture, l’application restaure les onglets qui étaient ouverts et le contenu non enregistré. Vos fichiers ne sont pas modifiés pour autant : à la fermeture d’un onglet, vous choisissez toujours entre enregistrer et abandonner les modifications. Pour repartir de zéro à chaque fois, désactivez la fonction dans les paramètres de l’application. Microsoft la décrit dans son [billet sur l’enregistrement de session dans le Bloc-notes (blog Windows Insider, en anglais)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/).
+- Du Markdown mis en forme pendant la saisie : dans les versions récentes, l’application propose une barre de mise en forme pour le gras, l’italique, les liens, les listes et les titres. Des versions plus récentes prennent aussi en charge le texte barré et les listes imbriquées, qui peuvent manquer dans la vôtre. Le menu **Affichage**, ou le bouton de la barre d’état, permet de basculer entre la vue mise en forme et la syntaxe Markdown. Pour revenir au texte brut, supprimez la mise en forme depuis la barre de mise en forme ou le menu **Modifier**. Si vous préférez ne pas utiliser cette fonction, désactivez-la dans les paramètres de l’application. Les détails figurent dans le [billet sur la mise en forme du texte dans le Bloc-notes (blog Windows Insider, en anglais)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/).
+
+## Quand utiliser le bloc-notes dans le navigateur
+
+Le [bloc-notes en ligne](https://quickwebnotepad.com/fr/) est gratuit, ne demande aucun compte et traite le texte dans le navigateur même, sans l’envoyer. Il convient mieux dans les cas suivants :
+
+- Un ordinateur sur lequel vous ne pouvez pas installer de programmes, ou qui ne fonctionne pas sous Windows : il suffit d’ouvrir la page dans le navigateur.
+- La lecture de Markdown et de code : la vue Markdown (Alt+M, ou ⌥M sur Mac) affiche les tableaux, les listes de tâches et les blocs de code mis en forme. La vue Syntaxe (Ctrl+Maj+H, ou ⌘⇧H sur Mac) applique la coloration syntaxique à JavaScript, Python, HTML, CSS, JSON, SQL, shell, C et Markdown. Les deux sont en lecture seule. Si vous voulez seulement lire un fichier .md, le [lecteur Markdown](https://quickwebnotepad.com/markdown-viewer/) affiche le texte mis en forme dès que vous ouvrez ou déposez le fichier, ou que vous collez son contenu dans une note vide.
+- La protection contre les modifications accidentelles : le mode verrouillage (Ctrl+Maj+L, ou ⌘⇧L sur Mac) empêche de taper, coller, remplacer et effacer.
+
+Il a aussi ses limites. Il ne se synchronise pas entre appareils, ne fait pas de sauvegarde dans le cloud, ne permet pas le partage par lien, ouvre un seul document par onglet et n’exporte ni en PDF ni en Word. Le site est open source (licence MIT) et affiche des annonces Google AdSense, dont un mince bandeau sous l’éditeur. La [page À propos](https://quickwebnotepad.com/about.html) présente les fonctions, le stockage et les raccourcis.
+
+## Ouvrir le même fichier .txt dans les deux
+
+### Dans le Bloc-notes Windows
+
+1. Ouvrez le menu **Démarrer**, tapez **Bloc-notes** et sélectionnez l’application.
+2. Cliquez sur **Fichier**, puis sur **Ouvrir**.
+3. Choisissez le fichier .txt et cliquez sur **Ouvrir**.
+
+Vous pouvez aussi double-cliquer sur le fichier. Pour choisir l’application qui ouvre les fichiers .txt de cette façon, accédez à **Paramètres** > **Applications** > **Applications par défaut**, tapez .txt dans la barre de recherche, sélectionnez le résultat et choisissez l’application. Le chemin est indiqué sur la page [Modifier les applications par défaut dans Windows (Support Microsoft, en anglais)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows).
+
+### Dans le navigateur
+
+1. Accédez au [bloc-notes en ligne](https://quickwebnotepad.com/fr/).
+2. Appuyez sur Ctrl+O (⌘O sur Mac) et choisissez le fichier. Vous pouvez aussi le faire glisser n’importe où sur la page.
+3. Modifiez le texte.
+4. Appuyez sur Ctrl+S (⌘S sur Mac) pour enregistrer.
+
+Dans Chrome, Edge et les autres navigateurs Chromium pour ordinateur, le navigateur demande votre autorisation avant d’écrire dans le fichier ouvert. Une fois l’accès accordé, **Enregistrer** écrit directement dans ce fichier. Dans Firefox et Safari, **Enregistrer** télécharge une copie, et le fichier d’origine reste tel quel.
+
+### Depuis le menu « Ouvrir avec »
+
+Si vous installez Quick Web Notepad comme application dans Chrome ou Edge sur ordinateur (l’option d’installation apparaît dans la barre d’adresse ou dans le menu du navigateur), il peut ouvrir les fichiers .txt, .log, .md, .markdown, .csv et .json depuis le menu « Ouvrir avec » du système.
+
+### Précautions avec un fichier partagé entre les deux
+
+Évitez de modifier le même fichier dans les deux programmes en même temps. Fermez-le dans l’un avant de l’ouvrir dans l’autre, pour qu’un enregistrement n’écrase pas celui de l’autre.
+
+Si les accents apparaissent remplacés par des symboles à l’ouverture du fichier dans l’un ou l’autre, n’enregistrez pas. Le fichier ne change que lorsque vous enregistrez, et un enregistrement y écrirait le texte tel qu’il s’affiche à l’écran, avec les mauvais symboles. Fermez sans enregistrer et, si vous voulez essayer une autre approche, faites d’abord une copie du fichier.
+
+## Questions fréquentes
+
+### Le bloc-notes en ligne ouvre-t-il les fichiers .txt de Windows ?
+
+Oui. Appuyez sur Ctrl+O (⌘O sur Mac) et choisissez le fichier, ou déposez-le n’importe où sur la page.
+
+### Le bloc-notes en ligne fonctionne-t-il sans Internet ?
+
+Seule la première visite exige une connexion. Le navigateur conserve alors ce dont la page a besoin, et lors des visites suivantes elle s’ouvre même sans réseau.
+
+### Le Bloc-notes Windows enregistre-t-il automatiquement ce que je tape ?
+
+Pas dans le fichier. L’application conserve la session, avec les onglets et le texte non enregistré, pour que vous puissiez la reprendre plus tard, mais le fichier .txt ne change que lorsque vous enregistrez.
+
+### Peut-on enregistrer dans le même fichier depuis le navigateur ?
+
+Cela dépend du navigateur. Dans Chrome ou Edge sur ordinateur, vous autorisez l’accès et Enregistrer écrase le fichier choisi. Dans Firefox ou Safari, vous obtenez un nouveau téléchargement et vous vous retrouvez donc avec l’original et une copie.
+
+### Les notes du bloc-notes en ligne sont-elles stockées dans le cloud ?
+
+Non, car il n’y a ni compte ni synchronisation. La note reste dans le navigateur où vous l’avez écrite, et un autre navigateur ou un autre ordinateur ne la voit pas ; enregistrez dans un fichier tout ce qui est important.
+
+## Sources
+
+- [New Updates for Snipping Tool and Notepad for Windows Insiders (blog Windows Insider)](https://blogs.windows.com/windows-insider/2023/08/31/new-updates-for-snipping-tool-and-notepad-for-windows-insiders/)
+- [Text Formatting in Notepad begin rolling out to Windows Insiders (blog Windows Insider)](https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/)
+- [Notepad and Paint updates begin rolling out to Windows Insiders (blog Windows Insider, 21/01/2026)](https://blogs.windows.com/windows-insider/2026/01/21/notepad-and-paint-updates-begin-rolling-out-to-windows-insiders/)
+- [Change default apps in Windows (Support Microsoft)](https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows)
